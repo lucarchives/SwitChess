@@ -357,7 +357,6 @@ Partie nulle. On remet ça ?	Draw. Shall we play again?
 Nouveau bot battu : {0} !	New bot beaten: {0}!
 Aucun coup à annuler	No move to take back
 Quitter la partie ?	Quit the game?
-La partie en cours sera perdue.	The current game will be lost.
 Continuer à jouer	Keep playing
 Terminez d'abord le niveau précédent	Finish the previous level first
 Parcours	Path
@@ -598,9 +597,7 @@ Apprendre et explorer	Learn and explore
 Tactiques à votre niveau	Tactics at your level
 Parties et bilan complet	Games and full review
 Apparence	Appearance
-Thèmes et pièces	Themes and pieces
 Réglages	Settings
-Sons et notation	Sound and notation
 par lucarchives	by lucarchives
 Niveau tactique	Tactics level
 Série	Streak
@@ -652,7 +649,6 @@ Langue, affichage, sons et notation	Language, display, sound and notation
 Suit la langue de la console	Follows the console language
 Choisie dans l'application	Chosen in the app
 Ouvrir	Open
-Thèmes, plateaux et pièces	Themes, boards and pieces
 Sons	Sound
 Activés	On
 Coupés	Off
@@ -668,7 +664,7 @@ Lettres et chiffres dans les cases	Letters and numbers in the squares
 Affichés	Shown
 Masqués	Hidden
 Points sur les cases où la pièce peut aller	Dots on the squares the piece can reach
-SwitChess 2.1, par lucarchives	SwitChess 2.1, by lucarchives
+SwitChess 2.2, par lucarchives	SwitChess 2.2, by lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Based on Chess NX by DanyBOMB (MIT). Review and Master bots: Stockfish 11 (GPLv3). Pieces: after Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Free software under the GPLv3 license. Unofficial project, not affiliated with Nintendo, Chess.com or Lichess.
 Modifier	Change
@@ -780,6 +776,27 @@ Temps écoulé, les Blancs gagnent	Time out, White wins
 Temps écoulé, les Noirs gagnent	Time out, Black wins
 Nulle au temps, matériel insuffisant	Draw on time, insufficient material
 Chess960, position {0}	Chess960, position {0}
+Abandonner la partie	Resign
+{0} gagne la partie.	{0} wins the game.
+Les Blancs gagnent la partie.	White wins the game.
+Les Noirs gagnent la partie.	Black wins the game.
+Abandon, les Blancs gagnent	Resignation, White wins
+Abandon, les Noirs gagnent	Resignation, Black wins
+Vous pourrez la reprendre plus tard.	You can resume it later.
+Contre {0}, au coup {1}.	Against {0}, at move {1}.
+Vous en étiez au coup {0}.	You were at move {0}.
+Une nouvelle partie la remplacera.	A new game will replace it.
+Reprendre la partie ?	Resume the game?
+Nouvelle partie	New game
+Reprendre contre {0}	Resume against {0}
+Partie à reprendre	Game to resume
+Contre un bot	Against a bot
+18 bots, Elo 250 à 3000	18 bots, Elo 250 to 3000
+Apparence, langue et sons	Look, language and sound
+PARTIE EN COURS	GAME IN PROGRESS
+Coup {0}	Move {0}
+Général	General
+Jouer contre un bot	Play against a bot
 Débutants	Beginners
 Amateurs	Amateurs
 Club	Club

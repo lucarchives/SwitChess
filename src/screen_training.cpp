@@ -112,7 +112,7 @@ private:
         setup.bot = app.settings.trainSide != 2;
         chooseSide(app, setup, app.settings.trainSide == 2 ? 0 : app.settings.trainSide);
         setup.opponent = app.settings.bot;
-        app.push(makeGameScreen(setup));
+        resumeOr(app, setup, [&app, setup] { app.push(makeGameScreen(setup)); });
     }
 
     Focus focus_{Start};

@@ -52,7 +52,7 @@ struct Undo {
 };
 
 enum class Result { Ongoing, WhiteWins, BlackWins, Draw };
-enum class EndReason { None, Checkmate, Stalemate, Material, FiftyMoves, Repetition, Time };
+enum class EndReason { None, Checkmate, Stalemate, Material, FiftyMoves, Repetition, Time, Resignation };
 
 struct GameStatus {
     Result result = Result::Ongoing;

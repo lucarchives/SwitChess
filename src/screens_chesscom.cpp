@@ -30,7 +30,7 @@ public:
             setup.start = record_.shown();
             setup.human = setup.start.sideToMove;
             setup.opponent = app.settings.bot;
-            return app.push(makeGameScreen(setup));
+            return resumeOr(app, setup, [&app, setup] { app.push(makeGameScreen(setup)); });
         }
         const SDL_Point touch{input.x, input.y};
         if (!game_.ongoing && record_.size() > 0 && (input.action == Action::Plus || (input.tapped && SDL_PointInRect(&touch, &ReviewButton)))) {

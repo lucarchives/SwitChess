@@ -357,7 +357,6 @@ Partie nulle. On remet ça ?	和棋。再来一局？
 Nouveau bot battu : {0} !	击败新机器人：{0}！
 Aucun coup à annuler	没有可悔的棋
 Quitter la partie ?	退出对局？
-La partie en cours sera perdue.	当前对局将会丢失。
 Continuer à jouer	继续下棋
 Terminez d'abord le niveau précédent	请先完成上一级
 Parcours	闯关
@@ -598,9 +597,7 @@ Apprendre et explorer	学习与探索
 Tactiques à votre niveau	适合你水平的战术
 Parties et bilan complet	对局与完整复盘
 Apparence	外观
-Thèmes et pièces	主题和棋子
 Réglages	设置
-Sons et notation	声音和记谱
 par lucarchives	作者 lucarchives
 Niveau tactique	战术等级
 Série	连胜
@@ -652,7 +649,6 @@ Langue, affichage, sons et notation	语言、显示、声音和记谱
 Suit la langue de la console	跟随主机语言
 Choisie dans l'application	在应用中选择
 Ouvrir	打开
-Thèmes, plateaux et pièces	主题、棋盘和棋子
 Sons	声音
 Activés	开
 Coupés	关
@@ -668,7 +664,7 @@ Lettres et chiffres dans les cases	格子里的字母和数字
 Affichés	显示
 Masqués	隐藏
 Points sur les cases où la pièce peut aller	在棋子可走的格子上显示圆点
-SwitChess 2.1, par lucarchives	SwitChess 2.1，作者 lucarchives
+SwitChess 2.2, par lucarchives	SwitChess 2.2，作者 lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	基于DanyBOMB的Chess NX（MIT）。复盘与大师机器人：Stockfish 11（GPLv3）。棋子：改编自Green Chess（CC BY-SA 3.0）。
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	采用GPLv3许可的自由软件。非官方项目，与Nintendo、Chess.com或Lichess无关。
 Modifier	更改
@@ -780,6 +776,27 @@ Temps écoulé, les Blancs gagnent	超时，白方获胜
 Temps écoulé, les Noirs gagnent	超时，黑方获胜
 Nulle au temps, matériel insuffisant	超时和棋，子力不足
 Chess960, position {0}	Chess960，局面{0}
+Abandonner la partie	认输
+{0} gagne la partie.	{0}赢得对局。
+Les Blancs gagnent la partie.	白方赢得对局。
+Les Noirs gagnent la partie.	黑方赢得对局。
+Abandon, les Blancs gagnent	认输，白方获胜
+Abandon, les Noirs gagnent	认输，黑方获胜
+Vous pourrez la reprendre plus tard.	您可以稍后继续。
+Contre {0}, au coup {1}.	对阵{0}，第{1}回合。
+Vous en étiez au coup {0}.	已进行到第{0}回合。
+Une nouvelle partie la remplacera.	新对局将取代它。
+Reprendre la partie ?	继续对局？
+Nouvelle partie	新对局
+Reprendre contre {0}	继续对阵{0}
+Partie à reprendre	可继续的对局
+Contre un bot	对战机器人
+18 bots, Elo 250 à 3000	18个机器人，Elo 250至3000
+Apparence, langue et sons	外观、语言和声音
+PARTIE EN COURS	进行中的对局
+Coup {0}	第{0}回合
+Général	常规
+Jouer contre un bot	与机器人对局
 Débutants	新手
 Amateurs	业余
 Club	俱乐部

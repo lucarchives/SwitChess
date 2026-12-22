@@ -28,6 +28,13 @@ public:
         left = std::max(0L, left - static_cast<long>(elapsed));
     }
 
+    // Reprise d'une partie quittée.
+    void restore(long white, long black) {
+        left_[0] = white;
+        left_[1] = black;
+        before_ = {white, black};
+    }
+
     // À chaque coup ; first : le premier de la partie, joué sans être chronométré.
     void played(chess::Color color, bool first) {
         history_.push_back(before_);

@@ -139,6 +139,11 @@ void waitReview() {
     require(app->hit(1040, 600) == 1, "le bilan doit se terminer");
 }
 
+// Les tuiles proposeraient sinon la partie laissée par le test précédent.
+void forgetGames() {
+    for (const auto slot : {SavedGames::Bot, SavedGames::Hotseat, SavedGames::Training}) app->saved.forget(slot);
+}
+
 void testHotseat() {
     Screen* const home = screen();
     touch(870, 223);  // tuile « À deux »
@@ -174,6 +179,7 @@ void testHotseat() {
 
 // Une manette par joueur : chacun ne joue qu'à son tour, le tactile reste ouvert à tous.
 void testTwoPads() {
+    forgetGames();
     Screen* const home = screen();
     touch(870, 223);
     touch(676, 433);
@@ -213,6 +219,7 @@ void testTwoPads() {
 
 // Choix du mode et du temps, puis pendule, Chess960 et défaite au temps.
 void testPaces() {
+    forgetGames();
     Screen* const home = screen();
     touch(870, 223);
     Screen* const setup = screen();
@@ -239,6 +246,7 @@ void testPaces() {
     press(Action::Confirm);
     require(screen() == home, "retour à l'accueil");
 
+    forgetGames();
     app->settings.hotseatPace = {Pace::Chess960, 0, 0};
     touch(870, 223);
     press(Action::X);
@@ -307,7 +315,125 @@ void testPaces() {
     require(screen() == home, "retour à l'accueil");
 }
 
+void testResign() {
+    forgetGames();
+    Screen* const home = screen();
+    touch(870, 223);
+    press(Action::Plus);
+    Screen* const game = screen();
+    press(Action::Minus);
+    require(!app->dialogOpen(), "rien à abandonner avant le premier coup");
+    tapMove("e2e4");
+    press(Action::Minus);
+    require(app->dialogOpen(), "l'abandon demande confirmation");
+    shot("09-abandon");
+    press(Action::Confirm);
+    tapMove("e7e5");
+    require(game->record()->size() == 2, "la réponse par défaut continue la partie");
+    press(Action::Minus);
+    press(Action::Right);
+    press(Action::Confirm);
+    shot("09-abandonnee");
+    tapMove("g1f3");
+    require(game->record()->size() == 2, "plus de coup après l'abandon");
+    press(Action::Back);
+    require(screen() == home, "partie finie : pas de confirmation");
+
+    // Contre un bot, depuis la question de sortie.
+    GameSetup setup;
+    setup.opponent = "nora";
+    app->push(makeGameScreen(setup));
+    wait(250);
+    tapMove("e2e4");
+    press(Action::Plus);
+    shot("09-quitter");
+    press(Action::Left);
+    press(Action::Confirm);
+    require(app->dialogOpen(), "l'abandon se confirme aussi ici");
+    shot("09-abandon-bot");
+    press(Action::Right);
+    press(Action::Confirm);
+    shot("09-abandon-bot-fini");
+    Screen* const over = screen();
+    press(Action::X);
+    require(screen() != over, "bilan après un abandon");
+    waitReview();
+    press(Action::Back);
+    press(Action::Back);
+    require(screen() == home, "retour à l'accueil");
+}
+
+void testResume() {
+    forgetGames();
+    Screen* const home = screen();
+    // À deux, avec pendule : quitter garde la partie, la tuile la rend.
+    GameSetup two;
+    two.bot = false;
+    two.seconds = 300;
+    app->push(makeGameScreen(two));
+    wait(250);
+    for (const char* move : {"e2e4", "e7e5", "g1f3"}) tapMove(move);
+    press(Action::Back);
+    press(Action::Down);
+    press(Action::Confirm);
+    require(screen() == home, "quitter ramène à l'accueil");
+    shot("10-accueil-reprise");
+    touch(870, 223);
+    require(app->dialogOpen(), "la partie en attente est proposée");
+    shot("10-reprendre");
+    press(Action::Confirm);
+    wait(100);
+    require(screen()->record() != nullptr && screen()->record()->size() == 3, "la partie reprend au même coup");
+    shot("10-reprise");
+    tapMove("b8c6");
+    require(screen()->record()->size() == 4, "la partie reprise se joue");
+    press(Action::X);
+    press(Action::X);
+    require(screen()->record()->size() == 2, "et s'annule");
+    // Fermeture brutale : le fichier suffit.
+    SavedGames reread;
+    reread.load((std::filesystem::temp_directory_path() / "switchess-tests-jeu").string());
+    require(reread.at(SavedGames::Hotseat) && reread.at(SavedGames::Hotseat)->record.size() == 2, "partie gardée sur la carte à chaque coup");
+    press(Action::Minus);
+    press(Action::Right);
+    press(Action::Confirm);
+    require(!app->saved.at(SavedGames::Hotseat), "une partie abandonnée ne se reprend pas");
+    press(Action::Back);
+    require(screen() == home, "retour à l'accueil");
+
+    // Contre un bot : le bouton de l'accueil change, et une nouvelle partie remplace l'ancienne.
+    GameSetup setup;
+    setup.opponent = "nora";
+    app->push(makeGameScreen(setup));
+    wait(250);
+    tapMove("e2e4");
+    press(Action::Plus);
+    press(Action::Down);
+    press(Action::Confirm);
+    require(app->saved.at(SavedGames::Bot).has_value(), "partie contre un bot gardée");
+    shot("10-accueil-bot");
+    touch(268, 503);
+    wait(100);
+    require(screen()->record() != nullptr && screen()->record()->size() >= 1, "le bouton de l'accueil reprend aussitôt");
+    press(Action::Plus);
+    press(Action::Down);
+    press(Action::Confirm);
+    touch(268, 568);
+    press(Action::Plus);
+    require(app->dialogOpen(), "nouvelle partie : le choix est proposé");
+    press(Action::Right);
+    press(Action::Confirm);
+    wait(100);
+    require(screen()->record() != nullptr && screen()->record()->size() == 0, "nouvelle partie");
+    require(!app->saved.at(SavedGames::Bot), "l'ancienne est remplacée");
+    press(Action::Back);
+    require(!app->dialogOpen(), "rien de joué : on sort sans question");
+    press(Action::Back);
+    require(screen() == home, "retour à l'accueil");
+}
+
 void testFoolsMate() {
+    forgetGames();
     touch(870, 223);
     press(Action::Plus);
     for (const char* move : {"f2f3", "e7e5", "g2g4", "d8h4"}) tapMove(move);
@@ -323,6 +449,7 @@ void testFoolsMate() {
 }
 
 void testBotGame() {
+    forgetGames();
     Screen* const home = screen();
     app->settings.botColor = 0;
     press(Action::X);
@@ -347,6 +474,7 @@ void testBotGame() {
         press(Action::Plus);
         press(Action::Right);
         press(Action::Confirm);
+        forgetGames();
     }
     press(Action::Back);
     require(screen() == home, "retour à l'accueil après les bots");
@@ -394,7 +522,7 @@ void testReview() {
 }
 
 void testPuzzles() {
-    touch(1115, 381);
+    touch(625, 539);
     shot("08-problemes");
     Screen* const menu = screen();
     press(Action::Confirm);
@@ -443,7 +571,7 @@ void testPuzzles() {
 }
 
 void testOpenings() {
-    touch(870, 381);
+    touch(1115, 381);
     shot("12-ouvertures");
     press(Action::Confirm);
     shot("13-lecon-choix");
@@ -492,8 +620,11 @@ void testSettings() {
     app->settings.language = "fr";
     app->applyLanguage();
     if (screen() != settings) press(Action::Back);
-    press(Action::Down);
-    press(Action::Confirm);
+    press(Action::R);
+    require(screen() != settings, "R passe à l'onglet Apparence");
+    touch(970, 56);
+    shot("18-reglages-general");
+    touch(1150, 56);
     shot("19-apparence");
     static const char* looks[][3] = {{"noyer", "bois", "bois"}, {"minuit", "nuit", "neon"}, {"ocean", "marbre", "metal"},
                                      {"clair", "glacier", "verre"}, {"graphite", "acier", "minimal"}, {"braise", "corail", "encre"},
@@ -511,19 +642,18 @@ void testSettings() {
     touch(570, 510);   // pièces classiques
     require(app->settings.theme == "emeraude" && app->settings.board == "theme" && app->settings.pieces == "classique", "choix au doigt");
     press(Action::Back);
-    press(Action::Back);
 }
 
 void testOnlineScreens(const std::string& user) {
     touch(1115, 223);
     shot("20-lichess");
     press(Action::Back);
-    touch(625, 539);
+    touch(870, 539);
     shot("21-chesscom-accueil");
     press(Action::Back);
     if (user.empty()) return;
     app->settings.chesscomUser = user;
-    touch(625, 539);
+    touch(870, 539);
     for (int i = 0; i < 100 && app->chesscom.games().empty(); ++i) wait(200);
     require(!app->chesscom.games().empty(), "parties chess.com absentes : " + app->chesscom.error());
     shot("22-chesscom-profil");
@@ -541,7 +671,7 @@ void testOnlineScreens(const std::string& user) {
     press(Action::Back);
     press(Action::Back);
     press(Action::Back);
-    touch(1115, 381);
+    touch(625, 539);
     Screen* const puzzles = screen();
     touch(118, 512);  // problème du jour
     require(screen() != puzzles, "le problème du jour s'ouvre");
@@ -629,7 +759,7 @@ void testOnlineGame() {
 
 void testCourses() {
     Screen* const home = screen();
-    touch(625, 381);
+    touch(870, 381);
     Screen* const menu = screen();
     require(menu != home, "la tuile ouvre les leçons");
     shot("50-lecons");
@@ -699,9 +829,10 @@ void testCourses() {
 }
 
 void testTraining() {
+    forgetGames();
     Screen* const home = screen();
     app->settings.bot = "leo";
-    touch(625, 223);
+    touch(625, 381);
     Screen* const setup = screen();
     require(setup != home, "la tuile ouvre l'entraînement");
     shot("41-entrainement");
@@ -769,6 +900,7 @@ void testTraining() {
     press(Action::Confirm);
     require(screen() == setup, "retour à la préparation");
 
+    forgetGames();
     // Avec les Noirs : le bot commence.
     touch(218, 200);
     press(Action::Plus);
@@ -783,6 +915,7 @@ void testTraining() {
         press(Action::Confirm);
     }
 
+    forgetGames();
     // Les deux camps : une menace de mat, la gaffe, puis la fin.
     touch(462, 200);
     shot("46-entrainement-deux");
@@ -907,6 +1040,46 @@ void testLanguages(const std::string& only) {
         open(makeHotseatScreen(), "a-deux-blitz");
         close();
         inspect("accueil en blitz");
+        GameSetup quit;
+        quit.bot = false;
+        app->push(makeGameScreen(quit));
+        wait(250);
+        tapMove("e2e4");
+        inspect("partie à deux");
+        press(Action::Plus);
+        inspect("quitter ou abandonner");
+        press(Action::Left);
+        press(Action::Confirm);
+        inspect("abandon");
+        press(Action::Right);
+        press(Action::Confirm);
+        wait(50);
+        inspect("partie abandonnée");
+        close();
+        for (int mode = 0; mode < 3; ++mode) {
+            GameSetup left;
+            left.bot = mode != 0;
+            left.training = mode == 2;
+            left.opponent = "capablanca";
+            app->push(makeGameScreen(left));
+            wait(250);
+            tapMove("e2e4");
+            press(Action::Plus);
+            press(Action::Down);
+            press(Action::Confirm);
+        }
+        for (const auto slot : {SavedGames::Training, SavedGames::Bot}) {
+            inspect("accueil avec parties en attente " + std::to_string(slot));
+            app->saved.keep(*app->saved.at(slot));
+        }
+        inspect("accueil, entraînement à deux camps");
+        touch(625, 223);
+        inspect("reprendre contre un bot");
+        press(Action::Back);
+        touch(870, 223);
+        inspect("reprendre à deux");
+        press(Action::Back);
+        forgetGames();
         app->settings.botPace = app->settings.hotseatPace = {};
         open(makeTrainingScreen(), "entrainement");
         close();
@@ -1035,6 +1208,8 @@ int main(int argc, char** argv) {
                 testHotseat();
                 testTwoPads();
                 testPaces();
+                testResign();
+                testResume();
                 testFoolsMate();
             } else if (part == "entrainement") {
                 testTraining();

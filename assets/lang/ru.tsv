@@ -357,7 +357,6 @@ Partie nulle. On remet ça ?	Ничья. Ещё партию?
 Nouveau bot battu : {0} !	Новый бот побеждён: {0}!
 Aucun coup à annuler	Нет хода для возврата
 Quitter la partie ?	Выйти из партии?
-La partie en cours sera perdue.	Текущая партия будет потеряна.
 Continuer à jouer	Продолжить игру
 Terminez d'abord le niveau précédent	Сначала пройдите предыдущий уровень
 Parcours	Путь
@@ -598,9 +597,7 @@ Apprendre et explorer	Учиться и исследовать
 Tactiques à votre niveau	Тактика вашего уровня
 Parties et bilan complet	Партии и полный разбор
 Apparence	Оформление
-Thèmes et pièces	Темы и фигуры
 Réglages	Настройки
-Sons et notation	Звук и нотация
 par lucarchives	автор lucarchives
 Niveau tactique	Уровень тактики
 Série	Серия
@@ -652,7 +649,6 @@ Langue, affichage, sons et notation	Язык, экран, звук и нотац
 Suit la langue de la console	Как в настройках консоли
 Choisie dans l'application	Выбран в приложении
 Ouvrir	Открыть
-Thèmes, plateaux et pièces	Темы, доски и фигуры
 Sons	Звук
 Activés	Включён
 Coupés	Выключен
@@ -668,7 +664,7 @@ Lettres et chiffres dans les cases	Буквы и цифры на полях
 Affichés	Показаны
 Masqués	Скрыты
 Points sur les cases où la pièce peut aller	Точки на полях, куда может пойти фигура
-SwitChess 2.1, par lucarchives	SwitChess 2.1, автор lucarchives
+SwitChess 2.2, par lucarchives	SwitChess 2.2, автор lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	На основе Chess NX от DanyBOMB (MIT). Разбор и боты-мастера: Stockfish 11 (GPLv3). Фигуры: по мотивам Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Свободная программа по лицензии GPLv3. Неофициальный проект, не связан с Nintendo, Chess.com и Lichess.
 Modifier	Изменить
@@ -780,6 +776,27 @@ Temps écoulé, les Blancs gagnent	Время истекло, белые поб�
 Temps écoulé, les Noirs gagnent	Время истекло, чёрные победили
 Nulle au temps, matériel insuffisant	Ничья по времени, мало материала
 Chess960, position {0}	Chess960, позиция {0}
+Abandonner la partie	Сдать партию
+{0} gagne la partie.	Победа присуждается: {0}.
+Les Blancs gagnent la partie.	Белые выигрывают партию.
+Les Noirs gagnent la partie.	Чёрные выигрывают партию.
+Abandon, les Blancs gagnent	Сдача, белые победили
+Abandon, les Noirs gagnent	Сдача, чёрные победили
+Vous pourrez la reprendre plus tard.	Её можно будет продолжить позже.
+Contre {0}, au coup {1}.	Соперник: {0}, ход {1}.
+Vous en étiez au coup {0}.	Вы остановились на ходу {0}.
+Une nouvelle partie la remplacera.	Новая партия заменит её.
+Reprendre la partie ?	Продолжить партию?
+Nouvelle partie	Новая партия
+Reprendre contre {0}	Продолжить: {0}
+Partie à reprendre	Есть партия
+Contre un bot	Против бота
+18 bots, Elo 250 à 3000	18 ботов, Эло 250–3000
+Apparence, langue et sons	Вид, язык и звук
+PARTIE EN COURS	ТЕКУЩАЯ ПАРТИЯ
+Coup {0}	Ход {0}
+Général	Общие
+Jouer contre un bot	Играть против бота
 Débutants	Новички
 Amateurs	Любители
 Club	Клуб

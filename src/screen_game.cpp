@@ -31,6 +31,13 @@ public:
         }
     }
 
+    explicit GameScreen(const SavedGame& saved) : GameScreen(saved.setup) {
+        record_ = saved.record;
+        clock_.restore(saved.left[0], saved.left[1]);
+        status_ = record_.status();
+        helped_ = helped_ || saved.helped;
+    }
+
     void update(App& app, const Input& raw) override {
         if (!started_) {
             started_ = true;
@@ -40,10 +47,10 @@ public:
         if (setup_.training) updateAids(app, input);
         runClock(app);
         const bool over = status_.result != chess::Result::Ongoing;
-        if (setup_.twoPads && !yours(app, input, over)) return leave(app);
-        if (input.action == Action::Plus) return leave(app);
+        if (setup_.twoPads && !yours(app, input, over)) return leave(app, input.player);
+        if (input.action == Action::Plus) return leave(app, input.player);
         if (input.action == Action::Back) {
-            if (!board_.cancel()) leave(app);
+            if (!board_.cancel()) leave(app, input.player);
             return;
         }
         if (browse(record_, input.action)) {
@@ -51,6 +58,7 @@ public:
             return refresh(app);
         }
         if (input.action == Action::Y) board_.flipped = !board_.flipped;
+        if (input.action == Action::Minus && canResign()) return askResign(app, input.player);
         if (input.action == Action::X) return over ? review(app) : undo(app);
         if (const auto ply = moves_.update(app, input, record_)) {
             board_.clearPremoves();
@@ -106,6 +114,7 @@ public:
         moves_.draw(app, record_);
         std::vector<Hint> commands{{Action::X, over ? "Bilan" : "Annuler le coup"}, {Action::Y, "Retourner"}, {Action::Back, "Quitter"},
                                    {Action::L, "Précédent"}, {Action::R, "Suivant"}, {Action::ZR, "Dernier coup"}};
+        if (canResign()) commands.insert(commands.begin() + 1, {Action::Minus, "Abandonner la partie"});
         if (ended) commands.insert(commands.begin(), {Action::Confirm, "Rejouer"});
         hints(app, {SidePanel.x, 606, SidePanel.w, 82}, commands);
     }
@@ -139,13 +148,45 @@ private:
         clock_.tick(app.now(), side, running);
         if (!clock_.on() || !running || clock_.remaining(side) > 0) return;
         const Color other = side == Color::White ? Color::Black : Color::White;
+        finish(app, chess::EndReason::Time, chess::canWinOnTime(record_.last(), other) ? winFor(other) : chess::Result::Draw);
+    }
+
+    // Fin décidée hors de l'échiquier : temps écoulé ou abandon.
+    void finish(App& app, chess::EndReason reason, chess::Result result) {
         bot_.cancel();
         board_.clearPremoves();
-        status_.reason = chess::EndReason::Time;
-        status_.result = !chess::canWinOnTime(record_.last(), other) ? chess::Result::Draw
-            : other == Color::White ? chess::Result::WhiteWins : chess::Result::BlackWins;
+        record_.goTo(record_.size());
+        status_.reason = reason;
+        status_.result = result;
+        app.saved.forget(SavedGames::slotOf(setup_));
         app.audio.play(AudioCue::GameEnd);
-        if (setup_.bot) react(app, false, false);
+        if (setup_.bot && !setup_.training) react(app, false, false);
+    }
+
+    static chess::Result winFor(Color color) { return color == Color::White ? chess::Result::WhiteWins : chess::Result::BlackWins; }
+
+    // Garde la partie en cours, ou l'oublie quand elle est finie ou revenue au départ.
+    void keep(App& app) {
+        if (!canResign()) return app.saved.forget(SavedGames::slotOf(setup_));
+        app.saved.keep({setup_, record_, {clock_.remaining(Color::White), clock_.remaining(Color::Black)}, helped_, 0});
+    }
+
+    // --- Abandon
+    bool canResign() const { return record_.size() > 0 && status_.result == chess::Result::Ongoing; }
+
+    // À deux, chaque manette abandonne pour son joueur ; au tactile, c'est le joueur au trait qui abandonne.
+    Color winnerIfResigned(int player) const {
+        Color loser = record_.last().sideToMove;
+        if (setup_.bot || (setup_.twoPads && player == 1)) loser = setup_.human;
+        else if (setup_.twoPads && player == 2) return setup_.human;
+        return loser == Color::White ? Color::Black : Color::White;
+    }
+
+    void askResign(App& app, int player) {
+        const Color winner = winnerIfResigned(player);
+        app.ask("Abandonner ?", setup_.bot ? say("{0} gagne la partie.", {profile_.name}) : winner == Color::White ? "Les Blancs gagnent la partie." : "Les Noirs gagnent la partie.",
+                {"Continuer à jouer", "Abandonner la partie"},
+                [this, &app, winner](int choice) { if (choice == 1) finish(app, chess::EndReason::Resignation, winFor(winner)); }, true);
     }
 
     std::string clockLabel(Color color) const {
@@ -410,6 +451,7 @@ private:
         record_.play(move);
         status_ = record_.status();
         turnAt_ = app.now();
+        keep(app);
         // Le mat a déjà son propre son.
         if (status_.result == chess::Result::Draw) app.toast(endText(status_));
         if (setup_.bot && !setup_.training) react(app, byBot, capture);
@@ -470,6 +512,7 @@ private:
         helped_ = true;
         status_ = record_.status();
         turnAt_ = app.now();
+        keep(app);
         refresh(app);
     }
 
@@ -493,10 +536,16 @@ private:
         app.push(makeReviewScreen({record_, white, black, endText(status_), !setup_.autoRotate && setup_.human == Color::Black}));
     }
 
-    void leave(App& app) {
-        if (record_.size() == 0 || status_.result != chess::Result::Ongoing) return app.pop();
-        app.ask("Quitter la partie ?", "La partie en cours sera perdue.",
-                {"Continuer à jouer", "Quitter"}, [&app](int choice) { if (choice == 1) app.pop(); }, true);
+    void leave(App& app, int player) {
+        if (!canResign()) return app.pop();
+        app.ask("Quitter la partie ?", "Vous pourrez la reprendre plus tard.",
+                {"Continuer à jouer", "Quitter", "Abandonner la partie"}, [this, &app, player](int choice) {
+                    if (choice == 1) {
+                        keep(app);
+                        app.pop();
+                    }
+                    if (choice == 2) askResign(app, player);
+                }, true);
     }
 
     bool padsReady_ = true;
@@ -521,3 +570,27 @@ private:
 }  // namespace
 
 std::unique_ptr<Screen> makeGameScreen(const GameSetup& setup) { return std::make_unique<GameScreen>(setup); }
+
+void resumeGame(App& app, SavedGame game) {
+    if (game.setup.twoPads && !app.pairPads()) {
+        game.setup.twoPads = false;  // on continue au tactile, ou avec une seule manette
+        app.toast("Manette déconnectée : reconnectez-la, ou jouez au tactile");
+    }
+    app.push(std::make_unique<GameScreen>(game));
+}
+
+void resumeOr(App& app, const GameSetup& mode, std::function<void()> fresh) {
+    const SavedGames::Slot slot = SavedGames::slotOf(mode);
+    const auto& saved = app.saved.at(slot);
+    if (!saved) return fresh();
+    const std::string turn = std::to_string((saved->record.size() + 1) / 2);
+    const std::string where = saved->setup.bot ? say("Contre {0}, au coup {1}.", {botByKey(saved->setup.opponent).name, turn}) : say("Vous en étiez au coup {0}.", {turn});
+    app.ask("Reprendre la partie ?", where + " " + tr("Une nouvelle partie la remplacera."), {"Reprendre", "Nouvelle partie"},
+            [&app, slot, fresh = std::move(fresh)](int choice) {
+                if (choice == 1) {
+                    app.saved.forget(slot);
+                    return fresh();
+                }
+                resumeGame(app, *app.saved.at(slot));
+            });
+}

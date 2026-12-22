@@ -32,6 +32,9 @@ puzzles and full game reviews work offline; Chess.com and Lichess features need 
 - **Blitz**: 3 or 5 minutes each, with or without extra seconds per move. Bots manage their own time.
 - **Chess960**: a random starting position for every game, with full castling rules.
 - **Online on Lichess**: rapid, classical, correspondence and challenges.
+- **Resume later**: leave a game and pick it up where you stopped, even after closing the app. One game is
+  kept per mode: bot, two players and training.
+- **Resign** with −, after a confirmation, and still get the full review.
 - **Take back a move** with X against bots, in training and with two players.
 - **Random** colour or random bot, drawn again for each rematch.
 
@@ -84,7 +87,7 @@ SD card (`switch/ChessSkins`).
 
 You need a Switch that can already run homebrew.
 
-1. Get `SwitChess-2.1.0.zip` from the [latest release](https://github.com/lucarchives/SwitChess/releases/latest), or [build it](#build).
+1. Get `SwitChess-2.2.0.zip` from the [latest release](https://github.com/lucarchives/SwitChess/releases/latest), or [build it](#build).
 2. Extract it to the root of the SD card. The app goes to `switch/switchess.nro`.
 3. Open **SwitChess** from the Homebrew Menu.
 
@@ -104,7 +107,7 @@ The touchscreen works everywhere: tap or drag pieces, and tap the button hints.
 | Previous / next move | L / R | SL / SR |
 | First / last move | ZL / ZR | |
 | Quit the game | + | + or − |
-| Training aids, resign online | − | |
+| Resign (training: aids) | − | In the Quit menu |
 
 For two players, open **Two players** and choose:
 
@@ -131,7 +134,7 @@ Docker is the only requirement.
 ```
 
 The script compiles the app, runs the tests and writes `dist/switchess.nro` and the SD card package
-`dist/SwitChess-2.1.0.zip`.
+`dist/SwitChess-2.2.0.zip`.
 
 | Folder | Contents |
 | --- | --- |

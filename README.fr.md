@@ -33,6 +33,9 @@ Lichess demandent le Wi-Fi.
   propre temps.
 - **Chess960** : une position de départ tirée au sort à chaque partie, avec toutes les règles du roque.
 - **En ligne sur Lichess** : rapide, classique, correspondance et défis.
+- **Reprendre plus tard** : quittez une partie et retrouvez-la au même coup, même après avoir fermé
+  l'application. Une partie est gardée par mode : bot, à deux et entraînement.
+- **Abandonner** avec −, après confirmation, sans perdre le bilan complet.
 - **Annuler un coup** avec X contre un bot, à l'entraînement et à deux.
 - **Hasard** : couleur ou bot tirés au sort, à nouveau à chaque revanche.
 
@@ -86,7 +89,7 @@ et chinois traditionnel. Elle suit la langue de la console, et vous pouvez en ch
 
 Il faut une Switch qui lance déjà des homebrews.
 
-1. Récupérez `SwitChess-2.1.0.zip` dans la [dernière Release](https://github.com/lucarchives/SwitChess/releases/latest), ou [compilez-le](#compilation).
+1. Récupérez `SwitChess-2.2.0.zip` dans la [dernière Release](https://github.com/lucarchives/SwitChess/releases/latest), ou [compilez-le](#compilation).
 2. Extrayez-le à la racine de la carte SD. L'application va dans `switch/switchess.nro`.
 3. Ouvrez **SwitChess** depuis le Homebrew Menu.
 
@@ -106,7 +109,7 @@ L'écran tactile marche partout : touchez ou faites glisser les pièces, et touc
 | Coup précédent / suivant | L / R | SL / SR |
 | Premier / dernier coup | ZL / ZR | |
 | Quitter la partie | + | + ou − |
-| Aides d'entraînement, abandon en ligne | − | |
+| Abandonner (à l'entraînement : aides) | − | Dans le menu Quitter |
 
 Pour jouer à deux, ouvrez **À deux** et choisissez :
 
@@ -134,7 +137,7 @@ Seul Docker est nécessaire.
 ```
 
 Le script compile l'application, lance les tests et produit `dist/switchess.nro` ainsi que le paquet pour
-la carte SD, `dist/SwitChess-2.1.0.zip`.
+la carte SD, `dist/SwitChess-2.2.0.zip`.
 
 | Dossier | Contenu |
 | --- | --- |

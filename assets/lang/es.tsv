@@ -357,7 +357,6 @@ Partie nulle. On remet ça ?	Tablas. ¿Otra partida?
 Nouveau bot battu : {0} !	¡Nuevo bot derrotado: {0}!
 Aucun coup à annuler	Ninguna jugada que deshacer
 Quitter la partie ?	¿Salir de la partida?
-La partie en cours sera perdue.	Se perderá la partida en curso.
 Continuer à jouer	Seguir jugando
 Terminez d'abord le niveau précédent	Termine primero el nivel anterior
 Parcours	Recorrido
@@ -598,9 +597,7 @@ Apprendre et explorer	Aprender y explorar
 Tactiques à votre niveau	Tácticas a su nivel
 Parties et bilan complet	Partidas y análisis completo
 Apparence	Apariencia
-Thèmes et pièces	Temas y piezas
 Réglages	Ajustes
-Sons et notation	Sonido y notación
 par lucarchives	por lucarchives
 Niveau tactique	Nivel táctico
 Série	Racha
@@ -652,7 +649,6 @@ Langue, affichage, sons et notation	Idioma, pantalla, sonido y notación
 Suit la langue de la console	Sigue el idioma de la consola
 Choisie dans l'application	Elegido en la aplicación
 Ouvrir	Abrir
-Thèmes, plateaux et pièces	Temas, tableros y piezas
 Sons	Sonido
 Activés	Activado
 Coupés	Desactivado
@@ -668,7 +664,7 @@ Lettres et chiffres dans les cases	Letras y números en las casillas
 Affichés	Visibles
 Masqués	Ocultos
 Points sur les cases où la pièce peut aller	Puntos en las casillas a las que puede ir la pieza
-SwitChess 2.1, par lucarchives	SwitChess 2.1, por lucarchives
+SwitChess 2.2, par lucarchives	SwitChess 2.2, por lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Basado en Chess NX de DanyBOMB (MIT). Análisis y bots Maestros: Stockfish 11 (GPLv3). Piezas: a partir de Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Software libre bajo licencia GPLv3. Proyecto no oficial, sin relación con Nintendo, Chess.com ni Lichess.
 Modifier	Cambiar
@@ -780,6 +776,27 @@ Temps écoulé, les Blancs gagnent	Tiempo agotado, ganan las blancas
 Temps écoulé, les Noirs gagnent	Tiempo agotado, ganan las negras
 Nulle au temps, matériel insuffisant	Tablas por tiempo, material insuficiente
 Chess960, position {0}	Chess960, posición {0}
+Abandonner la partie	Abandonar la partida
+{0} gagne la partie.	{0} gana la partida.
+Les Blancs gagnent la partie.	Las blancas ganan la partida.
+Les Noirs gagnent la partie.	Las negras ganan la partida.
+Abandon, les Blancs gagnent	Abandono, ganan las blancas
+Abandon, les Noirs gagnent	Abandono, ganan las negras
+Vous pourrez la reprendre plus tard.	Podrá reanudarla más tarde.
+Contre {0}, au coup {1}.	Contra {0}, en la jugada {1}.
+Vous en étiez au coup {0}.	Iba por la jugada {0}.
+Une nouvelle partie la remplacera.	Una partida nueva la sustituirá.
+Reprendre la partie ?	¿Reanudar la partida?
+Nouvelle partie	Nueva partida
+Reprendre contre {0}	Reanudar contra {0}
+Partie à reprendre	Partida pendiente
+Contre un bot	Contra un bot
+18 bots, Elo 250 à 3000	18 bots, Elo 250 a 3000
+Apparence, langue et sons	Aspecto, idioma y sonido
+PARTIE EN COURS	PARTIDA EN CURSO
+Coup {0}	Jugada {0}
+Général	General
+Jouer contre un bot	Jugar contra un bot
 Débutants	Principiantes
 Amateurs	Aficionados
 Club	Club

@@ -14,10 +14,12 @@
 #include "practice.hpp"
 #include "live_review.hpp"
 #include "review.hpp"
+#include "saved_game.hpp"
 #include "settings.hpp"
 #include "strong_engine.hpp"
 
 #include <filesystem>
+#include <fstream>
 #include <iostream>
 #include <optional>
 #include <algorithm>
@@ -32,6 +34,59 @@ const std::string source = SOURCE_DIR;
 
 void require(bool condition, const std::string& message) {
     if (!condition) throw std::runtime_error(message);
+}
+
+void testSavedGames() {
+    const auto folder = std::filesystem::temp_directory_path() / "switchess-parties";
+    std::filesystem::remove_all(folder);
+    std::filesystem::create_directories(folder);
+    unsigned seed = 7;
+    const auto next = [&seed] { return seed = seed * 1103515245U + 12345U, (seed >> 16) & 0x7FFF; };
+    for (int round = 0; round < 60; ++round) {
+        SavedGame game;
+        game.setup.bot = round % 3 != 1;
+        game.setup.training = round % 3 == 2;
+        game.setup.opponent = "nora";
+        game.setup.human = round % 2 == 0 ? chess::Color::Black : chess::Color::White;
+        game.setup.seconds = 180;
+        game.setup.increment = 2;
+        game.setup.chess960 = round % 2 == 1;
+        game.setup.startNumber = static_cast<int>(next() % 960);
+        if (game.setup.chess960) game.setup.start = chess::chess960Position(game.setup.startNumber);
+        else if (round % 4 == 0) game.setup.start = chess::positionFromFen("r3k2r/pppq1ppp/2n2n2/3pp3/3PP3/2N2N2/PPPQ1PPP/R3K2R b KQkq - 4 8");
+        game.left[0] = 61234;
+        game.left[1] = 987;
+        game.helped = round % 5 == 0;
+        game.record = GameRecord(game.setup.start);
+        for (int ply = 0; ply < 60; ++ply) {
+            const auto legal = chess::legalMoves(game.record.last());
+            game.record.play(legal[next() % legal.size()]);
+            if (game.record.status().result == chess::Result::Ongoing) continue;
+            game.record.undo();
+            break;
+        }
+        const auto slot = SavedGames::slotOf(game.setup);
+        SavedGames written, reread;
+        written.load(folder.string());
+        written.keep(game);
+        reread.load(folder.string());
+        const auto& back = reread.at(slot);
+        require(back.has_value(), "partie relue");
+        require(back->record.sans() == game.record.sans() && back->record.keyAt(back->record.size()) == game.record.keyAt(game.record.size()), "mêmes coups et même position");
+        require(back->left[0] == 61234 && back->left[1] == 987 && back->helped == game.helped && back->setup.human == game.setup.human
+                && back->setup.seconds == 180 && back->setup.increment == 2 && back->setup.opponent == "nora", "mêmes réglages");
+        reread.forget(slot);
+        reread.load(folder.string());
+        require(!reread.at(slot), "partie oubliée");
+    }
+    for (const char* broken : {"", "bot=1\ncoups=e2e4", "bot=1\nsecondes=abc\nfin=1\n", "bot=1\ndepart=rien\ncoups=e2e4\nfin=1\n",
+                               "bot=1\ndepart=rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1\ncoups=e2e5\nfin=1\n"}) {
+        std::ofstream(folder / "partie_bot.txt") << broken;
+        SavedGames games;
+        games.load(folder.string());
+        require(!games.at(SavedGames::Bot), "fichier abîmé ignoré");
+    }
+    std::filesystem::remove_all(folder);
 }
 
 void testSan() {
@@ -539,6 +594,7 @@ int main(int argc, char** argv) {
             return 0;
         }
         testSan();
+        testSavedGames();
         testPgn();
         testRecord();
         testLanguages();

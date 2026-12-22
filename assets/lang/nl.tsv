@@ -357,7 +357,6 @@ Partie nulle. On remet ça ?	Remise. Nog een partij?
 Nouveau bot battu : {0} !	Nieuwe bot verslagen: {0}!
 Aucun coup à annuler	Geen zet om terug te nemen
 Quitter la partie ?	Partij verlaten?
-La partie en cours sera perdue.	De huidige partij gaat verloren.
 Continuer à jouer	Doorspelen
 Terminez d'abord le niveau précédent	Voltooi eerst het vorige niveau
 Parcours	Route
@@ -598,9 +597,7 @@ Apprendre et explorer	Leren en verkennen
 Tactiques à votre niveau	Tactiek op uw niveau
 Parties et bilan complet	Partijen en analyse
 Apparence	Uiterlijk
-Thèmes et pièces	Thema's en stukken
 Réglages	Instellingen
-Sons et notation	Geluid en notatie
 par lucarchives	door lucarchives
 Niveau tactique	Tactiekniveau
 Série	Reeks
@@ -652,7 +649,6 @@ Langue, affichage, sons et notation	Taal, weergave, geluid en notatie
 Suit la langue de la console	Volgt de taal van de console
 Choisie dans l'application	Gekozen in de app
 Ouvrir	Openen
-Thèmes, plateaux et pièces	Thema's, borden en stukken
 Sons	Geluid
 Activés	Aan
 Coupés	Uit
@@ -668,7 +664,7 @@ Lettres et chiffres dans les cases	Letters en cijfers in de velden
 Affichés	Zichtbaar
 Masqués	Verborgen
 Points sur les cases où la pièce peut aller	Punten op de velden waar het stuk heen kan
-SwitChess 2.1, par lucarchives	SwitChess 2.1, door lucarchives
+SwitChess 2.2, par lucarchives	SwitChess 2.2, door lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Gebaseerd op Chess NX van DanyBOMB (MIT). Analyse en Meester-bots: Stockfish 11 (GPLv3). Stukken: naar Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Vrije software onder de GPLv3-licentie. Onofficieel project, niet verbonden met Nintendo, Chess.com of Lichess.
 Modifier	Wijzigen
@@ -780,6 +776,27 @@ Temps écoulé, les Blancs gagnent	Tijd voorbij, wit wint
 Temps écoulé, les Noirs gagnent	Tijd voorbij, zwart wint
 Nulle au temps, matériel insuffisant	Remise op tijd, te weinig materiaal
 Chess960, position {0}	Chess960, stelling {0}
+Abandonner la partie	Partij opgeven
+{0} gagne la partie.	{0} wint de partij.
+Les Blancs gagnent la partie.	Wit wint de partij.
+Les Noirs gagnent la partie.	Zwart wint de partij.
+Abandon, les Blancs gagnent	Opgegeven, wit wint
+Abandon, les Noirs gagnent	Opgegeven, zwart wint
+Vous pourrez la reprendre plus tard.	U kunt haar later hervatten.
+Contre {0}, au coup {1}.	Tegen {0}, bij zet {1}.
+Vous en étiez au coup {0}.	U was bij zet {0}.
+Une nouvelle partie la remplacera.	Een nieuwe partij vervangt deze.
+Reprendre la partie ?	Partij hervatten?
+Nouvelle partie	Nieuwe partij
+Reprendre contre {0}	Verder tegen {0}
+Partie à reprendre	Partij hervatten
+Contre un bot	Tegen een bot
+18 bots, Elo 250 à 3000	18 bots, Elo 250 tot 3000
+Apparence, langue et sons	Uiterlijk, taal en geluid
+PARTIE EN COURS	LOPENDE PARTIJ
+Coup {0}	Zet {0}
+Général	Algemeen
+Jouer contre un bot	Tegen een bot spelen
 Débutants	Beginners
 Amateurs	Amateurs
 Club	Club

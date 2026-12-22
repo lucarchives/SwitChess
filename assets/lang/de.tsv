@@ -357,7 +357,6 @@ Partie nulle. On remet ça ?	Remis. Noch eine Partie?
 Nouveau bot battu : {0} !	Neuer Bot besiegt: {0}!
 Aucun coup à annuler	Kein Zug zum Zurücknehmen
 Quitter la partie ?	Partie verlassen?
-La partie en cours sera perdue.	Die laufende Partie geht verloren.
 Continuer à jouer	Weiterspielen
 Terminez d'abord le niveau précédent	Beenden Sie zuerst die vorige Stufe
 Parcours	Pfad
@@ -598,9 +597,7 @@ Apprendre et explorer	Lernen und erkunden
 Tactiques à votre niveau	Taktik auf Ihrem Niveau
 Parties et bilan complet	Partien und Analyse
 Apparence	Aussehen
-Thèmes et pièces	Themen und Figuren
 Réglages	Einstellungen
-Sons et notation	Ton und Notation
 par lucarchives	von lucarchives
 Niveau tactique	Taktikniveau
 Série	Serie
@@ -652,7 +649,6 @@ Langue, affichage, sons et notation	Sprache, Anzeige, Ton und Notation
 Suit la langue de la console	Folgt der Sprache der Konsole
 Choisie dans l'application	In der App gewählt
 Ouvrir	Öffnen
-Thèmes, plateaux et pièces	Themen, Bretter und Figuren
 Sons	Ton
 Activés	An
 Coupés	Aus
@@ -668,7 +664,7 @@ Lettres et chiffres dans les cases	Buchstaben und Zahlen auf den Feldern
 Affichés	An
 Masqués	Aus
 Points sur les cases où la pièce peut aller	Punkte auf den Feldern, die die Figur erreicht
-SwitChess 2.1, par lucarchives	SwitChess 2.1, von lucarchives
+SwitChess 2.2, par lucarchives	SwitChess 2.2, von lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Basiert auf Chess NX von DanyBOMB (MIT). Analyse und Meister-Bots: Stockfish 11 (GPLv3). Figuren: nach Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Freie Software unter der GPLv3. Inoffizielles Projekt, ohne Verbindung zu Nintendo, Chess.com oder Lichess.
 Modifier	Ändern
@@ -780,6 +776,27 @@ Temps écoulé, les Blancs gagnent	Zeit abgelaufen, Weiß gewinnt
 Temps écoulé, les Noirs gagnent	Zeit abgelaufen, Schwarz gewinnt
 Nulle au temps, matériel insuffisant	Remis auf Zeit, zu wenig Material
 Chess960, position {0}	Chess960, Stellung {0}
+Abandonner la partie	Partie aufgeben
+{0} gagne la partie.	{0} gewinnt die Partie.
+Les Blancs gagnent la partie.	Weiß gewinnt die Partie.
+Les Noirs gagnent la partie.	Schwarz gewinnt die Partie.
+Abandon, les Blancs gagnent	Aufgabe, Weiß gewinnt
+Abandon, les Noirs gagnent	Aufgabe, Schwarz gewinnt
+Vous pourrez la reprendre plus tard.	Sie können sie später fortsetzen.
+Contre {0}, au coup {1}.	Gegen {0}, bei Zug {1}.
+Vous en étiez au coup {0}.	Sie waren bei Zug {0}.
+Une nouvelle partie la remplacera.	Eine neue Partie ersetzt sie.
+Reprendre la partie ?	Partie fortsetzen?
+Nouvelle partie	Neue Partie
+Reprendre contre {0}	Weiter gegen {0}
+Partie à reprendre	Partie fortsetzen
+Contre un bot	Gegen einen Bot
+18 bots, Elo 250 à 3000	18 Bots, Elo 250 bis 3000
+Apparence, langue et sons	Aussehen, Sprache, Ton
+PARTIE EN COURS	LAUFENDE PARTIE
+Coup {0}	Zug {0}
+Général	Allgemein
+Jouer contre un bot	Gegen einen Bot spielen
 Débutants	Anfänger
 Amateurs	Amateure
 Club	Klub

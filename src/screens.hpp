@@ -2,6 +2,7 @@
 
 #include "game_record.hpp"
 
+#include <functional>
 #include <memory>
 #include <string>
 
@@ -13,6 +14,7 @@ struct Course;
 struct PracticeStudy;
 class App;
 struct Puzzle;
+struct SavedGame;
 
 struct GameSetup {
     bool bot = true;
@@ -60,6 +62,9 @@ std::unique_ptr<Screen> makePracticeScreen(const PracticeStudy& study);
 std::unique_ptr<Screen> makeCourseScreen(const Course& course);
 std::unique_ptr<Screen> makeReviewScreen(ReviewSetup setup);
 std::unique_ptr<Screen> makeGameScreen(const GameSetup& setup);
+void resumeGame(App& app, SavedGame game);
+// S'il reste une partie du même mode en attente, propose de la reprendre ; sinon, ou au refus, fresh.
+void resumeOr(App& app, const GameSetup& mode, std::function<void()> fresh);
 std::unique_ptr<Screen> makePuzzlesScreen();
 std::unique_ptr<Screen> makePathScreen();
 std::unique_ptr<Screen> makeLevelScreen(int level);  // cinq problèmes du parcours

@@ -13,6 +13,7 @@
 
 bool App::initialize(const AppPaths& paths, bool hidden, bool network, std::string& error) {
     settings.load(paths.data);
+    saved.load(paths.data);
     assets_ = paths.assets;
     if (!gfx.initialize(paths.assets, hidden, error)) return false;
     applyLanguage();

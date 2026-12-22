@@ -357,7 +357,6 @@ Partie nulle. On remet ça ?	Empate. Mais uma partida?
 Nouveau bot battu : {0} !	Novo bot vencido: {0}!
 Aucun coup à annuler	Nenhum lance para anular
 Quitter la partie ?	Sair da partida?
-La partie en cours sera perdue.	A partida em curso será perdida.
 Continuer à jouer	Continuar a jogar
 Terminez d'abord le niveau précédent	Termine primeiro o nível anterior
 Parcours	Percurso
@@ -598,9 +597,7 @@ Apprendre et explorer	Aprender e explorar
 Tactiques à votre niveau	Tática ao seu nível
 Parties et bilan complet	Partidas e análise completa
 Apparence	Aparência
-Thèmes et pièces	Temas e peças
 Réglages	Definições
-Sons et notation	Som e notação
 par lucarchives	por lucarchives
 Niveau tactique	Nível tático
 Série	Série
@@ -652,7 +649,6 @@ Langue, affichage, sons et notation	Idioma, ecrã, som e notação
 Suit la langue de la console	Segue o idioma da consola
 Choisie dans l'application	Escolhido na aplicação
 Ouvrir	Abrir
-Thèmes, plateaux et pièces	Temas, tabuleiros e peças
 Sons	Som
 Activés	Ligado
 Coupés	Desligado
@@ -668,7 +664,7 @@ Lettres et chiffres dans les cases	Letras e números nas casas
 Affichés	Visíveis
 Masqués	Ocultos
 Points sur les cases où la pièce peut aller	Pontos nas casas para onde a peça pode ir
-SwitChess 2.1, par lucarchives	SwitChess 2.1, por lucarchives
+SwitChess 2.2, par lucarchives	SwitChess 2.2, por lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Baseado no Chess NX de DanyBOMB (MIT). Análise e bots Mestres: Stockfish 11 (GPLv3). Peças: a partir de Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Software livre sob licença GPLv3. Projeto não oficial, sem ligação à Nintendo, ao Chess.com ou ao Lichess.
 Modifier	Alterar
@@ -780,6 +776,27 @@ Temps écoulé, les Blancs gagnent	Tempo esgotado, vitória das brancas
 Temps écoulé, les Noirs gagnent	Tempo esgotado, vitória das pretas
 Nulle au temps, matériel insuffisant	Empate por tempo, material insuficiente
 Chess960, position {0}	Chess960, posição {0}
+Abandonner la partie	Abandonar a partida
+{0} gagne la partie.	{0} vence a partida.
+Les Blancs gagnent la partie.	As brancas vencem a partida.
+Les Noirs gagnent la partie.	As pretas vencem a partida.
+Abandon, les Blancs gagnent	Abandono, vitória das brancas
+Abandon, les Noirs gagnent	Abandono, vitória das pretas
+Vous pourrez la reprendre plus tard.	Pode retomá-la mais tarde.
+Contre {0}, au coup {1}.	Contra {0}, no lance {1}.
+Vous en étiez au coup {0}.	Estava no lance {0}.
+Une nouvelle partie la remplacera.	Uma nova partida vai substituí-la.
+Reprendre la partie ?	Retomar a partida?
+Nouvelle partie	Nova partida
+Reprendre contre {0}	Retomar contra {0}
+Partie à reprendre	Partida por retomar
+Contre un bot	Contra um bot
+18 bots, Elo 250 à 3000	18 bots, Elo 250 a 3000
+Apparence, langue et sons	Aspeto, idioma e sons
+PARTIE EN COURS	PARTIDA EM CURSO
+Coup {0}	Lance {0}
+Général	Geral
+Jouer contre un bot	Jogar contra um bot
 Débutants	Iniciantes
 Amateurs	Amadores
 Club	Clube

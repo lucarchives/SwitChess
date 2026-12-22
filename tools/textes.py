@@ -10,7 +10,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 LITERAL = re.compile(r'"((?:[^"\\\n]|\\.)*)"')
 # Fichiers sans texte visible.
 SKIPPED = {"json.cpp", "chess.cpp", "strong_engine.cpp", "main.cpp", "ai.cpp", "notation.cpp", "lang.cpp", "lang.hpp", "input.cpp"}
-SKIPPED |= {"settings.cpp", "settings.hpp", "joycon.hpp"}
+SKIPPED |= {"settings.cpp", "settings.hpp", "joycon.hpp", "saved_game.cpp"}
 MOVE = r"(?:O-O(?:-O)?|[KQRBN]?[a-h]?[1-8]?x?[a-h][1-8](?:=[QRBN])?)[+#]?"
 TECHNICAL = re.compile(
     r"(?!\{)[^ {}]*[/_=&%.][^ {}]*[^ .{}!]"            # chemins, adresses, formats
@@ -23,11 +23,11 @@ partie parties variante variantes skin skins invalide invalides correspondance""
 # Noms propres, mots anglais des formats lus en ligne, polices et variantes réservées au français.
 NAMES = set("""Léo Mina Gaspard Zoé Basile Nora Hugo Inès Malik Clara Sacha Yuki Viktor Elena Raphaël Ada Magnar Caïssa
 SwitChess Swit Chess Lichess LICHESS Chess.com CHESS.COM chess.com OLED Bullet Blitz Chess960 Language ChapterMode ChapterURL ChapterName
-Termination FEN GET POST DELETE Grmtwuft mateIn1 mateIn2 mateIn3 zh-Hans zh-Hant Pieces/ badges/ pieces/ boards/ Audio/ Exchange Advance Classical""".split()) | {
+Termination FEN GET POST DELETE Grmtwuft mateIn1 mateIn2 mateIn3 zh-Hans zh-Hant Pieces/ badges/ menu/ pieces/ boards/ Audio/ Exchange Advance Classical""".split()) | {
     "0123456789ABCDEF", " in ", "with ", "Main Line", "[Event ", "Elo ", "  ·  Language", "Audio is not initialized.",
     "/System/Library/Fonts/Supplemental/Arial Unicode.ttf", ", with ", ", avec ", " Variation", " Accepted", " Declined", " accepté",
     " refusé", "variante d'échange", "variante d'avance", "variante classique", "ligne principale",
-    "SwitChess/2.1 (Nintendo Switch homebrew)", "SwitChess/2.1 (Lichess Board API)", "Lichess game state synchronized.",
+    "SwitChess/2.2 (Nintendo Switch homebrew)", "SwitChess/2.2 (Lichess Board API)", "Lichess game state synchronized.",
     "Lichess game state updated.", "Move accepted by Lichess.", "Lichess request completed.", "Authorization: Bearer ",
     "Content-Type: application/x-www-form-urlencoded", "Accept: application/x-ndjson"}
 

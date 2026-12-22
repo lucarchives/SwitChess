@@ -49,7 +49,6 @@ Pré-coups : {0}  (B annule)	Pré-lances: {0}  (B cancela)
 Pré-coup : {0}  (B annule)	Pré-lance: {0}  (B cancela)
 {0} réfléchit...	{0} está pensando...
 Aucun coup à annuler	Nenhum lance para desfazer
-La partie en cours sera perdue.	A partida em andamento será perdida.
 Parcours	Trilha
 5 problèmes. Trouvez-en au moins 3 du premier coup pour débloquer la suite, 5 pour trois étoiles.	5 problemas. Resolva pelo menos 3 na primeira tentativa para desbloquear o seguinte, 5 para três estrelas.
 Analyse des coups...	Analisando os lances...
@@ -116,6 +115,11 @@ Néon	Neon
 Pixel	Pixel
 Les pièces de la première rangée sont mélangées au départ, de la même façon pour les deux camps.	As peças da primeira fileira são embaralhadas no início, do mesmo jeito para os dois lados.
 La pendule part au premier coup. À zéro, la partie est perdue.	O relógio começa no primeiro lance. Ao chegar a zero, a partida está perdida.
+Vous pourrez la reprendre plus tard.	Você pode retomá-la mais tarde.
+Vous en étiez au coup {0}.	Você estava no lance {0}.
+Une nouvelle partie la remplacera.	Uma nova partida a substituirá.
+Apparence, langue et sons	Aparência, idioma e sons
+PARTIE EN COURS	PARTIDA EM ANDAMENTO
 Il vient d'apprendre les règles. Il avance ce qui lui plaît et oublie souvent ses pièces.	Acabou de aprender as regras. Joga o que quer e muitas vezes esquece as peças.
 Oh, je peux prendre ça !	Oh, isso eu posso capturar!
 J'ai gagné ? Pour de vrai ?	Ganhei? Sério?

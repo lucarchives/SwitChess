@@ -17,7 +17,7 @@
 namespace lichess {
 namespace {
 
-constexpr const char* UserAgent = "SwitChess/2.1 (Lichess Board API)";
+constexpr const char* UserAgent = "SwitChess/2.2 (Lichess Board API)";
 constexpr std::size_t MaxResponseBytes = 2 * 1024 * 1024;
 constexpr std::size_t MaxStreamLineBytes = 1024 * 1024;
 

@@ -31,6 +31,9 @@ las lecciones, los problemas y el análisis completo funcionan sin conexión; Ch
 - **Blitz**: 3 o 5 minutos cada uno, con o sin segundos añadidos por jugada. Los bots gestionan su propio tiempo.
 - **Chess960**: una posición inicial al azar en cada partida, con todas las reglas del enroque.
 - **En línea en Lichess**: rápidas, clásicas, por correspondencia y desafíos.
+- **Reanudar más tarde**: sal de una partida y retómala en la misma jugada, incluso tras cerrar la
+  aplicación. Se guarda una partida por modo: bot, dos jugadores y entrenamiento.
+- **Abandonar** con −, tras confirmarlo, sin perder el análisis completo.
 - **Deshacer una jugada** con X contra un bot, en el entrenamiento y entre dos.
 - **Al azar**: color o bot por sorteo, que se repite en cada revancha.
 
@@ -83,7 +86,7 @@ tarjeta SD (`switch/ChessSkins`).
 
 Hace falta una Switch que ya ejecute homebrew.
 
-1. Descarga `SwitChess-2.1.0.zip` desde la [última versión publicada](https://github.com/lucarchives/SwitChess/releases/latest), o [compílalo](#compilación).
+1. Descarga `SwitChess-2.2.0.zip` desde la [última versión publicada](https://github.com/lucarchives/SwitChess/releases/latest), o [compílalo](#compilación).
 2. Extráelo en la raíz de la tarjeta SD. La aplicación queda en `switch/switchess.nro`.
 3. Abre **SwitChess** desde el Homebrew Menu.
 
@@ -103,7 +106,7 @@ La pantalla táctil funciona en todas partes: toca o arrastra las piezas, y toca
 | Jugada anterior / siguiente | L / R | SL / SR |
 | Primera / última jugada | ZL / ZR | |
 | Salir de la partida | + | + o − |
-| Ayudas de entrenamiento, abandonar en línea | − | |
+| Abandonar (entrenamiento: ayudas) | − | En el menú Salir |
 
 Para jugar entre dos, abre **Dos jugadores** y elige:
 
@@ -130,7 +133,7 @@ Solo hace falta Docker.
 ```
 
 El script compila la aplicación, ejecuta las pruebas y crea `dist/switchess.nro` y el paquete para la tarjeta SD,
-`dist/SwitChess-2.1.0.zip`.
+`dist/SwitChess-2.2.0.zip`.
 
 | Carpeta | Contenido |
 | --- | --- |

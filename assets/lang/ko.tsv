@@ -357,7 +357,6 @@ Partie nulle. On remet ça ?	무승부. 한 판 더 할까요?
 Nouveau bot battu : {0} !	새 봇을 이겼습니다: {0}!
 Aucun coup à annuler	무를 수가 없습니다
 Quitter la partie ?	경기를 나갈까요?
-La partie en cours sera perdue.	진행 중인 경기를 잃게 됩니다.
 Continuer à jouer	계속 두기
 Terminez d'abord le niveau précédent	먼저 이전 레벨을 끝내세요
 Parcours	코스
@@ -598,9 +597,7 @@ Apprendre et explorer	배우고 탐색하기
 Tactiques à votre niveau	수준에 맞는 전술
 Parties et bilan complet	경기와 전체 분석
 Apparence	화면 꾸미기
-Thèmes et pièces	테마와 기물
 Réglages	설정
-Sons et notation	소리와 기보
 par lucarchives	제작 lucarchives
 Niveau tactique	전술 수준
 Série	연속 정답
@@ -652,7 +649,6 @@ Langue, affichage, sons et notation	언어, 화면, 소리, 기보
 Suit la langue de la console	본체 언어를 따름
 Choisie dans l'application	앱에서 선택함
 Ouvrir	열기
-Thèmes, plateaux et pièces	테마, 판, 기물
 Sons	소리
 Activés	켬
 Coupés	끔
@@ -668,7 +664,7 @@ Lettres et chiffres dans les cases	칸 안의 글자와 숫자
 Affichés	표시
 Masqués	숨김
 Points sur les cases où la pièce peut aller	기물이 갈 수 있는 칸에 점 표시
-SwitChess 2.1, par lucarchives	SwitChess 2.1, 제작 lucarchives
+SwitChess 2.2, par lucarchives	SwitChess 2.2, 제작 lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	DanyBOMB의 Chess NX(MIT) 기반. 분석과 마스터 봇: Stockfish 11(GPLv3). 기물: Green Chess(CC BY-SA 3.0) 바탕.
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	GPLv3 라이선스의 자유 소프트웨어. Nintendo, Chess.com, Lichess와 무관한 비공식 프로젝트입니다.
 Modifier	변경
@@ -780,6 +776,27 @@ Temps écoulé, les Blancs gagnent	시간 초과, 백 승리
 Temps écoulé, les Noirs gagnent	시간 초과, 흑 승리
 Nulle au temps, matériel insuffisant	시간 초과 무승부, 기물 부족
 Chess960, position {0}	Chess960, 배치 {0}
+Abandonner la partie	기권하기
+{0} gagne la partie.	{0}의 승리가 됩니다.
+Les Blancs gagnent la partie.	백의 승리가 됩니다.
+Les Noirs gagnent la partie.	흑의 승리가 됩니다.
+Abandon, les Blancs gagnent	기권, 백 승리
+Abandon, les Noirs gagnent	기권, 흑 승리
+Vous pourrez la reprendre plus tard.	나중에 이어서 할 수 있습니다.
+Contre {0}, au coup {1}.	상대: {0}, {1}수째.
+Vous en étiez au coup {0}.	{0}수까지 진행했습니다.
+Une nouvelle partie la remplacera.	새 대국을 시작하면 대체됩니다.
+Reprendre la partie ?	대국을 이어서 할까요?
+Nouvelle partie	새 대국
+Reprendre contre {0}	{0} 대국 이어하기
+Partie à reprendre	이어할 대국
+Contre un bot	봇과 대국
+18 bots, Elo 250 à 3000	봇 18개, Elo 250~3000
+Apparence, langue et sons	화면, 언어, 소리
+PARTIE EN COURS	진행 중인 대국
+Coup {0}	{0}수째
+Général	일반
+Jouer contre un bot	봇과 대국하기
 Débutants	초보자
 Amateurs	아마추어
 Club	클럽

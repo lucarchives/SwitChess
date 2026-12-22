@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.13)
-project(SwitChess VERSION 2.1.0 LANGUAGES CXX)
+project(SwitChess VERSION 2.2.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -17,7 +17,7 @@ add_library(switchess-core STATIC
     src/notation.cpp src/online.cpp src/lessons.cpp src/puzzle_path.cpp src/screen_pace.cpp src/screen_path.cpp src/openings.cpp src/puzzles.cpp src/review.cpp src/live_review.cpp src/screen_game.cpp
     src/screen_review.cpp src/screen_training.cpp src/courses.cpp src/screens_courses.cpp src/practice.cpp src/screens_practice.cpp src/strong_engine.cpp
     src/screens_chesscom.cpp src/screens_exercise.cpp src/screens_lichess.cpp src/screens_menu.cpp
-    src/screens_openings.cpp src/settings.cpp src/texture_packs.cpp src/widgets.cpp)
+    src/screens_openings.cpp src/saved_game.cpp src/settings.cpp src/texture_packs.cpp src/widgets.cpp)
 
 # Stockfish 11 (GPLv3), écrit pour C++11.
 file(GLOB STOCKFISH third_party/stockfish/*.cpp third_party/stockfish/syzygy/*.cpp)

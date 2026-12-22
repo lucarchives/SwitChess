@@ -331,6 +331,9 @@ std::string endText(const chess::GameStatus& status) {
             if (status.result == chess::Result::Draw) return "Nulle au temps, matériel insuffisant";
             return status.result == chess::Result::WhiteWins
                 ? "Temps écoulé, les Blancs gagnent" : "Temps écoulé, les Noirs gagnent";
+        case chess::EndReason::Resignation:
+            return status.result == chess::Result::WhiteWins
+                ? "Abandon, les Blancs gagnent" : "Abandon, les Noirs gagnent";
         case chess::EndReason::None: break;
     }
     return {};

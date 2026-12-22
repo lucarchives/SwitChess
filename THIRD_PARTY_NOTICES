@@ -25,6 +25,11 @@ appartiennent à leurs auteurs. https://lichess.org/practice
 Ouvertures (assets/data/openings.tsv) : lichess-org/chess-openings, CC0.
 https://github.com/lichess-org/chess-openings
 
+Pion de Chess.com (assets/images/menu/chesscom.png) : marque de Chess.com, LLC, qui n'est couverte
+ni par la GPL ni par une autre licence de ce projet. Repris sans modification du dessin, pour désigner
+l'accès à Chess.com. Source : https://www.chess.com/article/view/chess-com-brand-resources
+Les autres icônes du menu sont dessinées pour SwitChess ; originaux dans tools/icones.
+
 Logo, icône, portraits, plateaux et pastilles : dessinés par tools/make_art.py pour SwitChess.
 
 Sons (assets/audio) : synthétisés par tools/make_sounds.py. Le logo, l'icône et les sons

@@ -11,6 +11,7 @@
 #include "openings.hpp"
 #include "practice.hpp"
 #include "puzzles.hpp"
+#include "saved_game.hpp"
 #include "settings.hpp"
 #include "texture_packs.hpp"
 
@@ -86,6 +87,7 @@ public:
     Gfx gfx;
     AudioPlayer audio;
     Settings settings;
+    SavedGames saved;
     OpeningBook openings;
     PuzzleSet puzzles;
     HttpClient http;

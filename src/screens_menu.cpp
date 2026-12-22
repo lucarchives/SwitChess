@@ -16,7 +16,20 @@ void startBotGame(App& app) {
     chooseSide(app, setup, app.settings.botColor);
     setPace(setup, app.settings.botPace);
     drawStart(app, setup);
-    app.push(makeGameScreen(setup));
+    resumeOr(app, setup, [&app, setup] { app.push(makeGameScreen(setup)); });
+}
+
+// Mode des tuiles « À deux » et « Entraînement ».
+GameSetup hotseat() {
+    GameSetup setup;
+    setup.bot = false;
+    return setup;
+}
+
+GameSetup training() {
+    GameSetup setup;
+    setup.training = true;
+    return setup;
 }
 
 }  // namespace
@@ -40,8 +53,7 @@ namespace {
 struct Tile {
     const char* title;
     const char* subtitle;
-    PieceType piece;
-    Color color = Color::White;
+    const char* icon;  // assets/images/menu
 };
 
 class HomeScreen : public Screen {
@@ -56,16 +68,19 @@ public:
         if (input.action == Action::Y) return app.push(makeSettingsScreen());
         if (input.action == Action::X) return app.push(makeBotsScreen());
         switch (chosen) {
-            case 0: startBotGame(app); break;
+            case 0:
+                if (const SavedGame* waiting = app.saved.latest()) resumeGame(app, *waiting);
+                else startBotGame(app);
+                break;
             case 1: app.push(makeBotsScreen()); break;
-            case 2: app.push(makeTrainingScreen()); break;
-            case 3: app.push(makeHotseatScreen()); break;
+            case 2: resumeOr(app, GameSetup{}, [&app] { app.push(makeBotsScreen()); }); break;
+            case 3: resumeOr(app, hotseat(), [&app] { app.push(makeHotseatScreen()); }); break;
             case 4: app.push(makeLichessScreen()); break;
-            case 5: app.push(makeCoursesScreen()); break;
-            case 6: app.push(makeOpeningsScreen()); break;
-            case 7: app.push(makePuzzlesScreen()); break;
-            case 8: app.push(makeChessComScreen()); break;
-            case 9: app.push(makeAppearanceScreen()); break;
+            case 5: resumeOr(app, training(), [&app] { app.push(makeTrainingScreen()); }); break;
+            case 6: app.push(makeCoursesScreen()); break;
+            case 7: app.push(makeOpeningsScreen()); break;
+            case 8: app.push(makePuzzlesScreen()); break;
+            case 9: app.push(makeChessComScreen()); break;
             case 10: app.push(makeSettingsScreen()); break;
             default: break;
         }
@@ -73,15 +88,15 @@ public:
 
     void draw(App& app) override {
         static const Tile tiles[9] = {
-            {"Entraînement", "Bilan en direct, menaces", PieceType::Queen},
-            {"À deux", "Côte à côte", PieceType::Pawn},
-            {"En ligne", "En direct sur Lichess", PieceType::Rook},
-            {"Leçons", "Tactique, finales, méthode", PieceType::King, Color::Black},
-            {"Ouvertures", "Apprendre et explorer", PieceType::Bishop},
-            {"Problèmes", "Tactiques à votre niveau", PieceType::Knight},
-            {"Chess.com", "Parties et bilan complet", PieceType::Queen, Color::Black},
-            {"Apparence", "Thèmes et pièces", PieceType::King},
-            {"Réglages", "Sons et notation", PieceType::Rook, Color::Black},
+            {"Contre un bot", "18 bots, Elo 250 à 3000", "bot"},
+            {"À deux", "Côte à côte", "a-deux"},
+            {"En ligne", "En direct sur Lichess", "en-ligne"},
+            {"Entraînement", "Bilan en direct, menaces", "entrainement"},
+            {"Leçons", "Tactique, finales, méthode", "lecons"},
+            {"Ouvertures", "Apprendre et explorer", "ouvertures"},
+            {"Problèmes", "Tactiques à votre niveau", "problemes"},
+            {"Chess.com", "Parties et bilan complet", "chesscom"},
+            {"Réglages", "Apparence, langue et sons", "reglages"},
         };
         const Theme& t = app.theme();
         app.gfx.image("logo", {48, 40, 88, 88});
@@ -100,11 +115,41 @@ public:
             app.gfx.text(stats[i].first, box.x + 72, box.y + 50, 16, t.muted, Align::Center);
         }
 
-        // Prochain adversaire, à portée immédiate.
-        const BotProfile& bot = botByKey(app.settings.bot);
         const SDL_Rect hero{48, 150, 440, 462};
         app.gfx.shadow(hero);
         app.gfx.ring(hero, 28, 1, mix(t.card, t.muted, 0.3F), t.card);
+        const SDL_Rect play{hero.x + 24, hero.y + 322, 392, 62}, other{hero.x + 24, hero.y + 394, 392, 48};
+        const BotProfile& bot = botByKey(app.settings.bot);
+        const SavedGame* waiting = app.saved.latest();
+        if (waiting != nullptr) drawWaiting(app, hero, *waiting);
+        else drawOpponent(app, hero, bot);
+        const bool against = waiting != nullptr && waiting->setup.bot;
+        button(app, play, against ? say("Reprendre contre {0}", {botByKey(waiting->setup.opponent).name}) : waiting != nullptr ? tr("Reprendre") : say("Jouer contre {0}", {bot.name}),
+               focus_.id == 0, true);
+        app.zone(play, 0);
+        app.gfx.round(other, 14, t.raised);
+        if (focus_.id == 1) card(app, other, true, 14);
+        app.gfx.text(waiting != nullptr ? "Jouer contre un bot" : "Choisir un autre bot", other.x + other.w / 2, other.y + 11, 20, t.text, Align::Center, true, other.w - 24);
+        app.zone(other, 1);
+
+        for (int i = 0; i < 9; ++i) {
+            const SDL_Rect rect{508 + i % 3 * 244, 150 + i / 3 * 158, 236, 146};
+            const bool focused = focus_.id == i + 2;
+            card(app, rect, focused, 22);
+            app.gfx.image(std::string("menu/") + tiles[i].icon, {rect.x + 16, rect.y + 14, 66, 66});
+            app.gfx.text(tiles[i].title, rect.x + 18, rect.y + 86, 23, t.text, Align::Left, true, 206);
+            const bool pending = (i == 0 && app.saved.at(SavedGames::Bot)) || (i == 1 && app.saved.at(SavedGames::Hotseat)) ||
+                                 (i == 3 && app.saved.at(SavedGames::Training));
+            app.gfx.text(pending ? "Partie à reprendre" : tiles[i].subtitle, rect.x + 18, rect.y + 116, 16, pending ? t.accent : t.muted, Align::Left, pending, 206);
+            app.zone(rect, i + 2);
+        }
+        footer(app, {{Action::Confirm, "Choisir"}, {Action::X, "Bots"}, {Action::Y, "Réglages"}, {Action::Plus, "Quitter"}});
+    }
+
+private:
+    // Prochain adversaire, à portée immédiate.
+    static void drawOpponent(App& app, const SDL_Rect& hero, const BotProfile& bot) {
+        const Theme& t = app.theme();
         app.gfx.portrait(bot.key, {hero.x + 24, hero.y + 24, 188, 188}, 34);
         app.gfx.text("VOTRE ADVERSAIRE", hero.x + 232, hero.y + 34, 15, t.accent, Align::Left, true);
         app.gfx.text(bot.name, hero.x + 232, hero.y + 56, 38, t.text, Align::Left, true, 190);
@@ -113,28 +158,32 @@ public:
         const Pace& pace = app.settings.botPace;
         if (pace.mode != Pace::Classic || pace.clock != 0) app.gfx.text(paceText(pace), hero.x + 232, hero.y + 196, 16, t.accent, Align::Left, true, 194);
         app.gfx.paragraph(bot.description, hero.x + 26, hero.y + 230, 390, 18, t.muted);
-        const SDL_Rect play{hero.x + 24, hero.y + 322, 392, 62}, choose{hero.x + 24, hero.y + 394, 392, 48};
-        button(app, play, say("Jouer contre {0}", {bot.name}), focus_.id == 0, true);
-        app.zone(play, 0);
-        app.gfx.round(choose, 14, t.raised);
-        if (focus_.id == 1) card(app, choose, true, 14);
-        app.gfx.text("Choisir un autre bot", choose.x + choose.w / 2, choose.y + 11, 20, t.text, Align::Center, true);
-        app.zone(choose, 1);
-
-        for (int i = 0; i < 9; ++i) {
-            const SDL_Rect rect{508 + i % 3 * 244, 150 + i / 3 * 158, 236, 146};
-            const bool focused = focus_.id == i + 2;
-            card(app, rect, focused, 22);
-            app.gfx.round({rect.x + 16, rect.y + 14, 66, 66}, 20, focused ? t.accent : app.gfx.darkSquare());
-            app.gfx.piece({tiles[i].piece, tiles[i].color}, {rect.x + 20, rect.y + 18, 58, 58});
-            app.gfx.text(tiles[i].title, rect.x + 18, rect.y + 86, 23, t.text, Align::Left, true, 206);
-            app.gfx.text(tiles[i].subtitle, rect.x + 18, rect.y + 116, 16, t.muted, Align::Left, false, 206);
-            app.zone(rect, i + 2);
-        }
-        footer(app, {{Action::Confirm, "Choisir"}, {Action::X, "Bots"}, {Action::Y, "Réglages"}, {Action::Plus, "Quitter"}});
     }
 
-private:
+    // La dernière partie quittée : l'icône de son mode, ou son bot.
+    static void drawWaiting(App& app, const SDL_Rect& hero, const SavedGame& game) {
+        const Theme& t = app.theme();
+        const GameSetup& setup = game.setup;
+        const char* icon = setup.training ? "menu/entrainement" : setup.bot ? "menu/bot" : "menu/a-deux";
+        const SDL_Rect picture{hero.x + 24, hero.y + 24, 188, 188};
+        if (setup.bot) {
+            app.gfx.portrait(setup.opponent, picture, 34);
+            app.gfx.round({picture.x + 133, picture.y + 133, 62, 62}, 20, t.card);
+            app.gfx.image(icon, {picture.x + 137, picture.y + 137, 54, 54});
+        } else {
+            app.gfx.image(std::string(icon) + "-grand", picture);
+        }
+        const int x = hero.x + 232;
+        app.gfx.text("PARTIE EN COURS", x, hero.y + 34, 15, t.accent, Align::Left, true, 194);
+        app.gfx.text(setup.training ? "Entraînement" : setup.bot ? "Contre un bot" : "À deux", x, hero.y + 56, 30, t.text, Align::Left, true, 194);
+        app.gfx.text(say("Coup {0}", {std::to_string((game.record.size() + 1) / 2)}), x, hero.y + 100, 21, t.muted, Align::Left, true, 194);
+        const bool white = game.record.last().sideToMove == Color::White;
+        const char* turn = setup.bot && game.record.last().sideToMove == setup.human ? "À vous de jouer" : white ? "Trait aux Blancs" : "Trait aux Noirs";
+        app.gfx.paragraph(turn, x, hero.y + 136, 190, 19, t.text);
+        if (setup.seconds > 0) app.gfx.text(clockText(game.left[0]) + " · " + clockText(game.left[1]), x, hero.y + 190, 19, t.accent, Align::Left, true, 194);
+        app.gfx.paragraph(openingLabel(app, game.record), hero.x + 26, hero.y + 234, 390, 18, t.muted);
+    }
+
     Focus focus_;
 };
 
@@ -301,6 +350,29 @@ private:
     Focus focus_{100};
 };
 
+// Les réglages tiennent en deux onglets : L et R, ou le doigt, passent de l'un à l'autre.
+constexpr int SettingsTab = 400;
+
+bool changeTab(App& app, const Input& input, int chosen, int current) {
+    const int wanted = input.action == Action::L ? 0 : input.action == Action::R ? 1 : chosen - SettingsTab;
+    if (wanted != 0 && wanted != 1) return false;
+    if (wanted != current) app.replace(wanted == 0 ? makeSettingsScreen() : makeAppearanceScreen());
+    return true;
+}
+
+void drawTabs(App& app, int current, int focus) {
+    const Theme& t = app.theme();
+    static const char* names[2] = {"Général", "Apparence"};
+    for (int i = 0; i < 2; ++i) {
+        const SDL_Rect rect{884 + i * 182, 32, 174, 48};
+        app.gfx.round(rect, 14, i == current ? t.accent : t.raised);
+        if (focus == SettingsTab + i) card(app, rect, true, 14);
+        const SDL_Color ink = i != current ? t.text : focus == SettingsTab + i ? t.accent : t.onAccent;
+        app.gfx.text(names[i], rect.x + 87, rect.y + 11, 20, ink, Align::Center, true, 158);
+        app.zone(rect, SettingsTab + i);
+    }
+}
+
 class AppearanceScreen : public Screen {
 public:
     void update(App& app, const Input& input) override {
@@ -310,7 +382,7 @@ public:
             for (std::size_t i = 0; i < themes().size(); ++i) if (app.settings.theme == themes()[i].key) focus_.id = static_cast<int>(i);
         }
         const int chosen = focus_.update(app, input);
-        if (chosen < 0) return;
+        if (changeTab(app, input, chosen, 1) || chosen < 0) return;
         Settings& s = app.settings;
         if (chosen < 100) {
             s.theme = themes()[chosen].key;
@@ -333,7 +405,8 @@ public:
 
     void draw(App& app) override {
         const Theme& t = app.theme();
-        header(app, "Apparence", "Combinez librement thème, plateau et pièces");
+        header(app, "Réglages", "Combinez librement thème, plateau et pièces");
+        drawTabs(app, 1, focus_.id);
         drawPreview(app, {40, 112, 440, 440});
         const SDL_Rect skin{40, 582, 440, 70};
         card(app, skin, focus_.id == 300, 16);
@@ -374,7 +447,7 @@ public:
             app.gfx.image(folder + "/bq", {rect.x + 70, rect.y + 8, 51, 51});
             check(app, rect, app.settings.pieces == pieceSets()[i].key);
         }
-        footer(app, {{Action::Confirm, "Appliquer"}, {Action::Back, "Retour"}});
+        footer(app, {{Action::Confirm, "Appliquer"}, {Action::L, "Général"}, {Action::R, "Apparence"}, {Action::Back, "Retour"}});
     }
 
 private:
@@ -464,10 +537,9 @@ public:
     void update(App& app, const Input& input) override {
         if (input.action == Action::Back) return app.pop();
         const int chosen = focus_.update(app, input);
-        if (chosen < 0) return;
+        if (changeTab(app, input, chosen, 0) || chosen < 0) return;
         Settings& s = app.settings;
         switch (chosen) {
-            case 0: return app.push(makeAppearanceScreen());
             case 1:
                 s.sounds = !s.sounds;
                 app.audio.setEnabled(s.sounds);
@@ -486,37 +558,37 @@ public:
         const Theme& t = app.theme();
         const Settings& s = app.settings;
         header(app, "Réglages", "Langue, affichage, sons et notation");
+        drawTabs(app, 0, focus_.id);
         // Toujours lisible sans connaître la langue affichée.
         row(app, 0, 5, std::string(language().code) == "en" ? "Language" : tr("Langue") + "  ·  Language", language().name,
             s.language.empty() ? "Suit la langue de la console" : "Choisie dans l'application");
-        row(app, 1, 0, "Apparence", "Ouvrir", "Thèmes, plateaux et pièces");
-        row(app, 2, 1, "Sons", s.sounds ? "Activés" : "Coupés", "Coups, prises, échecs et fin de partie");
+        row(app, 1, 1, "Sons", s.sounds ? "Activés" : "Coupés", "Coups, prises, échecs et fin de partie");
         // Certaines langues n'ont pas d'initiales à elles : la notation internationale y est la seule.
         const bool local = s.localNotation && language().pieces[0] != 0;
         std::string letters;
         for (const char* piece : {"K", "Q", "R", "B", "N"}) letters += (letters.empty() ? "" : " ") + (local ? localSan(piece) : piece);
-        row(app, 3, 2, "Notation des coups", say(local ? "Locale ({0})" : "Internationale ({0})", {letters}),
+        row(app, 2, 2, "Notation des coups", say(local ? "Locale ({0})" : "Internationale ({0})", {letters}),
             say("Exemple : {0}", {local ? localSan("Nf3") + ", " + localSan("Qxd5+") : "Nf3, Qxd5+"}));
-        row(app, 4, 3, "Coordonnées sur le plateau", s.coordinates ? "Affichées" : "Masquées", "Lettres et chiffres dans les cases");
-        row(app, 5, 4, "Coups possibles", s.legalMoves ? "Affichés" : "Masqués", "Points sur les cases où la pièce peut aller");
+        row(app, 3, 3, "Coordonnées sur le plateau", s.coordinates ? "Affichées" : "Masquées", "Lettres et chiffres dans les cases");
+        row(app, 4, 4, "Coups possibles", s.legalMoves ? "Affichés" : "Masqués", "Points sur les cases où la pièce peut aller");
         const SDL_Rect about{40, 550, 1200, 104};
         app.gfx.round(about, 18, t.card);
-        app.gfx.text("SwitChess 2.1, par lucarchives", about.x + 24, about.y + 14, 21, t.text, Align::Left, true);
+        app.gfx.text("SwitChess 2.2, par lucarchives", about.x + 24, about.y + 14, 21, t.text, Align::Left, true);
         app.gfx.text("Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).",
                      about.x + 24, about.y + 45, 16, t.muted, Align::Left, false, about.w - 48);
         app.gfx.text("Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.",
                      about.x + 24, about.y + 69, 16, t.muted, Align::Left, false, about.w - 48);
-        footer(app, {{Action::Confirm, "Modifier"}, {Action::Back, "Retour"}});
+        footer(app, {{Action::Confirm, "Modifier"}, {Action::L, "Général"}, {Action::R, "Apparence"}, {Action::Back, "Retour"}});
     }
 
 private:
     void row(App& app, int line, int id, const std::string& label, const std::string& value, const std::string& detail) {
         const Theme& t = app.theme();
-        const SDL_Rect rect{40, 100 + line * 74, 1200, 66};
+        const SDL_Rect rect{40, 104 + line * 88, 1200, 78};
         card(app, rect, focus_.id == id, 18);
-        app.gfx.text(label, rect.x + 24, rect.y + 8, 22, t.text, Align::Left, true, 600);
-        app.gfx.text(detail, rect.x + 24, rect.y + 37, 17, t.muted, Align::Left, false, 600);
-        app.gfx.text(value, rect.x + rect.w - 28, rect.y + 19, 22, t.accent, Align::Right, true, 520);
+        app.gfx.text(label, rect.x + 24, rect.y + 14, 22, t.text, Align::Left, true, 600);
+        app.gfx.text(detail, rect.x + 24, rect.y + 43, 17, t.muted, Align::Left, false, 600);
+        app.gfx.text(value, rect.x + rect.w - 28, rect.y + 25, 22, t.accent, Align::Right, true, 520);
         app.zone(rect, id);
     }
 
