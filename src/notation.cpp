@@ -7,7 +7,8 @@
 namespace chess {
 
 bool isCapture(const Position& position, const Move& move) {
-    return position.squares[move.to].type != PieceType::Empty ||
+    return (position.squares[move.to].type != PieceType::Empty &&
+            position.squares[move.to].color != position.squares[move.from].color) ||
            (position.squares[move.from].type == PieceType::Pawn &&
             move.from % 8 != move.to % 8);
 }
@@ -20,7 +21,7 @@ bool isLegal(const Position& position, const Move& move) {
 std::string toSan(const Position& position, const Move& move) {
     const Piece piece = position.squares[move.from];
     std::string san;
-    if (piece.type == PieceType::King && std::abs(move.to - move.from) == 2) {
+    if (castlingOf(position, move).kingTo >= 0) {
         san = move.to > move.from ? "O-O" : "O-O-O";
     } else {
         const bool capture = isCapture(position, move);
@@ -63,10 +64,10 @@ std::optional<Move> parseSan(const Position& position, std::string san) {
     std::string castle = san;
     std::replace(castle.begin(), castle.end(), '0', 'O');
     if (castle == "O-O" || castle == "O-O-O") {
-        const int delta = castle == "O-O" ? 2 : -2;
+        const int file = castle == "O-O" ? 6 : 2;
         for (const Move& move : moves) {
-            if (position.squares[move.from].type == PieceType::King &&
-                move.to - move.from == delta) return move;
+            const int kingTo = castlingOf(position, move).kingTo;
+            if (kingTo >= 0 && kingTo % 8 == file) return move;
         }
         return std::nullopt;
     }
@@ -108,6 +109,7 @@ std::optional<Move> parseSan(const Position& position, std::string san) {
     for (const Move& move : moves) {
         if (move.to != to || move.promotion != promotion ||
             position.squares[move.from].type != type ||
+            castlingOf(position, move).kingTo >= 0 ||
             (fromFile >= 0 && move.from % 8 != fromFile) ||
             (fromRank >= 0 && move.from / 8 != fromRank)) continue;
         if (found) return std::nullopt;
@@ -135,7 +137,9 @@ std::string toFen(const Position& position) {
     }
     fen += position.sideToMove == Color::White ? " w " : " b ";
     for (int i = 0; i < 4; ++i) {
-        if (position.castlingRights & (1 << i)) fen += "KQkq"[i];
+        if (!(position.castlingRights & (1 << i))) continue;
+        // Chess960 : colonne de la tour, sans ambiguïté.
+        fen += position.chess960 ? static_cast<char>((i < 2 ? 'A' : 'a') + position.castlingRooks[i] % 8) : "KQkq"[i];
     }
     if (fen.back() == ' ') fen += '-';
     fen += ' ' + (position.enPassantSquare < 0 ? std::string("-") : squareName(position.enPassantSquare));

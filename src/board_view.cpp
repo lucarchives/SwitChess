@@ -40,6 +40,10 @@ void BoardView::show(App& app, const GameRecord& record) {
     position_ = record.shown();
     lastFrom_ = view > 0 ? record.moves()[view - 1].from : -1;
     lastTo_ = view > 0 ? record.moves()[view - 1].to : -1;
+    if (view > 0) {
+        const int castled = chess::castlingOf(record.at(view - 1), record.moves()[view - 1]).kingTo;
+        if (castled >= 0) lastTo_ = castled;
+    }
     check_ = chess::isInCheck(position_, position_.sideToMove);
     selected_ = promotionTo_ = pressedSquare_ = hint = -1;
     dragging_ = false;
@@ -92,13 +96,13 @@ void BoardView::slide(const chess::Position& before, const chess::Move& move, bo
         slides_.push_back({piece, from, to});
     };
     chess::Piece piece = before.squares[move.from];
-    const bool castle = piece.type == chess::PieceType::King && std::abs(move.to - move.from) == 2;
+    const chess::Castling castling = chess::castlingOf(before, move);
     if (move.promotion != chess::PieceType::Empty && !backwards) piece.type = move.promotion;
-    add(piece, move.from, move.to);
-    if (castle) {
-        const bool kingSide = move.to > move.from;
-        const int rook = kingSide ? move.from + 3 : move.from - 4;
-        add(before.squares[rook], rook, kingSide ? move.from + 1 : move.from - 1);
+    if (castling.kingTo >= 0) {
+        add(piece, move.from, castling.kingTo);
+        add(before.squares[castling.rookFrom], castling.rookFrom, castling.rookTo);
+    } else {
+        add(piece, move.from, move.to);
     }
     slideAt_ = now;
 }
@@ -163,6 +167,10 @@ std::optional<chess::Move> BoardView::attempt(int square) {
         }
         return move;
     }
+    // Chess960 : on roque en touchant sa tour, ou l'arrivée du roi si aucun autre coup n'y mène.
+    for (const chess::Move& move : targets_) {
+        if (chess::castlingOf(board(), move).kingTo == square) return move;
+    }
     return std::nullopt;
 }
 
@@ -223,10 +231,10 @@ std::optional<chess::Move> BoardView::choose(App& app, const Input& input, bool 
     const auto target = [&](int square) {
         return std::any_of(targets_.begin(), targets_.end(), [&](const chess::Move& move) { return move.to == square; });
     };
-    // Un pré-coup peut viser une de ses propres pièces : on prévoit de reprendre après un échange.
+    // Un coup peut viser une de ses propres pièces : roque en Chess960, ou reprise prévue après un échange.
     const auto own = [&](int square) {
         const chess::Piece piece = shown.squares[square];
-        return piece.type != chess::PieceType::Empty && piece.color == mover && !(premoving() && selected_ >= 0 && target(square));
+        return piece.type != chess::PieceType::Empty && piece.color == mover && !(selected_ >= 0 && selected_ != square && target(square));
     };
     if (keys && input.action == Action::Confirm) {
         if (selected_ == cursor) {
@@ -333,10 +341,11 @@ void BoardView::draw(App& app, bool showCursor) {
         for (const chess::Move& move : targets_) {
             const SDL_Rect cell = squareRect(move.to);
             const int x = cell.x + size / 2, y = cell.y + size / 2;
-            if (chess::isCapture(shown, move)) {
+            const bool castling = chess::castlingOf(shown, move).kingTo >= 0;
+            if (chess::isCapture(shown, move) || shown.squares[move.to].type != chess::PieceType::Empty) {
                 for (const auto& [dx, dy] : {std::pair{0, 0}, {1, 0}, {0, 1}, {1, 1}}) {
                     gfx.circle(cell.x + 11 + dx * (size - 22), cell.y + 11 + dy * (size - 22), 8,
-                               withAlpha(Danger, 215));
+                               withAlpha(castling ? t.accent : Danger, 215));
                 }
             } else {
                 gfx.circle(x, y, size / 7, {20, 30, 25, 95});

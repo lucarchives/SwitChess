@@ -1,7 +1,9 @@
 // Partie locale : contre un bot ou à deux.
 #include "board_view.hpp"
 #include "bot.hpp"
+#include "clock.hpp"
 #include "live_review.hpp"
+#include "online.hpp"
 #include "screens.hpp"
 #include "widgets.hpp"
 
@@ -14,7 +16,7 @@ using chess::Color;
 
 class GameScreen : public Screen {
 public:
-    explicit GameScreen(const GameSetup& setup) : setup_(setup), profile_(botByKey(setup.opponent)), record_(setup.start) {
+    explicit GameScreen(const GameSetup& setup) : setup_(setup), profile_(botByKey(setup.opponent)), record_(setup.start), clock_(setup.seconds, setup.increment) {
         board_.flipped = !setup.autoRotate && setup.human == Color::Black;
         board_.cursor = board_.flipped ? 52 : 12;
         board_.turning = setup.autoRotate && !setup.bot;
@@ -36,6 +38,7 @@ public:
         }
         Input input = raw;
         if (setup_.training) updateAids(app, input);
+        runClock(app);
         const bool over = status_.result != chess::Result::Ongoing;
         if (setup_.twoPads && !yours(app, input, over)) return leave(app);
         if (input.action == Action::Plus) return leave(app);
@@ -87,7 +90,7 @@ public:
         app.gfx.round(strip, 16, ended ? t.accent : t.card);
         const std::string opening = openingLabel(app, record_);
         app.gfx.text(statusText(ended), strip.x + 20, strip.y + 9, 22, ended ? t.onAccent : t.text, Align::Left, true, strip.w - 40);
-        app.gfx.text(ended ? "A pour rejouer" : opening.empty() ? "Position libre" : opening,
+        app.gfx.text(ended ? "A pour rejouer" : !opening.empty() ? opening : setup_.chess960 ? say("Chess960, position {0}", {std::to_string(setup_.startNumber)}) : "Position libre",
                      strip.x + 20, strip.y + 38, 17, ended ? t.onAccent : t.muted, Align::Left, false, strip.w - 40);
         y += 76;
         if (ended) {
@@ -128,6 +131,38 @@ private:
         if (input.action == Action::Confirm || input.direction()) input.action = Action::None;
         return true;
     }
+
+    // --- Pendule
+    void runClock(App& app) {
+        const Color side = record_.last().sideToMove;
+        const bool running = status_.result == chess::Result::Ongoing && record_.size() > 0 && record_.atEnd();
+        clock_.tick(app.now(), side, running);
+        if (!clock_.on() || !running || clock_.remaining(side) > 0) return;
+        const Color other = side == Color::White ? Color::Black : Color::White;
+        bot_.cancel();
+        board_.clearPremoves();
+        status_.reason = chess::EndReason::Time;
+        status_.result = !chess::canWinOnTime(record_.last(), other) ? chess::Result::Draw
+            : other == Color::White ? chess::Result::WhiteWins : chess::Result::BlackWins;
+        app.audio.play(AudioCue::GameEnd);
+        if (setup_.bot) react(app, false, false);
+    }
+
+    std::string clockLabel(Color color) const {
+        if (!clock_.on()) return {};
+        const long left = clock_.remaining(color);
+        // Les dixièmes comptent dans les dernières secondes.
+        return left >= 10000 ? clockText(left) : "0:0" + std::to_string(left / 1000) + "." + std::to_string(left / 100 % 10);
+    }
+
+    // Un bot partage son temps sur la partie, et accélère quand il en manque.
+    int botBudget() const {
+        if (!clock_.on()) return Bot::MaxMilliseconds;
+        const long left = clock_.remaining(record_.last().sideToMove);
+        return static_cast<int>(std::clamp(left / 30 + clock_.increment() / 2, 60L, static_cast<long>(Bot::MaxMilliseconds)));
+    }
+    // Pause avant de jouer, pour laisser voir le coup précédent.
+    Uint32 botPause(Uint32 usual) const { return std::min<Uint32>(usual, static_cast<Uint32>(botBudget())); }
 
     // --- Entraînement
     bool aid(const App& app, TrainAid which) const { return setup_.training && app.settings.trainAids[which]; }
@@ -339,6 +374,8 @@ private:
             player.detail = std::to_string(profile_.elo);
             player.bot = profile_.key;
         }
+        player.clock = clockLabel(color);
+        player.hurry = clock_.on() && clock_.remaining(color) < 20000;
         if (judging_) {
             const double accuracy = live_.side(color).accuracy;
             const std::string percent = std::to_string(std::lround(accuracy));
@@ -369,6 +406,7 @@ private:
     void play(App& app, const chess::Move& move) {
         const bool capture = chess::isCapture(record_.last(), move);
         const bool byBot = setup_.bot && record_.last().sideToMove != setup_.human;
+        clock_.played(record_.last().sideToMove, record_.size() == 0);
         record_.play(move);
         status_ = record_.status();
         turnAt_ = app.now();
@@ -383,8 +421,8 @@ private:
         } else if (status_.result != chess::Result::Ongoing) {
             const bool humanWon = (status_.result == chess::Result::WhiteWins) == (setup_.human == Color::White);
             line_ = humanWon ? profile_.loses : profile_.wins;
-            // Seule une victoire depuis la position initiale et sans annulation compte.
-            if (!humanWon || helped_ || record_.keyAt(0) != chess::positionKey(chess::initialPosition())) return;
+            // Seule une victoire depuis un vrai départ et sans annulation compte.
+            if (!humanWon || helped_ || !(setup_.chess960 || record_.keyAt(0) == chess::positionKey(chess::initialPosition()))) return;
             if (app.settings.beatenBots.insert(profile_.key).second) {
                 app.toast(say("Nouveau bot battu : {0} !", {profile_.name}));
                 app.settings.save();
@@ -399,19 +437,19 @@ private:
     void botTurn(App& app) {
         if (!bot_.thinking()) {
             // Son répertoire d'abord, puis le livre général pour les plus forts.
-            if (app.now() - turnAt_ < (setup_.training ? 1500U : 500U)) return;
+            if (app.now() - turnAt_ < (setup_.training ? 1500U : botPause(500))) return;
             const bool standard = record_.keyAt(0) == chess::positionKey(chess::initialPosition());
             if (standard) {
                 if (const auto move = repertoireMove(profile_, record_.moves(), app.random)) return play(app, *move);
             }
-            if (static_cast<int>(record_.size()) < profile_.bookPlies) {
+            if (!setup_.chess960 && static_cast<int>(record_.size()) < profile_.bookPlies) {
                 if (const auto move = app.openings.pick(record_.last(), app.random)) return play(app, *move);
             }
-            bot_.start(record_, profile_, app.random());
+            bot_.start(record_, profile_, app.random(), botBudget());
             return;
         }
         // À l'entraînement, laisser le temps de préparer un coup.
-        if (app.now() - turnAt_ < (setup_.training ? 1500U : 800U) || !bot_.ready()) return;
+        if (app.now() - turnAt_ < (setup_.training ? 1500U : botPause(800)) || !bot_.ready()) return;
         if (const auto move = bot_.poll()) play(app, *move);
     }
 
@@ -423,8 +461,12 @@ private:
         bot_.cancel();
         bot_.poll();
         board_.clearPremoves();
-        record_.undo();
-        if (setup_.bot && record_.last().sideToMove != setup_.human && record_.size() > 0) record_.undo();
+        const auto back = [this] {
+            record_.undo();
+            clock_.undo();
+        };
+        back();
+        if (setup_.bot && record_.last().sideToMove != setup_.human && record_.size() > 0) back();
         helped_ = true;
         status_ = record_.status();
         turnAt_ = app.now();
@@ -433,7 +475,7 @@ private:
 
     void again(App& app) {
         GameSetup next = setup_;
-        next.start = chess::initialPosition();
+        drawStart(app, next);
         // Couleur tirée au sort à chaque partie ; sinon on échange, sauf à l'entraînement.
         if (next.randomSide) next.human = app.random() % 2 == 0 ? Color::White : Color::Black;
         else if (!next.training) next.human = next.human == Color::White ? Color::Black : Color::White;
@@ -461,6 +503,7 @@ private:
     GameSetup setup_;
     const BotProfile& profile_;
     GameRecord record_;
+    GameClock clock_;
     chess::GameStatus status_;
     BoardView board_;
     MoveList moves_;

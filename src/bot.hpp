@@ -18,7 +18,7 @@ public:
 
     bool thinking() const { return thread_.joinable(); }
 
-    void start(const GameRecord& record, const BotProfile& bot, unsigned seed) {
+    void start(const GameRecord& record, const BotProfile& bot, unsigned seed, int milliseconds = MaxMilliseconds) {
         cancel();
         stop_ = false;
         done_ = false;
@@ -31,10 +31,10 @@ public:
         for (std::size_t i = 0; i < record.size(); ++i) history.push_back(chess::positionHash(record.at(i)));
         engine_.setHistory(std::move(history));
         const BotGame game{record.at(0), record.last(), record.moves()};
-        thread_ = std::thread([this, game, seed] {
+        thread_ = std::thread([this, game, seed, milliseconds] {
             useCore(1);
             std::mt19937 random(seed);
-            move_ = botMove(engine_, *bot_, game, random, MaxMilliseconds, &stop_);
+            move_ = botMove(engine_, *bot_, game, random, milliseconds, &stop_);
             done_ = true;
         });
     }

@@ -49,6 +49,72 @@ void addPawnMove(std::vector<Move>& moves, int from, int to, int promotionRank) 
     }
 }
 
+// side : 0 petit et 1 grand roque blancs, 2 et 3 noirs. Les cases d'arrivée ne varient jamais.
+Castling castlingSquares(const Position& position, int side) {
+    const int rank = side < 2 ? 0 : 7;
+    const bool kingSide = side % 2 == 0;
+    return {makeSquare(kingSide ? 6 : 2, rank), position.castlingRooks[side], makeSquare(kingSide ? 5 : 3, rank)};
+}
+
+void addCastling(const Position& position, std::vector<Move>& moves, int king) {
+    const Color color = position.squares[king].color;
+    const int first = color == Color::White ? 0 : 2;
+    for (int side = first; side < first + 2; ++side) {
+        if (!(position.castlingRights & (1 << side))) continue;
+        const Castling castling = castlingSquares(position, side);
+        const Piece rook = position.squares[castling.rookFrom];
+        if (rook.type != PieceType::Rook || rook.color != color) continue;
+        // Tout le trajet du roi et de la tour doit être libre, et le roi ne passe par aucun échec.
+        bool possible = true;
+        const auto [low, high] = std::minmax({king, castling.kingTo, castling.rookFrom, castling.rookTo});
+        for (int square = low; square <= high && possible; ++square) {
+            possible = square == king || square == castling.rookFrom || position.squares[square].type == PieceType::Empty;
+        }
+        const int step = castling.kingTo > king ? 1 : -1;
+        for (int square = king; possible; square += step) {
+            possible = !isSquareAttacked(position, square, opposite(color));
+            if (square == castling.kingTo) break;
+        }
+        if (possible) moves.push_back({king, position.chess960 ? castling.rookFrom : castling.kingTo, PieceType::Empty});
+    }
+}
+
+// KQkq désigne la tour la plus proche du bord, comme en X-FEN ; une lettre de colonne la nomme.
+void readCastlingRight(Position& position, char right) {
+    const bool white = std::isupper(static_cast<unsigned char>(right)) != 0;
+    const char letter = static_cast<char>(std::toupper(static_cast<unsigned char>(right)));
+    const int home = white ? 0 : 56;
+    const auto holds = [&](int file, PieceType type) {
+        const Piece piece = position.squares[home + file];
+        return piece.type == type && piece.color == (white ? Color::White : Color::Black);
+    };
+    int king = 0;
+    while (king < 8 && !holds(king, PieceType::King)) ++king;
+    int side = white ? 0 : 2, rook = -1;
+    if (letter == 'K' || letter == 'Q') {
+        side += letter == 'Q' ? 1 : 0;
+        for (int file = 0; king < 8 && file < 8; ++file) {
+            const int candidate = letter == 'K' ? 7 - file : file;
+            if (candidate == king) break;
+            if (holds(candidate, PieceType::Rook)) {
+                rook = candidate;
+                break;
+            }
+        }
+    } else {
+        rook = letter - 'A';
+        if (letter < 'A' || letter > 'H' || king == 8 || !holds(rook, PieceType::Rook)) {
+            throw std::invalid_argument("Invalid FEN castling rights");
+        }
+        side += rook < king ? 1 : 0;
+        position.chess960 = true;
+    }
+    position.castlingRights |= static_cast<std::uint8_t>(1 << side);
+    if (rook < 0) return;  // droit sans tour : sans effet
+    position.castlingRooks[side] = static_cast<std::uint8_t>(home + rook);
+    if (king != 4 || rook != (side % 2 == 0 ? 7 : 0)) position.chess960 = true;
+}
+
 }  // namespace
 
 void pseudoLegalMoves(const Position& position, std::vector<Move>& moves) {
@@ -59,7 +125,6 @@ void pseudoLegalMoves(const Position& position, std::vector<Move>& moves) {
     const int homeRank = side == Color::White ? 0 : 7;
     const int pawnStartRank = side == Color::White ? 1 : 6;
     const int promotionRank = side == Color::White ? 7 : 0;
-    const int kingSquare = side == Color::White ? 4 : 60;
 
     for (int from = 0; from < 64; ++from) {
         const Piece piece = position.squares[from];
@@ -114,29 +179,8 @@ void pseudoLegalMoves(const Position& position, std::vector<Move>& moves) {
                     moves.push_back({from, makeSquare(targetFile, targetRank), PieceType::Empty});
                 }
             }
-            if (piece.type == PieceType::King && rank == homeRank && from == kingSquare &&
-                !isSquareAttacked(position, from, enemy)) {
-                const std::uint8_t kingSide = side == Color::White ? WhiteKingSide : BlackKingSide;
-                const std::uint8_t queenSide = side == Color::White ? WhiteQueenSide : BlackQueenSide;
-                const int rookKingSide = kingSquare + 3;
-                const int rookQueenSide = kingSquare - 4;
-                if ((position.castlingRights & kingSide) &&
-                    position.squares[rookKingSide].type == PieceType::Rook &&
-                    position.squares[rookKingSide].color == side &&
-                    position.squares[kingSquare + 1].type == PieceType::Empty &&
-                    position.squares[kingSquare + 2].type == PieceType::Empty &&
-                    !isSquareAttacked(position, kingSquare + 1, enemy)) {
-                    moves.push_back({from, kingSquare + 2, PieceType::Empty});
-                }
-                if ((position.castlingRights & queenSide) &&
-                    position.squares[rookQueenSide].type == PieceType::Rook &&
-                    position.squares[rookQueenSide].color == side &&
-                    position.squares[kingSquare - 1].type == PieceType::Empty &&
-                    position.squares[kingSquare - 2].type == PieceType::Empty &&
-                    position.squares[kingSquare - 3].type == PieceType::Empty &&
-                    !isSquareAttacked(position, kingSquare - 1, enemy)) {
-                    moves.push_back({from, kingSquare - 2, PieceType::Empty});
-                }
+            if (piece.type == PieceType::King && rank == homeRank && (position.chess960 || file == 4)) {
+                addCastling(position, moves, from);
             }
             continue;
         }
@@ -171,6 +215,47 @@ void pseudoLegalMoves(const Position& position, std::vector<Move>& moves) {
 
 bool Move::operator==(const Move& other) const {
     return from == other.from && to == other.to && promotion == other.promotion;
+}
+
+Castling castlingOf(const Position& position, const Move& move) {
+    const Piece piece = position.squares[move.from];
+    if (piece.type != PieceType::King) return {};
+    const int first = piece.color == Color::White ? 0 : 2;
+    if (!position.chess960) {
+        const int delta = move.to - move.from;
+        return delta == 2 || delta == -2 ? castlingSquares(position, first + (delta < 0 ? 1 : 0)) : Castling{};
+    }
+    const Piece target = position.squares[move.to];
+    if (target.type != PieceType::Rook || target.color != piece.color) return {};
+    for (int side = first; side < first + 2; ++side) {
+        if ((position.castlingRights & (1 << side)) && position.castlingRooks[side] == move.to) return castlingSquares(position, side);
+    }
+    return {};
+}
+
+Position chess960Position(int number) {
+    if (number < 0 || number >= 960) throw std::invalid_argument("Invalid Chess960 position");
+    std::string row(8, ' ');
+    const auto place = [&row](int index, char symbol) {
+        for (char& square : row) {
+            if (square == ' ' && index-- == 0) {
+                square = symbol;
+                return;
+            }
+        }
+    };
+    // Numérotation de Scharnagl : les fous, la dame, les cavaliers, puis tour, roi, tour.
+    row[number % 4 * 2 + 1] = 'B';
+    row[number / 4 % 4 * 2] = 'B';
+    place(number / 16 % 6, 'Q');
+    static constexpr int knights[10][2] = {{0, 1}, {0, 2}, {0, 3}, {0, 4}, {1, 2}, {1, 3}, {1, 4}, {2, 3}, {2, 4}, {3, 4}};
+    const auto& pair = knights[number / 96];
+    place(pair[1], 'N');  // le second d'abord : le premier garde son rang
+    place(pair[0], 'N');
+    for (const char symbol : {'R', 'K', 'R'}) place(0, symbol);
+    std::string black = row, rights = "KQkq";
+    for (char& symbol : black) symbol = static_cast<char>(std::tolower(symbol));
+    return positionFromFen(black + "/pppppppp/8/8/8/8/PPPPPPPP/" + row + " w " + rights + " - 0 1");
 }
 
 Position initialPosition() {
@@ -213,15 +298,7 @@ Position positionFromFen(const std::string& fen) {
     else throw std::invalid_argument("Invalid FEN side to move");
 
     if (castling != "-") {
-        for (char right : castling) {
-            switch (right) {
-                case 'K': position.castlingRights |= WhiteKingSide; break;
-                case 'Q': position.castlingRights |= WhiteQueenSide; break;
-                case 'k': position.castlingRights |= BlackKingSide; break;
-                case 'q': position.castlingRights |= BlackQueenSide; break;
-                default: throw std::invalid_argument("Invalid FEN castling rights");
-            }
-        }
+        for (char right : castling) readCastlingRight(position, right);
     }
     if (enPassant != "-") {
         if (enPassant.size() != 2 || enPassant[0] < 'a' || enPassant[0] > 'h' ||
@@ -267,7 +344,9 @@ std::vector<Move> premovesFrom(const Position& position, int square) {
             case PieceType::Queen: possible = line || diagonal; break;
             case PieceType::King: {
                 const std::uint8_t right = white ? (to > square ? WhiteKingSide : WhiteQueenSide) : (to > square ? BlackKingSide : BlackQueenSide);
-                possible = std::max(dx, dy) == 1 || (dy == 0 && dx == 2 && (position.castlingRights & right) != 0);
+                possible = std::max(dx, dy) == 1 ||
+                           (position.chess960 ? castlingOf(position, {square, to}).kingTo >= 0
+                                              : dy == 0 && dx == 2 && (position.castlingRights & right) != 0);
                 break;
             }
             default: break;
@@ -383,17 +462,19 @@ void makeMove(Position& position, const Move& move, Undo& undo) {
     undo.fullmoveNumber = position.fullmoveNumber;
     undo.sideToMove = position.sideToMove;
 
+    undo.castling = castlingOf(position, move);
     position.squares[move.from] = {};
-    position.squares[undo.capturedSquare] = {};
-    position.squares[move.to] = {
-        move.promotion == PieceType::Empty ? moving.type : move.promotion,
-        moving.color};
-
-    if (moving.type == PieceType::King && std::abs(move.to - move.from) == 2) {
-        const int rookFrom = move.to > move.from ? move.from + 3 : move.from - 4;
-        const int rookTo = move.to > move.from ? move.from + 1 : move.from - 1;
-        position.squares[rookTo] = position.squares[rookFrom];
-        position.squares[rookFrom] = {};
+    if (undo.castling.kingTo >= 0) {
+        // Roi et tour peuvent échanger leurs cases : tout enlever avant de poser.
+        undo.captured = {};
+        position.squares[undo.castling.rookFrom] = {};
+        position.squares[undo.castling.kingTo] = moving;
+        position.squares[undo.castling.rookTo] = {PieceType::Rook, moving.color};
+    } else {
+        position.squares[undo.capturedSquare] = {};
+        position.squares[move.to] = {
+            move.promotion == PieceType::Empty ? moving.type : move.promotion,
+            moving.color};
     }
 
     if (moving.type == PieceType::King) {
@@ -404,12 +485,8 @@ void makeMove(Position& position, const Move& move, Undo& undo) {
         }
     }
     const auto clearRookRight = [&position](int square) {
-        switch (square) {
-            case 0: position.castlingRights &= static_cast<std::uint8_t>(~WhiteQueenSide); break;
-            case 7: position.castlingRights &= static_cast<std::uint8_t>(~WhiteKingSide); break;
-            case 56: position.castlingRights &= static_cast<std::uint8_t>(~BlackQueenSide); break;
-            case 63: position.castlingRights &= static_cast<std::uint8_t>(~BlackKingSide); break;
-            default: break;
+        for (int side = 0; side < 4; ++side) {
+            if (position.castlingRooks[side] == square) position.castlingRights &= static_cast<std::uint8_t>(~(1 << side));
         }
     };
     if (moving.type == PieceType::Rook) clearRookRight(move.from);
@@ -428,17 +505,18 @@ void makeMove(Position& position, const Move& move, Undo& undo) {
 }
 
 void unmakeMove(Position& position, const Move& move, const Undo& undo) {
-    const Piece moved = position.squares[move.to];
-    position.squares[move.from] = {
-        move.promotion == PieceType::Empty ? moved.type : PieceType::Pawn,
-        undo.sideToMove};
-    position.squares[move.to] = {};
-    position.squares[undo.capturedSquare] = undo.captured;
-    if (moved.type == PieceType::King && std::abs(move.to - move.from) == 2) {
-        const int rookFrom = move.to > move.from ? move.from + 3 : move.from - 4;
-        const int rookTo = move.to > move.from ? move.from + 1 : move.from - 1;
-        position.squares[rookFrom] = position.squares[rookTo];
-        position.squares[rookTo] = {};
+    if (undo.castling.kingTo >= 0) {
+        position.squares[undo.castling.kingTo] = {};
+        position.squares[undo.castling.rookTo] = {};
+        position.squares[move.from] = {PieceType::King, undo.sideToMove};
+        position.squares[undo.castling.rookFrom] = {PieceType::Rook, undo.sideToMove};
+    } else {
+        const Piece moved = position.squares[move.to];
+        position.squares[move.from] = {
+            move.promotion == PieceType::Empty ? moved.type : PieceType::Pawn,
+            undo.sideToMove};
+        position.squares[move.to] = {};
+        position.squares[undo.capturedSquare] = undo.captured;
     }
     position.castlingRights = undo.castlingRights;
     position.enPassantSquare = undo.enPassantSquare;
@@ -527,6 +605,16 @@ bool isInsufficientMaterial(const Position& position) {
         return whiteKnights == 2 || blackKnights == 2;
     }
     return false;
+}
+
+bool canWinOnTime(const Position& position, Color color) {
+    int minors = 0;
+    for (const Piece& piece : position.squares) {
+        if (piece.color != color || piece.type == PieceType::Empty || piece.type == PieceType::King) continue;
+        if (piece.type != PieceType::Knight && piece.type != PieceType::Bishop) return true;
+        ++minors;
+    }
+    return minors > 1;
 }
 
 GameStatus gameStatus(const Position& position, const std::vector<std::string>& history) {

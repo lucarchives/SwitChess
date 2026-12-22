@@ -668,7 +668,7 @@ Lettres et chiffres dans les cases	칸 안의 글자와 숫자
 Affichés	표시
 Masqués	숨김
 Points sur les cases où la pièce peut aller	기물이 갈 수 있는 칸에 점 표시
-SwitChess 2.0, par lucarchives	SwitChess 2.0, 제작 lucarchives
+SwitChess 2.1, par lucarchives	SwitChess 2.1, 제작 lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	DanyBOMB의 Chess NX(MIT) 기반. 분석과 마스터 봇: Stockfish 11(GPLv3). 기물: Green Chess(CC BY-SA 3.0) 바탕.
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	GPLv3 라이선스의 자유 소프트웨어. Nintendo, Chess.com, Lichess와 무관한 비공식 프로젝트입니다.
 Modifier	변경
@@ -764,6 +764,22 @@ Joueur de club	클럽 선수
 Confirmé	상급자
 Expert	전문가
 Maître	마스터
+Type de partie	대국 종류
+Mode de jeu et temps de chaque joueur	게임 모드와 각 플레이어의 제한 시간
+Les règles habituelles, avec ou sans pendule.	일반 규칙, 시계는 있어도 없어도 됩니다.
+Des parties éclair : 3 ou 5 minutes chacun, avec ou sans temps ajouté à chaque coup.	빠른 대국: 각자 3분 또는 5분, 수마다 시간 추가도 선택할 수 있습니다.
+Les pièces de la première rangée sont mélangées au départ, de la même façon pour les deux camps.	시작할 때 첫 번째 줄의 기물이 섞이며, 배치는 양쪽이 같습니다.
+Temps par joueur	플레이어당 시간
+Temps illimité	시간 제한 없음
+{0} min + {1} s	{0}분 + {1}초
+Sans pendule : prenez tout votre temps.	시계 없음: 천천히 생각하세요.
+La pendule part au premier coup. À zéro, la partie est perdue.	시계는 첫 수부터 움직입니다. 0이 되면 패배합니다.
+Chaque coup joué ajoute {0} secondes.	한 수마다 {0}초가 추가됩니다.
+Pour roquer, déplacez le roi sur sa tour.	캐슬링하려면 킹을 룩 위로 옮기세요.
+Temps écoulé, les Blancs gagnent	시간 초과, 백 승리
+Temps écoulé, les Noirs gagnent	시간 초과, 흑 승리
+Nulle au temps, matériel insuffisant	시간 초과 무승부, 기물 부족
+Chess960, position {0}	Chess960, 배치 {0}
 Débutants	초보자
 Amateurs	아마추어
 Club	클럽

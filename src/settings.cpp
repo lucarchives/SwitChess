@@ -6,6 +6,22 @@
 #include <fstream>
 #include <sstream>
 
+namespace {
+
+std::string packed(const Pace& pace) {
+    return std::to_string(pace.mode) + std::to_string(pace.clock) + std::to_string(pace.blitz);
+}
+
+Pace unpacked(const std::string& value) {
+    const auto digit = [&](std::size_t i, int count) {
+        const int read = i < value.size() ? value[i] - '0' : 0;
+        return read >= 0 && read < count ? read : 0;
+    };
+    return {digit(0, 3), digit(1, ClockChoices), digit(2, BlitzChoices)};
+}
+
+}  // namespace
+
 void Settings::load(const std::string& directory) {
     directory_ = directory;
     std::error_code ignored;
@@ -41,6 +57,8 @@ void Settings::load(const std::string& directory) {
             for (const char c : value) if (c >= '0' && c <= '3' && pathStars.size() < 100) pathStars += c;
         }
         else if (key == "bot_couleur") botColor = std::clamp(number, 0, 2);
+        else if (key == "bot_cadence") botPace = unpacked(value);
+        else if (key == "a_deux_cadence") hotseatPace = unpacked(value);
         else if (key == "entrainement_camp") trainSide = std::clamp(number, 0, 3);
         else if (key == "a_deux_couleur") hotseatSide = std::clamp(number, 0, 2);
         else if (key == "a_deux_manettes") twoPads = number != 0;
@@ -69,6 +87,7 @@ bool Settings::save() const {
         file << "langue=" << language << "\ntheme=" << theme << "\nsons=" << sounds << "\nnotation_fr=" << localNotation
              << "\ncoordonnees=" << coordinates << "\nchesscom=" << chesscomUser
              << "\nbot=" << bot << "\nplateau=" << board << "\npieces=" << pieces
+             << "\nbot_cadence=" << packed(botPace) << "\na_deux_cadence=" << packed(hotseatPace)
              << "\ncoups_possibles=" << legalMoves << "\nbot_couleur=" << botColor
              << "\nrotation=" << autoRotate << "\nproblemes_niveau=" << puzzleRating
              << "\nproblemes_reussis=" << puzzlesSolved << "\nproblemes_rates=" << puzzlesFailed

@@ -668,7 +668,7 @@ Lettres et chiffres dans les cases	Letras y números en las casillas
 Affichés	Visibles
 Masqués	Ocultos
 Points sur les cases où la pièce peut aller	Puntos en las casillas a las que puede ir la pieza
-SwitChess 2.0, par lucarchives	SwitChess 2.0, por lucarchives
+SwitChess 2.1, par lucarchives	SwitChess 2.1, por lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Basado en Chess NX de DanyBOMB (MIT). Análisis y bots Maestros: Stockfish 11 (GPLv3). Piezas: a partir de Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Software libre bajo licencia GPLv3. Proyecto no oficial, sin relación con Nintendo, Chess.com ni Lichess.
 Modifier	Cambiar
@@ -764,6 +764,22 @@ Joueur de club	Jugador de club
 Confirmé	Avanzado
 Expert	Experto
 Maître	Maestro
+Type de partie	Tipo de partida
+Mode de jeu et temps de chaque joueur	Modo de juego y tiempo de cada jugador
+Les règles habituelles, avec ou sans pendule.	Las reglas habituales, con o sin reloj.
+Des parties éclair : 3 ou 5 minutes chacun, avec ou sans temps ajouté à chaque coup.	Partidas rápidas: 3 o 5 minutos cada uno, con o sin tiempo añadido en cada jugada.
+Les pièces de la première rangée sont mélangées au départ, de la même façon pour les deux camps.	Las piezas de la primera fila se mezclan al empezar, igual para ambos bandos.
+Temps par joueur	Tiempo por jugador
+Temps illimité	Sin límite de tiempo
+{0} min + {1} s	{0} min + {1} s
+Sans pendule : prenez tout votre temps.	Sin reloj: tómate todo el tiempo que quieras.
+La pendule part au premier coup. À zéro, la partie est perdue.	El reloj arranca con la primera jugada. Al llegar a cero, se pierde la partida.
+Chaque coup joué ajoute {0} secondes.	Cada jugada añade {0} segundos.
+Pour roquer, déplacez le roi sur sa tour.	Para enrocar, mueve el rey sobre su torre.
+Temps écoulé, les Blancs gagnent	Tiempo agotado, ganan las blancas
+Temps écoulé, les Noirs gagnent	Tiempo agotado, ganan las negras
+Nulle au temps, matériel insuffisant	Tablas por tiempo, material insuficiente
+Chess960, position {0}	Chess960, posición {0}
 Débutants	Principiantes
 Amateurs	Aficionados
 Club	Club

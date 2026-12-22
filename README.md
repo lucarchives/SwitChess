@@ -27,11 +27,16 @@ puzzles and full game reviews work offline; Chess.com and Lichess features need 
   style. The three Masters play with Stockfish 11.
 - **Two players on one console**, by touch or with **one Joy-Con each**. The board can stay fixed or
   turn towards the player to move.
+- **A clock for each player**: 3, 5, 10, 20 or 30 minutes, or no limit, against bots and with two
+  players.
+- **Blitz**: 3 or 5 minutes each, with or without extra seconds per move. Bots manage their own time.
+- **Chess960**: a random starting position for every game, with full castling rules.
 - **Online on Lichess**: rapid, classical, correspondence and challenges.
 - **Take back a move** with X against bots, in training and with two players.
 - **Random** colour or random bot, drawn again for each rematch.
 
 ![Two-player games](apercu/11-a-deux.png)
+![Game type, blitz and Chess960](apercu/13-modes.png)
 
 ### Train
 
@@ -79,7 +84,7 @@ SD card (`switch/ChessSkins`).
 
 You need a Switch that can already run homebrew.
 
-1. Get `SwitChess-2.0.0.zip` from the [latest release](https://github.com/lucarchives/SwitChess/releases/latest), or [build it](#build).
+1. Get `SwitChess-2.1.0.zip` from the [latest release](https://github.com/lucarchives/SwitChess/releases/latest), or [build it](#build).
 2. Extract it to the root of the SD card. The app goes to `switch/switchess.nro`.
 3. Open **SwitChess** from the Homebrew Menu.
 
@@ -126,7 +131,7 @@ Docker is the only requirement.
 ```
 
 The script compiles the app, runs the tests and writes `dist/switchess.nro` and the SD card package
-`dist/SwitChess-2.0.0.zip`.
+`dist/SwitChess-2.1.0.zip`.
 
 | Folder | Contents |
 | --- | --- |

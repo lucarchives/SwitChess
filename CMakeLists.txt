@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.13)
-project(SwitChess VERSION 2.0.0 LANGUAGES CXX)
+project(SwitChess VERSION 2.1.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -14,7 +14,7 @@ find_package(Threads)
 add_library(switchess-core STATIC
     src/ai.cpp src/app.cpp src/audio.cpp src/board_view.cpp src/bots.cpp src/chess.cpp src/chesscom.cpp
     src/gfx.cpp src/http_client.cpp src/input.cpp src/json.cpp src/lang.cpp src/lichess_client.cpp
-    src/notation.cpp src/online.cpp src/lessons.cpp src/puzzle_path.cpp src/screen_path.cpp src/openings.cpp src/puzzles.cpp src/review.cpp src/live_review.cpp src/screen_game.cpp
+    src/notation.cpp src/online.cpp src/lessons.cpp src/puzzle_path.cpp src/screen_pace.cpp src/screen_path.cpp src/openings.cpp src/puzzles.cpp src/review.cpp src/live_review.cpp src/screen_game.cpp
     src/screen_review.cpp src/screen_training.cpp src/courses.cpp src/screens_courses.cpp src/practice.cpp src/screens_practice.cpp src/strong_engine.cpp
     src/screens_chesscom.cpp src/screens_exercise.cpp src/screens_lichess.cpp src/screens_menu.cpp
     src/screens_openings.cpp src/settings.cpp src/texture_packs.cpp src/widgets.cpp)

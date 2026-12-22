@@ -85,7 +85,9 @@ std::int64_t nowMs() {
 }
 
 bool capturesSomething(const Position& position, const Move& move) {
-    return position.squares[move.to].type != PieceType::Empty ||
+    // Une pièce de son propre camp à l'arrivée : c'est un roque de Chess960.
+    return (position.squares[move.to].type != PieceType::Empty &&
+            position.squares[move.to].color != position.squares[move.from].color) ||
            (move.to == position.enPassantSquare && position.squares[move.from].type == PieceType::Pawn &&
             move.from % 8 != move.to % 8);
 }
@@ -246,8 +248,7 @@ int evaluate(const Position& position, const Style& white, const Style& black) {
 }
 
 int exchangeValue(const Position& position, const Move& move) {
-    int value = pieceValue(position.squares[move.to].type);
-    if (value == 0 && capturesSomething(position, move)) value = 100;
+    int value = capturesSomething(position, move) ? std::max(100, pieceValue(position.squares[move.to].type)) : 0;
     if (move.promotion != PieceType::Empty) value += pieceValue(move.promotion) - 100;
     Position next = position;
     Undo undo;

@@ -668,7 +668,7 @@ Lettres et chiffres dans les cases	Буквы и цифры на полях
 Affichés	Показаны
 Masqués	Скрыты
 Points sur les cases où la pièce peut aller	Точки на полях, куда может пойти фигура
-SwitChess 2.0, par lucarchives	SwitChess 2.0, автор lucarchives
+SwitChess 2.1, par lucarchives	SwitChess 2.1, автор lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	На основе Chess NX от DanyBOMB (MIT). Разбор и боты-мастера: Stockfish 11 (GPLv3). Фигуры: по мотивам Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Свободная программа по лицензии GPLv3. Неофициальный проект, не связан с Nintendo, Chess.com и Lichess.
 Modifier	Изменить
@@ -764,6 +764,22 @@ Joueur de club	Клубный игрок
 Confirmé	Опытный
 Expert	Эксперт
 Maître	Мастер
+Type de partie	Тип партии
+Mode de jeu et temps de chaque joueur	Режим игры и время каждого игрока
+Les règles habituelles, avec ou sans pendule.	Обычные правила, с часами или без них.
+Des parties éclair : 3 ou 5 minutes chacun, avec ou sans temps ajouté à chaque coup.	Быстрые партии: по 3 или 5 минут, с добавлением времени за ход или без него.
+Les pièces de la première rangée sont mélangées au départ, de la même façon pour les deux camps.	Фигуры первого ряда перемешаны в начале партии, одинаково для обеих сторон.
+Temps par joueur	Время на игрока
+Temps illimité	Без лимита
+{0} min + {1} s	{0} мин + {1} с
+Sans pendule : prenez tout votre temps.	Без часов: думайте сколько угодно.
+La pendule part au premier coup. À zéro, la partie est perdue.	Часы запускаются с первым ходом. На нуле партия проиграна.
+Chaque coup joué ajoute {0} secondes.	Каждый ход добавляет {0} секунды.
+Pour roquer, déplacez le roi sur sa tour.	Чтобы рокировать, поставьте короля на его ладью.
+Temps écoulé, les Blancs gagnent	Время истекло, белые победили
+Temps écoulé, les Noirs gagnent	Время истекло, чёрные победили
+Nulle au temps, matériel insuffisant	Ничья по времени, мало материала
+Chess960, position {0}	Chess960, позиция {0}
 Débutants	Новички
 Amateurs	Любители
 Club	Клуб

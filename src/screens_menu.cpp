@@ -14,6 +14,8 @@ void startBotGame(App& app) {
     GameSetup setup;
     setup.opponent = app.settings.bot;
     chooseSide(app, setup, app.settings.botColor);
+    setPace(setup, app.settings.botPace);
+    drawStart(app, setup);
     app.push(makeGameScreen(setup));
 }
 
@@ -108,6 +110,8 @@ public:
         app.gfx.text(bot.name, hero.x + 232, hero.y + 56, 38, t.text, Align::Left, true, 190);
         app.gfx.text("Elo " + std::to_string(bot.elo), hero.x + 232, hero.y + 106, 23, t.muted, Align::Left, true);
         app.gfx.paragraph(bot.title, hero.x + 232, hero.y + 144, 190, 19, t.text);
+        const Pace& pace = app.settings.botPace;
+        if (pace.mode != Pace::Classic || pace.clock != 0) app.gfx.text(paceText(pace), hero.x + 232, hero.y + 196, 16, t.accent, Align::Left, true, 194);
         app.gfx.paragraph(bot.description, hero.x + 26, hero.y + 230, 390, 18, t.muted);
         const SDL_Rect play{hero.x + 24, hero.y + 322, 392, 62}, choose{hero.x + 24, hero.y + 394, 392, 48};
         button(app, play, say("Jouer contre {0}", {bot.name}), focus_.id == 0, true);
@@ -148,6 +152,7 @@ public:
             return;
         }
         const int chosen = focus_.update(app, input);
+        if (input.action == Action::X || chosen == 102) return app.push(makePaceScreen(app.settings.botPace));
         if (focus_.id < static_cast<int>(bots().size())) app.settings.bot = bots()[focus_.id].key;
         if (chosen >= 200) app.settings.botColor = chosen - 200;
         // Au doigt, un portrait sélectionne ; à la manette, A lance la partie.
@@ -179,14 +184,14 @@ public:
         const SDL_Rect panel{856, 102, 384, 552};
         app.gfx.shadow(panel);
         app.gfx.ring(panel, 26, 1, mix(t.card, t.muted, 0.3F), t.card);
-        app.gfx.portrait(bot.key, {panel.x + 22, panel.y + 22, 118, 118}, 26);
-        app.gfx.text(bot.name, panel.x + 158, panel.y + 26, 34, t.text, Align::Left, true, 210);
-        app.gfx.text("Elo " + std::to_string(bot.elo), panel.x + 158, panel.y + 70, 22, t.accent, Align::Left, true);
-        app.gfx.text(bot.title, panel.x + 158, panel.y + 104, 18, t.muted, Align::Left, false, 214);
-        app.gfx.paragraph(bot.description, panel.x + 24, panel.y + 156, 338, 18, t.text);
+        app.gfx.portrait(bot.key, {panel.x + 22, panel.y + 20, 104, 104}, 24);
+        app.gfx.text(bot.name, panel.x + 144, panel.y + 18, 34, t.text, Align::Left, true, 224);
+        app.gfx.text("Elo " + std::to_string(bot.elo), panel.x + 144, panel.y + 62, 22, t.accent, Align::Left, true);
+        app.gfx.text(bot.title, panel.x + 144, panel.y + 95, 18, t.muted, Align::Left, false, 228);
+        app.gfx.paragraph(bot.description, panel.x + 24, panel.y + 138, 338, 18, t.text, 112);
         static const char* names[4] = {"Attaque", "Défense", "Tactique", "Stratégie"};
         for (int k = 0; k < 4; ++k) {
-            const int y = panel.y + 270 + k * 30;
+            const int y = panel.y + 256 + k * 26;
             app.gfx.text(names[k], panel.x + 24, y, 18, t.muted);
             for (int j = 0; j < 5; ++j) {
                 app.gfx.round({panel.x + 134 + j * 46, y + 7, 40, 10}, 5, j < bot.traits[k] ? t.accent : t.raised);
@@ -194,17 +199,18 @@ public:
         }
         static const char* colors[3] = {"Blancs", "Noirs", "Hasard"};
         for (int k = 0; k < 3; ++k) {
-            const SDL_Rect rect{panel.x + 22 + k * 116, panel.y + 402, 108, 56};
+            const SDL_Rect rect{panel.x + 22 + k * 116, panel.y + 420, 108, 48};
             const bool on = app.settings.botColor == k;
             app.gfx.round(rect, 14, on ? t.accent : t.raised);
             if (focus_.id == 200 + k) card(app, rect, true, 14);
-            app.gfx.text(colors[k], rect.x + 54, rect.y + 16, 19, on && focus_.id != 200 + k ? t.onAccent : on ? t.accent : t.text, Align::Center, true);
+            app.gfx.text(colors[k], rect.x + 54, rect.y + 12, 19, on && focus_.id != 200 + k ? t.onAccent : on ? t.accent : t.text, Align::Center, true);
             app.zone(rect, 200 + k);
         }
-        const SDL_Rect go{panel.x + 22, panel.y + 470, 340, 62};
+        paceButton(app, {panel.x + 22, panel.y + 368, 340, 44}, app.settings.botPace, focus_.id == 102, 102);
+        const SDL_Rect go{panel.x + 22, panel.y + 477, 340, 58};
         button(app, go, "Jouer", focus_.id == 100, true);
         app.zone(go, 100);
-        footer(app, {{Action::Confirm, "Jouer"}, {Action::Y, "Bot au hasard"}, {Action::Back, "Retour"}});
+        footer(app, {{Action::Confirm, "Jouer"}, {Action::X, "Type de partie"}, {Action::Y, "Bot au hasard"}, {Action::Back, "Retour"}});
     }
 
 private:
@@ -217,9 +223,12 @@ public:
     void update(App& app, const Input& input) override {
         if (input.action == Action::Back) return app.pop();
         const int chosen = focus_.update(app, input);
+        if (input.action == Action::X || chosen == 400) return app.push(makePaceScreen(app.settings.hotseatPace));
         if (input.action == Action::Plus || chosen == 100) {
             GameSetup setup;
             setup.bot = false;
+            setPace(setup, app.settings.hotseatPace);
+            drawStart(app, setup);
             setup.autoRotate = app.settings.autoRotate;
             chooseSide(app, setup, app.settings.hotseatSide);
             setup.twoPads = app.settings.twoPads;
@@ -239,51 +248,53 @@ public:
         static const char* names[2] = {"Plateau fixe", "Rotation automatique"};
         static const char* details[2] = {"Le joueur 1 reste en bas", "Le plateau se tourne vers le joueur au trait"};
         for (int i = 0; i < 2; ++i) {
-            const SDL_Rect rect{40 + i * 608, 110, 592, 300};
+            const SDL_Rect rect{40 + i * 608, 110, 592, 244};
             const bool on = app.settings.autoRotate == (i == 1);
             card(app, rect, focus_.id == i, 24);
-            const SDL_Rect board{rect.x + 14, rect.y + 14, 272, 272};
+            const SDL_Rect board{rect.x + 14, rect.y + 14, 216, 216};
             app.gfx.board(board);
             static const PieceType order[8] = {PieceType::Rook, PieceType::Knight, PieceType::Bishop, PieceType::Queen,
                                                PieceType::King, PieceType::Bishop, PieceType::Knight, PieceType::Rook};
             for (int file = 0; file < 8; ++file) {
-                app.gfx.piece({order[i == 1 ? 7 - file : file], i == 1 ? Color::White : Color::Black}, {board.x + file * 34 + 1, board.y + 1, 32, 32});
-                app.gfx.piece({order[i == 1 ? 7 - file : file], i == 1 ? Color::Black : Color::White}, {board.x + file * 34 + 1, board.y + 239, 32, 32});
+                app.gfx.piece({order[i == 1 ? 7 - file : file], i == 1 ? Color::White : Color::Black}, {board.x + file * 27 + 1, board.y + 1, 25, 25});
+                app.gfx.piece({order[i == 1 ? 7 - file : file], i == 1 ? Color::Black : Color::White}, {board.x + file * 27 + 1, board.y + 190, 25, 25});
             }
-            app.gfx.circle(rect.x + 336, rect.y + 60, 14, on ? t.accent : t.muted);
-            app.gfx.circle(rect.x + 336, rect.y + 60, on ? 6 : 11, on ? t.onAccent : t.card);
-            app.gfx.paragraph(names[i], rect.x + 322, rect.y + 92, 250, 27, t.text);
-            app.gfx.paragraph(details[i], rect.x + 322, rect.y + 172, 240, 19, t.muted);
+            app.gfx.circle(rect.x + 270, rect.y + 46, 14, on ? t.accent : t.muted);
+            app.gfx.circle(rect.x + 270, rect.y + 46, on ? 6 : 11, on ? t.onAccent : t.card);
+            const int name = app.gfx.paragraph(names[i], rect.x + 256, rect.y + 74, 316, 27, t.text, 72);
+            app.gfx.paragraph(details[i], rect.x + 256, rect.y + 82 + name, 316, 19, t.muted, 82);
             app.zone(rect, i);
         }
         app.gfx.paragraph(app.settings.twoPads
                               ? "Détachez les Joy-Con et tenez-les de côté, un par joueur : le stick déplace le curseur, le bouton de droite valide, celui du bas annule, celui du haut reprend le coup. Deux manettes complètes conviennent aussi, et le tactile reste actif."
                               : "Posez la console entre vous ou passez-la à chaque coup : touchez une pièce puis sa case, ou faites-la glisser. La manette reste active, commune aux deux joueurs.",
-                          42, 548, 1190, 18, t.muted);
-        app.gfx.text("Couleur du joueur 1", 42, 428, 18, t.muted, Align::Left, true);
+                          42, 486, 720, 18, t.muted, 150);
+        app.gfx.text("Couleur du joueur 1", 42, 370, 18, t.muted, Align::Left, true);
         static const char* colors[3] = {"Blancs", "Noirs", "Hasard"};
         for (int k = 0; k < 3; ++k) {
-            const SDL_Rect rect{40 + k * 124, 460, 116, 66};
+            const SDL_Rect rect{40 + k * 124, 402, 116, 62};
             const bool on = app.settings.hotseatSide == k;
             app.gfx.round(rect, 14, on ? t.accent : t.raised);
             if (focus_.id == 200 + k) card(app, rect, true, 14);
-            app.gfx.text(colors[k], rect.x + 58, rect.y + 20, 20, on && focus_.id != 200 + k ? t.onAccent : on ? t.accent : t.text, Align::Center, true);
+            app.gfx.text(colors[k], rect.x + 58, rect.y + 18, 20, on && focus_.id != 200 + k ? t.onAccent : on ? t.accent : t.text, Align::Center, true);
             app.zone(rect, 200 + k);
         }
-        app.gfx.text("Commandes", 436, 428, 18, t.muted, Align::Left, true);
+        app.gfx.text("Commandes", 436, 370, 18, t.muted, Align::Left, true);
         static const char* controls[2] = {"Tactile", "2 Joy-Con"};
         for (int k = 0; k < 2; ++k) {
-            const SDL_Rect rect{434 + k * 164, 460, 156, 66};
+            const SDL_Rect rect{434 + k * 164, 402, 156, 62};
             const bool on = app.settings.twoPads == (k == 1);
             app.gfx.round(rect, 14, on ? t.accent : t.raised);
             if (focus_.id == 300 + k) card(app, rect, true, 14);
-            app.gfx.text(controls[k], rect.x + 78, rect.y + 20, 20, on && focus_.id != 300 + k ? t.onAccent : on ? t.accent : t.text, Align::Center, true);
+            app.gfx.text(controls[k], rect.x + 78, rect.y + 18, 20, on && focus_.id != 300 + k ? t.onAccent : on ? t.accent : t.text, Align::Center, true);
             app.zone(rect, 300 + k);
         }
-        const SDL_Rect go{788, 460, 444, 66};
+        app.gfx.text("Type de partie", 790, 370, 18, t.muted, Align::Left, true);
+        paceButton(app, {788, 402, 452, 62}, app.settings.hotseatPace, focus_.id == 400, 400);
+        const SDL_Rect go{788, 492, 452, 84};
         button(app, go, "Commencer la partie", focus_.id == 100, true);
         app.zone(go, 100);
-        footer(app, {{Action::Confirm, "Choisir"}, {Action::Plus, "Commencer"}, {Action::Back, "Retour"}});
+        footer(app, {{Action::Confirm, "Choisir"}, {Action::X, "Type de partie"}, {Action::Plus, "Commencer"}, {Action::Back, "Retour"}});
     }
 
 private:
@@ -490,7 +501,7 @@ public:
         row(app, 5, 4, "Coups possibles", s.legalMoves ? "Affichés" : "Masqués", "Points sur les cases où la pièce peut aller");
         const SDL_Rect about{40, 550, 1200, 104};
         app.gfx.round(about, 18, t.card);
-        app.gfx.text("SwitChess 2.0, par lucarchives", about.x + 24, about.y + 14, 21, t.text, Align::Left, true);
+        app.gfx.text("SwitChess 2.1, par lucarchives", about.x + 24, about.y + 14, 21, t.text, Align::Left, true);
         app.gfx.text("Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).",
                      about.x + 24, about.y + 45, 16, t.muted, Align::Left, false, about.w - 48);
         app.gfx.text("Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.",

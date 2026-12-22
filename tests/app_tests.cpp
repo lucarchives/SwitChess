@@ -144,9 +144,9 @@ void testHotseat() {
     touch(870, 223);  // tuile « À deux »
     Screen* const setup = screen();
     require(setup != home, "la tuile doit ouvrir la préparation");
-    touch(346, 493);
+    touch(346, 433);
     require(app->settings.hotseatSide == 2, "à deux, couleur au hasard");
-    touch(98, 493);
+    touch(98, 433);
     shot("02-preparation-deux");
     press(Action::Plus);
     Screen* const game = screen();
@@ -176,7 +176,7 @@ void testHotseat() {
 void testTwoPads() {
     Screen* const home = screen();
     touch(870, 223);
-    touch(676, 493);
+    touch(676, 433);
     require(app->settings.twoPads, "choix des deux Joy-Con");
     shot("02-preparation-joycons");
     press(Action::Plus);
@@ -209,6 +209,102 @@ void testTwoPads() {
     pad(2, {Action::Right, Action::Confirm});
     require(screen() == home && !app->padsReady(), "les Joy-Con sont rendus à la sortie");
     app->settings.twoPads = false;
+}
+
+// Choix du mode et du temps, puis pendule, Chess960 et défaite au temps.
+void testPaces() {
+    Screen* const home = screen();
+    touch(870, 223);
+    Screen* const setup = screen();
+    touch(1010, 433);
+    require(screen() != setup, "le type de partie s'ouvre");
+    shot("08-type-classique");
+    press(Action::Down);
+    for (int i = 0; i < 3; ++i) press(Action::Right);
+    press(Action::Confirm);
+    require(app->settings.hotseatPace.clock == 3, "10 minutes, à la manette");
+    touch(640, 250);
+    touch(400, 467);
+    require(app->settings.hotseatPace.mode == Pace::Blitz && app->settings.hotseatPace.blitz == 1, "blitz, 3 minutes et 2 secondes");
+    shot("08-type-blitz");
+    touch(1030, 566);
+    require(screen() == setup, "Valider revient à la préparation");
+    shot("08-preparation-blitz");
+    press(Action::Plus);
+    for (const char* move : {"e2e4", "e7e5"}) tapMove(move);
+    wait(1200);
+    shot("08-partie-blitz");
+    press(Action::Back);
+    press(Action::Right);
+    press(Action::Confirm);
+    require(screen() == home, "retour à l'accueil");
+
+    app->settings.hotseatPace = {Pace::Chess960, 0, 0};
+    touch(870, 223);
+    press(Action::X);
+    shot("08-type-960");
+    press(Action::Back);
+    press(Action::Plus);
+    require(screen()->record()->keyAt(0) != chess::positionKey(chess::initialPosition()), "position de départ mélangée");
+    shot("08-partie-960");
+    press(Action::Plus);
+    require(screen() == home, "partie sans coup : pas de confirmation");
+    app->settings.hotseatPace = {};
+
+    // Roque en touchant la tour, même voisine du roi, puis en visant la case d'arrivée.
+    GameSetup castling;
+    castling.bot = false;
+    castling.chess960 = true;
+    castling.start = chess::positionFromFen("1rk4r/pppppppp/8/8/8/8/PPPPPPPP/1RK4R w HBhb - 0 1");
+    app->push(makeGameScreen(castling));
+    wait(250);
+    tapMove("c1b1");
+    require(screen()->record()->size() == 1 && screen()->record()->sans()[0] == "O-O-O", "grand roque sur la tour voisine");
+    drag(squareX("c8"), squareY("c8"), squareX("g8"), squareY("g8"));
+    wait(250);
+    require(screen()->record()->size() == 2 && screen()->record()->sans()[1] == "O-O", "petit roque par la case d'arrivée");
+    shot("08-roques-960");
+    app->push(makeReviewScreen({*screen()->record(), {"Blancs", "", ""}, {"Noirs", "", ""}, "", false}));
+    wait(100);
+    waitReview();
+    shot("08-bilan-960");
+    press(Action::Back);
+    press(Action::X);
+    press(Action::X);
+    require(screen()->record()->size() == 0 && screen()->record()->shown().squares[2].type == chess::PieceType::King, "roque annulé");
+    app->pop();
+    app->frame({});
+
+    // Le bot tient la cadence, puis le joueur laisse filer son temps.
+    GameSetup hurried;
+    hurried.opponent = "caissa";
+    hurried.seconds = 4;
+    hurried.chess960 = true;
+    hurried.startNumber = 1;
+    hurried.start = chess::chess960Position(1);
+    app->push(makeGameScreen(hurried));
+    wait(250);
+    tapMove("a2a3");
+    for (int i = 0; i < 40 && screen()->record()->size() < 2; ++i) wait(50);
+    require(screen()->record()->size() == 2, "le bot répond avant la fin de son temps");
+    wait(1000);
+    shot("08-temps-court");
+    wait(3600);
+    shot("08-temps-ecoule");
+    Screen* const over = screen();
+    press(Action::X);
+    require(screen() != over, "bilan d'une partie perdue au temps");
+    waitReview();
+    press(Action::Back);
+    tapMove("b2b3");
+    require(screen()->record()->size() == 2, "plus de coup après la chute du drapeau");
+    Screen* const lost = screen();
+    press(Action::Confirm);
+    require(screen() != lost && screen()->record()->size() <= 1, "revanche");
+    require(screen()->record()->keyAt(0) != chess::positionKey(chess::chess960Position(1)), "nouveau tirage à la revanche");
+    app->pop();
+    app->frame({});
+    require(screen() == home, "retour à l'accueil");
 }
 
 void testFoolsMate() {
@@ -800,6 +896,18 @@ void testLanguages(const std::string& only) {
         close();
         open(makeHotseatScreen(), "a-deux");
         close();
+        for (const int mode : {Pace::Classic, Pace::Chess960, Pace::Blitz}) {
+            app->settings.botPace = {mode, 5, 3};  // les textes les plus longs
+            open(makePaceScreen(app->settings.botPace), "type-" + std::to_string(mode));
+            close();
+        }
+        app->settings.hotseatPace = app->settings.botPace;
+        open(makeBotsScreen(), "bots-blitz");
+        close();
+        open(makeHotseatScreen(), "a-deux-blitz");
+        close();
+        inspect("accueil en blitz");
+        app->settings.botPace = app->settings.hotseatPace = {};
         open(makeTrainingScreen(), "entrainement");
         close();
         app->settings.pathStars = "3321";
@@ -926,6 +1034,7 @@ int main(int argc, char** argv) {
             } else if (part == "jeu") {
                 testHotseat();
                 testTwoPads();
+                testPaces();
                 testFoolsMate();
             } else if (part == "entrainement") {
                 testTraining();

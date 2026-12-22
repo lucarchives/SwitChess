@@ -668,7 +668,7 @@ Lettres et chiffres dans les cases	Lettere e numeri nelle case
 Affichés	Visibili
 Masqués	Nascosti
 Points sur les cases où la pièce peut aller	Punti sulle case dove il pezzo può andare
-SwitChess 2.0, par lucarchives	SwitChess 2.0, di lucarchives
+SwitChess 2.1, par lucarchives	SwitChess 2.1, di lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Basato su Chess NX di DanyBOMB (MIT). Analisi e bot Maestri: Stockfish 11 (GPLv3). Pezzi: da Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Software libero con licenza GPLv3. Progetto non ufficiale, senza legami con Nintendo, Chess.com o Lichess.
 Modifier	Modifica
@@ -764,6 +764,22 @@ Joueur de club	Giocatore di circolo
 Confirmé	Avanzato
 Expert	Esperto
 Maître	Maestro
+Type de partie	Tipo di partita
+Mode de jeu et temps de chaque joueur	Modalità di gioco e tempo per giocatore
+Les règles habituelles, avec ou sans pendule.	Le regole abituali, con o senza orologio.
+Des parties éclair : 3 ou 5 minutes chacun, avec ou sans temps ajouté à chaque coup.	Partite veloci: 3 o 5 minuti a testa, con o senza tempo aggiunto a ogni mossa.
+Les pièces de la première rangée sont mélangées au départ, de la même façon pour les deux camps.	I pezzi della prima traversa vengono mescolati all'inizio, allo stesso modo per entrambi.
+Temps par joueur	Tempo per giocatore
+Temps illimité	Senza limiti di tempo
+{0} min + {1} s	{0} min + {1} s
+Sans pendule : prenez tout votre temps.	Senza orologio: prenditi tutto il tempo.
+La pendule part au premier coup. À zéro, la partie est perdue.	L'orologio parte alla prima mossa. A zero, la partita è persa.
+Chaque coup joué ajoute {0} secondes.	Ogni mossa aggiunge {0} secondi.
+Pour roquer, déplacez le roi sur sa tour.	Per arroccare, sposta il re sulla sua torre.
+Temps écoulé, les Blancs gagnent	Tempo scaduto, vince il Bianco
+Temps écoulé, les Noirs gagnent	Tempo scaduto, vince il Nero
+Nulle au temps, matériel insuffisant	Patta a tempo, materiale insufficiente
+Chess960, position {0}	Chess960, posizione {0}
 Débutants	Principianti
 Amateurs	Dilettanti
 Club	Circolo

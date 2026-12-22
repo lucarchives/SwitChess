@@ -1,8 +1,17 @@
 #include "ai.hpp"
 #include "chess.hpp"
+#include "notation.hpp"
+#include "strong_engine.hpp"
+
+#include "../third_party/stockfish/movegen.h"
+#include "../third_party/stockfish/position.h"
+#include "../third_party/stockfish/thread.h"
+#include "../third_party/stockfish/uci.h"
 
 #include <algorithm>
 #include <iostream>
+#include <random>
+#include <set>
 #include <stdexcept>
 #include <string>
 #include <vector>
@@ -140,6 +149,85 @@ void testBot() {
             "Bot must not return a move when the game is over");
 }
 
+void testChess960() {
+    // Valeurs de référence publiées pour le Chess960.
+    requirePerft("bqnb1rkr/pp3ppp/3ppn2/2p5/5P2/P2P4/NPP1P1PP/BQ1BNRKR w HFhf - 2 9", 3, 12189, "Chess960 A");
+    requirePerft("2nnrbkr/p1qppppp/8/1ppb4/6PP/3PP3/PPP2P2/BQNNRBKR w HEhe - 1 9", 3, 18002, "Chess960 B");
+    requirePerft("b1q1rrkb/pppppppp/3nn3/8/P7/1PPP4/4PPPP/BQNNRKRB w GE - 1 9", 3, 10471, "Chess960 C");
+
+    std::set<std::string> starts;
+    for (int number = 0; number < 960; ++number) starts.insert(chess::positionKey(chess::chess960Position(number)));
+    require(starts.size() == 960, "The 960 starting positions must differ");
+    require(chess::toFen(chess::chess960Position(chess::StandardStart)) == chess::toFen(chess::initialPosition()),
+            "Position 518 is the classical one");
+
+    // Roi en b1, tour en a1 : le grand roque part de la gauche, et la tour échange avec le roi.
+    chess::Position close = chess::positionFromFen("rk5r/8/8/8/8/8/8/RK5R w KQkq - 0 1");
+    require(close.chess960, "A king away from e1 means Chess960");
+    const std::vector<chess::Move> moves = chess::legalMoves(close);
+    require(hasMove(moves, 1, 0) && hasMove(moves, 1, 7), "Castling is noted as king takes own rook");
+    require(chess::toSan(close, {1, 0}) == "O-O-O" && chess::toSan(close, {1, 7}) == "O-O", "Chess960 castling notation");
+    require(chess::parseSan(close, "O-O-O") == chess::Move{1, 0}, "Reading Chess960 castling");
+    require(!chess::isCapture(close, {1, 0}), "Castling is not a capture");
+    chess::Undo undo;
+    chess::makeMove(close, {1, 0}, undo);
+    require(chess::toFen(close) == "rk5r/8/8/8/8/8/8/2KR3R b ha - 1 1", "Queenside castling squares: " + chess::toFen(close));
+    // Dame a1 démasquée quand la tour b1 quitte la colonne : roque interdit.
+    const chess::Position masked = chess::positionFromFen("4k3/8/8/8/8/8/8/qRK5 w B - 0 1");
+    require(!hasMove(chess::legalMoves(masked), 2, 1), "Castling must not uncover a check");
+
+    // Parties au hasard : mêmes coups légaux que Stockfish, FEN et annulation fidèles.
+    strong::Request wake;
+    wake.nodes = 1;
+    strong::analyse(wake);
+    std::mt19937 random(960);
+    int castles = 0;
+    for (int game = 0; game < 150; ++game) {
+        chess::Position position = chess::chess960Position(static_cast<int>(random() % 960));
+        for (int ply = 0; ply < 60; ++ply) {
+            const std::string fen = chess::toFen(position);
+            StateInfo state;
+            ::Position reference;
+            reference.set(fen, position.chess960, &state, Threads.main());
+            std::set<std::string> expected, actual;
+            for (const auto& move : MoveList<LEGAL>(reference)) expected.insert(UCI::move(move, position.chess960));
+            const std::vector<chess::Move> legal = chess::legalMoves(position);
+            for (const chess::Move& move : legal) actual.insert(chess::toUci(move));
+            require(expected == actual, "Legal moves differ from Stockfish: " + fen);
+            if (legal.empty()) break;
+            require(chess::toFen(chess::positionFromFen(fen)) == fen, "FEN round trip: " + fen);
+            const chess::Move* chosen = &legal[random() % legal.size()];
+            for (const chess::Move& move : legal) {
+                chess::Position next = position;
+                chess::Undo back;
+                chess::makeMove(next, move, back);
+                chess::unmakeMove(next, move, back);
+                require(chess::toFen(next) == fen, "Undo: " + fen + " " + chess::toUci(move));
+                if (chess::castlingOf(position, move).kingTo < 0) continue;
+                require(chess::parseSan(position, chess::toSan(position, move)) == move, "Castling round trip: " + fen);
+                chosen = &move;
+                ++castles;
+            }
+            const chess::Move played = *chosen;
+            chess::makeMove(position, played, undo);
+        }
+    }
+    require(castles > 100, "Random games must include castling");
+
+    chess::Engine engine;
+    chess::Limits limits;
+    limits.depth = 3;
+    require(!engine.analyse(chess::chess960Position(1), limits).moves.empty(), "Bot plays Chess960");
+}
+
+void testTimeout() {
+    const auto wins = [](const char* fen) { return chess::canWinOnTime(chess::positionFromFen(fen), chess::Color::White); };
+    require(!wins("4k2q/8/8/8/8/8/8/4K3 w - - 0 1"), "A bare king cannot win on time");
+    require(!wins("4k2q/8/8/8/8/8/8/4KB2 w - - 0 1"), "A lone bishop cannot win on time");
+    require(wins("4k2q/8/8/8/8/8/P7/4K3 w - - 0 1"), "A pawn can win on time");
+    require(wins("4k2q/8/8/8/8/8/8/3NKB2 w - - 0 1"), "Two minor pieces can win on time");
+}
+
 }  // namespace
 
 int main() {
@@ -148,6 +236,9 @@ int main() {
         testSpecialMoves();
         testStatusAndRepetition();
         testBot();
+        testChess960();
+        testTimeout();
+        strong::shutdown();
     } catch (const std::exception& error) {
         std::cerr << "Chess test failed: " << error.what() << '\n';
         return 1;

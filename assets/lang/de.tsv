@@ -668,7 +668,7 @@ Lettres et chiffres dans les cases	Buchstaben und Zahlen auf den Feldern
 Affichés	An
 Masqués	Aus
 Points sur les cases où la pièce peut aller	Punkte auf den Feldern, die die Figur erreicht
-SwitChess 2.0, par lucarchives	SwitChess 2.0, von lucarchives
+SwitChess 2.1, par lucarchives	SwitChess 2.1, von lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Basiert auf Chess NX von DanyBOMB (MIT). Analyse und Meister-Bots: Stockfish 11 (GPLv3). Figuren: nach Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Freie Software unter der GPLv3. Inoffizielles Projekt, ohne Verbindung zu Nintendo, Chess.com oder Lichess.
 Modifier	Ändern
@@ -764,6 +764,22 @@ Joueur de club	Klubspieler
 Confirmé	Fortgeschritten
 Expert	Experte
 Maître	Meister
+Type de partie	Partieart
+Mode de jeu et temps de chaque joueur	Spielmodus und Bedenkzeit pro Spieler
+Les règles habituelles, avec ou sans pendule.	Die üblichen Regeln, mit oder ohne Uhr.
+Des parties éclair : 3 ou 5 minutes chacun, avec ou sans temps ajouté à chaque coup.	Schnelle Partien: je 3 oder 5 Minuten, mit oder ohne Zeitzugabe pro Zug.
+Les pièces de la première rangée sont mélangées au départ, de la même façon pour les deux camps.	Die Figuren der Grundreihe werden zu Beginn gemischt, für beide Seiten gleich.
+Temps par joueur	Zeit pro Spieler
+Temps illimité	Ohne Zeitlimit
+{0} min + {1} s	{0} min + {1} s
+Sans pendule : prenez tout votre temps.	Ohne Uhr: Nehmen Sie sich Zeit.
+La pendule part au premier coup. À zéro, la partie est perdue.	Die Uhr startet mit dem ersten Zug. Bei null ist die Partie verloren.
+Chaque coup joué ajoute {0} secondes.	Jeder Zug bringt {0} Sekunden dazu.
+Pour roquer, déplacez le roi sur sa tour.	Zum Rochieren den König auf seinen Turm ziehen.
+Temps écoulé, les Blancs gagnent	Zeit abgelaufen, Weiß gewinnt
+Temps écoulé, les Noirs gagnent	Zeit abgelaufen, Schwarz gewinnt
+Nulle au temps, matériel insuffisant	Remis auf Zeit, zu wenig Material
+Chess960, position {0}	Chess960, Stellung {0}
 Débutants	Anfänger
 Amateurs	Amateure
 Club	Klub

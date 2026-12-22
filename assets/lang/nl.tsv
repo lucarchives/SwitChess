@@ -668,7 +668,7 @@ Lettres et chiffres dans les cases	Letters en cijfers in de velden
 Affichés	Zichtbaar
 Masqués	Verborgen
 Points sur les cases où la pièce peut aller	Punten op de velden waar het stuk heen kan
-SwitChess 2.0, par lucarchives	SwitChess 2.0, door lucarchives
+SwitChess 2.1, par lucarchives	SwitChess 2.1, door lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Gebaseerd op Chess NX van DanyBOMB (MIT). Analyse en Meester-bots: Stockfish 11 (GPLv3). Stukken: naar Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Vrije software onder de GPLv3-licentie. Onofficieel project, niet verbonden met Nintendo, Chess.com of Lichess.
 Modifier	Wijzigen
@@ -764,6 +764,22 @@ Joueur de club	Clubspeler
 Confirmé	Gevorderd
 Expert	Expert
 Maître	Meester
+Type de partie	Soort partij
+Mode de jeu et temps de chaque joueur	Spelvorm en bedenktijd per speler
+Les règles habituelles, avec ou sans pendule.	De gewone regels, met of zonder klok.
+Des parties éclair : 3 ou 5 minutes chacun, avec ou sans temps ajouté à chaque coup.	Snelle partijen: elk 3 of 5 minuten, met of zonder extra tijd per zet.
+Les pièces de la première rangée sont mélangées au départ, de la même façon pour les deux camps.	De stukken op de eerste rij worden bij de start geschud, voor beide partijen gelijk.
+Temps par joueur	Tijd per speler
+Temps illimité	Zonder tijdslimiet
+{0} min + {1} s	{0} min + {1} s
+Sans pendule : prenez tout votre temps.	Zonder klok: neem gerust de tijd.
+La pendule part au premier coup. À zéro, la partie est perdue.	De klok start bij de eerste zet. Op nul is de partij verloren.
+Chaque coup joué ajoute {0} secondes.	Elke zet levert {0} seconden op.
+Pour roquer, déplacez le roi sur sa tour.	Rokeren doe je door de koning op zijn toren te zetten.
+Temps écoulé, les Blancs gagnent	Tijd voorbij, wit wint
+Temps écoulé, les Noirs gagnent	Tijd voorbij, zwart wint
+Nulle au temps, matériel insuffisant	Remise op tijd, te weinig materiaal
+Chess960, position {0}	Chess960, stelling {0}
 Débutants	Beginners
 Amateurs	Amateurs
 Club	Club

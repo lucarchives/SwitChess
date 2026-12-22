@@ -668,7 +668,7 @@ Lettres et chiffres dans les cases	マス内の文字と数字
 Affichés	表示
 Masqués	非表示
 Points sur les cases où la pièce peut aller	駒が動けるマスに点を表示
-SwitChess 2.0, par lucarchives	SwitChess 2.0、作者 lucarchives
+SwitChess 2.1, par lucarchives	SwitChess 2.1、作者 lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	DanyBOMBのChess NX（MIT）がベース。レビューとマスターボット：Stockfish 11（GPLv3）。駒：Green Chess（CC BY-SA 3.0）を基に作成。
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	GPLv3ライセンスの自由ソフトウェア。Nintendo、Chess.com、Lichessとは無関係の非公式プロジェクトです。
 Modifier	変更
@@ -764,6 +764,22 @@ Joueur de club	クラブプレイヤー
 Confirmé	上級者
 Expert	エキスパート
 Maître	マスター
+Type de partie	対局の種類
+Mode de jeu et temps de chaque joueur	ゲームモードと各プレイヤーの持ち時間
+Les règles habituelles, avec ou sans pendule.	通常のルール。時計はありでもなしでも。
+Des parties éclair : 3 ou 5 minutes chacun, avec ou sans temps ajouté à chaque coup.	短時間の対局。持ち時間は3分か5分、1手ごとの加算も選べます。
+Les pièces de la première rangée sont mélangées au départ, de la même façon pour les deux camps.	開始時に1段目の駒の並びが変わります。並びは両者とも同じです。
+Temps par joueur	持ち時間
+Temps illimité	時間無制限
+{0} min + {1} s	{0}分 + {1}秒
+Sans pendule : prenez tout votre temps.	時計なし。じっくり考えましょう。
+La pendule part au premier coup. À zéro, la partie est perdue.	時計は最初の手で動き出します。ゼロになると負けです。
+Chaque coup joué ajoute {0} secondes.	1手ごとに{0}秒加算されます。
+Pour roquer, déplacez le roi sur sa tour.	キャスリングは、キングをルークの上に動かします。
+Temps écoulé, les Blancs gagnent	時間切れ、白の勝ち
+Temps écoulé, les Noirs gagnent	時間切れ、黒の勝ち
+Nulle au temps, matériel insuffisant	時間切れ引き分け、駒不足
+Chess960, position {0}	Chess960、配置 {0}
 Débutants	初心者
 Amateurs	アマチュア
 Club	クラブ

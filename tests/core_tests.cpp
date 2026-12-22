@@ -1,4 +1,5 @@
 // Notation, données embarquées, bot et analyse des réponses chess.com.
+#include "clock.hpp"
 #include "lang.hpp"
 #include "ai.hpp"
 #include "bots.hpp"
@@ -460,6 +461,29 @@ void testOnline() {
     require(clockText(3725000) == "1:02:05" && clockText(65000) == "1:05" && clockText(-1).empty(), "texte des pendules");
 }
 
+void testClock() {
+    using chess::Color;
+    GameClock clock(180, 2);
+    clock.tick(1000, Color::White, false);
+    clock.tick(9000, Color::White, false);
+    clock.played(Color::White, true);
+    require(clock.on() && clock.remaining(Color::White) == 180000, "la pendule attend le premier coup");
+    for (std::uint32_t now = 10000; now <= 13000; now += 500) clock.tick(now, Color::Black, true);
+    require(clock.remaining(Color::Black) == 177000 && clock.remaining(Color::White) == 180000, "seul le joueur au trait perd du temps");
+    clock.played(Color::Black, false);
+    require(clock.remaining(Color::Black) == 179000, "temps ajouté");
+    clock.tick(43000, Color::White, true);
+    require(clock.remaining(Color::White) == 180000, "un dialogue arrête la pendule");
+    clock.tick(43900, Color::White, true);
+    clock.undo();
+    require(clock.remaining(Color::White) == 180000 && clock.remaining(Color::Black) == 180000, "annuler rend le temps");
+    GameClock brief(1, 0);
+    brief.tick(0, Color::White, true);
+    brief.tick(900, Color::White, true);
+    brief.tick(1800, Color::White, true);
+    require(brief.remaining(Color::White) == 0 && !GameClock(0, 0).on(), "le temps s'épuise");
+}
+
 void testSettings() {
     const auto directory = std::filesystem::temp_directory_path() / "switchess-reglages";
     std::filesystem::remove_all(directory);
@@ -473,10 +497,13 @@ void testSettings() {
     first.setLevelStars(2, 2);
     first.beatenBots = {"leo", "mina"};
     first.trainSide = 2;
+    first.botPace = {Pace::Blitz, 4, 3};
+    first.hotseatPace.mode = Pace::Chess960;
     first.trainAids = {false, true, false, true, true};
     require(first.save() && first.save(), "enregistrement");
     Settings second;
     second.load(directory.string());
+    require(second.botPace.mode == Pace::Blitz && second.botPace.clock == 4 && second.botPace.blitz == 3 && second.hotseatPace.mode == Pace::Chess960, "cadences relues");
     require(second.trainSide == 2 && second.trainAids == first.trainAids, "aides de l'entraînement");
     require(second.theme == "ocean" && second.puzzleRating == 1432 && second.solvedIds.count("abc") == 1 &&
             second.board == "bois" && second.pieces == "neon" && second.levelStars(2) == 2 && second.levelStars(1) == 0 && second.beatenBots.size() == 2, "relecture");
@@ -526,6 +553,7 @@ int main(int argc, char** argv) {
         testLiveReview();
         testChessCom();
         testOnline();
+        testClock();
         testSettings();
         strong::shutdown();
     } catch (const std::exception& error) {

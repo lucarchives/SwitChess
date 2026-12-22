@@ -62,7 +62,7 @@ std::vector<chess::RootMove> analyse(const Request& request, const std::atomic<b
 
     StateListPtr states(new std::deque<StateInfo>(1));
     ::Position position;
-    position.set(chess::toFen(request.start), false, &states->back(), Threads.main());
+    position.set(chess::toFen(request.start), request.start.chess960, &states->back(), Threads.main());
     for (const chess::Move& move : request.moves) {
         std::string uci = chess::toUci(move);
         const ::Move converted = UCI::to_move(position, uci);
@@ -93,7 +93,7 @@ std::vector<chess::RootMove> analyse(const Request& request, const std::atomic<b
         ? Threads.main()->completedMoves : Threads.main()->rootMoves;
     for (const Search::RootMove& root : moves) {
         if (static_cast<int>(result.size()) == request.lines || root.pv.empty() || root.pv[0] == MOVE_NONE) break;
-        const auto move = chess::parseUci(UCI::move(root.pv[0], false));
+        const auto move = chess::parseUci(UCI::move(root.pv[0], request.start.chess960));
         if (!move) break;
         const Value value = root.score != -VALUE_INFINITE ? root.score : root.previousScore;
         // Un coup choisi exprès par Stockfish bridé peut ne pas avoir de note : il reste jouable.

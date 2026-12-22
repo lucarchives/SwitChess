@@ -245,7 +245,7 @@ void playerCard(App& app, const SDL_Rect& rect, const PlayerInfo& player,
     int right = rect.x + rect.w - 18;
     if (!player.clock.empty()) {
         right -= app.gfx.text(player.clock, right, rect.y + rect.h / 2 - 18, 30,
-                              player.active ? t.accent : t.muted, Align::Right, true) + 16;
+                              player.hurry ? inkOf(t, Danger) : player.active ? t.accent : t.muted, Align::Right, true) + 16;
     }
 
     // Pièces capturées et avance matérielle.
@@ -327,6 +327,10 @@ std::string endText(const chess::GameStatus& status) {
         case chess::EndReason::Material: return "Nulle, matériel insuffisant";
         case chess::EndReason::FiftyMoves: return "Nulle, règle des 50 coups";
         case chess::EndReason::Repetition: return "Nulle, triple répétition";
+        case chess::EndReason::Time:
+            if (status.result == chess::Result::Draw) return "Nulle au temps, matériel insuffisant";
+            return status.result == chess::Result::WhiteWins
+                ? "Temps écoulé, les Blancs gagnent" : "Temps écoulé, les Noirs gagnent";
         case chess::EndReason::None: break;
     }
     return {};

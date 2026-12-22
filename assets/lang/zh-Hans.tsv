@@ -668,7 +668,7 @@ Lettres et chiffres dans les cases	格子里的字母和数字
 Affichés	显示
 Masqués	隐藏
 Points sur les cases où la pièce peut aller	在棋子可走的格子上显示圆点
-SwitChess 2.0, par lucarchives	SwitChess 2.0，作者 lucarchives
+SwitChess 2.1, par lucarchives	SwitChess 2.1，作者 lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	基于DanyBOMB的Chess NX（MIT）。复盘与大师机器人：Stockfish 11（GPLv3）。棋子：改编自Green Chess（CC BY-SA 3.0）。
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	采用GPLv3许可的自由软件。非官方项目，与Nintendo、Chess.com或Lichess无关。
 Modifier	更改
@@ -764,6 +764,22 @@ Joueur de club	俱乐部棋手
 Confirmé	高级
 Expert	专家
 Maître	大师
+Type de partie	对局类型
+Mode de jeu et temps de chaque joueur	游戏模式和双方用时
+Les règles habituelles, avec ou sans pendule.	常规规则，可用或不用棋钟。
+Des parties éclair : 3 ou 5 minutes chacun, avec ou sans temps ajouté à chaque coup.	快速对局：每方3分钟或5分钟，可选择每步加时。
+Les pièces de la première rangée sont mélangées au départ, de la même façon pour les deux camps.	开局时底线棋子随机排列，双方排列相同。
+Temps par joueur	每方用时
+Temps illimité	不限时间
+{0} min + {1} s	{0}分 + {1}秒
+Sans pendule : prenez tout votre temps.	不用棋钟：请慢慢思考。
+La pendule part au premier coup. À zéro, la partie est perdue.	走第一步后棋钟开始计时，归零即告负。
+Chaque coup joué ajoute {0} secondes.	每走一步增加{0}秒。
+Pour roquer, déplacez le roi sur sa tour.	王车易位：将王移到己方的车上。
+Temps écoulé, les Blancs gagnent	超时，白方获胜
+Temps écoulé, les Noirs gagnent	超时，黑方获胜
+Nulle au temps, matériel insuffisant	超时和棋，子力不足
+Chess960, position {0}	Chess960，局面{0}
 Débutants	新手
 Amateurs	业余
 Club	俱乐部

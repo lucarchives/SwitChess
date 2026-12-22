@@ -6,6 +6,8 @@
 #include <string>
 
 class Screen;
+struct Pace;
+struct SDL_Rect;
 struct Lesson;
 struct Course;
 struct PracticeStudy;
@@ -20,6 +22,10 @@ struct GameSetup {
     bool autoRotate = false;
     bool twoPads = false;   // à deux : chacun sa manette
     bool training = false;  // bilan en direct, menaces, pré-coups
+    int seconds = 0;    // par joueur ; 0 : sans pendule
+    int increment = 0;  // secondes ajoutées à chaque coup
+    bool chess960 = false;
+    int startNumber = 0;  // parmi les 960
     chess::Position start = chess::initialPosition();
 };
 
@@ -38,10 +44,15 @@ enum class PuzzleSource { Local, ChessComDaily, ChessComRandom, LichessDaily, Li
 
 // 0 blancs, 1 noirs ; tout autre choix est tiré au sort.
 void chooseSide(App& app, GameSetup& setup, int side);
+void setPace(GameSetup& setup, const Pace& pace);
+void drawStart(App& app, GameSetup& setup);  // position de départ, tirée au sort en Chess960
+std::string paceText(const Pace& pace);
+void paceButton(App& app, const SDL_Rect& rect, const Pace& pace, bool focused, int id);
 void randomBot(App& app);  // un autre bot que l'actuel
 std::unique_ptr<Screen> makeHomeScreen();
 std::unique_ptr<Screen> makeBotsScreen();
 std::unique_ptr<Screen> makeHotseatScreen();
+std::unique_ptr<Screen> makePaceScreen(Pace& pace);  // pace : dans app.settings
 std::unique_ptr<Screen> makeTrainingScreen();
 std::unique_ptr<Screen> makeCoursesScreen();
 std::unique_ptr<Screen> makeStudiesScreen();  // exercices de Lichess

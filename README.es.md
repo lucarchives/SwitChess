@@ -27,11 +27,15 @@ las lecciones, los problemas y el análisis completo funcionan sin conexión; Ch
   Los tres Maestros juegan con Stockfish 11.
 - **Dos jugadores en la misma consola**, con la pantalla táctil o con **un Joy-Con cada uno**. El tablero queda
   fijo o gira hacia quien mueve.
+- **Un reloj para cada jugador**: 3, 5, 10, 20 o 30 minutos, o sin límite, contra los bots y entre dos.
+- **Blitz**: 3 o 5 minutos cada uno, con o sin segundos añadidos por jugada. Los bots gestionan su propio tiempo.
+- **Chess960**: una posición inicial al azar en cada partida, con todas las reglas del enroque.
 - **En línea en Lichess**: rápidas, clásicas, por correspondencia y desafíos.
 - **Deshacer una jugada** con X contra un bot, en el entrenamiento y entre dos.
 - **Al azar**: color o bot por sorteo, que se repite en cada revancha.
 
 ![Partida entre dos](apercu/11-a-deux.png)
+![Tipo de partida, blitz y Chess960](apercu/13-modes.png)
 
 ### Entrenar
 
@@ -79,7 +83,7 @@ tarjeta SD (`switch/ChessSkins`).
 
 Hace falta una Switch que ya ejecute homebrew.
 
-1. Descarga `SwitChess-2.0.0.zip` desde la [última versión publicada](https://github.com/lucarchives/SwitChess/releases/latest), o [compílalo](#compilación).
+1. Descarga `SwitChess-2.1.0.zip` desde la [última versión publicada](https://github.com/lucarchives/SwitChess/releases/latest), o [compílalo](#compilación).
 2. Extráelo en la raíz de la tarjeta SD. La aplicación queda en `switch/switchess.nro`.
 3. Abre **SwitChess** desde el Homebrew Menu.
 
@@ -126,7 +130,7 @@ Solo hace falta Docker.
 ```
 
 El script compila la aplicación, ejecuta las pruebas y crea `dist/switchess.nro` y el paquete para la tarjeta SD,
-`dist/SwitChess-2.0.0.zip`.
+`dist/SwitChess-2.1.0.zip`.
 
 | Carpeta | Contenido |
 | --- | --- |

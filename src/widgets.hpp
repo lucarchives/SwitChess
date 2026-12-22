@@ -62,6 +62,7 @@ struct PlayerInfo {
     std::string clock;
     std::string bot;  // clé du portrait, vide pour un humain
     bool active = false;
+    bool hurry = false;  // presque plus de temps
 };
 void playerCard(App& app, const SDL_Rect& rect, const PlayerInfo& player,
                 const chess::Position& position);

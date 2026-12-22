@@ -8,6 +8,15 @@
 // Aides du mode Entraînement, activables une par une.
 enum TrainAid { AidReview, AidMoves, AidThreats, AidBest, AidPremoves, AidCount };
 
+// Type de partie locale : mode, puis choix du temps, par rang dans les listes de screen_pace.cpp.
+constexpr int ClockChoices = 6, BlitzChoices = 4;
+struct Pace {
+    enum { Classic, Blitz, Chess960 };
+    int mode = Classic;
+    int clock = 0;  // sans limite
+    int blitz = 0;  // le blitz garde son propre choix
+};
+
 // Réglages et progression, enregistrés en clair dans le dossier de l'application.
 struct Settings {
     std::string theme = "emeraude";
@@ -23,6 +32,7 @@ struct Settings {
     int botColor = 0;       // 0 blancs, 1 noirs, 2 hasard
     std::array<bool, AidCount> trainAids{true, true, true, false, true};
     int trainSide = 0;      // 0 blancs, 1 noirs, 2 les deux, 3 hasard
+    Pace botPace, hotseatPace;
     int hotseatSide = 0;    // couleur du joueur 1 : 0 blancs, 1 noirs, 2 hasard
     bool autoRotate = false;
     bool twoPads = false;   // à deux : une manette par joueur
