@@ -81,7 +81,7 @@ et chinois traditionnel. Elle suit la langue de la console, et vous pouvez en ch
 
 Il faut une Switch qui lance déjà des homebrews.
 
-1. Récupérez `SwitChess-2.0.0.zip` dans la page Releases, ou [compilez-le](#compilation).
+1. Récupérez `SwitChess-2.0.0.zip` dans la [dernière Release](https://github.com/lucarchives/SwitChess/releases/latest), ou [compilez-le](#compilation).
 2. Extrayez-le à la racine de la carte SD. L'application va dans `switch/switchess.nro`.
 3. Ouvrez **SwitChess** depuis le Homebrew Menu.
 

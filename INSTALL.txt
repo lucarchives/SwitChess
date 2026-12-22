@@ -1,0 +1,38 @@
+SwitChess - lucarchives
+https://github.com/lucarchives/SwitChess
+
+ENGLISH
+You need a Switch that can already run homebrew.
+1. Copy the "switch" folder from this zip to the root of the SD card.
+   If the computer asks, merge the folders. Your other apps are kept.
+2. Put the SD card back in the console and open the Homebrew Menu.
+3. Start SwitChess.
+To update: do the same and replace the file. Settings and progress are kept.
+To uninstall: delete switch/switchess.nro and the switch/SwitChess folder.
+
+FRANÇAIS
+Il faut une Switch qui lance déjà des homebrews.
+1. Copiez le dossier « switch » de ce zip à la racine de la carte SD.
+   Si l'ordinateur le demande, fusionnez les dossiers. Vos autres applications sont conservées.
+2. Remettez la carte SD dans la console et ouvrez le Homebrew Menu.
+3. Lancez SwitChess.
+Mise à jour : même chose, en remplaçant le fichier. Réglages et progression sont conservés.
+Désinstallation : supprimez switch/switchess.nro et le dossier switch/SwitChess.
+
+ESPAÑOL
+Hace falta una Switch que ya ejecute homebrew.
+1. Copia la carpeta «switch» de este zip en la raíz de la tarjeta SD.
+   Si el ordenador lo pregunta, combina las carpetas. Tus otras aplicaciones se conservan.
+2. Vuelve a poner la tarjeta SD en la consola y abre el Homebrew Menu.
+3. Inicia SwitChess.
+Para actualizar: haz lo mismo y reemplaza el archivo. Los ajustes y el progreso se conservan.
+Para desinstalar: borra switch/switchess.nro y la carpeta switch/SwitChess.
+
+РУССКИЙ
+Нужна консоль Switch, на которой уже запускается homebrew.
+1. Скопируйте папку «switch» из этого архива в корень карты SD.
+   Если компьютер спросит, объедините папки. Другие приложения сохранятся.
+2. Вставьте карту SD в консоль и откройте Homebrew Menu.
+3. Запустите SwitChess.
+Обновление: сделайте то же самое, заменив файл. Настройки и прогресс сохранятся.
+Удаление: удалите switch/switchess.nro и папку switch/SwitChess.

@@ -79,7 +79,7 @@ tarjeta SD (`switch/ChessSkins`).
 
 Hace falta una Switch que ya ejecute homebrew.
 
-1. Descarga `SwitChess-2.0.0.zip` desde la página Releases, o [compílalo](#compilación).
+1. Descarga `SwitChess-2.0.0.zip` desde la [última versión publicada](https://github.com/lucarchives/SwitChess/releases/latest), o [compílalo](#compilación).
 2. Extráelo en la raíz de la tarjeta SD. La aplicación queda en `switch/switchess.nro`.
 3. Abre **SwitChess** desde el Homebrew Menu.
 

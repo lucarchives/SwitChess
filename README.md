@@ -79,7 +79,7 @@ SD card (`switch/ChessSkins`).
 
 You need a Switch that can already run homebrew.
 
-1. Get `SwitChess-2.0.0.zip` from the Releases page, or [build it](#build).
+1. Get `SwitChess-2.0.0.zip` from the [latest release](https://github.com/lucarchives/SwitChess/releases/latest), or [build it](#build).
 2. Extract it to the root of the SD card. The app goes to `switch/switchess.nro`.
 3. Open **SwitChess** from the Homebrew Menu.
 

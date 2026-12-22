@@ -17,5 +17,6 @@ docker run --rm -v "$PWD":/src -w /src switchess-build sh -euc '
     mkdir -p /tmp/sd/switch /tmp/sd/SwitChess-info
     cp /tmp/nx/switchess.nro /tmp/sd/switch/
     cd /src && cp README.md README.fr.md README.es.md README.ru.md LICENSE COPYING THIRD_PARTY_NOTICES /tmp/sd/SwitChess-info/
-    cd /tmp/sd && rm -f /src/dist/SwitChess-*.zip && cmake -E tar cf "/src/dist/SwitChess-$version.zip" --format=zip switch SwitChess-info'
+    cp INSTALL.txt /tmp/sd/
+    cd /tmp/sd && rm -f /src/dist/SwitChess-*.zip && cmake -E tar cf "/src/dist/SwitChess-$version.zip" --format=zip INSTALL.txt switch SwitChess-info'
 echo "Prêt : dist/switchess.nro et le paquet .zip pour la carte SD"

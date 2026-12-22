@@ -79,7 +79,7 @@ SwitChess позволяет играть, тренироваться и раз�
 
 Нужна консоль Switch, на которой уже запускается homebrew.
 
-1. Скачайте `SwitChess-2.0.0.zip` со страницы Releases или [соберите его сами](#сборка).
+1. Скачайте `SwitChess-2.0.0.zip` из [последнего релиза](https://github.com/lucarchives/SwitChess/releases/latest) или [соберите его сами](#сборка).
 2. Распакуйте архив в корень карты SD. Приложение окажется в `switch/switchess.nro`.
 3. Откройте **SwitChess** из Homebrew Menu.
 
