@@ -664,7 +664,7 @@ Lettres et chiffres dans les cases	格子里的字母和数字
 Affichés	显示
 Masqués	隐藏
 Points sur les cases où la pièce peut aller	在棋子可走的格子上显示圆点
-SwitChess 2.2, par lucarchives	SwitChess 2.2，作者 lucarchives
+SwitChess 2.3, par lucarchives	SwitChess 2.3，作者 lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	基于DanyBOMB的Chess NX（MIT）。复盘与大师机器人：Stockfish 11（GPLv3）。棋子：改编自Green Chess（CC BY-SA 3.0）。
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	采用GPLv3许可的自由软件。非官方项目，与Nintendo、Chess.com或Lichess无关。
 Modifier	更改
@@ -797,6 +797,15 @@ PARTIE EN COURS	进行中的对局
 Coup {0}	第{0}回合
 Général	常规
 Jouer contre un bot	与机器人对局
+Force	棋力
+Onglet	标签
+Jouer contre son style	挑战这种棋风
+Un bot qui imite ses ouvertures et son style.	模仿其开局和棋风的机器人。
+Une pièce de prise !	吃掉一子！
+Échec au roi !	将军！
+Perdu cette fois. Une revanche ?	这次输了。再来一局？
+Victoire ! Très belle partie.	胜利！非常精彩的一局。
+Des bots qui imitent leurs ouvertures et leur style, à la force que vous choisissez	模仿他们开局和棋风的机器人，棋力由您选择
 Débutants	新手
 Amateurs	业余
 Club	俱乐部
@@ -1420,3 +1429,139 @@ Les deux fous se font face de loin.	两个象遥遥相对。
 Le roi est à l'abri : place à l'attaque.	王安全了：该进攻了。
 Jouez d6 puis la dame en e8 pour préparer e5. Ensuite, avancez vos pions f et g contre le roi blanc.	走d6，再把后走到e8准备e5。然后推进f兵和g兵冲击白王。
 f5 affaiblit la diagonale qui mène à g8 : surveillez les échecs de la dame ou du fou sur cette ligne.	f5削弱了通向g8的斜线：小心后或象沿这条线将军。
+Quatre cavaliers	四马开局
+Système Colle	科勒体系
+Attaque Trompowsky	特罗姆波夫斯基攻击
+Sicilienne Alapine	西西里阿拉平变例
+Attaque Larsen	拉尔森开局
+Gambit danois	丹麦弃兵
+Défense berlinoise	柏林防御
+Défense Pirc	皮尔茨防御
+Défense Alekhine	阿廖欣防御
+Benoni moderne	现代别诺尼
+Défense ouest-indienne	新印度防御
+Sicilienne Sveshnikov	西西里斯维什尼科夫变例
+Chaque camp sort d'abord ses cavaliers. Des coups naturels et peu de pièges : parfait pour débuter.	双方都先出马。走法自然，陷阱很少：非常适合入门。
+Fou en g5 pour clouer le cavalier f6, puis cavalier en d5 : les Noirs ont du mal à se dégager.	象到g5牵制f6的马，再把马走到d5：黑方很难摆脱。
+Ne prenez pas e5 dès que le cavalier noir sort en f6 : celui de c6 reprendrait, et vous perdriez une pièce.	黑马刚到f6时不要吃e5：c6的马会吃回，你会丢一子。
+Un schéma simple : fou en d3, pions en c3, d4 et e3, puis la poussée e4 qui libère toutes vos pièces.	简单的布置：象在d3，兵在c3、d4和e3，然后挺进e4，解放所有棋子。
+Prenez en c5, puis poussez e4 : le fou c1 s'ouvre et le centre noir est attaqué. La dame ira en e2.	在c5吃兵，再挺进e4：c1的象打开了，黑方中心受到攻击。后走到e2。
+Le fou c1 reste enfermé tant que e4 n'est pas joué. N'attendez pas trop, sinon il ne servira à rien.	没走e4之前，c1的象一直被关着。别等太久，否则它永远派不上用场。
+On évite la théorie : le fou sort en g5 avant même les cavaliers.	避开理论：象比马更早走到g5。
+Dame en d2, grand roque, puis avancez les pions f et g. Votre avance de développement vaut bien le fou.	后到d2，长易位，然后推进f兵和g兵。你的出子优势抵得上那只象。
+Si le cavalier noir saute en e4, votre fou est attaqué : reculez-le en f4.	如果黑马跳到e4，你的象受到攻击：把它退到f4。
+Contre la sicilienne, on prépare d4 avec c3 pour bâtir un vrai centre, en évitant presque toute la théorie.	对付西西里防御，先走c3准备d4，建立真正的中心，几乎避开所有理论。
+Fou en c4 contre le cavalier d5, roque, puis dame en e2 pour tenir e5.	象到c4对付d5的马，易位，再把后走到e2守住e5。
+Tant qu'un pion occupe c3, le cavalier b1 n'a pas sa meilleure case. Reprenez en d4 pour la libérer.	只要c3有兵，b1的马就没有最好的格子。在d4吃回，把它腾出来。
+Le fou en b2 surveille tout le centre. On laisse les Noirs s'y installer, puis on l'attaque.	b2的象监视整个中心。先让黑方占据，再去攻击。
+Cavalier en f3, roque, puis visez e5 : c'est la case que toutes vos pièces attaquent.	马到f3，易位，然后瞄准e5：你所有的棋子都攻击这个格子。
+Après f4, la dame noire peut donner échec en h4 : répondez pion en g3, sans paniquer.	f4之后，黑后可以在h4将军：别慌，把兵走到g3。
+On donne deux pions pour ouvrir deux diagonales à nos fous contre le roi noir.	弃掉两个兵，为两只象打开指向黑王的两条斜线。
+Cavalier en f3, roque, dame en b3 : toutes vos pièces attaquent f7 et g7.	马到f3，易位，后到b3：你所有的棋子都攻击f7和g7。
+Les Noirs peuvent rendre un pion avec d5 pour échanger les dames : la partie devient égale, sans attaque.	黑方可以用d5还一个兵来兑后：局面变成均势，没有攻势。
+On échange vite les dames pour atteindre une fin de partie très difficile à percer : le fameux mur de Berlin.	早早兑后，进入很难攻破的残局：著名的柏林墙。
+Roi en e8 ou c8, gardez vos deux fous et freinez les pions blancs avec le cavalier et le pion h5.	王到e8或c8，保留双象，用马和h5的兵挡住白兵。
+N'essayez pas de garder le pion e4 : la tour arrive en e1 et votre roi est encore au centre.	不要试图保住e4的兵：车会到e1，而你的王还在中心。
+On laisse le centre aux Blancs pour mieux l'attaquer ensuite, avec le fou g7 et la poussée e5 ou c5.	先把中心让给白方，之后用g7的象和e5或c5的挺进来攻击。
+Cavalier b8 en d7 ou fou en g4, puis poussez e5. À l'aile dame, b5 gagne de l'espace.	b8的马到d7，或象到g4，然后挺进e5。在后翼，b5可以扩展空间。
+Contre le pion en f4 et une attaque directe, ne restez pas passif : frappez vite avec c5 ou e5.	面对f4的兵和直接进攻，不要被动：尽快用c5或e5反击。
+On attire les pions blancs en avant, puis on les attaque : plus ils avancent, plus ils sont fragiles.	引诱白兵前进，再去攻击：走得越远就越脆弱。
+Roquez, sortez le cavalier en c6 et faites pression sur d4 et e5.	易位，把马走到c6，向d4和e5施压。
+Si c4 chasse votre cavalier en b6, surveillez la poussée c5 : il doit toujours garder une case de repli.	如果c4把你的马赶到b6，注意c5的挺进：它必须始终有退路。
+Un jeu déséquilibré : les Blancs ont le centre, vous avez la grande diagonale et plus de pions à l'aile dame.	不平衡的局面：白方有中心，你有大斜线和后翼更多的兵。
+Roquez, tour en e8 contre e4, puis a6 et b5 pour faire avancer vos pions.	易位，车到e8对付e4，再走a6和b5推进你的兵。
+Votre pion d6 est une faiblesse : si les Blancs réussissent la poussée e5, vous êtes en danger.	你的d6兵是弱点：如果白方成功挺进e5，你就危险了。
+Le fou en b7 contrôle e4 sans engager de pion au centre. Une défense calme et très solide.	b7的象控制e4，不必动用中心兵。一种平稳而非常坚固的防御。
+Cavalier en e4, puis d5 ou f5 pour tenir cette case. Le cavalier b8 ira en d7.	马到e4，再用d5或f5守住这个格子。b8的马走到d7。
+Votre fou b7 n'est pas défendu : attention si le cavalier f3 s'en va en découvrant le fou g2.	你的b7象没有保护：小心f3的马离开，露出g2的象。
+On accepte une case faible en d5 en échange d'un jeu très actif : pièces rapides et beaucoup d'espace.	接受d5的弱格，换来非常积极的局面：棋子灵活，空间充足。
+Fou en e7, roque, puis poussez f5 pour attaquer le centre blanc.	象到e7，易位，然后挺进f5攻击白方中心。
+Le cavalier blanc rêve de la case d5 : ne le laissez pas s'y installer sans pouvoir l'échanger.	白马一心想占d5：如果不能兑掉它，就别让它在那儿站稳。
+Les quatre cavaliers sont sortis : la position est symétrique.	四只马都出动了：局面对称。
+Le fou met la pression sur le cavalier qui défend e5.	象向保护e5的马施压。
+Le pion soutient d4 et libère le fou f1.	兵支持d4，并解放f1的象。
+Ce cavalier prépare la poussée e4.	这只马准备e4的挺进。
+Les Noirs surveillent e5 à leur tour.	黑方也盯住e5。
+Le fou sort dès le deuxième coup et menace d'abîmer les pions noirs.	象在第二步就出动，威胁破坏黑方的兵形。
+On prend tout le centre.	占据整个中心。
+Les Noirs demandent au fou de se décider.	黑方要求象作出决定。
+On échange : les Noirs ont deux fous, mais on garde le centre.	兑子：黑方有双象，但中心归我们。
+La dame reprend sans abîmer les pions.	后吃回，兵形没有受损。
+Le cavalier sort et soutient d4.	马出动并支持d4。
+Les Noirs empêchent la poussée e5.	黑方阻止e5的挺进。
+La sicilienne : les Noirs contrôlent d4 depuis le côté.	西西里防御：黑方从侧面控制d4。
+Les Noirs échangent au centre.	黑方在中心兑子。
+On se développe avant de reprendre.	先出子，再吃回。
+Le pion reprend : le centre est à nous.	兵吃回：中心归我们。
+Les Noirs attaquent aussitôt e5.	黑方马上攻击e5。
+Le pion b ouvre la grande diagonale au fou.	b兵为象打开大斜线。
+Le fou attaque e5 de loin.	象从远处攻击e5。
+Le pion libère l'autre fou.	兵解放另一只象。
+Les Noirs défendent encore e5.	黑方再次保护e5。
+On ouvre le centre sans attendre.	不等待，直接打开中心。
+Le gambit : on offre un pion pour aller plus vite.	弃兵：送出一个兵来加快速度。
+Les Noirs prennent un deuxième pion.	黑方吃掉第二个兵。
+Les deux fous visent le roi noir : c'est tout l'intérêt du gambit.	双象都瞄准黑王：这就是弃兵的意义。
+On prend le pion, mais il faudra bientôt le rendre.	吃掉这个兵，但很快就得还回去。
+Le cavalier recule en attaquant le fou.	马一边后退一边攻击象。
+Les Blancs échangent leur fou contre le cavalier.	白方用象兑马。
+Le pion reprend et ouvre la diagonale du fou c8.	兵吃回，并打开c8象的斜线。
+Les Blancs récupèrent leur pion.	白方夺回一兵。
+Le cavalier trouve une bonne case.	马找到一个好格子。
+Les Blancs échangent les dames.	白方兑后。
+Le roi ne peut plus roquer, mais sans les dames il ne craint presque rien.	王不能再易位，但没有了后，几乎不用担心。
+Le pion contrôle d5 et prépare b5.	兵控制d5并准备b5。
+On provoque le pion e4 dès le premier coup.	第一步就挑衅e4的兵。
+On attaque le pion avancé.	攻击冒进的兵。
+Les Blancs défendent e5.	白方保护e5。
+On prépare le roque.	准备易位。
+On attaque d4 par le côté.	从侧面攻击d4。
+Les Blancs avancent et gagnent de l'espace.	白方推进并扩展空间。
+On attaque aussitôt d5.	马上攻击d5。
+Les Blancs soutiennent d5.	白方支持d5。
+On échange pour ouvrir la colonne e.	兑子以打开e线。
+Les Blancs reprennent.	白方吃回。
+Les Blancs évitent le clouage en b4.	白方避免b4的牵制。
+On prépare le fou en b7.	准备把象放到b7。
+Le fou contrôle e4 de loin.	象从远处控制e4。
+Un cavalier de plus contre d4.	再加一只马对付d4。
+Le coup clé : on chasse le cavalier et on prend de l'espace.	关键的一步：赶走马并扩展空间。
+Le cavalier vise d6.	马瞄准d6。
+On protège d6.	保护d6。
+On chasse le cavalier.	赶走马。
+Le cavalier recule au bord.	马退到边上。
+On gagne de l'espace et on menace une fourchette en b4.	扩展空间，并威胁在b4捉双。
+Paul Morphy	保罗·莫菲
+Alexandre Alekhine	亚历山大·阿廖欣
+Mikhaïl Tal	米哈伊尔·塔尔
+Boris Spassky	鲍里斯·斯帕斯基
+Bobby Fischer	鲍比·菲舍尔
+Anatoli Karpov	阿纳托利·卡尔波夫
+Garry Kasparov	加里·卡斯帕罗夫
+Judit Polgár	小波尔加
+Viswanathan Anand	维斯瓦纳坦·阿南德
+Vladimir Kramnik	弗拉基米尔·克拉姆尼克
+Magnus Carlsen	马格努斯·卡尔森
+Fabiano Caruana	法比亚诺·卡鲁阿纳
+Hikaru Nakamura	中村光
+Ding Liren	丁立人
+GothamChess	GothamChess
+Beth Harmon	贝丝·哈蒙
+Le génie américain du XIXe siècle. Il adorait les gambits et les attaques rapides, dont le gambit Evans.	19世纪的美国天才。他热爱弃兵和快速进攻，包括伊文斯弃兵。
+Champion du monde dès 1927. Il a joué cette défense en 1921, et elle porte son nom depuis.	1927年起的世界冠军。他在1921年走出这个防御，从此以他命名。
+Le magicien de Riga, champion du monde en 1960. La Benoni lui offrait les positions folles qu'il aimait.	里加的魔术师，1960年世界冠军。别诺尼给了他喜爱的疯狂局面。
+Champion du monde en 1969. En 1960, il a battu Bobby Fischer avec le gambit du roi.	1969年世界冠军。1960年他用王翼弃兵击败了菲舍尔。
+Champion du monde en 1972. La Najdorf a été son arme contre e4 pendant presque toute sa carrière.	1972年世界冠军。纳道尔夫几乎是他整个生涯对付e4的武器。
+Champion du monde de 1975 à 1985. Son jeu patient convenait parfaitement à la Caro-Kann.	1975年到1985年的世界冠军。他耐心的棋风非常适合卡罗-卡恩。
+Champion du monde en 1985. Il a remis l'écossaise à la mode en la jouant contre Karpov en 1990.	1985年世界冠军。1990年他对卡尔波夫走苏格兰开局，让它重新流行。
+La plus forte joueuse de l'histoire, numéro 8 mondiale à son sommet. Elle aimait attaquer avec l'est-indienne.	史上最强的女棋手，最高排名世界第8。她喜欢用古印度防御进攻。
+Le champion indien, cinq fois champion du monde. L'espagnole l'a accompagné toute sa carrière.	印度冠军，五次世界冠军。西班牙开局陪伴了他整个生涯。
+En 2000, sa défense berlinoise a résisté à Kasparov, qui a perdu son titre.	2000年，他的柏林防御挡住了卡斯帕罗夫，后者失去了冠军头衔。
+Champion du monde de 2013 à 2023. Il a choisi la Sveshnikov contre Caruana en 2018.	2013年到2023年的世界冠军。2018年他对卡鲁阿纳选择了斯维什尼科夫变例。
+Finaliste du championnat du monde 2018. La défense russe l'a aidé à se qualifier.	2018年世界冠军赛的挑战者。俄罗斯防御帮助他获得资格。
+Cinq fois champion des États-Unis et vedette d'Internet. Il joue souvent b3 en partie éclair.	五次美国冠军，网络明星。他在超快棋中常走b3。
+Champion du monde en 2023. Il a gagné la sixième partie du match avec le système de Londres.	2023年世界冠军。他用伦敦体系赢下了对抗赛第六局。
+Levy Rozman, le professeur d'échecs le plus suivi d'Internet. Il conseille la viennoise aux débutants.	本名列维·罗兹曼，网上最受关注的国际象棋老师。他向初学者推荐维也纳开局。
+L'héroïne de la série Le Jeu de la dame, dont le titre original est justement le gambit dame.	剧集《后翼弃兵》的女主角，剧名正是这个开局。
+Grands joueurs	著名棋手
+L'adversaire peut aussi jouer	对手还可以走

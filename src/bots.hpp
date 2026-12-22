@@ -4,6 +4,7 @@
 
 #include <optional>
 #include <random>
+#include <set>
 #include <string>
 #include <vector>
 
@@ -34,11 +35,19 @@ struct BotProfile {
     const char* check;
     const char* wins;
     const char* loses;
+    bool styled = false;  // au niveau Stockfish : départage les meilleurs coups selon son style
 };
 
 constexpr int BotsPerTier = 3;
 const std::vector<BotProfile>& bots();
 const std::vector<const char*>& botTiers();
+// Les grands joueurs, chacun à quatre forces : « tal@1600 ». Même ordre que famousPlayers().
+constexpr int PlayerLevels[4] = {1200, 1600, 2000, 2600};
+std::string playerKey(const std::string& player, int level);
+bool isPlayerKey(const std::string& key);
+const std::vector<BotProfile>& players();  // quatre à la suite par joueur
+// Bots battus, sans compter les grands joueurs.
+std::size_t beatenCount(const std::set<std::string>& beaten);
 const BotProfile& botByKey(const std::string& key);  // le premier si la clé est inconnue
 
 // Coup du répertoire personnel, s'il suit la partie depuis la position initiale.

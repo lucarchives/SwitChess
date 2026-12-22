@@ -664,7 +664,7 @@ Lettres et chiffres dans les cases	Letters en cijfers in de velden
 Affichés	Zichtbaar
 Masqués	Verborgen
 Points sur les cases où la pièce peut aller	Punten op de velden waar het stuk heen kan
-SwitChess 2.2, par lucarchives	SwitChess 2.2, door lucarchives
+SwitChess 2.3, par lucarchives	SwitChess 2.3, door lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Gebaseerd op Chess NX van DanyBOMB (MIT). Analyse en Meester-bots: Stockfish 11 (GPLv3). Stukken: naar Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Vrije software onder de GPLv3-licentie. Onofficieel project, niet verbonden met Nintendo, Chess.com of Lichess.
 Modifier	Wijzigen
@@ -797,6 +797,15 @@ PARTIE EN COURS	LOPENDE PARTIJ
 Coup {0}	Zet {0}
 Général	Algemeen
 Jouer contre un bot	Tegen een bot spelen
+Force	Sterkte
+Onglet	Tabblad
+Jouer contre son style	Tegen deze stijl spelen
+Un bot qui imite ses ouvertures et son style.	Een bot die de openingen en stijl nabootst.
+Une pièce de prise !	Een stuk geslagen!
+Échec au roi !	Schaak!
+Perdu cette fois. Une revanche ?	Deze keer verloren. Een revanche?
+Victoire ! Très belle partie.	Gewonnen! Een heel mooie partij.
+Des bots qui imitent leurs ouvertures et leur style, à la force que vous choisissez	Bots die hun openingen en stijl nabootsen, op de sterkte die u kiest
 Débutants	Beginners
 Amateurs	Amateurs
 Club	Club
@@ -1420,3 +1429,139 @@ Les deux fous se font face de loin.	De twee lopers staan van verre tegenover elk
 Le roi est à l'abri : place à l'attaque.	De koning staat veilig: tijd om aan te vallen.
 Jouez d6 puis la dame en e8 pour préparer e5. Ensuite, avancez vos pions f et g contre le roi blanc.	Speel d6 en dan de dame naar e8 om e5 voor te bereiden. Speel daarna de f- en g-pion op tegen de witte koning.
 f5 affaiblit la diagonale qui mène à g8 : surveillez les échecs de la dame ou du fou sur cette ligne.	f5 verzwakt de diagonaal naar g8: pas op voor schaaks van dame of loper op die lijn.
+Quatre cavaliers	Vierpaardenspel
+Système Colle	Colle-systeem
+Attaque Trompowsky	Trompowsky-aanval
+Sicilienne Alapine	Alapin-Siciliaans
+Attaque Larsen	Larsen-opening
+Gambit danois	Deens gambiet
+Défense berlinoise	Berlijnse verdediging
+Défense Pirc	Pirc-verdediging
+Défense Alekhine	Aljechin-verdediging
+Benoni moderne	Moderne Benoni
+Défense ouest-indienne	Dame-Indische verdediging
+Sicilienne Sveshnikov	Svesjnikov-Siciliaans
+Chaque camp sort d'abord ses cavaliers. Des coups naturels et peu de pièges : parfait pour débuter.	Beide kanten brengen eerst hun paarden uit. Natuurlijke zetten en weinig valstrikken: ideaal om te beginnen.
+Fou en g5 pour clouer le cavalier f6, puis cavalier en d5 : les Noirs ont du mal à se dégager.	Loper naar g5 om het paard op f6 te pennen, dan paard naar d5: zwart komt moeilijk los.
+Ne prenez pas e5 dès que le cavalier noir sort en f6 : celui de c6 reprendrait, et vous perdriez une pièce.	Sla niet op e5 zodra het zwarte paard naar f6 komt: het paard op c6 slaat terug en u verliest een stuk.
+Un schéma simple : fou en d3, pions en c3, d4 et e3, puis la poussée e4 qui libère toutes vos pièces.	Een eenvoudige opstelling: loper op d3, pionnen op c3, d4 en e3, dan de opmars e4 die al uw stukken bevrijdt.
+Prenez en c5, puis poussez e4 : le fou c1 s'ouvre et le centre noir est attaqué. La dame ira en e2.	Sla op c5 en speel e4: de loper op c1 komt vrij en het zwarte centrum wordt aangevallen. De dame gaat naar e2.
+Le fou c1 reste enfermé tant que e4 n'est pas joué. N'attendez pas trop, sinon il ne servira à rien.	De loper op c1 blijft opgesloten tot e4 is gespeeld. Wacht niet te lang, anders helpt hij nooit.
+On évite la théorie : le fou sort en g5 avant même les cavaliers.	We vermijden de theorie: de loper gaat nog vóór de paarden naar g5.
+Dame en d2, grand roque, puis avancez les pions f et g. Votre avance de développement vaut bien le fou.	Dame naar d2, lange rokade, dan de pionnen f en g naar voren. Uw ontwikkelingsvoorsprong is de loper waard.
+Si le cavalier noir saute en e4, votre fou est attaqué : reculez-le en f4.	Springt het zwarte paard naar e4, dan staat uw loper aangevallen: trek hem terug naar f4.
+Contre la sicilienne, on prépare d4 avec c3 pour bâtir un vrai centre, en évitant presque toute la théorie.	Tegen het Siciliaans bereiden we d4 voor met c3, voor een echt centrum en bijna zonder theorie.
+Fou en c4 contre le cavalier d5, roque, puis dame en e2 pour tenir e5.	Loper naar c4 tegen het paard op d5, rokade, dan dame naar e2 om e5 vast te houden.
+Tant qu'un pion occupe c3, le cavalier b1 n'a pas sa meilleure case. Reprenez en d4 pour la libérer.	Zolang er een pion op c3 staat, mist het paard op b1 zijn beste veld. Sla terug op d4 om het vrij te maken.
+Le fou en b2 surveille tout le centre. On laisse les Noirs s'y installer, puis on l'attaque.	De loper op b2 bewaakt het hele centrum. We laten zwart het bezetten en vallen het dan aan.
+Cavalier en f3, roque, puis visez e5 : c'est la case que toutes vos pièces attaquent.	Paard naar f3, rokade, richt dan op e5: dat veld vallen al uw stukken aan.
+Après f4, la dame noire peut donner échec en h4 : répondez pion en g3, sans paniquer.	Na f4 kan de zwarte dame schaak geven op h4: antwoord rustig met de pion naar g3.
+On donne deux pions pour ouvrir deux diagonales à nos fous contre le roi noir.	We geven twee pionnen om twee diagonalen te openen voor onze lopers tegen de zwarte koning.
+Cavalier en f3, roque, dame en b3 : toutes vos pièces attaquent f7 et g7.	Paard naar f3, rokade, dame naar b3: al uw stukken vallen f7 en g7 aan.
+Les Noirs peuvent rendre un pion avec d5 pour échanger les dames : la partie devient égale, sans attaque.	Zwart kan met d5 een pion teruggeven om de dames te ruilen: de partij is dan gelijk, zonder aanval.
+On échange vite les dames pour atteindre une fin de partie très difficile à percer : le fameux mur de Berlin.	We ruilen snel de dames voor een eindspel dat heel moeilijk te kraken is: de beroemde Berlijnse muur.
+Roi en e8 ou c8, gardez vos deux fous et freinez les pions blancs avec le cavalier et le pion h5.	Koning naar e8 of c8, houd beide lopers en rem de witte pionnen af met het paard en de pion op h5.
+N'essayez pas de garder le pion e4 : la tour arrive en e1 et votre roi est encore au centre.	Probeer de pion op e4 niet te houden: de toren komt naar e1 en uw koning staat nog in het centrum.
+On laisse le centre aux Blancs pour mieux l'attaquer ensuite, avec le fou g7 et la poussée e5 ou c5.	We laten wit het centrum om het later aan te vallen, met de loper op g7 en de opmars e5 of c5.
+Cavalier b8 en d7 ou fou en g4, puis poussez e5. À l'aile dame, b5 gagne de l'espace.	Paard b8 naar d7 of loper naar g4, speel dan e5. Op de damevleugel wint b5 ruimte.
+Contre le pion en f4 et une attaque directe, ne restez pas passif : frappez vite avec c5 ou e5.	Blijf niet passief tegen een pion op f4 en een directe aanval: sla snel toe met c5 of e5.
+On attire les pions blancs en avant, puis on les attaque : plus ils avancent, plus ils sont fragiles.	We lokken de witte pionnen naar voren en vallen ze dan aan: hoe verder ze gaan, hoe zwakker ze worden.
+Roquez, sortez le cavalier en c6 et faites pression sur d4 et e5.	Rokeer, breng het paard naar c6 en zet druk op d4 en e5.
+Si c4 chasse votre cavalier en b6, surveillez la poussée c5 : il doit toujours garder une case de repli.	Jaagt c4 uw paard naar b6, let dan op c5: het moet altijd een veld hebben om terug te gaan.
+Un jeu déséquilibré : les Blancs ont le centre, vous avez la grande diagonale et plus de pions à l'aile dame.	Een onevenwichtig spel: wit heeft het centrum, u de lange diagonaal en meer pionnen op de damevleugel.
+Roquez, tour en e8 contre e4, puis a6 et b5 pour faire avancer vos pions.	Rokade, toren naar e8 tegen e4, dan a6 en b5 om uw pionnen op te spelen.
+Votre pion d6 est une faiblesse : si les Blancs réussissent la poussée e5, vous êtes en danger.	Uw pion op d6 is een zwakte: als wit e5 kan doorzetten, bent u in gevaar.
+Le fou en b7 contrôle e4 sans engager de pion au centre. Une défense calme et très solide.	De loper op b7 controleert e4 zonder een centrumpion vast te leggen. Een rustige en heel solide verdediging.
+Cavalier en e4, puis d5 ou f5 pour tenir cette case. Le cavalier b8 ira en d7.	Paard naar e4, dan d5 of f5 om dat veld vast te houden. Het paard op b8 gaat naar d7.
+Votre fou b7 n'est pas défendu : attention si le cavalier f3 s'en va en découvrant le fou g2.	Uw loper op b7 is ongedekt: pas op als het paard op f3 vertrekt en de loper op g2 vrijkomt.
+On accepte une case faible en d5 en échange d'un jeu très actif : pièces rapides et beaucoup d'espace.	We accepteren een zwak veld op d5 in ruil voor heel actief spel: snelle stukken en veel ruimte.
+Fou en e7, roque, puis poussez f5 pour attaquer le centre blanc.	Loper naar e7, rokade, speel dan f5 om het witte centrum aan te vallen.
+Le cavalier blanc rêve de la case d5 : ne le laissez pas s'y installer sans pouvoir l'échanger.	Het witte paard droomt van veld d5: laat het daar niet staan zonder het te kunnen ruilen.
+Les quatre cavaliers sont sortis : la position est symétrique.	De vier paarden zijn ontwikkeld: de stelling is symmetrisch.
+Le fou met la pression sur le cavalier qui défend e5.	De loper zet druk op het paard dat e5 verdedigt.
+Le pion soutient d4 et libère le fou f1.	De pion steunt d4 en bevrijdt de loper op f1.
+Ce cavalier prépare la poussée e4.	Dit paard bereidt de opmars e4 voor.
+Les Noirs surveillent e5 à leur tour.	Zwart houdt nu ook e5 in de gaten.
+Le fou sort dès le deuxième coup et menace d'abîmer les pions noirs.	De loper komt al op zet twee en dreigt de zwarte pionnen te beschadigen.
+On prend tout le centre.	We nemen het hele centrum.
+Les Noirs demandent au fou de se décider.	Zwart vraagt de loper om te kiezen.
+On échange : les Noirs ont deux fous, mais on garde le centre.	We ruilen: zwart heeft twee lopers, maar wij houden het centrum.
+La dame reprend sans abîmer les pions.	De dame slaat terug zonder de pionnen te beschadigen.
+Le cavalier sort et soutient d4.	Het paard komt uit en steunt d4.
+Les Noirs empêchent la poussée e5.	Zwart verhindert de opmars e5.
+La sicilienne : les Noirs contrôlent d4 depuis le côté.	Het Siciliaans: zwart controleert d4 vanaf de zijkant.
+Les Noirs échangent au centre.	Zwart ruilt in het centrum.
+On se développe avant de reprendre.	We ontwikkelen ons voordat we terugslaan.
+Le pion reprend : le centre est à nous.	De pion slaat terug: het centrum is van ons.
+Les Noirs attaquent aussitôt e5.	Zwart valt meteen e5 aan.
+Le pion b ouvre la grande diagonale au fou.	De b-pion opent de lange diagonaal voor de loper.
+Le fou attaque e5 de loin.	De loper valt e5 van verre aan.
+Le pion libère l'autre fou.	De pion bevrijdt de andere loper.
+Les Noirs défendent encore e5.	Zwart verdedigt e5 nog een keer.
+On ouvre le centre sans attendre.	We openen het centrum zonder te wachten.
+Le gambit : on offre un pion pour aller plus vite.	Het gambiet: we bieden een pion aan om sneller te zijn.
+Les Noirs prennent un deuxième pion.	Zwart slaat een tweede pion.
+Les deux fous visent le roi noir : c'est tout l'intérêt du gambit.	Beide lopers mikken op de zwarte koning: daar draait het gambiet om.
+On prend le pion, mais il faudra bientôt le rendre.	We slaan de pion, maar moeten hem snel teruggeven.
+Le cavalier recule en attaquant le fou.	Het paard gaat terug en valt de loper aan.
+Les Blancs échangent leur fou contre le cavalier.	Wit ruilt de loper tegen het paard.
+Le pion reprend et ouvre la diagonale du fou c8.	De pion slaat terug en opent de diagonaal van de loper op c8.
+Les Blancs récupèrent leur pion.	Wit wint de pion terug.
+Le cavalier trouve une bonne case.	Het paard vindt een goed veld.
+Les Blancs échangent les dames.	Wit ruilt de dames.
+Le roi ne peut plus roquer, mais sans les dames il ne craint presque rien.	De koning kan niet meer rokeren, maar zonder dames heeft hij bijna niets te vrezen.
+Le pion contrôle d5 et prépare b5.	De pion controleert d5 en bereidt b5 voor.
+On provoque le pion e4 dès le premier coup.	We dagen de pion op e4 uit vanaf de eerste zet.
+On attaque le pion avancé.	We vallen de opgerukte pion aan.
+Les Blancs défendent e5.	Wit verdedigt e5.
+On prépare le roque.	We bereiden de rokade voor.
+On attaque d4 par le côté.	We vallen d4 aan vanaf de zijkant.
+Les Blancs avancent et gagnent de l'espace.	Wit rukt op en wint ruimte.
+On attaque aussitôt d5.	We vallen meteen d5 aan.
+Les Blancs soutiennent d5.	Wit steunt d5.
+On échange pour ouvrir la colonne e.	We ruilen om de e-lijn te openen.
+Les Blancs reprennent.	Wit slaat terug.
+Les Blancs évitent le clouage en b4.	Wit vermijdt de penning op b4.
+On prépare le fou en b7.	We bereiden de loper op b7 voor.
+Le fou contrôle e4 de loin.	De loper controleert e4 van verre.
+Un cavalier de plus contre d4.	Nog een paard tegen d4.
+Le coup clé : on chasse le cavalier et on prend de l'espace.	De sleutelzet: we verjagen het paard en winnen ruimte.
+Le cavalier vise d6.	Het paard mikt op d6.
+On protège d6.	We beschermen d6.
+On chasse le cavalier.	We verjagen het paard.
+Le cavalier recule au bord.	Het paard gaat terug naar de rand.
+On gagne de l'espace et on menace une fourchette en b4.	We winnen ruimte en dreigen een vork op b4.
+Paul Morphy	Paul Morphy
+Alexandre Alekhine	Aleksandr Aljechin
+Mikhaïl Tal	Michail Tal
+Boris Spassky	Boris Spasski
+Bobby Fischer	Bobby Fischer
+Anatoli Karpov	Anatoli Karpov
+Garry Kasparov	Garri Kasparov
+Judit Polgár	Judit Polgár
+Viswanathan Anand	Viswanathan Anand
+Vladimir Kramnik	Vladimir Kramnik
+Magnus Carlsen	Magnus Carlsen
+Fabiano Caruana	Fabiano Caruana
+Hikaru Nakamura	Hikaru Nakamura
+Ding Liren	Ding Liren
+GothamChess	GothamChess
+Beth Harmon	Beth Harmon
+Le génie américain du XIXe siècle. Il adorait les gambits et les attaques rapides, dont le gambit Evans.	Het Amerikaanse genie van de 19e eeuw. Hij hield van gambieten en snelle aanvallen, zoals het Evansgambiet.
+Champion du monde dès 1927. Il a joué cette défense en 1921, et elle porte son nom depuis.	Wereldkampioen vanaf 1927. Hij speelde deze verdediging in 1921 en sindsdien draagt ze zijn naam.
+Le magicien de Riga, champion du monde en 1960. La Benoni lui offrait les positions folles qu'il aimait.	De tovenaar van Riga, wereldkampioen in 1960. De Benoni gaf hem de wilde stellingen waar hij van hield.
+Champion du monde en 1969. En 1960, il a battu Bobby Fischer avec le gambit du roi.	Wereldkampioen in 1969. In 1960 versloeg hij Bobby Fischer met het koningsgambiet.
+Champion du monde en 1972. La Najdorf a été son arme contre e4 pendant presque toute sa carrière.	Wereldkampioen in 1972. De Najdorf was bijna zijn hele carrière zijn wapen tegen e4.
+Champion du monde de 1975 à 1985. Son jeu patient convenait parfaitement à la Caro-Kann.	Wereldkampioen van 1975 tot 1985. Zijn geduldige spel paste perfect bij de Caro-Kann.
+Champion du monde en 1985. Il a remis l'écossaise à la mode en la jouant contre Karpov en 1990.	Wereldkampioen in 1985. Hij maakte het Schots weer populair door het in 1990 tegen Karpov te spelen.
+La plus forte joueuse de l'histoire, numéro 8 mondiale à son sommet. Elle aimait attaquer avec l'est-indienne.	De sterkste speelster uit de geschiedenis, op haar hoogtepunt nummer 8 van de wereld. Ze viel graag aan met het Konings-Indisch.
+Le champion indien, cinq fois champion du monde. L'espagnole l'a accompagné toute sa carrière.	De Indiase kampioen, vijfvoudig wereldkampioen. Het Spaans begeleidde hem zijn hele carrière.
+En 2000, sa défense berlinoise a résisté à Kasparov, qui a perdu son titre.	In 2000 hield zijn Berlijnse verdediging stand tegen Kasparov, die zijn titel verloor.
+Champion du monde de 2013 à 2023. Il a choisi la Sveshnikov contre Caruana en 2018.	Wereldkampioen van 2013 tot 2023. Hij koos in 2018 de Svesjnikov tegen Caruana.
+Finaliste du championnat du monde 2018. La défense russe l'a aidé à se qualifier.	Uitdager om de wereldtitel in 2018. De Russische verdediging hielp hem zich te plaatsen.
+Cinq fois champion des États-Unis et vedette d'Internet. Il joue souvent b3 en partie éclair.	Vijfvoudig kampioen van de VS en internetster. Hij speelt vaak b3 in snelschaakpartijen.
+Champion du monde en 2023. Il a gagné la sixième partie du match avec le système de Londres.	Wereldkampioen in 2023. Hij won de zesde partij van de match met het Londen-systeem.
+Levy Rozman, le professeur d'échecs le plus suivi d'Internet. Il conseille la viennoise aux débutants.	Levy Rozman, de meest gevolgde schaakleraar op internet. Hij raadt beginners de Weense partij aan.
+L'héroïne de la série Le Jeu de la dame, dont le titre original est justement le gambit dame.	De heldin van de serie The Queen's Gambit, die naar precies deze opening is genoemd.
+Grands joueurs	Beroemde spelers
+L'adversaire peut aussi jouer	De tegenstander kan ook spelen

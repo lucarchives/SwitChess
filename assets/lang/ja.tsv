@@ -664,7 +664,7 @@ Lettres et chiffres dans les cases	マス内の文字と数字
 Affichés	表示
 Masqués	非表示
 Points sur les cases où la pièce peut aller	駒が動けるマスに点を表示
-SwitChess 2.2, par lucarchives	SwitChess 2.2、作者 lucarchives
+SwitChess 2.3, par lucarchives	SwitChess 2.3、作者 lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	DanyBOMBのChess NX（MIT）がベース。レビューとマスターボット：Stockfish 11（GPLv3）。駒：Green Chess（CC BY-SA 3.0）を基に作成。
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	GPLv3ライセンスの自由ソフトウェア。Nintendo、Chess.com、Lichessとは無関係の非公式プロジェクトです。
 Modifier	変更
@@ -797,6 +797,15 @@ PARTIE EN COURS	対局中
 Coup {0}	{0}手目
 Général	一般
 Jouer contre un bot	ボットと対局する
+Force	強さ
+Onglet	タブ
+Jouer contre son style	このスタイルと対局する
+Un bot qui imite ses ouvertures et son style.	序盤と棋風をまねるボットです。
+Une pièce de prise !	駒を取りました！
+Échec au roi !	チェック！
+Perdu cette fois. Une revanche ?	今回は負けです。再戦しますか？
+Victoire ! Très belle partie.	勝利！見事な一局でした。
+Des bots qui imitent leurs ouvertures et leur style, à la force que vous choisissez	序盤と棋風をまねるボットです。強さは選べます
 Débutants	初心者
 Amateurs	アマチュア
 Club	クラブ
@@ -1420,3 +1429,139 @@ Les deux fous se font face de loin.	2つのビショップが遠くで向き合�
 Le roi est à l'abri : place à l'attaque.	キングは安全。攻める時です。
 Jouez d6 puis la dame en e8 pour préparer e5. Ensuite, avancez vos pions f et g contre le roi blanc.	d6、クイーンをe8へ出してe5を準備します。それからfとgのポーンで白のキングに迫ります。
 f5 affaiblit la diagonale qui mène à g8 : surveillez les échecs de la dame ou du fou sur cette ligne.	f5はg8に通じる斜線を弱めます。その線でのクイーンやビショップのチェックに注意しましょう。
+Quatre cavaliers	フォーナイツ・ゲーム
+Système Colle	コレ・システム
+Attaque Trompowsky	トロンポフスキー・アタック
+Sicilienne Alapine	シシリアン・アラピン
+Attaque Larsen	ラーセン・オープニング
+Gambit danois	デンマーク・ギャンビット
+Défense berlinoise	ベルリン・ディフェンス
+Défense Pirc	ピルツ・ディフェンス
+Défense Alekhine	アリョーヒン・ディフェンス
+Benoni moderne	モダン・ベノニ
+Défense ouest-indienne	クイーンズ・インディアン
+Sicilienne Sveshnikov	シシリアン・スヴェシニコフ
+Chaque camp sort d'abord ses cavaliers. Des coups naturels et peu de pièges : parfait pour débuter.	お互いにまずナイトを出します。自然な手が多く罠は少なめ。初心者に最適です。
+Fou en g5 pour clouer le cavalier f6, puis cavalier en d5 : les Noirs ont du mal à se dégager.	ビショップをg5に出してf6のナイトをピンし、ナイトをd5へ。黒はなかなか抜け出せません。
+Ne prenez pas e5 dès que le cavalier noir sort en f6 : celui de c6 reprendrait, et vous perdriez une pièce.	黒のナイトがf6に出た直後にe5を取らないこと。c6のナイトに取り返され、駒を1つ失います。
+Un schéma simple : fou en d3, pions en c3, d4 et e3, puis la poussée e4 qui libère toutes vos pièces.	単純な形です。ビショップをd3、ポーンをc3、d4、e3に置き、e4の突きで全部の駒を働かせます。
+Prenez en c5, puis poussez e4 : le fou c1 s'ouvre et le centre noir est attaqué. La dame ira en e2.	c5で取ってからe4を突きます。c1のビショップが開き、黒の中央を攻撃します。クイーンはe2へ。
+Le fou c1 reste enfermé tant que e4 n'est pas joué. N'attendez pas trop, sinon il ne servira à rien.	e4を突くまでc1のビショップは閉じ込められたままです。待ちすぎると出番がなくなります。
+On évite la théorie : le fou sort en g5 avant même les cavaliers.	定跡を避けます。ナイトより先にビショップをg5に出します。
+Dame en d2, grand roque, puis avancez les pions f et g. Votre avance de développement vaut bien le fou.	クイーンをd2へ、クイーン側にキャスリングし、fとgのポーンを進めます。展開の速さはビショップに見合います。
+Si le cavalier noir saute en e4, votre fou est attaqué : reculez-le en f4.	黒のナイトがe4に跳んだら、ビショップが狙われています。f4に引きましょう。
+Contre la sicilienne, on prépare d4 avec c3 pour bâtir un vrai centre, en évitant presque toute la théorie.	シシリアンに対し、c3でd4を準備して本物の中央を築きます。定跡はほとんど避けられます。
+Fou en c4 contre le cavalier d5, roque, puis dame en e2 pour tenir e5.	ビショップをc4に出してd5のナイトを狙い、キャスリング、そしてクイーンをe2に置いてe5を守ります。
+Tant qu'un pion occupe c3, le cavalier b1 n'a pas sa meilleure case. Reprenez en d4 pour la libérer.	c3にポーンがある間、b1のナイトは最良のマスを使えません。d4で取り返して空けましょう。
+Le fou en b2 surveille tout le centre. On laisse les Noirs s'y installer, puis on l'attaque.	b2のビショップが中央全体を見張ります。黒に中央を取らせてから攻撃します。
+Cavalier en f3, roque, puis visez e5 : c'est la case que toutes vos pièces attaquent.	ナイトをf3へ、キャスリングしてe5を狙います。すべての駒が攻撃するマスです。
+Après f4, la dame noire peut donner échec en h4 : répondez pion en g3, sans paniquer.	f4のあと、黒のクイーンがh4でチェックできます。慌てずポーンをg3に進めましょう。
+On donne deux pions pour ouvrir deux diagonales à nos fous contre le roi noir.	ポーンを2つ捨て、黒のキングに向けてビショップの斜線を2本開きます。
+Cavalier en f3, roque, dame en b3 : toutes vos pièces attaquent f7 et g7.	ナイトをf3へ、キャスリング、クイーンをb3へ。すべての駒がf7とg7を攻撃します。
+Les Noirs peuvent rendre un pion avec d5 pour échanger les dames : la partie devient égale, sans attaque.	黒はd5でポーンを1つ返し、クイーンを交換できます。すると互角になり、攻めはなくなります。
+On échange vite les dames pour atteindre une fin de partie très difficile à percer : le fameux mur de Berlin.	早めにクイーンを交換し、とても崩しにくい終盤に入ります。有名な「ベルリンの壁」です。
+Roi en e8 ou c8, gardez vos deux fous et freinez les pions blancs avec le cavalier et le pion h5.	キングをe8かc8へ。ビショップ2つを残し、ナイトとh5のポーンで白のポーンを止めます。
+N'essayez pas de garder le pion e4 : la tour arrive en e1 et votre roi est encore au centre.	e4のポーンを守ろうとしないこと。ルークがe1に来ますが、キングはまだ中央にいます。
+On laisse le centre aux Blancs pour mieux l'attaquer ensuite, avec le fou g7 et la poussée e5 ou c5.	中央を白に渡し、あとからg7のビショップとe5かc5の突きで攻撃します。
+Cavalier b8 en d7 ou fou en g4, puis poussez e5. À l'aile dame, b5 gagne de l'espace.	b8のナイトをd7へ、またはビショップをg4へ出し、e5を突きます。クイーン側ではb5で陣地を広げます。
+Contre le pion en f4 et une attaque directe, ne restez pas passif : frappez vite avec c5 ou e5.	f4のポーンと直接攻撃に対して受け身にならないこと。すぐにc5かe5で反撃しましょう。
+On attire les pions blancs en avant, puis on les attaque : plus ils avancent, plus ils sont fragiles.	白のポーンを前に誘い出してから攻撃します。進むほど弱くなります。
+Roquez, sortez le cavalier en c6 et faites pression sur d4 et e5.	キャスリングし、ナイトをc6に出して、d4とe5に圧力をかけます。
+Si c4 chasse votre cavalier en b6, surveillez la poussée c5 : il doit toujours garder une case de repli.	c4でナイトがb6に追われたら、c5の突きに注意。常に逃げ場を残しておきましょう。
+Un jeu déséquilibré : les Blancs ont le centre, vous avez la grande diagonale et plus de pions à l'aile dame.	不均衡な戦いです。白は中央、黒は長い斜線とクイーン側の多いポーンを持ちます。
+Roquez, tour en e8 contre e4, puis a6 et b5 pour faire avancer vos pions.	キャスリングし、ルークをe8に置いてe4を狙い、a6とb5でポーンを進めます。
+Votre pion d6 est une faiblesse : si les Blancs réussissent la poussée e5, vous êtes en danger.	d6のポーンが弱点です。白にe5を突かれると危険です。
+Le fou en b7 contrôle e4 sans engager de pion au centre. Une défense calme et très solide.	b7のビショップが、中央のポーンを動かさずにe4を抑えます。落ち着いた、とても堅い守りです。
+Cavalier en e4, puis d5 ou f5 pour tenir cette case. Le cavalier b8 ira en d7.	ナイトをe4へ出し、d5かf5でそのマスを支えます。b8のナイトはd7へ。
+Votre fou b7 n'est pas défendu : attention si le cavalier f3 s'en va en découvrant le fou g2.	b7のビショップは守られていません。f3のナイトが動いてg2のビショップが開くときに注意しましょう。
+On accepte une case faible en d5 en échange d'un jeu très actif : pièces rapides et beaucoup d'espace.	d5の弱いマスを受け入れる代わりに、速い駒と広い陣地でとても活発に戦えます。
+Fou en e7, roque, puis poussez f5 pour attaquer le centre blanc.	ビショップをe7へ、キャスリングし、f5を突いて白の中央を攻撃します。
+Le cavalier blanc rêve de la case d5 : ne le laissez pas s'y installer sans pouvoir l'échanger.	白のナイトはd5を狙っています。交換できないまま居座らせないこと。
+Les quatre cavaliers sont sortis : la position est symétrique.	4つのナイトがそろいました。局面は左右対称です。
+Le fou met la pression sur le cavalier qui défend e5.	ビショップがe5を守るナイトに圧力をかけます。
+Le pion soutient d4 et libère le fou f1.	ポーンがd4を支え、f1のビショップの道を開きます。
+Ce cavalier prépare la poussée e4.	このナイトはe4の突きを準備します。
+Les Noirs surveillent e5 à leur tour.	黒もe5を見張ります。
+Le fou sort dès le deuxième coup et menace d'abîmer les pions noirs.	2手目でビショップが出て、黒のポーンの形を崩そうとします。
+On prend tout le centre.	中央をすべて取ります。
+Les Noirs demandent au fou de se décider.	黒がビショップに態度を決めさせます。
+On échange : les Noirs ont deux fous, mais on garde le centre.	交換します。黒はビショップが2つですが、中央はこちらのものです。
+La dame reprend sans abîmer les pions.	クイーンがポーンの形を崩さずに取り返します。
+Le cavalier sort et soutient d4.	ナイトが出てd4を支えます。
+Les Noirs empêchent la poussée e5.	黒がe5の突きを防ぎます。
+La sicilienne : les Noirs contrôlent d4 depuis le côté.	シシリアンです。黒は横からd4を抑えます。
+Les Noirs échangent au centre.	黒が中央で交換します。
+On se développe avant de reprendre.	取り返す前に駒を展開します。
+Le pion reprend : le centre est à nous.	ポーンで取り返し、中央はこちらのものです。
+Les Noirs attaquent aussitôt e5.	黒がすぐにe5を攻撃します。
+Le pion b ouvre la grande diagonale au fou.	bポーンがビショップの長い斜線を開きます。
+Le fou attaque e5 de loin.	ビショップが遠くからe5を攻撃します。
+Le pion libère l'autre fou.	ポーンがもう一方のビショップの道を開きます。
+Les Noirs défendent encore e5.	黒がe5をさらに守ります。
+On ouvre le centre sans attendre.	待たずに中央を開きます。
+Le gambit : on offre un pion pour aller plus vite.	ギャンビットです。ポーンを差し出して速さを得ます。
+Les Noirs prennent un deuxième pion.	黒が2つ目のポーンを取ります。
+Les deux fous visent le roi noir : c'est tout l'intérêt du gambit.	2つのビショップが黒のキングを狙います。これがギャンビットの狙いです。
+On prend le pion, mais il faudra bientôt le rendre.	ポーンを取りますが、まもなく返すことになります。
+Le cavalier recule en attaquant le fou.	ナイトが引きながらビショップを攻撃します。
+Les Blancs échangent leur fou contre le cavalier.	白がビショップとナイトを交換します。
+Le pion reprend et ouvre la diagonale du fou c8.	ポーンが取り返し、c8のビショップの斜線を開きます。
+Les Blancs récupèrent leur pion.	白がポーンを取り戻します。
+Le cavalier trouve une bonne case.	ナイトが良いマスを見つけます。
+Les Blancs échangent les dames.	白がクイーンを交換します。
+Le roi ne peut plus roquer, mais sans les dames il ne craint presque rien.	キングはもうキャスリングできませんが、クイーンがいなければほとんど心配ありません。
+Le pion contrôle d5 et prépare b5.	ポーンがd5を抑え、b5を準備します。
+On provoque le pion e4 dès le premier coup.	初手からe4のポーンを挑発します。
+On attaque le pion avancé.	進みすぎたポーンを攻撃します。
+Les Blancs défendent e5.	白がe5を守ります。
+On prépare le roque.	キャスリングを準備します。
+On attaque d4 par le côté.	横からd4を攻撃します。
+Les Blancs avancent et gagnent de l'espace.	白が進んで陣地を広げます。
+On attaque aussitôt d5.	すぐにd5を攻撃します。
+Les Blancs soutiennent d5.	白がd5を支えます。
+On échange pour ouvrir la colonne e.	交換してeファイルを開きます。
+Les Blancs reprennent.	白が取り返します。
+Les Blancs évitent le clouage en b4.	白がb4でのピンを避けます。
+On prépare le fou en b7.	ビショップをb7に置く準備です。
+Le fou contrôle e4 de loin.	ビショップが遠くからe4を抑えます。
+Un cavalier de plus contre d4.	d4に向けてナイトをもう1つ加えます。
+Le coup clé : on chasse le cavalier et on prend de l'espace.	要の一手です。ナイトを追い払い、陣地を広げます。
+Le cavalier vise d6.	ナイトがd6を狙います。
+On protège d6.	d6を守ります。
+On chasse le cavalier.	ナイトを追い払います。
+Le cavalier recule au bord.	ナイトが端に引きます。
+On gagne de l'espace et on menace une fourchette en b4.	陣地を広げ、b4でのフォークを狙います。
+Paul Morphy	ポール・モーフィー
+Alexandre Alekhine	アレクサンドル・アリョーヒン
+Mikhaïl Tal	ミハイル・タリ
+Boris Spassky	ボリス・スパスキー
+Bobby Fischer	ボビー・フィッシャー
+Anatoli Karpov	アナトリー・カルポフ
+Garry Kasparov	ガルリ・カスパロフ
+Judit Polgár	ユディット・ポルガー
+Viswanathan Anand	ヴィスワナータン・アーナンド
+Vladimir Kramnik	ウラジーミル・クラムニク
+Magnus Carlsen	マグヌス・カールセン
+Fabiano Caruana	ファビアーノ・カルアナ
+Hikaru Nakamura	ヒカル・ナカムラ
+Ding Liren	丁立人
+GothamChess	GothamChess
+Beth Harmon	ベス・ハーモン
+Le génie américain du XIXe siècle. Il adorait les gambits et les attaques rapides, dont le gambit Evans.	19世紀アメリカの天才。エヴァンズ・ギャンビットなど、ギャンビットと速攻を好みました。
+Champion du monde dès 1927. Il a joué cette défense en 1921, et elle porte son nom depuis.	1927年からの世界王者。1921年にこの守りを指し、以来彼の名で呼ばれています。
+Le magicien de Riga, champion du monde en 1960. La Benoni lui offrait les positions folles qu'il aimait.	「リガの魔術師」と呼ばれた1960年の世界王者。ベノニは彼の好む激しい局面を与えてくれました。
+Champion du monde en 1969. En 1960, il a battu Bobby Fischer avec le gambit du roi.	1969年の世界王者。1960年にはキングズ・ギャンビットでボビー・フィッシャーを破りました。
+Champion du monde en 1972. La Najdorf a été son arme contre e4 pendant presque toute sa carrière.	1972年の世界王者。ナイドルフは、ほぼ全キャリアを通じてe4に対する武器でした。
+Champion du monde de 1975 à 1985. Son jeu patient convenait parfaitement à la Caro-Kann.	1975年から1985年までの世界王者。粘り強い棋風はカロ・カンにぴったりでした。
+Champion du monde en 1985. Il a remis l'écossaise à la mode en la jouant contre Karpov en 1990.	1985年の世界王者。1990年にカルポフを相手に指し、スコッチを再び流行させました。
+La plus forte joueuse de l'histoire, numéro 8 mondiale à son sommet. Elle aimait attaquer avec l'est-indienne.	史上最強の女性プレイヤーで、最高で世界8位。キングズ・インディアンでの攻めを好みました。
+Le champion indien, cinq fois champion du monde. L'espagnole l'a accompagné toute sa carrière.	インドの王者で、世界王者に5回輝きました。ルイ・ロペスを長年指し続けています。
+En 2000, sa défense berlinoise a résisté à Kasparov, qui a perdu son titre.	2000年、彼のベルリン・ディフェンスはカスパロフの攻めをしのぎ、王座を奪いました。
+Champion du monde de 2013 à 2023. Il a choisi la Sveshnikov contre Caruana en 2018.	2013年から2023年までの世界王者。2018年のカルアナ戦でスヴェシニコフを選びました。
+Finaliste du championnat du monde 2018. La défense russe l'a aidé à se qualifier.	2018年の世界選手権の挑戦者。ペトロフ・ディフェンスが挑戦権の獲得を助けました。
+Cinq fois champion des États-Unis et vedette d'Internet. Il joue souvent b3 en partie éclair.	全米王者に5回輝いたネットの人気者。ブリッツではよくb3を指します。
+Champion du monde en 2023. Il a gagné la sixième partie du match avec le système de Londres.	2023年の世界王者。ロンドン・システムで対戦の第6局に勝ちました。
+Levy Rozman, le professeur d'échecs le plus suivi d'Internet. Il conseille la viennoise aux débutants.	本名はレヴィ・ロズマン。ネットで最も人気のあるチェス講師で、初心者にウィーン・ゲームを勧めています。
+L'héroïne de la série Le Jeu de la dame, dont le titre original est justement le gambit dame.	ドラマ「クイーンズ・ギャンビット」の主人公。題名はまさにこのオープニングの名前です。
+Grands joueurs	名プレイヤー
+L'adversaire peut aussi jouer	相手には次の手もあります

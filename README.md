@@ -25,6 +25,8 @@ puzzles and full game reviews work offline; Chess.com and Lichess features need 
 
 - **18 bots** from 250 to 3000 Elo, each with a character, an opening repertoire and a playing
   style. The three Masters play with Stockfish 11.
+- **16 famous players**, from Morphy to Carlsen: bots that imitate their openings and playing style, at 1200, 1600,
+  2000 or 2600 Elo.
 - **Two players on one console**, by touch or with **one Joy-Con each**. The board can stay fixed or
   turn towards the player to move.
 - **A clock for each player**: 3, 5, 10, 20 or 30 minutes, or no limit, against bots and with two
@@ -38,6 +40,7 @@ puzzles and full game reviews work offline; Chess.com and Lichess features need 
 - **Take back a move** with X against bots, in training and with two players.
 - **Random** colour or random bot, drawn again for each rematch.
 
+![Playing against famous players](apercu/14-grands-joueurs.png)
 ![Two-player games](apercu/11-a-deux.png)
 ![Game type, blitz and Chess960](apercu/13-modes.png)
 
@@ -46,7 +49,7 @@ puzzles and full game reviews work offline; Chess.com and Lichess features need 
 - **Live training** as White, Black or both: every move is judged as you play, with legal moves,
   threats, best moves and premoves. Each aid can be switched off during the game.
 - **24 interactive lessons**: basics, tactics, checkmates, strategy, endgames and method.
-- **24 opening lessons** that explain every move, plus an explorer with 3,865 variations.
+- **36 opening lessons**, 18 per colour, that explain every move, the opening of 16 famous players, and an explorer with 3,865 variations.
 - **Puzzles**: 100 levels of increasing difficulty and 4,676 offline positions.
 - **Lichess and Chess.com online**: daily puzzles, unlimited Lichess puzzles by theme, and
   273 Lichess practice exercises to solve against Stockfish.
@@ -87,7 +90,7 @@ SD card (`switch/ChessSkins`).
 
 You need a Switch that can already run homebrew.
 
-1. Get `SwitChess-2.2.0.zip` from the [latest release](https://github.com/lucarchives/SwitChess/releases/latest), or [build it](#build).
+1. Get `SwitChess-2.3.0.zip` from the [latest release](https://github.com/lucarchives/SwitChess/releases/latest), or [build it](#build).
 2. Extract it to the root of the SD card. The app goes to `switch/switchess.nro`.
 3. Open **SwitChess** from the Homebrew Menu.
 
@@ -134,7 +137,7 @@ Docker is the only requirement.
 ```
 
 The script compiles the app, runs the tests and writes `dist/switchess.nro` and the SD card package
-`dist/SwitChess-2.2.0.zip`.
+`dist/SwitChess-2.3.0.zip`.
 
 | Folder | Contents |
 | --- | --- |

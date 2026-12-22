@@ -664,7 +664,7 @@ Lettres et chiffres dans les cases	Buchstaben und Zahlen auf den Feldern
 Affichés	An
 Masqués	Aus
 Points sur les cases où la pièce peut aller	Punkte auf den Feldern, die die Figur erreicht
-SwitChess 2.2, par lucarchives	SwitChess 2.2, von lucarchives
+SwitChess 2.3, par lucarchives	SwitChess 2.3, von lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Basiert auf Chess NX von DanyBOMB (MIT). Analyse und Meister-Bots: Stockfish 11 (GPLv3). Figuren: nach Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Freie Software unter der GPLv3. Inoffizielles Projekt, ohne Verbindung zu Nintendo, Chess.com oder Lichess.
 Modifier	Ändern
@@ -797,6 +797,15 @@ PARTIE EN COURS	LAUFENDE PARTIE
 Coup {0}	Zug {0}
 Général	Allgemein
 Jouer contre un bot	Gegen einen Bot spielen
+Force	Stärke
+Onglet	Reiter
+Jouer contre son style	Gegen diesen Stil spielen
+Un bot qui imite ses ouvertures et son style.	Ein Bot, der Eröffnungen und Stil nachahmt.
+Une pièce de prise !	Eine Figur ist geschlagen!
+Échec au roi !	Schach!
+Perdu cette fois. Une revanche ?	Diesmal verloren. Eine Revanche?
+Victoire ! Très belle partie.	Sieg! Eine sehr schöne Partie.
+Des bots qui imitent leurs ouvertures et leur style, à la force que vous choisissez	Bots, die ihre Eröffnungen und ihren Stil nachahmen, in der Stärke Ihrer Wahl
 Débutants	Anfänger
 Amateurs	Amateure
 Club	Klub
@@ -1420,3 +1429,139 @@ Les deux fous se font face de loin.	Die beiden Läufer stehen sich aus der Ferne
 Le roi est à l'abri : place à l'attaque.	Der König ist sicher: Zeit für den Angriff.
 Jouez d6 puis la dame en e8 pour préparer e5. Ensuite, avancez vos pions f et g contre le roi blanc.	Spielen Sie d6, dann Dame nach e8, um e5 vorzubereiten. Danach rücken f- und g-Bauer gegen den weißen König vor.
 f5 affaiblit la diagonale qui mène à g8 : surveillez les échecs de la dame ou du fou sur cette ligne.	f5 schwächt die Diagonale nach g8: Achten Sie auf Schachs von Dame oder Läufer auf dieser Linie.
+Quatre cavaliers	Vierspringerspiel
+Système Colle	Colle-System
+Attaque Trompowsky	Trompowsky-Angriff
+Sicilienne Alapine	Alapin-Sizilianisch
+Attaque Larsen	Larsen-Eröffnung
+Gambit danois	Dänisches Gambit
+Défense berlinoise	Berliner Verteidigung
+Défense Pirc	Pirc-Verteidigung
+Défense Alekhine	Aljechin-Verteidigung
+Benoni moderne	Modernes Benoni
+Défense ouest-indienne	Damenindische Verteidigung
+Sicilienne Sveshnikov	Sweschnikow-Sizilianisch
+Chaque camp sort d'abord ses cavaliers. Des coups naturels et peu de pièges : parfait pour débuter.	Beide Seiten bringen zuerst ihre Springer heraus. Natürliche Züge und wenige Fallen: ideal für den Anfang.
+Fou en g5 pour clouer le cavalier f6, puis cavalier en d5 : les Noirs ont du mal à se dégager.	Läufer nach g5, um den Springer f6 zu fesseln, dann Springer nach d5: Schwarz befreit sich nur schwer.
+Ne prenez pas e5 dès que le cavalier noir sort en f6 : celui de c6 reprendrait, et vous perdriez une pièce.	Schlagen Sie nicht auf e5, sobald der schwarze Springer nach f6 kommt: Der Springer c6 schlägt zurück, und Sie verlieren eine Figur.
+Un schéma simple : fou en d3, pions en c3, d4 et e3, puis la poussée e4 qui libère toutes vos pièces.	Ein einfacher Aufbau: Läufer d3, Bauern c3, d4 und e3, dann der Vorstoß e4, der alle Figuren befreit.
+Prenez en c5, puis poussez e4 : le fou c1 s'ouvre et le centre noir est attaqué. La dame ira en e2.	Schlagen Sie auf c5 und spielen Sie e4: Der Läufer c1 wird frei und das schwarze Zentrum angegriffen. Die Dame geht nach e2.
+Le fou c1 reste enfermé tant que e4 n'est pas joué. N'attendez pas trop, sinon il ne servira à rien.	Der Läufer c1 bleibt eingesperrt, bis e4 gespielt ist. Warten Sie nicht zu lange, sonst nützt er nie etwas.
+On évite la théorie : le fou sort en g5 avant même les cavaliers.	Wir meiden die Theorie: Der Läufer geht noch vor den Springern nach g5.
+Dame en d2, grand roque, puis avancez les pions f et g. Votre avance de développement vaut bien le fou.	Dame nach d2, lange Rochade, dann die Bauern f und g vor. Ihr Entwicklungsvorsprung ist den Läufer wert.
+Si le cavalier noir saute en e4, votre fou est attaqué : reculez-le en f4.	Springt der schwarze Springer nach e4, ist Ihr Läufer angegriffen: Ziehen Sie ihn nach f4 zurück.
+Contre la sicilienne, on prépare d4 avec c3 pour bâtir un vrai centre, en évitant presque toute la théorie.	Gegen Sizilianisch bereiten wir d4 mit c3 vor, bauen ein echtes Zentrum und umgehen fast alle Theorie.
+Fou en c4 contre le cavalier d5, roque, puis dame en e2 pour tenir e5.	Läufer nach c4 gegen den Springer d5, Rochade, dann Dame nach e2, um e5 zu halten.
+Tant qu'un pion occupe c3, le cavalier b1 n'a pas sa meilleure case. Reprenez en d4 pour la libérer.	Solange ein Bauer auf c3 steht, fehlt dem Springer b1 sein bestes Feld. Schlagen Sie auf d4 zurück, um es zu räumen.
+Le fou en b2 surveille tout le centre. On laisse les Noirs s'y installer, puis on l'attaque.	Der Läufer auf b2 überwacht das ganze Zentrum. Schwarz darf es besetzen, dann greifen wir es an.
+Cavalier en f3, roque, puis visez e5 : c'est la case que toutes vos pièces attaquent.	Springer nach f3, Rochade, dann auf e5 zielen: Dieses Feld greifen alle Ihre Figuren an.
+Après f4, la dame noire peut donner échec en h4 : répondez pion en g3, sans paniquer.	Nach f4 kann die schwarze Dame auf h4 Schach geben: Antworten Sie ruhig mit dem Bauern nach g3.
+On donne deux pions pour ouvrir deux diagonales à nos fous contre le roi noir.	Wir geben zwei Bauern, um unseren Läufern zwei Diagonalen gegen den schwarzen König zu öffnen.
+Cavalier en f3, roque, dame en b3 : toutes vos pièces attaquent f7 et g7.	Springer nach f3, Rochade, Dame nach b3: Alle Ihre Figuren greifen f7 und g7 an.
+Les Noirs peuvent rendre un pion avec d5 pour échanger les dames : la partie devient égale, sans attaque.	Schwarz kann mit d5 einen Bauern zurückgeben, um die Damen zu tauschen: Die Partie ist dann gleich, ohne Angriff.
+On échange vite les dames pour atteindre une fin de partie très difficile à percer : le fameux mur de Berlin.	Wir tauschen früh die Damen und erreichen ein sehr schwer zu knackendes Endspiel: die berühmte Berliner Mauer.
+Roi en e8 ou c8, gardez vos deux fous et freinez les pions blancs avec le cavalier et le pion h5.	König nach e8 oder c8, behalten Sie beide Läufer und bremsen Sie die weißen Bauern mit Springer und Bauer h5.
+N'essayez pas de garder le pion e4 : la tour arrive en e1 et votre roi est encore au centre.	Versuchen Sie nicht, den Bauern e4 zu halten: Der Turm kommt nach e1, und Ihr König steht noch im Zentrum.
+On laisse le centre aux Blancs pour mieux l'attaquer ensuite, avec le fou g7 et la poussée e5 ou c5.	Wir überlassen Weiß das Zentrum, um es später mit dem Läufer g7 und dem Vorstoß e5 oder c5 anzugreifen.
+Cavalier b8 en d7 ou fou en g4, puis poussez e5. À l'aile dame, b5 gagne de l'espace.	Springer b8 nach d7 oder Läufer nach g4, dann e5. Am Damenflügel gewinnt b5 Raum.
+Contre le pion en f4 et une attaque directe, ne restez pas passif : frappez vite avec c5 ou e5.	Gegen einen Bauern auf f4 und einen direkten Angriff nicht passiv bleiben: Schlagen Sie schnell mit c5 oder e5 zu.
+On attire les pions blancs en avant, puis on les attaque : plus ils avancent, plus ils sont fragiles.	Wir locken die weißen Bauern vor und greifen sie dann an: Je weiter sie gehen, desto schwächer werden sie.
+Roquez, sortez le cavalier en c6 et faites pression sur d4 et e5.	Rochieren Sie, bringen Sie den Springer nach c6 und machen Sie Druck auf d4 und e5.
+Si c4 chasse votre cavalier en b6, surveillez la poussée c5 : il doit toujours garder une case de repli.	Vertreibt c4 Ihren Springer nach b6, achten Sie auf c5: Er braucht immer ein Rückzugsfeld.
+Un jeu déséquilibré : les Blancs ont le centre, vous avez la grande diagonale et plus de pions à l'aile dame.	Ein unausgewogenes Spiel: Weiß hat das Zentrum, Sie die lange Diagonale und mehr Bauern am Damenflügel.
+Roquez, tour en e8 contre e4, puis a6 et b5 pour faire avancer vos pions.	Rochade, Turm nach e8 gegen e4, dann a6 und b5, um Ihre Bauern vorzubringen.
+Votre pion d6 est une faiblesse : si les Blancs réussissent la poussée e5, vous êtes en danger.	Ihr Bauer d6 ist eine Schwäche: Gelingt Weiß der Vorstoß e5, sind Sie in Gefahr.
+Le fou en b7 contrôle e4 sans engager de pion au centre. Une défense calme et très solide.	Der Läufer auf b7 kontrolliert e4, ohne einen Zentrumsbauern festzulegen. Eine ruhige und sehr solide Verteidigung.
+Cavalier en e4, puis d5 ou f5 pour tenir cette case. Le cavalier b8 ira en d7.	Springer nach e4, dann d5 oder f5, um das Feld zu halten. Der Springer b8 geht nach d7.
+Votre fou b7 n'est pas défendu : attention si le cavalier f3 s'en va en découvrant le fou g2.	Ihr Läufer b7 ist ungedeckt: Vorsicht, wenn der Springer f3 wegzieht und den Läufer g2 freilegt.
+On accepte une case faible en d5 en échange d'un jeu très actif : pièces rapides et beaucoup d'espace.	Wir nehmen ein schwaches Feld d5 in Kauf und bekommen sehr aktives Spiel: schnelle Figuren und viel Raum.
+Fou en e7, roque, puis poussez f5 pour attaquer le centre blanc.	Läufer nach e7, Rochade, dann f5, um das weiße Zentrum anzugreifen.
+Le cavalier blanc rêve de la case d5 : ne le laissez pas s'y installer sans pouvoir l'échanger.	Der weiße Springer träumt vom Feld d5: Lassen Sie ihn dort nicht stehen, ohne ihn tauschen zu können.
+Les quatre cavaliers sont sortis : la position est symétrique.	Alle vier Springer sind im Spiel: Die Stellung ist symmetrisch.
+Le fou met la pression sur le cavalier qui défend e5.	Der Läufer macht Druck auf den Springer, der e5 deckt.
+Le pion soutient d4 et libère le fou f1.	Der Bauer stützt d4 und befreit den Läufer f1.
+Ce cavalier prépare la poussée e4.	Dieser Springer bereitet den Vorstoß e4 vor.
+Les Noirs surveillent e5 à leur tour.	Schwarz überwacht nun ebenfalls e5.
+Le fou sort dès le deuxième coup et menace d'abîmer les pions noirs.	Der Läufer kommt schon im zweiten Zug und droht, die schwarzen Bauern zu schwächen.
+On prend tout le centre.	Wir nehmen das ganze Zentrum.
+Les Noirs demandent au fou de se décider.	Schwarz stellt den Läufer vor die Wahl.
+On échange : les Noirs ont deux fous, mais on garde le centre.	Wir tauschen: Schwarz hat zwei Läufer, aber wir behalten das Zentrum.
+La dame reprend sans abîmer les pions.	Die Dame schlägt zurück, ohne die Bauern zu schwächen.
+Le cavalier sort et soutient d4.	Der Springer kommt heraus und stützt d4.
+Les Noirs empêchent la poussée e5.	Schwarz verhindert den Vorstoß e5.
+La sicilienne : les Noirs contrôlent d4 depuis le côté.	Sizilianisch: Schwarz kontrolliert d4 von der Seite.
+Les Noirs échangent au centre.	Schwarz tauscht im Zentrum.
+On se développe avant de reprendre.	Wir entwickeln uns, bevor wir zurückschlagen.
+Le pion reprend : le centre est à nous.	Der Bauer schlägt zurück: Das Zentrum gehört uns.
+Les Noirs attaquent aussitôt e5.	Schwarz greift sofort e5 an.
+Le pion b ouvre la grande diagonale au fou.	Der b-Bauer öffnet dem Läufer die lange Diagonale.
+Le fou attaque e5 de loin.	Der Läufer greift e5 aus der Ferne an.
+Le pion libère l'autre fou.	Der Bauer befreit den anderen Läufer.
+Les Noirs défendent encore e5.	Schwarz deckt e5 noch einmal.
+On ouvre le centre sans attendre.	Wir öffnen das Zentrum ohne zu warten.
+Le gambit : on offre un pion pour aller plus vite.	Das Gambit: Wir bieten einen Bauern an, um schneller zu sein.
+Les Noirs prennent un deuxième pion.	Schwarz nimmt einen zweiten Bauern.
+Les deux fous visent le roi noir : c'est tout l'intérêt du gambit.	Beide Läufer zielen auf den schwarzen König: Das ist der Sinn des Gambits.
+On prend le pion, mais il faudra bientôt le rendre.	Wir nehmen den Bauern, müssen ihn aber bald zurückgeben.
+Le cavalier recule en attaquant le fou.	Der Springer geht zurück und greift den Läufer an.
+Les Blancs échangent leur fou contre le cavalier.	Weiß tauscht den Läufer gegen den Springer.
+Le pion reprend et ouvre la diagonale du fou c8.	Der Bauer schlägt zurück und öffnet die Diagonale des Läufers c8.
+Les Blancs récupèrent leur pion.	Weiß holt sich den Bauern zurück.
+Le cavalier trouve une bonne case.	Der Springer findet ein gutes Feld.
+Les Blancs échangent les dames.	Weiß tauscht die Damen.
+Le roi ne peut plus roquer, mais sans les dames il ne craint presque rien.	Der König kann nicht mehr rochieren, hat ohne Damen aber fast nichts zu fürchten.
+Le pion contrôle d5 et prépare b5.	Der Bauer kontrolliert d5 und bereitet b5 vor.
+On provoque le pion e4 dès le premier coup.	Wir provozieren den Bauern e4 vom ersten Zug an.
+On attaque le pion avancé.	Wir greifen den vorgerückten Bauern an.
+Les Blancs défendent e5.	Weiß deckt e5.
+On prépare le roque.	Wir bereiten die Rochade vor.
+On attaque d4 par le côté.	Wir greifen d4 von der Seite an.
+Les Blancs avancent et gagnent de l'espace.	Weiß rückt vor und gewinnt Raum.
+On attaque aussitôt d5.	Wir greifen sofort d5 an.
+Les Blancs soutiennent d5.	Weiß stützt d5.
+On échange pour ouvrir la colonne e.	Wir tauschen, um die e-Linie zu öffnen.
+Les Blancs reprennent.	Weiß schlägt zurück.
+Les Blancs évitent le clouage en b4.	Weiß vermeidet die Fesselung auf b4.
+On prépare le fou en b7.	Wir bereiten den Läufer auf b7 vor.
+Le fou contrôle e4 de loin.	Der Läufer kontrolliert e4 aus der Ferne.
+Un cavalier de plus contre d4.	Ein weiterer Springer gegen d4.
+Le coup clé : on chasse le cavalier et on prend de l'espace.	Der Schlüsselzug: Wir vertreiben den Springer und gewinnen Raum.
+Le cavalier vise d6.	Der Springer zielt auf d6.
+On protège d6.	Wir decken d6.
+On chasse le cavalier.	Wir vertreiben den Springer.
+Le cavalier recule au bord.	Der Springer geht an den Rand zurück.
+On gagne de l'espace et on menace une fourchette en b4.	Wir gewinnen Raum und drohen eine Gabel auf b4.
+Paul Morphy	Paul Morphy
+Alexandre Alekhine	Alexander Aljechin
+Mikhaïl Tal	Michail Tal
+Boris Spassky	Boris Spasski
+Bobby Fischer	Bobby Fischer
+Anatoli Karpov	Anatoli Karpow
+Garry Kasparov	Garri Kasparow
+Judit Polgár	Judit Polgár
+Viswanathan Anand	Viswanathan Anand
+Vladimir Kramnik	Wladimir Kramnik
+Magnus Carlsen	Magnus Carlsen
+Fabiano Caruana	Fabiano Caruana
+Hikaru Nakamura	Hikaru Nakamura
+Ding Liren	Ding Liren
+GothamChess	GothamChess
+Beth Harmon	Beth Harmon
+Le génie américain du XIXe siècle. Il adorait les gambits et les attaques rapides, dont le gambit Evans.	Das amerikanische Genie des 19. Jahrhunderts. Er liebte Gambits und schnelle Angriffe, auch das Evans-Gambit.
+Champion du monde dès 1927. Il a joué cette défense en 1921, et elle porte son nom depuis.	Weltmeister ab 1927. Er spielte diese Verteidigung 1921, seitdem trägt sie seinen Namen.
+Le magicien de Riga, champion du monde en 1960. La Benoni lui offrait les positions folles qu'il aimait.	Der Zauberer von Riga, Weltmeister 1960. Benoni gab ihm die wilden Stellungen, die er liebte.
+Champion du monde en 1969. En 1960, il a battu Bobby Fischer avec le gambit du roi.	Weltmeister 1969. 1960 schlug er Bobby Fischer mit dem Königsgambit.
+Champion du monde en 1972. La Najdorf a été son arme contre e4 pendant presque toute sa carrière.	Weltmeister 1972. Najdorf war fast seine ganze Karriere lang seine Waffe gegen e4.
+Champion du monde de 1975 à 1985. Son jeu patient convenait parfaitement à la Caro-Kann.	Weltmeister von 1975 bis 1985. Sein geduldiger Stil passte perfekt zu Caro-Kann.
+Champion du monde en 1985. Il a remis l'écossaise à la mode en la jouant contre Karpov en 1990.	Weltmeister 1985. Er machte Schottisch wieder modern, als er es 1990 gegen Karpow spielte.
+La plus forte joueuse de l'histoire, numéro 8 mondiale à son sommet. Elle aimait attaquer avec l'est-indienne.	Die stärkste Spielerin der Geschichte, auf ihrem Höhepunkt Nummer 8 der Welt. Sie griff gern mit Königsindisch an.
+Le champion indien, cinq fois champion du monde. L'espagnole l'a accompagné toute sa carrière.	Der indische Champion, fünfmal Weltmeister. Spanisch hat ihn die ganze Karriere begleitet.
+En 2000, sa défense berlinoise a résisté à Kasparov, qui a perdu son titre.	Im Jahr 2000 hielt seine Berliner Verteidigung gegen Kasparow stand, der seinen Titel verlor.
+Champion du monde de 2013 à 2023. Il a choisi la Sveshnikov contre Caruana en 2018.	Weltmeister von 2013 bis 2023. 2018 wählte er Sweschnikow gegen Caruana.
+Finaliste du championnat du monde 2018. La défense russe l'a aidé à se qualifier.	WM-Herausforderer 2018. Die Russische Verteidigung half ihm bei der Qualifikation.
+Cinq fois champion des États-Unis et vedette d'Internet. Il joue souvent b3 en partie éclair.	Fünfmaliger US-Meister und Internetstar. Im Blitz spielt er oft b3.
+Champion du monde en 2023. Il a gagné la sixième partie du match avec le système de Londres.	Weltmeister 2023. Er gewann die sechste Partie des Matches mit dem Londoner System.
+Levy Rozman, le professeur d'échecs le plus suivi d'Internet. Il conseille la viennoise aux débutants.	Levy Rozman, der meistgefolgte Schachlehrer im Internet. Er empfiehlt Anfängern die Wiener Partie.
+L'héroïne de la série Le Jeu de la dame, dont le titre original est justement le gambit dame.	Die Heldin der Serie Das Damengambit, die nach genau dieser Eröffnung benannt ist.
+Grands joueurs	Berühmte Spieler
+L'adversaire peut aussi jouer	Der Gegner kann auch spielen

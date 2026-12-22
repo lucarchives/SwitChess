@@ -1,6 +1,7 @@
 // Fait jouer les bots voisins entre eux pour vérifier que leur force progresse.
 // usage: bot_match parties [écart] [premier dernier] [elo_stockfish]
 // Avec elo_stockfish (1350 à 2850), chaque bot affronte Stockfish limité à cette force.
+// Un sixième argument (1200, 1600, 2000 ou 2600) remplace les bots par les grands joueurs de cette force.
 #include "bots.hpp"
 #include "game_record.hpp"
 #include "strong_engine.hpp"
@@ -45,27 +46,32 @@ double play(const BotProfile& white, const BotProfile& black, unsigned seed) {
 }  // namespace
 
 int main(int argc, char** argv) {
+    std::vector<BotProfile> list;
+    if (argc > 6) for (const BotProfile& bot : players()) { if (bot.elo == std::atoi(argv[6])) list.push_back(bot); }
+    else list = bots();
     const int games = argc > 1 ? std::atoi(argv[1]) : 20;
     const std::size_t gap = argc > 2 ? std::atoi(argv[2]) : 1;
     const std::size_t first = argc > 3 ? std::atoi(argv[3]) : 0;
-    const std::size_t last = argc > 4 ? std::atoi(argv[4]) : bots().size() - 1;
+    const std::size_t last = argc > 4 ? std::atoi(argv[4]) : list.size() - 1;
     const int reference = argc > 5 ? std::atoi(argv[5]) : 0;
     BotProfile anchor = bots().back();
     anchor.key = "stockfish";
     anchor.elo = reference;
-    anchor.nodes = 6000;
-    const auto rival = [&](std::size_t i) -> const BotProfile& { return reference > 0 ? anchor : bots()[i + gap]; };
+    anchor.nodes = reference > 2200 ? 150000 : 6000;  // bridé, il lui faut de la profondeur pour tenir son rang
+    if (const char* nodes = std::getenv("NOEUDS")) for (BotProfile& bot : list) bot.nodes = std::atol(nodes);
+    const auto rival = [&](std::size_t i) -> const BotProfile& { return reference > 0 ? anchor : list[i + gap]; };
     struct Job { std::size_t bot; int game; };
     std::vector<Job> jobs;
     for (std::size_t i = first; i + (reference > 0 ? 0 : gap) <= last; ++i) for (int g = 0; g < games; ++g) jobs.push_back({i, g});
-    std::vector<double> points(bots().size());
+    std::vector<double> points(list.size());
     std::atomic<std::size_t> next{0};
     std::mutex mutex;
+    double total = 0;
     std::vector<std::thread> workers;
     for (int k = 0; k < 6; ++k) {
         workers.emplace_back([&] {
             for (std::size_t j = next++; j < jobs.size(); j = next++) {
-                const BotProfile &weak = bots()[jobs[j].bot], &strong = rival(jobs[j].bot);
+                const BotProfile &weak = list[jobs[j].bot], &strong = rival(jobs[j].bot);
                 const bool swap = jobs[j].game % 2 == 1;
                 const double white = play(swap ? strong : weak, swap ? weak : strong, static_cast<unsigned>(j * 7919 + 11));
                 const std::lock_guard<std::mutex> lock(mutex);
@@ -76,9 +82,11 @@ int main(int argc, char** argv) {
     for (std::thread& worker : workers) worker.join();
     strong::shutdown();
     for (std::size_t i = first; i + (reference > 0 ? 0 : gap) <= last; ++i) {
+        total += points[i];
         const double score = std::min(0.98, std::max(0.02, points[i] / games));
-        std::printf("%-8s %4d contre %-8s %4d : %3.0f %% pour le second, écart mesuré %+4.0f, annoncé %+d\n", bots()[i].key, bots()[i].elo,
+        std::printf("%-8s %4d contre %-8s %4d : %3.0f %% pour le second, écart mesuré %+4.0f, annoncé %+d\n", list[i].key, list[i].elo,
                     rival(i).key, rival(i).elo, 100 * points[i] / games,
-                    400 * std::log10(score / (1 - score)), rival(i).elo - bots()[i].elo);
+                    400 * std::log10(score / (1 - score)), rival(i).elo - list[i].elo);
     }
+    if (reference > 0) std::printf("ensemble : %.0f points perdus sur %zu\n", total, jobs.size());
 }

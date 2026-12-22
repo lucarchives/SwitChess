@@ -57,3 +57,13 @@ struct Lesson {
     const char* trap;  // l'erreur à éviter
 };
 const std::vector<Lesson>& openingLessons();
+const Lesson* lessonNamed(const std::string& name);
+
+// Une personnalité des échecs et l'ouverture qui lui est associée.
+struct FamousPlayer {
+    const char* key;      // son portrait et son style de jeu, voir bots.cpp
+    const char* name;
+    const char* opening;  // nom d'une leçon
+    const char* story;
+};
+const std::vector<FamousPlayer>& famousPlayers();

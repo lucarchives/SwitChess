@@ -209,8 +209,7 @@ private:
         app.gfx.ring(rect, 20, 1, mix(t.card, t.muted, 0.22F), t.card);
         const SDL_Rect face{rect.x + 18, rect.y + 18, 76, 76};
         if (player.bot.empty()) {
-            app.gfx.round(face, 22, app.gfx.darkSquare());
-            app.gfx.piece({chess::PieceType::King, color}, {face.x + 6, face.y + 6, 64, 64});
+            sideIcon(app, color, face);
         } else {
             app.gfx.portrait(player.bot, face, 22);
         }

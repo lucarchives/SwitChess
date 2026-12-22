@@ -136,11 +136,38 @@ void card(App& app, const SDL_Rect& rect, bool focused, int radius) {
     app.gfx.ring(outer, radius + grow, 3, t.accent, t.raised);
 }
 
+void fittedName(App& app, const std::string& name, int x, int y, int size, int width) {
+    int fitted = size;
+    while (fitted > 15 && app.gfx.textWidth(name, fitted, true) > width) --fitted;
+    app.gfx.text(name, x, y + (size - fitted) * 6 / 10, fitted, app.theme().text, Align::Left, true);
+}
+
 void header(App& app, const std::string& title, const std::string& subtitle) {
     const Theme& t = app.theme();
     app.gfx.round({40, 34, 6, 44}, 3, t.accent);
     const int width = app.gfx.text(title, 62, 31, 38, t.text, Align::Left, true);
     app.gfx.text(subtitle, 62 + width + 20, 47, 21, t.muted, Align::Left, false, 1180 - width);
+}
+
+void sideButton(App& app, const SDL_Rect& rect, int side, bool on, bool focused) {
+    static const char* names[3] = {"Blancs", "Noirs", "Hasard"};
+    static const char* icons[3] = {"blancs", "noirs", "hasard"};
+    const Theme& t = app.theme();
+    app.gfx.round(rect, 14, on ? t.accent : t.raised);
+    if (focused) card(app, rect, true, 14);
+    // L'icône et le mot restent centrés ensemble ; le mot le plus long fixe la taille des trois.
+    const int icon = 32, gap = 7;
+    int size = 19;
+    for (const char* name : names) {
+        while (size > 12 && icon + gap + app.gfx.textWidth(name, size, true) > rect.w - 14) --size;
+    }
+    const int x = rect.x + (rect.w - icon - gap - app.gfx.textWidth(names[side], size, true)) / 2;
+    app.gfx.image(std::string("entrainement/") + icons[side] + "-petit", {x, rect.y + (rect.h - icon) / 2, icon, icon});
+    app.gfx.text(names[side], x + icon + gap, rect.y + rect.h / 2 - size * 5 / 8, size, focused ? (on ? t.accent : t.text) : on ? t.onAccent : t.text, Align::Left, true);
+}
+
+void sideIcon(App& app, chess::Color color, const SDL_Rect& rect) {
+    app.gfx.image(std::string("entrainement/") + (color == chess::Color::White ? "blancs" : "noirs") + (rect.w < 50 ? "-petit" : ""), rect);
 }
 
 void button(App& app, const SDL_Rect& rect, const std::string& label, bool focused, bool primary) {
@@ -237,8 +264,7 @@ void playerCard(App& app, const SDL_Rect& rect, const PlayerInfo& player,
     app.gfx.round(rect, 16, player.active ? t.raised : t.card);
     if (player.active) app.gfx.round({rect.x, rect.y + 16, 5, rect.h - 32}, 2, t.accent);
     if (player.bot.empty()) {
-        app.gfx.round({rect.x + 16, rect.y + rect.h / 2 - 28, 56, 56}, 16, app.gfx.darkSquare());
-        app.gfx.piece({chess::PieceType::King, player.color}, {rect.x + 21, rect.y + rect.h / 2 - 23, 46, 46});
+        sideIcon(app, player.color, {rect.x + 16, rect.y + rect.h / 2 - 28, 56, 56});
     } else {
         app.gfx.portrait(player.bot, {rect.x + 16, rect.y + rect.h / 2 - 28, 56, 56}, 16);
     }

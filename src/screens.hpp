@@ -76,7 +76,7 @@ std::unique_ptr<Screen> makeOpeningsScreen();
 // Visite guidée d'une leçon, coup par coup.
 std::unique_ptr<Screen> makeGuideScreen(const Lesson& lesson);
 // Part de la position donnée de la leçon, ou du début sans leçon.
-std::unique_ptr<Screen> makeExplorerScreen(const Lesson* lesson, std::size_t ply = 0);
+std::unique_ptr<Screen> makeExplorerScreen(const Lesson* lesson, std::size_t ply = 0, const chess::Move* reply = nullptr);
 std::unique_ptr<Screen> makeChessComScreen();
 std::unique_ptr<Screen> makeLichessScreen();
 std::unique_ptr<Screen> makeOnlineGameScreen();

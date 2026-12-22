@@ -252,7 +252,7 @@ void Gfx::portrait(const std::string& name, const SDL_Rect& rect, int radius) {
     auto found = images_.find(key);
     if (found == images_.end()) {
         std::string error;
-        found = images_.emplace(key, loadRounded(assets_ + "/images/bots/" + name + ".png",
+        found = images_.emplace(key, loadRounded(assets_ + "/images/bots/" + name.substr(0, name.find('@')) + ".png",
                                                  static_cast<float>(radius) / rect.w, error)).first;
     }
     if (found->second != nullptr) SDL_RenderCopy(renderer_, found->second, nullptr, &rect);

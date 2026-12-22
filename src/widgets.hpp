@@ -47,8 +47,14 @@ struct MoveList {
 };
 
 void card(App& app, const SDL_Rect& rect, bool focused = false, int radius = 16);
+// Un nom sur une ligne, réduit autant qu'il le faut.
+void fittedName(App& app, const std::string& name, int x, int y, int size, int width);
 void header(App& app, const std::string& title, const std::string& subtitle);
 void button(App& app, const SDL_Rect& rect, const std::string& label, bool focused, bool primary = false);
+
+// Choix de la couleur (0 Blancs, 1 Noirs, 2 au hasard), avec son icône.
+void sideButton(App& app, const SDL_Rect& rect, int side, bool on, bool focused);
+void sideIcon(App& app, chess::Color color, const SDL_Rect& rect);
 
 using Hint = std::pair<Action, std::string>;
 // Rappel des commandes ; chaque élément est aussi un bouton tactile.

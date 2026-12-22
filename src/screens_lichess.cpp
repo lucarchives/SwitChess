@@ -66,8 +66,10 @@ public:
         for (int i = 0; i < 5; ++i) {
             const SDL_Rect rect{40, 110 + i * 92, 520, 82};
             card(app, rect, focus_.id == i, 18);
-            app.gfx.text(names[i], rect.x + 26, rect.y + 13, 24, t.text, Align::Left, true);
-            app.gfx.text(details[i], rect.x + 26, rect.y + 46, 18, t.muted);
+            static const char* icons[5] = {"rapide", "classique", "correspondance", "defier", "deconnexion"};
+            app.gfx.image(std::string("en-ligne/") + icons[i], {rect.x + 13, rect.y + 13, 56, 56});
+            app.gfx.text(names[i], rect.x + 86, rect.y + 13, 24, t.text, Align::Left, true, 420);
+            app.gfx.text(details[i], rect.x + 86, rect.y + 46, 18, t.muted, Align::Left, false, 420);
             app.zone(rect, i);
         }
         int y = 110;

@@ -31,10 +31,12 @@ void require(bool condition, const std::string& message) {
 
 void wait(int milliseconds) {
     const Uint32 end = SDL_GetTicks() + milliseconds;
+    // Sur une machine chargée, une seule image peut durer plus que l'attente demandée.
+    int frames = 0;
     do {
         app->frame({});
         SDL_Delay(5);
-    } while (static_cast<Sint32>(end - SDL_GetTicks()) > 0);
+    } while (++frames < 4 || static_cast<Sint32>(end - SDL_GetTicks()) > 0);
 }
 
 bool press(Action action) {
@@ -163,6 +165,9 @@ void testHotseat() {
     require(game->record()->size() == 7, "à deux, X annule un seul coup");
     tapMove("d7c6");
     require(game->record()->size() == 8, "le coup se rejoue après annulation");
+    touch(800, 623);  // rappel « Annuler le coup »
+    require(game->record()->size() == 7, "le rappel touché annule le coup");
+    tapMove("d7c6");
     touch(squareX("f3"), squareY("f3"));
     shot("03-partie-a-deux");
     press(Action::Back);  // désélectionne seulement
@@ -476,6 +481,33 @@ void testBotGame() {
         press(Action::Confirm);
         forgetGames();
     }
+    press(Action::R);
+    require(app->settings.bot == "morphy@1600", "R ouvre les grands joueurs");
+    shot("06-bots-joueurs");
+    touch(40 + 60, 168 + 2 * 164 + 60);  // Tal
+    require(app->settings.bot == "tal@1600", "toucher un grand joueur le sélectionne");
+    touch(773, 368 + 72 * 3 + 30);
+    require(app->settings.bot == "tal@2600", "choix de la force");
+    shot("06-bots-tal");
+    app->settings.botColor = 0;
+    press(Action::Plus);
+    tapMove("d2d4");
+    wait(1500);
+    require(screen()->record()->size() == 2 && screen()->record()->moves()[1].to == 45, "Tal répond 1...Cf6");
+    tapMove("b1c3");  // hors répertoire : Stockfish, départagé par le style
+    wait(6000);
+    require(screen()->record()->size() == 4, "le grand joueur répond hors de son répertoire");
+    shot("07-contre-tal");
+    press(Action::Plus);
+    press(Action::Right);
+    press(Action::Confirm);
+    forgetGames();
+    press(Action::Back);
+    require(screen() == home, "retour à l'accueil après un grand joueur");
+    shot("01-accueil-tal");
+    press(Action::X);
+    press(Action::L);
+    require(app->settings.bot == "leo", "retour aux bots");
     press(Action::Back);
     require(screen() == home, "retour à l'accueil après les bots");
 }
@@ -585,7 +617,13 @@ void testOpenings() {
     shot("14-lecon-exploration");
     press(Action::Back);
     require(screen() == guide, "retour à la leçon");
-    for (int i = 0; i < 7; ++i) press(Action::R);
+    press(Action::R);
+    shot("14-lecon-reponses");
+    touch(980, 457);  // première autre réponse de l'adversaire
+    require(screen() != guide, "une autre réponse ouvre sa variante");
+    shot("14-lecon-variante");
+    press(Action::Back);
+    for (int i = 0; i < 6; ++i) press(Action::R);
     shot("14-lecon-fin");
     press(Action::Confirm);
     require(screen() != guide, "la fin de la leçon mène à l'entraînement");
@@ -602,6 +640,25 @@ void testOpenings() {
     wait(700);
     shot("16-lecon-entrainement");
     press(Action::Back);
+    touch(640, 120);
+    shot("12-ouvertures-noirs");
+    press(Action::R);
+    shot("12-ouvertures-joueurs");
+    press(Action::Right);
+    press(Action::Confirm);
+    shot("13-joueur");
+    Screen* const list = screen();
+    press(Action::Confirm);
+    require(screen() != list, "un grand joueur ouvre sa leçon");
+    press(Action::Back);
+    press(Action::Confirm);
+    press(Action::Down);
+    press(Action::Down);
+    press(Action::Confirm);
+    require(app->settings.bot == "alekhine@1600" && screen() != list, "jouer contre son style mène au choix de l'adversaire");
+    press(Action::Back);
+    require(screen() == list, "retour à la liste des joueurs");
+    app->settings.bot = "leo";
     press(Action::X);
     shot("17-explorateur");
     press(Action::Back);
@@ -964,6 +1021,9 @@ void testThemes() {
             app->frame({});
         };
         page(makeBotsScreen(), "bots");
+        app->settings.bot = "tal@1600";
+        page(makeBotsScreen(), "grands-joueurs");
+        app->settings.bot = "nora";
         page(makeTrainingScreen(), "entrainement");
         app->settings.pathStars = "3321";
         page(makePathScreen(), "parcours");
@@ -1020,6 +1080,23 @@ void testLanguages(const std::string& only) {
             app->frame({});
         };
         shot(prefix + "accueil");
+        app->settings.bot = "carlsen@2000";
+        open(makeBotsScreen(), "grands-joueurs");
+        for (int i = 0; i < (only.empty() ? 0 : 5); ++i) {
+            for (int k = 0; k < 3; ++k) {
+                press(Action::Down);
+                shot(prefix + "grands-joueurs-" + std::to_string(i * 3 + k));
+            }
+            press(Action::Right);
+        }
+        close();
+        for (const char* key : {"anand@1200", "caruana@1200", "fischer@1200"}) {
+            app->settings.bot = key;
+            shot(prefix + "accueil-" + std::string(key).substr(0, 5));
+            open(makeTrainingScreen(), "entrainement-joueur");
+            close();
+        }
+        app->settings.bot = "leo";
         open(makeBotsScreen(), "bots");
         for (int i = 0; i < (only.empty() ? 1 : 25); ++i) {
             press(Action::Right);
@@ -1099,12 +1176,16 @@ void testLanguages(const std::string& only) {
         open(makeStudiesScreen(), "exercices");
         close();
         open(makeOpeningsScreen(), "ouvertures");
-        for (int i = 0; i < (only.empty() ? 1 : 24); ++i) {
-            press(Action::Confirm);
-            require(app->dialogOpen(), "choix de la leçon");
-            inspect("choix d'ouverture " + std::to_string(i));
-            press(Action::Back);
-            press(i % 4 == 3 ? Action::Down : i / 4 % 2 == 0 ? Action::Right : Action::Left);
+        for (int tab = 0; tab < 3; ++tab) {
+            const int columns = tab == 2 ? 4 : 3;
+            for (int i = 0; i < (only.empty() ? 1 : tab == 2 ? 16 : 18); ++i) {
+                touch(140 + i % columns * (1206 / columns), 186 + i / columns * (tab == 2 ? 103 : 69));
+                require(app->dialogOpen(), "choix de la leçon");
+                inspect("choix d'ouverture " + std::to_string(tab) + "-" + std::to_string(i));
+                press(Action::Back);
+            }
+            press(Action::R);
+            inspect("onglet d'ouvertures " + std::to_string(tab));
         }
         close();
         for (const Lesson& lesson : openingLessons()) {

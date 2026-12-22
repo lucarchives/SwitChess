@@ -664,7 +664,7 @@ Lettres et chiffres dans les cases	칸 안의 글자와 숫자
 Affichés	표시
 Masqués	숨김
 Points sur les cases où la pièce peut aller	기물이 갈 수 있는 칸에 점 표시
-SwitChess 2.2, par lucarchives	SwitChess 2.2, 제작 lucarchives
+SwitChess 2.3, par lucarchives	SwitChess 2.3, 제작 lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	DanyBOMB의 Chess NX(MIT) 기반. 분석과 마스터 봇: Stockfish 11(GPLv3). 기물: Green Chess(CC BY-SA 3.0) 바탕.
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	GPLv3 라이선스의 자유 소프트웨어. Nintendo, Chess.com, Lichess와 무관한 비공식 프로젝트입니다.
 Modifier	변경
@@ -797,6 +797,15 @@ PARTIE EN COURS	진행 중인 대국
 Coup {0}	{0}수째
 Général	일반
 Jouer contre un bot	봇과 대국하기
+Force	강도
+Onglet	탭
+Jouer contre son style	이 스타일과 대국하기
+Un bot qui imite ses ouvertures et son style.	오프닝과 스타일을 따라 하는 봇입니다.
+Une pièce de prise !	기물을 잡았습니다!
+Échec au roi !	체크!
+Perdu cette fois. Une revanche ?	이번엔 졌습니다. 다시 둘까요?
+Victoire ! Très belle partie.	승리! 아주 멋진 경기였습니다.
+Des bots qui imitent leurs ouvertures et leur style, à la force que vous choisissez	오프닝과 스타일을 따라 하는 봇, 강도는 직접 고를 수 있습니다
 Débutants	초보자
 Amateurs	아마추어
 Club	클럽
@@ -1420,3 +1429,139 @@ Les deux fous se font face de loin.	두 비숍이 멀리서 마주 봅니다.
 Le roi est à l'abri : place à l'attaque.	킹이 안전합니다. 공격할 때입니다.
 Jouez d6 puis la dame en e8 pour préparer e5. Ensuite, avancez vos pions f et g contre le roi blanc.	d6 다음 퀸을 e8로 두어 e5를 준비하세요. 그다음 f폰과 g폰을 백 킹 쪽으로 전진시키세요.
 f5 affaiblit la diagonale qui mène à g8 : surveillez les échecs de la dame ou du fou sur cette ligne.	f5는 g8로 이어지는 대각선을 약하게 합니다. 그 선에서 퀸이나 비숍의 체크를 조심하세요.
+Quatre cavaliers	포 나이츠 게임
+Système Colle	콜레 시스템
+Attaque Trompowsky	트롬포프스키 어택
+Sicilienne Alapine	시실리안 알라핀
+Attaque Larsen	라르센 오프닝
+Gambit danois	덴마크 갬빗
+Défense berlinoise	베를린 디펜스
+Défense Pirc	피르츠 디펜스
+Défense Alekhine	알레힌 디펜스
+Benoni moderne	모던 베노니
+Défense ouest-indienne	퀸스 인디언 디펜스
+Sicilienne Sveshnikov	시실리안 스베시니코프
+Chaque camp sort d'abord ses cavaliers. Des coups naturels et peu de pièges : parfait pour débuter.	양쪽 모두 나이트부터 꺼냅니다. 자연스러운 수가 많고 함정이 적어 처음 배우기에 좋습니다.
+Fou en g5 pour clouer le cavalier f6, puis cavalier en d5 : les Noirs ont du mal à se dégager.	비숍을 g5에 두어 f6 나이트를 핀하고 나이트를 d5로 보내세요. 흑은 벗어나기 어렵습니다.
+Ne prenez pas e5 dès que le cavalier noir sort en f6 : celui de c6 reprendrait, et vous perdriez une pièce.	흑 나이트가 f6에 나오자마자 e5를 잡지 마세요. c6 나이트가 되잡아 기물을 잃습니다.
+Un schéma simple : fou en d3, pions en c3, d4 et e3, puis la poussée e4 qui libère toutes vos pièces.	단순한 배치입니다. 비숍은 d3, 폰은 c3, d4, e3에 두고 e4를 밀어 모든 기물을 풀어 줍니다.
+Prenez en c5, puis poussez e4 : le fou c1 s'ouvre et le centre noir est attaqué. La dame ira en e2.	c5에서 잡은 뒤 e4를 미세요. c1 비숍이 열리고 흑의 중앙이 공격받습니다. 퀸은 e2로 갑니다.
+Le fou c1 reste enfermé tant que e4 n'est pas joué. N'attendez pas trop, sinon il ne servira à rien.	e4를 두기 전까지 c1 비숍은 갇혀 있습니다. 너무 기다리면 끝까지 쓸모가 없습니다.
+On évite la théorie : le fou sort en g5 avant même les cavaliers.	이론을 피합니다. 나이트보다 먼저 비숍이 g5로 나갑니다.
+Dame en d2, grand roque, puis avancez les pions f et g. Votre avance de développement vaut bien le fou.	퀸을 d2에 두고 퀸 쪽으로 캐슬링한 뒤 f폰과 g폰을 미세요. 빠른 전개는 비숍만큼 가치가 있습니다.
+Si le cavalier noir saute en e4, votre fou est attaqué : reculez-le en f4.	흑 나이트가 e4로 뛰면 비숍이 공격받습니다. f4로 물러나세요.
+Contre la sicilienne, on prépare d4 avec c3 pour bâtir un vrai centre, en évitant presque toute la théorie.	시실리안에 맞서 c3으로 d4를 준비해 진짜 중앙을 만들고 이론은 거의 피합니다.
+Fou en c4 contre le cavalier d5, roque, puis dame en e2 pour tenir e5.	비숍을 c4에 두어 d5 나이트를 노리고, 캐슬링한 뒤 퀸을 e2에 두어 e5를 지키세요.
+Tant qu'un pion occupe c3, le cavalier b1 n'a pas sa meilleure case. Reprenez en d4 pour la libérer.	c3에 폰이 있는 동안 b1 나이트는 가장 좋은 칸을 쓸 수 없습니다. d4에서 되잡아 비워 주세요.
+Le fou en b2 surveille tout le centre. On laisse les Noirs s'y installer, puis on l'attaque.	b2의 비숍이 중앙 전체를 지켜봅니다. 흑이 자리 잡게 둔 뒤 공격합니다.
+Cavalier en f3, roque, puis visez e5 : c'est la case que toutes vos pièces attaquent.	나이트를 f3에 두고 캐슬링한 뒤 e5를 노리세요. 모든 기물이 공격하는 칸입니다.
+Après f4, la dame noire peut donner échec en h4 : répondez pion en g3, sans paniquer.	f4 다음에 흑 퀸이 h4에서 체크할 수 있습니다. 당황하지 말고 폰을 g3으로 두세요.
+On donne deux pions pour ouvrir deux diagonales à nos fous contre le roi noir.	폰 두 개를 내주고 흑 킹을 향한 두 비숍의 대각선을 엽니다.
+Cavalier en f3, roque, dame en b3 : toutes vos pièces attaquent f7 et g7.	나이트를 f3에 두고 캐슬링한 뒤 퀸을 b3으로. 모든 기물이 f7과 g7을 공격합니다.
+Les Noirs peuvent rendre un pion avec d5 pour échanger les dames : la partie devient égale, sans attaque.	흑은 d5로 폰 하나를 돌려주고 퀸을 교환할 수 있습니다. 그러면 공격 없이 비슷한 경기가 됩니다.
+On échange vite les dames pour atteindre une fin de partie très difficile à percer : le fameux mur de Berlin.	퀸을 일찍 교환해 아주 뚫기 어려운 엔드게임으로 갑니다. 유명한 베를린 장벽입니다.
+Roi en e8 ou c8, gardez vos deux fous et freinez les pions blancs avec le cavalier et le pion h5.	킹을 e8이나 c8에 두고 두 비숍을 지키며 나이트와 h5 폰으로 백의 폰을 막으세요.
+N'essayez pas de garder le pion e4 : la tour arrive en e1 et votre roi est encore au centre.	e4 폰을 지키려 하지 마세요. 룩이 e1로 오는데 킹은 아직 중앙에 있습니다.
+On laisse le centre aux Blancs pour mieux l'attaquer ensuite, avec le fou g7 et la poussée e5 ou c5.	중앙을 백에게 내주고 나중에 g7 비숍과 e5 또는 c5로 공격합니다.
+Cavalier b8 en d7 ou fou en g4, puis poussez e5. À l'aile dame, b5 gagne de l'espace.	b8 나이트를 d7로 또는 비숍을 g4로 보낸 뒤 e5를 미세요. 퀸 쪽에서는 b5로 공간을 얻습니다.
+Contre le pion en f4 et une attaque directe, ne restez pas passif : frappez vite avec c5 ou e5.	f4 폰과 직접 공격에 맞서 소극적으로 있지 마세요. c5나 e5로 빨리 반격하세요.
+On attire les pions blancs en avant, puis on les attaque : plus ils avancent, plus ils sont fragiles.	백의 폰을 앞으로 끌어낸 뒤 공격합니다. 멀리 나올수록 약해집니다.
+Roquez, sortez le cavalier en c6 et faites pression sur d4 et e5.	캐슬링하고 나이트를 c6에 꺼내 d4와 e5를 압박하세요.
+Si c4 chasse votre cavalier en b6, surveillez la poussée c5 : il doit toujours garder une case de repli.	c4가 나이트를 b6으로 쫓으면 c5를 조심하세요. 언제나 물러날 칸이 있어야 합니다.
+Un jeu déséquilibré : les Blancs ont le centre, vous avez la grande diagonale et plus de pions à l'aile dame.	불균형한 경기입니다. 백은 중앙을, 흑은 긴 대각선과 퀸 쪽의 더 많은 폰을 가집니다.
+Roquez, tour en e8 contre e4, puis a6 et b5 pour faire avancer vos pions.	캐슬링하고 룩을 e8에 두어 e4를 노린 뒤 a6과 b5로 폰을 전진시키세요.
+Votre pion d6 est une faiblesse : si les Blancs réussissent la poussée e5, vous êtes en danger.	d6 폰은 약점입니다. 백이 e5를 밀어내면 위험합니다.
+Le fou en b7 contrôle e4 sans engager de pion au centre. Une défense calme et très solide.	b7의 비숍이 중앙 폰을 쓰지 않고 e4를 통제합니다. 차분하고 아주 단단한 수비입니다.
+Cavalier en e4, puis d5 ou f5 pour tenir cette case. Le cavalier b8 ira en d7.	나이트를 e4에 두고 d5나 f5로 그 칸을 지키세요. b8 나이트는 d7로 갑니다.
+Votre fou b7 n'est pas défendu : attention si le cavalier f3 s'en va en découvrant le fou g2.	b7 비숍은 보호받지 못합니다. f3 나이트가 움직여 g2 비숍이 드러날 때 조심하세요.
+On accepte une case faible en d5 en échange d'un jeu très actif : pièces rapides et beaucoup d'espace.	d5의 약한 칸을 받아들이는 대신 빠른 기물과 넓은 공간으로 아주 활발하게 둡니다.
+Fou en e7, roque, puis poussez f5 pour attaquer le centre blanc.	비숍을 e7에 두고 캐슬링한 뒤 f5를 밀어 백의 중앙을 공격하세요.
+Le cavalier blanc rêve de la case d5 : ne le laissez pas s'y installer sans pouvoir l'échanger.	백 나이트는 d5 칸을 꿈꿉니다. 교환할 수 없는 상태로 자리 잡게 두지 마세요.
+Les quatre cavaliers sont sortis : la position est symétrique.	네 나이트가 모두 나왔습니다. 대칭인 포지션입니다.
+Le fou met la pression sur le cavalier qui défend e5.	비숍이 e5를 지키는 나이트를 압박합니다.
+Le pion soutient d4 et libère le fou f1.	폰이 d4를 받치고 f1 비숍의 길을 엽니다.
+Ce cavalier prépare la poussée e4.	이 나이트는 e4를 준비합니다.
+Les Noirs surveillent e5 à leur tour.	흑도 e5를 지켜봅니다.
+Le fou sort dès le deuxième coup et menace d'abîmer les pions noirs.	비숍이 두 번째 수에 나와 흑의 폰 구조를 망가뜨리려 합니다.
+On prend tout le centre.	중앙 전체를 차지합니다.
+Les Noirs demandent au fou de se décider.	흑이 비숍에게 결정을 요구합니다.
+On échange : les Noirs ont deux fous, mais on garde le centre.	교환합니다. 흑은 비숍이 둘이지만 중앙은 우리 것입니다.
+La dame reprend sans abîmer les pions.	퀸이 폰 구조를 지키며 되잡습니다.
+Le cavalier sort et soutient d4.	나이트가 나와 d4를 받칩니다.
+Les Noirs empêchent la poussée e5.	흑이 e5를 막습니다.
+La sicilienne : les Noirs contrôlent d4 depuis le côté.	시실리안입니다. 흑이 옆에서 d4를 통제합니다.
+Les Noirs échangent au centre.	흑이 중앙에서 교환합니다.
+On se développe avant de reprendre.	되잡기 전에 먼저 전개합니다.
+Le pion reprend : le centre est à nous.	폰이 되잡아 중앙은 우리 것입니다.
+Les Noirs attaquent aussitôt e5.	흑이 곧바로 e5를 공격합니다.
+Le pion b ouvre la grande diagonale au fou.	b폰이 비숍에게 긴 대각선을 열어 줍니다.
+Le fou attaque e5 de loin.	비숍이 멀리서 e5를 공격합니다.
+Le pion libère l'autre fou.	폰이 다른 비숍의 길을 엽니다.
+Les Noirs défendent encore e5.	흑이 e5를 한 번 더 지킵니다.
+On ouvre le centre sans attendre.	기다리지 않고 중앙을 엽니다.
+Le gambit : on offre un pion pour aller plus vite.	갬빗입니다. 더 빨리 움직이려고 폰을 내줍니다.
+Les Noirs prennent un deuxième pion.	흑이 두 번째 폰을 잡습니다.
+Les deux fous visent le roi noir : c'est tout l'intérêt du gambit.	두 비숍이 흑 킹을 노립니다. 이것이 갬빗의 핵심입니다.
+On prend le pion, mais il faudra bientôt le rendre.	폰을 잡지만 곧 돌려줘야 합니다.
+Le cavalier recule en attaquant le fou.	나이트가 물러나며 비숍을 공격합니다.
+Les Blancs échangent leur fou contre le cavalier.	백이 비숍을 나이트와 교환합니다.
+Le pion reprend et ouvre la diagonale du fou c8.	폰이 되잡으며 c8 비숍의 대각선을 엽니다.
+Les Blancs récupèrent leur pion.	백이 폰을 되찾습니다.
+Le cavalier trouve une bonne case.	나이트가 좋은 칸을 찾습니다.
+Les Blancs échangent les dames.	백이 퀸을 교환합니다.
+Le roi ne peut plus roquer, mais sans les dames il ne craint presque rien.	킹은 이제 캐슬링할 수 없지만 퀸이 없으면 거의 걱정이 없습니다.
+Le pion contrôle d5 et prépare b5.	폰이 d5를 통제하고 b5를 준비합니다.
+On provoque le pion e4 dès le premier coup.	첫 수부터 e4 폰을 자극합니다.
+On attaque le pion avancé.	앞으로 나온 폰을 공격합니다.
+Les Blancs défendent e5.	백이 e5를 지킵니다.
+On prépare le roque.	캐슬링을 준비합니다.
+On attaque d4 par le côté.	옆에서 d4를 공격합니다.
+Les Blancs avancent et gagnent de l'espace.	백이 전진해 공간을 얻습니다.
+On attaque aussitôt d5.	곧바로 d5를 공격합니다.
+Les Blancs soutiennent d5.	백이 d5를 받칩니다.
+On échange pour ouvrir la colonne e.	교환해 e파일을 엽니다.
+Les Blancs reprennent.	백이 되잡습니다.
+Les Blancs évitent le clouage en b4.	백이 b4의 핀을 피합니다.
+On prépare le fou en b7.	b7에 비숍을 둘 준비를 합니다.
+Le fou contrôle e4 de loin.	비숍이 멀리서 e4를 통제합니다.
+Un cavalier de plus contre d4.	d4에 맞서는 나이트가 하나 더 늘었습니다.
+Le coup clé : on chasse le cavalier et on prend de l'espace.	핵심 수입니다. 나이트를 쫓고 공간을 얻습니다.
+Le cavalier vise d6.	나이트가 d6을 노립니다.
+On protège d6.	d6을 지킵니다.
+On chasse le cavalier.	나이트를 쫓습니다.
+Le cavalier recule au bord.	나이트가 가장자리로 물러납니다.
+On gagne de l'espace et on menace une fourchette en b4.	공간을 얻고 b4의 포크를 노립니다.
+Paul Morphy	폴 모피
+Alexandre Alekhine	알렉산드르 알레힌
+Mikhaïl Tal	미하일 탈
+Boris Spassky	보리스 스파스키
+Bobby Fischer	바비 피셔
+Anatoli Karpov	아나톨리 카르포프
+Garry Kasparov	가리 카스파로프
+Judit Polgár	유디트 폴가르
+Viswanathan Anand	비스와나탄 아난드
+Vladimir Kramnik	블라디미르 크람니크
+Magnus Carlsen	망누스 칼센
+Fabiano Caruana	파비아노 카루아나
+Hikaru Nakamura	히카루 나카무라
+Ding Liren	딩리런
+GothamChess	GothamChess
+Beth Harmon	베스 하먼
+Le génie américain du XIXe siècle. Il adorait les gambits et les attaques rapides, dont le gambit Evans.	19세기 미국의 천재입니다. 에번스 갬빗을 비롯한 갬빗과 빠른 공격을 좋아했습니다.
+Champion du monde dès 1927. Il a joué cette défense en 1921, et elle porte son nom depuis.	1927년부터 세계 챔피언입니다. 1921년에 이 수비를 두었고 그 뒤로 그의 이름이 붙었습니다.
+Le magicien de Riga, champion du monde en 1960. La Benoni lui offrait les positions folles qu'il aimait.	리가의 마술사로 불린 1960년 세계 챔피언입니다. 베노니는 그가 사랑한 거친 포지션을 주었습니다.
+Champion du monde en 1969. En 1960, il a battu Bobby Fischer avec le gambit du roi.	1969년 세계 챔피언입니다. 1960년에 킹스 갬빗으로 바비 피셔를 이겼습니다.
+Champion du monde en 1972. La Najdorf a été son arme contre e4 pendant presque toute sa carrière.	1972년 세계 챔피언입니다. 나이도르프는 거의 평생 e4에 맞선 그의 무기였습니다.
+Champion du monde de 1975 à 1985. Son jeu patient convenait parfaitement à la Caro-Kann.	1975년부터 1985년까지 세계 챔피언입니다. 끈기 있는 스타일이 카로칸과 잘 맞았습니다.
+Champion du monde en 1985. Il a remis l'écossaise à la mode en la jouant contre Karpov en 1990.	1985년 세계 챔피언입니다. 1990년 카르포프를 상대로 두어 스카치를 다시 유행시켰습니다.
+La plus forte joueuse de l'histoire, numéro 8 mondiale à son sommet. Elle aimait attaquer avec l'est-indienne.	역사상 가장 강한 여성 선수로 최고 세계 8위였습니다. 킹스 인디언으로 공격하기를 좋아했습니다.
+Le champion indien, cinq fois champion du monde. L'espagnole l'a accompagné toute sa carrière.	인도의 챔피언으로 세계 챔피언을 다섯 번 지냈습니다. 루이 로페즈를 평생 두었습니다.
+En 2000, sa défense berlinoise a résisté à Kasparov, qui a perdu son titre.	2000년 그의 베를린 디펜스가 카스파로프를 막아 냈고 카스파로프는 타이틀을 잃었습니다.
+Champion du monde de 2013 à 2023. Il a choisi la Sveshnikov contre Caruana en 2018.	2013년부터 2023년까지 세계 챔피언입니다. 2018년 카루아나를 상대로 스베시니코프를 골랐습니다.
+Finaliste du championnat du monde 2018. La défense russe l'a aidé à se qualifier.	2018년 세계 선수권 도전자입니다. 페트로프 디펜스가 진출에 도움이 되었습니다.
+Cinq fois champion des États-Unis et vedette d'Internet. Il joue souvent b3 en partie éclair.	미국 챔피언을 다섯 번 지낸 인터넷 스타입니다. 블리츠에서 b3을 자주 둡니다.
+Champion du monde en 2023. Il a gagné la sixième partie du match avec le système de Londres.	2023년 세계 챔피언입니다. 런던 시스템으로 대결의 여섯 번째 경기를 이겼습니다.
+Levy Rozman, le professeur d'échecs le plus suivi d'Internet. Il conseille la viennoise aux débutants.	본명은 레비 로즈먼. 인터넷에서 가장 인기 있는 체스 선생님으로 초보자에게 비엔나를 권합니다.
+L'héroïne de la série Le Jeu de la dame, dont le titre original est justement le gambit dame.	드라마 퀸스 갬빗의 주인공입니다. 제목이 바로 이 오프닝의 이름입니다.
+Grands joueurs	유명 선수
+L'adversaire peut aussi jouer	상대는 이렇게도 둘 수 있습니다

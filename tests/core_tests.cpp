@@ -157,7 +157,22 @@ void testOpenings() {
     std::mt19937 random(1);
     for (int i = 0; i < 100; ++i) firsts.insert(chess::toUci(*book.pick(chess::initialPosition(), random)));
     require(firsts.count("e2e4") && firsts.count("d2d4") && !firsts.count("g2g4"), "livre du bot");
-    require(openingLessons().size() == 24, "24 leçons attendues");
+    require(openingLessons().size() == 36, "36 leçons attendues");
+    for (const FamousPlayer& player : famousPlayers()) {
+        const Lesson* lesson = lessonNamed(player.opening);
+        require(lesson != nullptr, std::string("ouverture sans leçon : ") + player.name);
+        // Le bot joue vraiment l'ouverture annoncée.
+        const BotProfile& bot = botByKey(playerKey(player.key, 1600));
+        const auto expected = chess::parsePgn(lesson->line).moves;
+        std::size_t shared = 0;
+        for (const auto* lines : {&bot.white, &bot.black}) for (const char* line : *lines) {
+            const auto moves = chess::parsePgn(line).moves;
+            std::size_t n = 0;
+            while (n < std::min(moves.size(), expected.size()) && moves[n] == expected[n]) ++n;
+            shared = std::max(shared, n);
+        }
+        require(shared >= 5, std::string("ouverture absente du répertoire : ") + player.name + " " + std::to_string(shared));
+    }
     for (const Lesson& lesson : openingLessons()) {
         const chess::PgnGame line = chess::parsePgn(lesson.line);
         require(line.valid && line.moves.size() >= 8, std::string("leçon illisible : ") + lesson.name);
@@ -239,12 +254,20 @@ void testBot() {
             for (const char* line : *lines) require(chess::parsePgn(line).valid, std::string("répertoire de ") + bot.name + " : " + line);
         }
     }
+    require(players().size() == famousPlayers().size() * 4 && botByKey("tal@2000").elo == 2000 && beatenCount({"leo", "tal@1200"}) == 1, "grands joueurs");
+    for (const BotProfile& bot : players()) {
+        const std::string key = bot.key;
+        require(std::filesystem::exists(std::string(SOURCE_DIR) + "/assets/images/bots/" + key.substr(0, key.find('@')) + ".png"), "portrait : " + key);
+        for (const auto* lines : {&bot.white, &bot.black}) {
+            for (const char* line : *lines) require(chess::parsePgn(line).valid, "répertoire de " + key + " : " + line);
+        }
+    }
     chess::Engine engine;
     engine.setStyles({}, {});
     const chess::Position mate = chess::positionFromFen("6k1/5ppp/8/8/8/8/8/R3K3 w - - 0 1");
     const chess::Position mirrored = chess::positionFromFen("r3k3/8/8/8/8/8/5PPP/6K1 b - - 0 1");
     require(chess::evaluate(mate, {}, {}) == chess::evaluate(mirrored, {}, {}), "évaluation symétrique");
-    for (const char* key : {"nora", "clara", "ada", "caissa"}) {
+    for (const char* key : {"nora", "clara", "ada", "caissa", "tal@1200", "carlsen@2600"}) {
         for (int i = 0; i < 4; ++i) {
             const auto move = botMove(engine, botByKey(key), {mate, mate, {}}, random, 0, nullptr);
             require(move && (chess::toUci(*move) == "a1a8" || std::string(key) == "ada"), std::string(key) + " doit voir le mat");

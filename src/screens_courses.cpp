@@ -63,7 +63,14 @@ public:
             const int column = i / CoursesPerGroup, row = i % CoursesPerGroup;
             const Course& course = *courseAt(i);
             const SDL_Rect rect{40 + column * 201, 138 + row * 122, 195, 114};
-            if (row == 0) app.gfx.text(groups[column].name, rect.x + rect.w / 2, 104, 20, t.muted, Align::Center, true);
+            if (row == 0) {
+                static const char* icons[6] = {"bases", "tactique", "mats", "strategie", "finales", "methode"};
+                int size = 20;
+                while (size > 13 && 44 + app.gfx.textWidth(groups[column].name, size, true) > rect.w) --size;
+                const int x = rect.x + (rect.w - 44 - app.gfx.textWidth(groups[column].name, size, true)) / 2;
+                app.gfx.image(std::string("lecons/") + icons[column], {x, 97, 34, 34});
+                app.gfx.text(groups[column].name, x + 44, 114 - size * 5 / 8, size, t.muted, Align::Left, true);
+            }
             card(app, rect, focus_.id == i, 18);
             app.gfx.paragraph(course.name, rect.x + 16, rect.y + 14, rect.w - 28, 20, t.text);
             app.gfx.text(course.level, rect.x + 16, rect.y + 84, 16, levelInk(t, course), Align::Left, true);

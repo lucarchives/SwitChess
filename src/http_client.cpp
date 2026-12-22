@@ -56,7 +56,7 @@ void HttpClient::start() {
         return;
     }
     curl_easy_setopt(easy_, CURLOPT_URL, current_.url.c_str());
-    curl_easy_setopt(easy_, CURLOPT_USERAGENT, "SwitChess/2.2 (Nintendo Switch homebrew)");
+    curl_easy_setopt(easy_, CURLOPT_USERAGENT, "SwitChess/2.3 (Nintendo Switch homebrew)");
     curl_easy_setopt(easy_, CURLOPT_WRITEFUNCTION, write);
     curl_easy_setopt(easy_, CURLOPT_WRITEDATA, this);
     curl_easy_setopt(easy_, CURLOPT_ACCEPT_ENCODING, "");

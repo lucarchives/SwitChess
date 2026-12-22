@@ -4,13 +4,12 @@
 #include <algorithm>
 
 const std::vector<Rank>& ranks() {
-    using chess::PieceType;
     static const std::vector<Rank> list = {
-        {"Bois", {188, 134, 84, 255}, PieceType::Pawn},      {"Pierre", {152, 160, 168, 255}, PieceType::Pawn},
-        {"Bronze", {214, 138, 78, 255}, PieceType::Knight},  {"Argent", {196, 208, 220, 255}, PieceType::Knight},
-        {"Or", {244, 196, 72, 255}, PieceType::Bishop},      {"Platine", {130, 210, 206, 255}, PieceType::Bishop},
-        {"Émeraude", {86, 200, 122, 255}, PieceType::Rook},  {"Rubis", {236, 92, 110, 255}, PieceType::Rook},
-        {"Diamant", {112, 184, 255, 255}, PieceType::Queen}, {"Légende", {186, 128, 255, 255}, PieceType::King},
+        {"Bois", {188, 134, 84, 255}, "bois"},          {"Pierre", {140, 133, 124, 255}, "pierre"},
+        {"Bronze", {214, 138, 78, 255}, "bronze"},      {"Argent", {168, 184, 202, 255}, "argent"},
+        {"Or", {244, 196, 72, 255}, "or"},              {"Platine", {130, 210, 206, 255}, "platine"},
+        {"Émeraude", {86, 200, 122, 255}, "emeraude"},  {"Rubis", {236, 92, 110, 255}, "rubis"},
+        {"Diamant", {112, 184, 255, 255}, "diamant"},   {"Légende", {186, 128, 255, 255}, "legende"},
     };
     return list;
 }

@@ -26,6 +26,8 @@ Lichess demandent le Wi-Fi.
 
 - **18 bots** de 250 à 3000 Elo, chacun avec son personnage, son répertoire d'ouvertures et son style
   de jeu. Les trois Maîtres jouent avec Stockfish 11.
+- **16 grands joueurs**, de Morphy à Carlsen : des bots qui imitent leurs ouvertures et leur style de jeu, à 1200,
+  1600, 2000 ou 2600 Elo.
 - **À deux sur la même console**, au tactile ou avec **un Joy-Con chacun**. Le plateau reste fixe ou se
   tourne vers le joueur au trait.
 - **Une pendule par joueur** : 3, 5, 10, 20 ou 30 minutes, ou sans limite, contre les bots et à deux.
@@ -39,6 +41,7 @@ Lichess demandent le Wi-Fi.
 - **Annuler un coup** avec X contre un bot, à l'entraînement et à deux.
 - **Hasard** : couleur ou bot tirés au sort, à nouveau à chaque revanche.
 
+![Jouer contre les grands joueurs](apercu/14-grands-joueurs.png)
 ![Partie à deux](apercu/11-a-deux.png)
 ![Type de partie, blitz et Chess960](apercu/13-modes.png)
 
@@ -48,7 +51,7 @@ Lichess demandent le Wi-Fi.
   joué, avec les coups possibles, les menaces, les meilleurs coups et les pré-coups. Chaque aide se coupe
   pendant la partie.
 - **24 leçons interactives** : bases, tactique, mats, stratégie, finales et méthode.
-- **24 leçons d'ouverture** où chaque coup est expliqué, et un explorateur de 3 865 variantes.
+- **36 leçons d'ouverture**, 18 par couleur, où chaque coup est expliqué, l'ouverture de 16 grands joueurs et un explorateur de 3 865 variantes.
 - **Problèmes** : 100 niveaux de plus en plus difficiles et 4 676 positions hors ligne.
 - **Lichess et Chess.com en ligne** : problèmes du jour, problèmes Lichess sans limite et par thème, et
   273 exercices de Lichess à résoudre contre Stockfish.
@@ -89,7 +92,7 @@ et chinois traditionnel. Elle suit la langue de la console, et vous pouvez en ch
 
 Il faut une Switch qui lance déjà des homebrews.
 
-1. Récupérez `SwitChess-2.2.0.zip` dans la [dernière Release](https://github.com/lucarchives/SwitChess/releases/latest), ou [compilez-le](#compilation).
+1. Récupérez `SwitChess-2.3.0.zip` dans la [dernière Release](https://github.com/lucarchives/SwitChess/releases/latest), ou [compilez-le](#compilation).
 2. Extrayez-le à la racine de la carte SD. L'application va dans `switch/switchess.nro`.
 3. Ouvrez **SwitChess** depuis le Homebrew Menu.
 
@@ -137,7 +140,7 @@ Seul Docker est nécessaire.
 ```
 
 Le script compile l'application, lance les tests et produit `dist/switchess.nro` ainsi que le paquet pour
-la carte SD, `dist/SwitChess-2.2.0.zip`.
+la carte SD, `dist/SwitChess-2.3.0.zip`.
 
 | Dossier | Contenu |
 | --- | --- |

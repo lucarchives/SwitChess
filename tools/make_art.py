@@ -310,42 +310,8 @@ def boards():
 
 # --- Badges du bilan ------------------------------------------------------------
 def badges():
+    """Les pastilles des coups viennent de tools/icones/badges ; ici, étoiles et cadenas."""
     path_badges()
-    n = 384
-    font = ImageFont.truetype(ROOT + "/fonts/Barlow-SemiBold.ttf", 300)
-    colors = {"brillant": (38, 190, 176), "tres-bon": (84, 140, 204), "meilleur": (118, 176, 72), "excellent": (136, 186, 92),
-              "bon": (122, 158, 112), "theorie": (176, 136, 100), "imprecision": (240, 190, 64), "erreur": (238, 146, 66),
-              "manque": (238, 108, 92), "gaffe": (222, 66, 62), "force": (140, 150, 160)}
-    texts = {"brillant": "!!", "tres-bon": "!", "imprecision": "?!", "erreur": "?", "gaffe": "??"}
-    white = (255, 255, 255, 255)
-    for name, color in colors.items():
-        image = Image.new("RGBA", (n, n), (0, 0, 0, 0))
-        draw = ImageDraw.Draw(image)
-        draw.ellipse([8, 16, n - 8, n], fill=(0, 0, 0, 70))
-        draw.ellipse([8, 6, n - 8, n - 10], fill=color + (255,))
-        c = n / 2 - 2
-        if name in texts:
-            draw.text((n / 2, c), texts[name], font=font, fill=white, anchor="mm")
-        elif name == "meilleur":
-            points = []
-            for k in range(10):
-                q, a = (128 if k % 2 == 0 else 54), -math.pi / 2 + k * math.pi / 5
-                points.append((n / 2 + q * math.cos(a), c + 6 + q * math.sin(a)))
-            draw.polygon(points, fill=white)
-        elif name in ("bon", "excellent"):
-            for shift in ((0,) if name == "bon" else (-42, 48)):
-                draw.line([(n / 2 - 84 + shift, c + 6), (n / 2 - 22 + shift, c + 70), (n / 2 + 92 + shift, c - 66)],
-                          fill=white, width=42 if name == "bon" else 32, joint="curve")
-        elif name == "theorie":
-            draw.polygon([(76, 116), (184, 140), (184, 286), (76, 262)], fill=white)
-            draw.polygon([(n - 76, 116), (n - 184, 140), (n - 184, 286), (n - 76, 262)], fill=white)
-        elif name == "manque":
-            for d in (-1, 1):
-                draw.line([(n / 2 - 74, c - 74 * d), (n / 2 + 74, c + 74 * d)], fill=white, width=46)
-        else:
-            draw.rectangle([92, c - 22, 210, c + 22], fill=white)
-            draw.polygon([(196, c - 80), (300, c), (196, c + 80)], fill=white)
-        save(image.resize((96, 96), Image.LANCZOS), f"{OUT}/badges/{name}.png")
 
 
 def path_badges():
@@ -722,6 +688,31 @@ KNIGHT = ("M 318 762 C 318 640 478 600 492 462 C 440 520 372 512 330 536 C 292 5
 LEAF, NIGHT = ((168, 222, 118), (98, 164, 66)), ((38, 52, 58), (20, 28, 33))
 
 
+PLAYERS = """morphy PM bois alekhine AA pierre tal MT rubis spassky BS argent fischer BF diamant karpov AK platine
+kasparov GK or polgar JP legende anand VA emeraude kramnik VK argent carlsen MC diamant caruana FC bronze
+nakamura HN rubis ding DL emeraude gotham GC platine harmon BH legende""".split()
+
+
+def players():
+    """Les grands joueurs : leurs initiales, pas de portrait de vraies personnes."""
+    n = 768
+    font = ImageFont.truetype(ROOT + "/fonts/Outfit.ttf", 300)
+    font.set_variation_by_name("SemiBold")
+    for key, initials, tile in zip(PLAYERS[::3], PLAYERS[1::3], PLAYERS[2::3]):
+        case = Image.open(f"{OUT}/rangs/{tile}-case.png").convert("RGBA")
+        color = case.getpixel((case.width // 2, case.height // 8))[:3]
+        light, dark = (tuple(int(c + (e - c) * k) for c in color) for e, k in ((255, 0.12), (0, 0.42)))
+        image = ramp((n, n), light, dark).convert("RGBA")
+        halo = Image.new("RGBA", (n, n), (0, 0, 0, 0))
+        ImageDraw.Draw(halo).ellipse([-120, -330, n + 120, 400], fill=(255, 255, 255, 30))
+        image = Image.alpha_composite(image, halo)
+        shade = Image.new("RGBA", (n, n), (0, 0, 0, 0))
+        ImageDraw.Draw(shade).text((n / 2, n / 2 + 14), initials, font=font, fill=(0, 0, 0, 120), anchor="mm")
+        image = Image.alpha_composite(image, shade.filter(ImageFilter.GaussianBlur(10)))
+        ImageDraw.Draw(image).text((n / 2, n / 2), initials, font=font, fill=(255, 255, 255, 255), anchor="mm")
+        save(image.resize((256, 256), Image.LANCZOS), f"{OUT}/bots/{key}.png")
+
+
 def outline(path, steps=40):
     tokens, points, i = path.split(), [], 0
     while tokens[i] != "Z":
@@ -792,5 +783,5 @@ def logo():
                   f'<g clip-path="url(#g)" fill="url(#n)">{shape}</g><g clip-path="url(#d)" fill="url(#v)">{shape}</g></g></svg>\n')
 
 
-for step in sys.argv[2:] or ("pieces", "boards", "badges", "portraits", "icon", "logo"):
+for step in sys.argv[2:] or ("pieces", "boards", "badges", "portraits", "players", "icon", "logo"):
     globals()[step]()

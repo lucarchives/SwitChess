@@ -120,6 +120,11 @@ Vous en étiez au coup {0}.	Você estava no lance {0}.
 Une nouvelle partie la remplacera.	Uma nova partida a substituirá.
 Apparence, langue et sons	Aparência, idioma e sons
 PARTIE EN COURS	PARTIDA EM ANDAMENTO
+Onglet	Aba
+Jouer contre son style	Jogar contra seu estilo
+Un bot qui imite ses ouvertures et son style.	Um bot que imita suas aberturas e seu estilo.
+Perdu cette fois. Une revanche ?	Derrota desta vez. Uma revanche?
+Des bots qui imitent leurs ouvertures et leur style, à la force que vous choisissez	Bots que imitam suas aberturas e seu estilo, com a força que escolher
 Il vient d'apprendre les règles. Il avance ce qui lui plaît et oublie souvent ses pièces.	Acabou de aprender as regras. Joga o que quer e muitas vezes esquece as peças.
 Oh, je peux prendre ça !	Oh, isso eu posso capturar!
 J'ai gagné ? Pour de vrai ?	Ganhei? Sério?
@@ -197,3 +202,33 @@ Le cavalier ajoute de la pression sur d4 : les Blancs doivent se décider.	O cav
 N'essayez pas de garder le pion c4 à tout prix : rendez-le et finissez votre développement.	Não tente manter o peão de c4 a todo custo: devolva-o e complete o desenvolvimento.
 On laisse les Blancs bâtir un grand centre, puis on le bombarde avec le fou g7 et le pion c5.	Deixamos as brancas construir um grande centro e depois o bombardeamos com o bispo de g7 e o peão de c5.
 Le cavalier renforce le contrôle de e4.	O cavalo reforça o controle de e4.
+Fou en g5 pour clouer le cavalier f6, puis cavalier en d5 : les Noirs ont du mal à se dégager.	Bispo em g5 para cravar o cavalo de f6, depois cavalo em d5: as pretas têm dificuldade em se liberar.
+Un schéma simple : fou en d3, pions en c3, d4 et e3, puis la poussée e4 qui libère toutes vos pièces.	Um esquema simples: bispo em d3, peões em c3, d4 e e3, depois o avanço e4 que libera todas as peças.
+Prenez en c5, puis poussez e4 : le fou c1 s'ouvre et le centre noir est attaqué. La dame ira en e2.	Capture em c5 e avance e4: o bispo de c1 se abre e o centro preto é atacado. A dama irá para e2.
+Le fou c1 reste enfermé tant que e4 n'est pas joué. N'attendez pas trop, sinon il ne servira à rien.	O bispo de c1 fica fechado enquanto e4 não for jogado. Não espere demais, ou nunca servirá.
+Si le cavalier noir saute en e4, votre fou est attaqué : reculez-le en f4.	Se o cavalo preto saltar para e4, seu bispo está atacado: recue-o para f4.
+Tant qu'un pion occupe c3, le cavalier b1 n'a pas sa meilleure case. Reprenez en d4 pour la libérer.	Enquanto um peão ocupar c3, o cavalo de b1 não tem sua melhor casa. Recapture em d4 para liberá-lar.
+Le fou en b2 surveille tout le centre. On laisse les Noirs s'y installer, puis on l'attaque.	O bispo em b2 vigia todo o centro. Deixamos as pretas se instalarem e depois atacamos.
+N'essayez pas de garder le pion e4 : la tour arrive en e1 et votre roi est encore au centre.	Não tente manter o peão de e4: a torre chega a e1 e seu rei ainda está no centro.
+On laisse le centre aux Blancs pour mieux l'attaquer ensuite, avec le fou g7 et la poussée e5 ou c5.	Deixamos o centro às brancas para atacá-lo depois, com o bispo de g7 e o avanço e5 ou c5.
+Contre le pion en f4 et une attaque directe, ne restez pas passif : frappez vite avec c5 ou e5.	Contra o peão em f4 e um ataque direto, não fique passivo: responda rápido com c5 ou e5.
+Si c4 chasse votre cavalier en b6, surveillez la poussée c5 : il doit toujours garder une case de repli.	Se c4 expulsar seu cavalo para b6, vigie o avanço c5: ele precisa sempre de uma casa de recuo.
+Votre pion d6 est une faiblesse : si les Blancs réussissent la poussée e5, vous êtes en danger.	Seu peão de d6 é uma fraqueza: se as brancas conseguirem o avanço e5, está em perigo.
+Votre fou b7 n'est pas défendu : attention si le cavalier f3 s'en va en découvrant le fou g2.	Seu bispo de b7 não está defendido: atenção se o cavalo de f3 sair e descobrir o bispo de g2.
+Le cavalier blanc rêve de la case d5 : ne le laissez pas s'y installer sans pouvoir l'échanger.	O cavalo branco sonha com a casa d5: não o deixe se instalar ali sem poder trocá-lo.
+Le pion soutient d4 et libère le fou f1.	O peão apoia d4 e libera o bispo de f1.
+Le pion libère l'autre fou.	O peão libera o outro bispo.
+Le gambit : on offre un pion pour aller plus vite.	O gambito: oferecemos um peão para ir mais rápido.
+Le génie américain du XIXe siècle. Il adorait les gambits et les attaques rapides, dont le gambit Evans.	O gênio americano do século XIX. Adorava gambitos e ataques rápidos, como o gambito Evans.
+Champion du monde dès 1927. Il a joué cette défense en 1921, et elle porte son nom depuis.	Campeão do mundo a partir de 1927. Jogou esta defesa em 1921 e desde então ela tem seu nome.
+Le magicien de Riga, champion du monde en 1960. La Benoni lui offrait les positions folles qu'il aimait.	O mago de Riga, campeão do mundo em 1960. A Benoni lhe dava as posições loucas de que gostava.
+Champion du monde en 1972. La Najdorf a été son arme contre e4 pendant presque toute sa carrière.	Campeão do mundo em 1972. A Najdorf foi sua arma contra e4 durante quase toda a carreira.
+Champion du monde de 1975 à 1985. Son jeu patient convenait parfaitement à la Caro-Kann.	Campeão do mundo de 1975 a 1985. Seu jogo paciente combinava na perfeição com a Caro-Kann.
+La plus forte joueuse de l'histoire, numéro 8 mondiale à son sommet. Elle aimait attaquer avec l'est-indienne.	A jogadora mais forte da história, número 8 do mundo nseu auge. Gostava de atacar com a índia do rei.
+Le champion indien, cinq fois champion du monde. L'espagnole l'a accompagné toute sa carrière.	O campeão indiano, cinco vezes campeão do mundo. A espanhola o acompanhou toda a carreira.
+En 2000, sa défense berlinoise a résisté à Kasparov, qui a perdu son titre.	Em 2000, sua defesa berlinense resistiu a Kasparov, que perdeu o título.
+Finaliste du championnat du monde 2018. La défense russe l'a aidé à se qualifier.	Candidato ao título mundial em 2018. A defesa russa o ajudou a se classificar.
+Cinq fois champion des États-Unis et vedette d'Internet. Il joue souvent b3 en partie éclair.	Cinco vezes campeão dos Estados Unidos e estrela da internet. Joga muitas vezes b3 em partidas relâmpago.
+Champion du monde en 2023. Il a gagné la sixième partie du match avec le système de Londres.	Campeão do mundo em 2023. Venceu a sexta partida do match com o sistema Londres.
+Levy Rozman, le professeur d'échecs le plus suivi d'Internet. Il conseille la viennoise aux débutants.	Levy Rozman, o professor de xadrez mais seguido da internet. Recomenda a vienense aos iniciantes.
+L'héroïne de la série Le Jeu de la dame, dont le titre original est justement le gambit dame.	A heroína da série O Gambito da Rainha, que tem o nome desta mesma abertura.

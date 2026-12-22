@@ -1,5 +1,6 @@
 // Accueil, choix du bot, partie à deux, réglages et apparence.
 #include "bots.hpp"
+#include "openings.hpp"
 #include "screens.hpp"
 #include "widgets.hpp"
 
@@ -41,8 +42,12 @@ void chooseSide(App& app, GameSetup& setup, int side) {
 }
 
 void randomBot(App& app) {
+    // Parmi les grands joueurs s'il s'agit de l'un d'eux, à la même force.
     std::string other;
-    do other = bots()[app.random() % bots().size()].key; while (other == app.settings.bot);
+    do {
+        if (isPlayerKey(app.settings.bot)) other = playerKey(famousPlayers()[app.random() % famousPlayers().size()].key, botByKey(app.settings.bot).elo);
+        else other = bots()[app.random() % bots().size()].key;
+    } while (other == app.settings.bot);
     app.settings.bot = other;
     app.settings.save();
     app.audio.play(AudioCue::Notify);
@@ -107,7 +112,7 @@ public:
         const std::pair<const char*, std::string> stats[4] = {
             {"Niveau tactique", std::to_string(app.settings.puzzleRating)}, {"Résolus", std::to_string(app.settings.puzzlesSolved)},
             {"Série", std::to_string(app.settings.puzzleStreak)},
-            {"Bots battus", std::to_string(app.settings.beatenBots.size()) + "/" + std::to_string(bots().size())}};
+            {"Bots battus", std::to_string(beatenCount(app.settings.beatenBots)) + "/" + std::to_string(bots().size())}};
         for (int i = 0; i < 4; ++i) {
             const SDL_Rect box{620 + i * 157, 44, 145, 80};
             card(app, box);
@@ -152,7 +157,7 @@ private:
         const Theme& t = app.theme();
         app.gfx.portrait(bot.key, {hero.x + 24, hero.y + 24, 188, 188}, 34);
         app.gfx.text("VOTRE ADVERSAIRE", hero.x + 232, hero.y + 34, 15, t.accent, Align::Left, true);
-        app.gfx.text(bot.name, hero.x + 232, hero.y + 56, 38, t.text, Align::Left, true, 190);
+        fittedName(app, bot.name, hero.x + 232, hero.y + 56, 38, 190);
         app.gfx.text("Elo " + std::to_string(bot.elo), hero.x + 232, hero.y + 106, 23, t.muted, Align::Left, true);
         app.gfx.paragraph(bot.title, hero.x + 232, hero.y + 144, 190, 19, t.text);
         const Pace& pace = app.settings.botPace;
@@ -187,13 +192,14 @@ private:
     Focus focus_;
 };
 
+// Deux onglets : les bots du jeu, puis les grands joueurs, à la force voulue.
 class BotsScreen : public Screen {
 public:
     void update(App& app, const Input& input) override {
         if (input.action == Action::Back) return app.pop();
         if (first_) {
             first_ = false;
-            for (std::size_t i = 0; i < bots().size(); ++i) if (app.settings.bot == bots()[i].key) focus_.id = static_cast<int>(i);
+            focus_.id = current(app);
         }
         if (input.action == Action::Y || (input.tapped && app.hit(input.x, input.y) == 101)) {
             randomBot(app);
@@ -202,39 +208,42 @@ public:
         }
         const int chosen = focus_.update(app, input);
         if (input.action == Action::X || chosen == 102) return app.push(makePaceScreen(app.settings.botPace));
-        if (focus_.id < static_cast<int>(bots().size())) app.settings.bot = bots()[focus_.id].key;
-        if (chosen >= 200) app.settings.botColor = chosen - 200;
+        const bool other = input.action == Action::L || input.action == Action::R;
+        if (other || (chosen >= TabId && chosen < TabId + 2)) return open(app, other ? !famous(app) : chosen == TabId + 1);
+        if (focus_.id < count(app)) {
+            app.settings.bot = famous(app) ? playerKey(famousPlayers()[focus_.id].key, botByKey(app.settings.bot).elo) : std::string(bots()[focus_.id].key);
+        }
+        if (chosen >= LevelId && chosen < LevelId + 4) app.settings.bot = playerKey(famousPlayers()[current(app)].key, PlayerLevels[chosen - LevelId]);
+        if (chosen >= 200 && chosen < 203) app.settings.botColor = chosen - 200;
         // Au doigt, un portrait sélectionne ; à la manette, A lance la partie.
-        const bool onBot = chosen >= 0 && chosen < static_cast<int>(bots().size()) && !input.tapped;
+        const bool onBot = chosen >= 0 && chosen < count(app) && !input.tapped;
         if (chosen >= 0 || input.action == Action::Plus) app.settings.save();
         if (input.action == Action::Plus || chosen == 100 || onBot) startBotGame(app);
     }
 
     void draw(App& app) override {
         const Theme& t = app.theme();
-        header(app, "Choisissez votre adversaire", say("{0} sur {1}", {plural(app.settings.beatenBots.size(), "bot battu", "bots battus"), std::to_string(bots().size())}));
-        for (std::size_t tier = 0; tier < botTiers().size(); ++tier) {
-            app.gfx.text(botTiers()[tier], 40 + static_cast<int>(tier) * 134 + 63, 102, 18, t.muted, Align::Center, true);
+        header(app, "Choisissez votre adversaire", say("{0} sur {1}", {plural(beatenCount(app.settings.beatenBots), "bot battu", "bots battus"), std::to_string(bots().size())}));
+        static const char* tabs[2] = {"Bots", "Grands joueurs"};
+        for (int i = 0; i < 2; ++i) {
+            const SDL_Rect rect{40 + i * 402, 92, 394, 44};
+            const bool on = famous(app) == (i == 1), focused = focus_.id == TabId + i;
+            app.gfx.round(rect, 14, on ? t.accent : t.raised);
+            if (focused) card(app, rect, true, 14);
+            const int x = rect.x + (rect.w - 40 - app.gfx.textWidth(tabs[i], 20, true)) / 2;
+            app.gfx.image(i == 0 ? "menu/bot" : "rangs/legende", {x, rect.y + 7, 30, 30});
+            app.gfx.text(tabs[i], x + 40, rect.y + 9, 20, focused ? (on ? t.accent : t.text) : on ? t.onAccent : t.text, Align::Left, true);
+            app.zone(rect, TabId + i);
         }
-        for (int i = 0; i < static_cast<int>(bots().size()); ++i) {
-            const BotProfile& bot = bots()[i];
-            const SDL_Rect rect{40 + i / BotsPerTier * 134, 132 + i % BotsPerTier * 176, 126, 168};
-            const bool selected = app.settings.bot == bot.key;
-            card(app, rect, focus_.id == i, 20);
-            if (selected && focus_.id != i) app.gfx.ring(rect, 20, 2, t.accent, t.raised);
-            app.gfx.portrait(bot.key, {rect.x + 13, rect.y + 13, 100, 100}, 20);
-            app.gfx.text(bot.name, rect.x + 63, rect.y + 116, 20, t.text, Align::Center, true, 116);
-            app.gfx.text(std::to_string(bot.elo), rect.x + 63, rect.y + 140, 17, t.muted, Align::Center, true);
-            if (app.settings.beatenBots.count(bot.key) > 0) app.gfx.image("badges/meilleur", {rect.x + 90, rect.y + 6, 30, 30});
-            app.zone(rect, i);
-        }
+        if (famous(app)) drawPlayers(app);
+        else drawBots(app);
 
         const BotProfile& bot = botByKey(app.settings.bot);
         const SDL_Rect panel{856, 102, 384, 552};
         app.gfx.shadow(panel);
         app.gfx.ring(panel, 26, 1, mix(t.card, t.muted, 0.3F), t.card);
         app.gfx.portrait(bot.key, {panel.x + 22, panel.y + 20, 104, 104}, 24);
-        app.gfx.text(bot.name, panel.x + 144, panel.y + 18, 34, t.text, Align::Left, true, 224);
+        fittedName(app, bot.name, panel.x + 144, panel.y + 18, 34, 224);
         app.gfx.text("Elo " + std::to_string(bot.elo), panel.x + 144, panel.y + 62, 22, t.accent, Align::Left, true);
         app.gfx.text(bot.title, panel.x + 144, panel.y + 95, 18, t.muted, Align::Left, false, 228);
         app.gfx.paragraph(bot.description, panel.x + 24, panel.y + 138, 338, 18, t.text, 112);
@@ -246,25 +255,103 @@ public:
                 app.gfx.round({panel.x + 134 + j * 46, y + 7, 40, 10}, 5, j < bot.traits[k] ? t.accent : t.raised);
             }
         }
-        static const char* colors[3] = {"Blancs", "Noirs", "Hasard"};
         for (int k = 0; k < 3; ++k) {
             const SDL_Rect rect{panel.x + 22 + k * 116, panel.y + 420, 108, 48};
-            const bool on = app.settings.botColor == k;
-            app.gfx.round(rect, 14, on ? t.accent : t.raised);
-            if (focus_.id == 200 + k) card(app, rect, true, 14);
-            app.gfx.text(colors[k], rect.x + 54, rect.y + 12, 19, on && focus_.id != 200 + k ? t.onAccent : on ? t.accent : t.text, Align::Center, true);
+            sideButton(app, rect, k, app.settings.botColor == k, focus_.id == 200 + k);
             app.zone(rect, 200 + k);
         }
         paceButton(app, {panel.x + 22, panel.y + 368, 340, 44}, app.settings.botPace, focus_.id == 102, 102);
         const SDL_Rect go{panel.x + 22, panel.y + 477, 340, 58};
         button(app, go, "Jouer", focus_.id == 100, true);
         app.zone(go, 100);
-        footer(app, {{Action::Confirm, "Jouer"}, {Action::X, "Type de partie"}, {Action::Y, "Bot au hasard"}, {Action::Back, "Retour"}});
+        footer(app, {{Action::Confirm, "Jouer"}, {Action::X, "Type de partie"}, {Action::Y, "Bot au hasard"}, {Action::L, "Onglet"}, {Action::Back, "Retour"}});
     }
 
 private:
+    static constexpr int TabId = 400, LevelId = 300;
+
+    static bool famous(const App& app) { return isPlayerKey(app.settings.bot); }
+    static int count(const App& app) { return static_cast<int>(famous(app) ? famousPlayers().size() : bots().size()); }
+
+    static int current(const App& app) {
+        const std::string& key = app.settings.bot;
+        for (int i = 0; i < count(app); ++i) {
+            if (key.substr(0, key.find('@')) == (famous(app) ? famousPlayers()[i].key : bots()[i].key)) return i;
+        }
+        return 0;
+    }
+
+    // Chaque onglet retrouve l'adversaire qu'on y avait choisi.
+    void open(App& app, bool players) {
+        if (players == famous(app)) return;
+        std::swap(app.settings.bot, other_);
+        if (app.settings.bot.empty()) app.settings.bot = players ? playerKey(famousPlayers()[0].key, PlayerLevels[1]) : std::string(bots()[0].key);
+        app.settings.save();
+        focus_.id = current(app);
+    }
+
+    static SDL_Rect cell(int i) { return {40 + i / 3 * 134, 168 + i % 3 * 164, 126, 156}; }
+
+    void drawCell(App& app, int i, const BotProfile& bot) {
+        const Theme& t = app.theme();
+        const SDL_Rect rect = cell(i);
+        card(app, rect, focus_.id == i, 20);
+        if (app.settings.bot == bot.key && focus_.id != i) app.gfx.ring(rect, 20, 2, t.accent, t.raised);
+        app.gfx.portrait(bot.key, {rect.x + 17, rect.y + 10, 92, 92}, 19);
+        if (app.settings.beatenBots.count(bot.key) > 0) app.gfx.image("badges/meilleur", {rect.x + 90, rect.y + 6, 30, 30});
+        app.zone(rect, i);
+    }
+
+    void drawBots(App& app) {
+        const Theme& t = app.theme();
+        for (std::size_t tier = 0; tier < botTiers().size(); ++tier) {
+            app.gfx.text(botTiers()[tier], 40 + static_cast<int>(tier) * 134 + 63, 142, 18, t.muted, Align::Center, true, 128);
+        }
+        for (int i = 0; i < static_cast<int>(bots().size()); ++i) {
+            const BotProfile& bot = bots()[i];
+            const SDL_Rect rect = cell(i);
+            drawCell(app, i, bot);
+            app.gfx.text(bot.name, rect.x + 63, rect.y + 105, 20, t.text, Align::Center, true, 116);
+            app.gfx.text(std::to_string(bot.elo), rect.x + 63, rect.y + 130, 17, t.muted, Align::Center, true);
+        }
+    }
+
+    void drawPlayers(App& app) {
+        const Theme& t = app.theme();
+        app.gfx.text("Des bots qui imitent leurs ouvertures et leur style, à la force que vous choisissez", 42, 142, 17, t.muted, Align::Left, false, 796);
+        const int level = botByKey(app.settings.bot).elo;
+        for (int i = 0; i < static_cast<int>(famousPlayers().size()); ++i) {
+            const SDL_Rect rect = cell(i);
+            drawCell(app, i, botByKey(playerKey(famousPlayers()[i].key, level)));
+            // Le prénom au-dessus du nom.
+            const std::string name = tr(famousPlayers()[i].name);
+            std::size_t cut = std::string::npos, width = 0;
+            for (const std::string space : {" ", "・", "·"}) {
+                if (cut != std::string::npos) break;
+                cut = name.find(space);
+                width = space.size();
+            }
+            if (cut == std::string::npos) {
+                app.gfx.text(name, rect.x + 63, rect.y + 115, 19, t.text, Align::Center, true, 118);
+                continue;
+            }
+            app.gfx.text(name.substr(0, cut), rect.x + 63, rect.y + 104, 16, t.muted, Align::Center, false, 118);
+            app.gfx.text(name.substr(cut + width), rect.x + 63, rect.y + 125, 19, t.text, Align::Center, true, 118);
+        }
+        app.gfx.text("Force", 773, 340, 18, t.muted, Align::Center, true, 126);
+        for (int k = 0; k < 4; ++k) {
+            const SDL_Rect rect{710, 368 + k * 72, 126, 64};
+            const bool on = level == PlayerLevels[k], focused = focus_.id == LevelId + k;
+            app.gfx.round(rect, 14, on ? t.accent : t.raised);
+            if (focused) card(app, rect, true, 14);
+            app.gfx.text(std::to_string(PlayerLevels[k]), rect.x + 63, rect.y + 17, 24, focused ? (on ? t.accent : t.text) : on ? t.onAccent : t.text, Align::Center, true);
+            app.zone(rect, LevelId + k);
+        }
+    }
+
     Focus focus_;
     bool first_ = true;
+    std::string other_;  // l'adversaire choisi dans l'autre onglet
 };
 
 class HotseatScreen : public Screen {
@@ -319,13 +406,9 @@ public:
                               : "Posez la console entre vous ou passez-la à chaque coup : touchez une pièce puis sa case, ou faites-la glisser. La manette reste active, commune aux deux joueurs.",
                           42, 486, 720, 18, t.muted, 150);
         app.gfx.text("Couleur du joueur 1", 42, 370, 18, t.muted, Align::Left, true);
-        static const char* colors[3] = {"Blancs", "Noirs", "Hasard"};
         for (int k = 0; k < 3; ++k) {
             const SDL_Rect rect{40 + k * 124, 402, 116, 62};
-            const bool on = app.settings.hotseatSide == k;
-            app.gfx.round(rect, 14, on ? t.accent : t.raised);
-            if (focus_.id == 200 + k) card(app, rect, true, 14);
-            app.gfx.text(colors[k], rect.x + 58, rect.y + 18, 20, on && focus_.id != 200 + k ? t.onAccent : on ? t.accent : t.text, Align::Center, true);
+            sideButton(app, rect, k, app.settings.hotseatSide == k, focus_.id == 200 + k);
             app.zone(rect, 200 + k);
         }
         app.gfx.text("Commandes", 436, 370, 18, t.muted, Align::Left, true);
@@ -573,7 +656,7 @@ public:
         row(app, 4, 4, "Coups possibles", s.legalMoves ? "Affichés" : "Masqués", "Points sur les cases où la pièce peut aller");
         const SDL_Rect about{40, 550, 1200, 104};
         app.gfx.round(about, 18, t.card);
-        app.gfx.text("SwitChess 2.2, par lucarchives", about.x + 24, about.y + 14, 21, t.text, Align::Left, true);
+        app.gfx.text("SwitChess 2.3, par lucarchives", about.x + 24, about.y + 14, 21, t.text, Align::Left, true);
         app.gfx.text("Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).",
                      about.x + 24, about.y + 45, 16, t.muted, Align::Left, false, about.w - 48);
         app.gfx.text("Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.",
@@ -585,9 +668,11 @@ private:
     void row(App& app, int line, int id, const std::string& label, const std::string& value, const std::string& detail) {
         const Theme& t = app.theme();
         const SDL_Rect rect{40, 104 + line * 88, 1200, 78};
+        static const char* icons[5] = {"reglages/langue", "reglages/sons", "reglages/notation", "reglages/coordonnees", "entrainement/coups"};
         card(app, rect, focus_.id == id, 18);
-        app.gfx.text(label, rect.x + 24, rect.y + 14, 22, t.text, Align::Left, true, 600);
-        app.gfx.text(detail, rect.x + 24, rect.y + 43, 17, t.muted, Align::Left, false, 600);
+        app.gfx.image(icons[line], {rect.x + 15, rect.y + 14, 50, 50});
+        app.gfx.text(label, rect.x + 82, rect.y + 14, 22, t.text, Align::Left, true, 600);
+        app.gfx.text(detail, rect.x + 82, rect.y + 43, 17, t.muted, Align::Left, false, 600);
         app.gfx.text(value, rect.x + rect.w - 28, rect.y + 25, 22, t.accent, Align::Right, true, 520);
         app.zone(rect, id);
     }

@@ -75,8 +75,9 @@ public:
         for (int i = 0; i < static_cast<int>(themes.size()); ++i) {
             const SDL_Rect rect{380 + i % 2 * 436, 104 + i / 2 * 68, 424, 60};
             card(app, rect, focus_.id == i, 15);
-            app.gfx.text(themes[i].name, rect.x + 20, rect.y + 7, 21, i == 0 ? t.accent : t.text, Align::Left, true);
-            app.gfx.text(themes[i].description, rect.x + 20, rect.y + 34, 16, t.muted, Align::Left, false, 384);
+            app.gfx.image(std::string("themes/") + (i == 0 ? "adapte" : themes[i].key), {rect.x + 9, rect.y + 8, 44, 44});
+            app.gfx.text(themes[i].name, rect.x + 66, rect.y + 7, 21, i == 0 ? t.accent : t.text, Align::Left, true);
+            app.gfx.text(themes[i].description, rect.x + 66, rect.y + 34, 16, t.muted, Align::Left, false, 346);
             app.zone(rect, i);
         }
         footer(app, {{Action::Confirm, "Commencer"}, {Action::X, "Ce thème sur Lichess"}, {Action::Back, "Retour"}});

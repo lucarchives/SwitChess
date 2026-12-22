@@ -5,8 +5,6 @@
 
 namespace {
 
-using chess::Color;
-using chess::PieceType;
 
 class TrainingScreen : public Screen {
 public:
@@ -29,20 +27,13 @@ public:
         header(app, "Entraînement", "Les aides restent modifiables pendant la partie");
         app.gfx.text("Vous jouez", 42, 104, 18, t.muted, Align::Left, true);
         static const char* sides[4] = {"Blancs", "Noirs", "Hasard", "Les deux"};
+        static const char* icons[4] = {"blancs", "noirs", "hasard", "deux"};
         for (int i = 0; i < 4; ++i) {
             static constexpr int order[4] = {0, 1, 3, 2};
             const SDL_Rect rect{40 + i * 122, 132, 114, 150};
             const bool on = app.settings.trainSide == order[i];
             card(app, rect, focus_.id == i, 20);
-            app.gfx.round({rect.x + 13, rect.y + 16, 88, 88}, 18, app.gfx.darkSquare());
-            if (i < 2) {
-                app.gfx.piece({PieceType::King, i == 0 ? Color::White : Color::Black}, {rect.x + 21, rect.y + 23, 72, 72});
-            } else if (i == 2) {
-                app.gfx.text("?", rect.x + 57, rect.y + 25, 54, SDL_Color{250, 250, 250, 255}, Align::Center, true);
-            } else {
-                app.gfx.piece({PieceType::King, Color::White}, {rect.x + 13, rect.y + 34, 50, 50});
-                app.gfx.piece({PieceType::King, Color::Black}, {rect.x + 51, rect.y + 34, 50, 50});
-            }
+            app.gfx.image(std::string("entrainement/") + icons[i], {rect.x + 13, rect.y + 16, 88, 88});
             app.gfx.text(sides[i], rect.x + 57, rect.y + 113, 19, on ? t.accent : t.text, Align::Center, true);
             if (on) app.gfx.image("badges/bon", {rect.x + rect.w - 26, rect.y - 5, 30, 30});
             app.zone(rect, i);
@@ -57,7 +48,7 @@ public:
         } else {
             const BotProfile& bot = botByKey(app.settings.bot);
             app.gfx.portrait(bot.key, {box.x + 18, box.y + 18, 136, 136}, 26);
-            app.gfx.text(bot.name, box.x + 174, box.y + 26, 30, t.text, Align::Left, true, 170);
+            fittedName(app, bot.name, box.x + 174, box.y + 26, 30, 170);
             app.gfx.text("Elo " + std::to_string(bot.elo), box.x + 174, box.y + 68, 21, t.accent, Align::Left, true);
             app.gfx.paragraph(bot.title, box.x + 174, box.y + 102, 172, 17, t.muted);
             const std::pair<const char*, SDL_Rect> controls[3] = {{"<", {box.x + 350, box.y + 28, 54, 54}}, {">", {box.x + 412, box.y + 28, 54, 54}},
@@ -79,12 +70,14 @@ public:
             {"Meilleurs coups", "Les trois meilleurs coups selon Stockfish"},
             {"Pré-coups", "Préparez vos coups pendant que l'adversaire réfléchit"},
         };
+        static const char* marks[AidCount] = {"bilan", "coups", "menaces", "conseils", "pre-coups"};
         for (int i = 0; i < AidCount; ++i) {
             const SDL_Rect rect{560, 132 + i * 99, 680, 90};
             const bool on = app.settings.trainAids[i];
             card(app, rect, focus_.id == Aids + i, 18);
-            app.gfx.text(aids[i].first, rect.x + 24, rect.y + 17, 23, t.text, Align::Left, true);
-            app.gfx.text(aids[i].second, rect.x + 24, rect.y + 51, 17, t.muted, Align::Left, false, 540);
+            app.gfx.image(std::string("entrainement/") + marks[i], {rect.x + 16, rect.y + 14, 62, 62});
+            app.gfx.text(aids[i].first, rect.x + 96, rect.y + 17, 23, t.text, Align::Left, true);
+            app.gfx.text(aids[i].second, rect.x + 96, rect.y + 51, 17, t.muted, Align::Left, false, 482);
             const SDL_Rect track{rect.x + rect.w - 86, rect.y + 28, 62, 34};
             app.gfx.round(track, 17, on ? t.accent : mix(t.card, t.muted, 0.35F));
             app.gfx.circle(track.x + (on ? 45 : 17), track.y + 17, 12, on ? t.onAccent : t.card);
@@ -99,10 +92,13 @@ private:
 
     static void cycle(App& app, int step) {
         if (app.settings.trainSide == 2) return;
-        const int count = static_cast<int>(bots().size());
+        // Parmi les bots, ou parmi les grands joueurs à la même force.
+        const bool famous = isPlayerKey(app.settings.bot);
+        const auto& list = famous ? players() : bots();
+        const int count = static_cast<int>(list.size()), stride = famous ? 4 : 1;
         int index = 0;
-        for (int i = 0; i < count; ++i) if (app.settings.bot == bots()[i].key) index = i;
-        app.settings.bot = bots()[(index + step + count) % count].key;
+        for (int i = 0; i < count; ++i) if (app.settings.bot == list[i].key) index = i;
+        app.settings.bot = list[(index + step * stride + count) % count].key;
         app.settings.save();
     }
 

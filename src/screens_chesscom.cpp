@@ -235,8 +235,7 @@ private:
         const SDL_Rect box{240, 150, 800, 430};
         app.gfx.shadow(box);
         app.gfx.round(box, 26, t.card);
-        app.gfx.round({588, 184, 104, 104}, 30, t.dark);
-        app.gfx.piece({chess::PieceType::Queen, Color::White}, {596, 192, 88, 88});
+        app.gfx.image("menu/chesscom", {588, 184, 104, 104});
         const bool missing = app.settings.chesscomUser.empty();
         const bool failed = !client.error().empty();
         app.gfx.text(missing ? "Retrouvez votre compte chess.com" : failed ? "Impossible d'ouvrir ce profil" : "Chargement du profil...",

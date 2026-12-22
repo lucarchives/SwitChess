@@ -43,7 +43,7 @@ public:
             const bool open = levelOpen(s, i * LevelsPerRank);
             card(app, rect, focus_.id == 100 + i, 18);
             if (i == rank_ && focus_.id != 100 + i) app.gfx.ring(rect, 18, 2, t.accent, t.raised);
-            medal(app, i, rect.x + 55, rect.y + 46, 32, open);
+            medal(app, i, rect.x + 55, rect.y + 44, 33, open);
             app.gfx.text(rank.name, rect.x + 55, rect.y + 86, 17, open ? t.text : t.muted, Align::Center, true, 105);
             app.zone(rect, 100 + i);
         }
@@ -60,13 +60,19 @@ public:
             const int level = rank_ * LevelsPerRank + i, stars = s.levelStars(level);
             const SDL_Point at = place(i);
             const bool open = levelOpen(s, level), selected = level == level_;
-            if (selected) app.gfx.circle(at.x, at.y, 46, t.text);
-            app.gfx.circle(at.x, at.y, selected ? 41 : 38, open ? mix(ranks()[rank_].color, {0, 0, 0, 255}, 0.35F) : mix(t.raised, {0, 0, 0, 255}, 0.25F));
-            app.gfx.circle(at.x, at.y - 3, selected ? 38 : 35, open ? ranks()[rank_].color : t.raised);
-            if (open) app.gfx.text(std::to_string(i + 1), at.x, at.y - 23, 32, {30, 28, 34, 255}, Align::Center, true);
-            else app.gfx.image("badges/cadenas", {at.x - 17, at.y - 21, 34, 34});
+            const SDL_Rect tile{at.x - 38, at.y - 38, 76, 76};
+            if (selected) app.gfx.round({at.x - 44, at.y - 44, 88, 88}, 27, t.text);
+            if (open) {
+                app.gfx.image(std::string("rangs/") + ranks()[rank_].icon + "-case", tile);
+                // Ombre sous le numéro : il reste lisible sur les rangs clairs.
+                app.gfx.text(std::to_string(i + 1), at.x + 1, at.y - 19, 32, {0, 0, 0, 90}, Align::Center, true);
+                app.gfx.text(std::to_string(i + 1), at.x, at.y - 21, 32, {255, 255, 255, 255}, Align::Center, true);
+            } else {
+                app.gfx.round(tile, 22, mix(t.raised, t.muted, 0.12F));
+                app.gfx.image("badges/cadenas", {at.x - 17, at.y - 18, 34, 34});
+            }
             for (int k = 0; k < 3; ++k) {
-                app.gfx.image(k < stars ? "badges/etoile" : "badges/etoile-vide", {at.x - 36 + k * 25, at.y + 46 - (k == 1 ? -4 : 0), 22, 22}, open && (k < stars || t.card.r < 128) ? 255 : 90);
+                app.gfx.image(k < stars ? "badges/etoile" : "badges/etoile-vide", {at.x - 36 + k * 25, at.y + 48 - (k == 1 ? -4 : 0), 22, 22}, open && (k < stars || t.card.r < 128) ? 255 : 90);
             }
             app.zone({at.x - 48, at.y - 48, 96, 120}, i);
         }
@@ -74,7 +80,7 @@ public:
         const SDL_Rect info{40, 530, 1200, 122};
         app.gfx.round(info, 22, t.card);
         const bool open = levelOpen(s, level_);
-        medal(app, rank_, info.x + 66, info.y + 61, 40, open);
+        medal(app, rank_, info.x + 66, info.y + 61, 42, open);
         app.gfx.text(levelName(level_), info.x + 130, info.y + 16, 28, t.text, Align::Left, true);
         app.gfx.text(say("Difficulté {0}", {std::to_string(levelRating(level_))}), info.x + 130, info.y + 54, 19, t.accent, Align::Left, true);
         app.gfx.text(open ? "5 problèmes. Trouvez-en au moins 3 du premier coup pour débloquer la suite, 5 pour trois étoiles."
@@ -101,14 +107,11 @@ private:
 }  // namespace
 
 void medal(App& app, int rank, int x, int y, int radius, bool open) {
-    const Theme& t = app.theme();
-    const SDL_Color base = open ? ranks()[rank].color : t.raised;
-    app.gfx.circle(x, y + 2, radius, mix(base, {0, 0, 0, 255}, 0.45F));
-    app.gfx.circle(x, y, radius, mix(base, {255, 255, 255, 255}, open ? 0.35F : 0.05F));
-    app.gfx.circle(x, y, radius - radius / 8, base);
-    const int side = radius * 3 / 2;
-    if (open) app.gfx.piece({ranks()[rank].piece, chess::Color::White}, {x - side / 2, y - side / 2, side, side});
-    else app.gfx.image("badges/cadenas", {x - side / 3, y - side / 3, side * 2 / 3, side * 2 / 3});
+    app.gfx.image(std::string("rangs/") + ranks()[rank].icon, {x - radius, y - radius, radius * 2, radius * 2}, open ? 255 : 105);
+    if (open) return;
+    const int corner = radius * 5 / 7, size = radius * 2 / 5;
+    app.gfx.circle(x + corner, y + corner, size, app.theme().card);
+    app.gfx.image("badges/cadenas", {x + corner - size * 3 / 4, y + corner - size * 3 / 4, size * 3 / 2, size * 3 / 2});
 }
 
 std::unique_ptr<Screen> makePathScreen() { return std::make_unique<PathScreen>(); }

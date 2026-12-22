@@ -1,10 +1,12 @@
 #include "bots.hpp"
 
 #include "notation.hpp"
+#include "openings.hpp"
 #include "strong_engine.hpp"
 
 #include <algorithm>
 #include <cmath>
+#include <deque>
 
 const std::vector<const char*>& botTiers() {
     static const std::vector<const char*> list = {"Débutants", "Amateurs", "Club", "Confirmés", "Experts", "Maîtres"};
@@ -113,8 +115,110 @@ const std::vector<BotProfile>& bots() {
     return list;
 }
 
+namespace {
+
+struct Master {
+    int traits[4];
+    chess::Style style;
+    int greed, queen, storm, checks;
+    std::vector<const char*> white, black;
+};
+
+// Leurs ouvertures favorites et leur façon de jouer, dans l'ordre de famousPlayers().
+const std::vector<Master>& masters() {
+    // style : attaque, abri, mobilité, pions, échanges, cavaliers
+    static const std::vector<Master> list = {
+        {{5, 2, 5, 3}, {210, 80, 170, 60, -10, 0}, -10, 0, 0, 12,
+         {"e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Ba5 d4", "e4 e5 Nf3 d6 d4", "e4 e5 f4 exf4 Nf3 g5", "e4 c5 d4 cxd4 Nf3", "e4 e6 d4 d5 exd5"},
+         {"e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6", "e4 e5 f4 exf4 Nf3 g5", "d4 f5"}},
+        {{5, 3, 5, 4}, {180, 100, 140, 100, -6, 0}, 0, 0, 4, 8,
+         {"d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3", "e4 e6 d4 d5 Nc3 Bb4 a3", "e4 e5 Nf3 Nc6 Bb5 a6 Ba4"},
+         {"e4 Nf6 e5 Nd5 d4 d6 c4 Nb6", "e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4", "d4 Nf6 c4 e6 Nc3 Bb4", "d4 d5 c4 dxc4 Nf3 a6"}},
+        {{5, 1, 5, 3}, {240, 70, 160, 60, -14, 10}, -12, 0, 6, 14,
+         {"e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Bg5", "e4 c6 d4 d5 Nc3 dxe4 Nxe4 Bf5 Ng3 Bg6", "e4 e6 d4 d5 Nc3", "e4 e5 Nf3 Nc6 Bb5 a6 Ba4"},
+         {"d4 Nf6 c4 c5 d5 e6 Nc3 exd5 cxd5 d6 e4 g6", "d4 Nf6 c4 c5 d5 e6 Nc3 exd5 cxd5 d6 Nf3 g6", "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6"}},
+        {{4, 4, 4, 4}, {150, 120, 120, 100, -2, 0}, 0, 0, 2, 6,
+         {"e4 e5 f4 exf4 Nf3", "e4 c5 Nc3 Nc6 g3", "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 f3"},
+         {"e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 O-O", "d4 d5 c4 e6 Nc3 Be7 Nf3 Nf6", "d4 Nf6 c4 e6 Nf3 b6"}},
+        {{5, 4, 5, 5}, {150, 120, 150, 120, 0, 0}, 0, 0, 0, 4,
+         {"e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Bc4", "e4 e5 Nf3 Nc6 Bb5 a6 Bxc6 dxc6 O-O", "e4 c6 Nc3 d5 Nf3", "e4 e6 d4 d5 Nc3"},
+         {"e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Bg5 e6 f4 Qb6", "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O", "c4 Nf6 Nc3 g6"}},
+        {{2, 5, 3, 5}, {70, 170, 130, 170, 4, 0}, 0, 0, -4, 0,
+         {"d4 Nf6 c4 e6 Nf3 b6 g3", "e4 e6 d4 d5 Nd2", "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be2", "c4 e5 Nc3 Nf6 g3"},
+         {"e4 c6 d4 d5 Nc3 dxe4 Nxe4 Nd7", "e4 c6 d4 d5 exd5 cxd5", "e4 c6 d4 d5 e5 Bf5", "d4 Nf6 c4 e6 Nf3 b6 g3 Ba6"}},
+        {{5, 3, 5, 5}, {200, 100, 170, 90, -8, 0}, 0, 0, 2, 8,
+         {"e4 e5 Nf3 Nc6 d4 exd4 Nxd4", "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be3", "e4 c6 d4 d5 e5", "d4 d5 c4 e6 Nc3 Nf6 cxd5"},
+         {"e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6", "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5"}},
+        {{5, 3, 5, 3}, {210, 90, 150, 80, -10, 0}, 0, 0, 6, 10,
+         {"e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be3 e6 g4", "e4 e5 Nf3 Nc6 Bb5 a6 Ba4", "e4 e6 d4 d5 Nc3 Nf6 Bg5"},
+         {"d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5", "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nc6", "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6"}},
+        {{4, 4, 5, 4}, {140, 120, 150, 100, 0, 15}, 0, 0, 0, 4,
+         {"e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1", "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be3", "e4 c6 d4 d5 e5 Bf5 Nf3"},
+         {"e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7", "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6", "d4 d5 c4 c6 Nf3 Nf6 Nc3 e6"}},
+        {{3, 5, 4, 5}, {90, 160, 130, 150, 6, 0}, 0, 0, 0, 0,
+         {"d4 Nf6 c4 e6 g3 d5 Bg2", "d4 d5 c4 c6 Nf3 Nf6 Nc3", "Nf3 Nf6 c4 g6 Nc3"},
+         {"e4 e5 Nf3 Nc6 Bb5 Nf6 O-O Nxe4 d4 Nd6 Bxc6 dxc6 dxe5 Nf5 Qxd8+ Kxd8", "e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4", "d4 d5 c4 c6 Nf3 Nf6 Nc3 e6"}},
+        {{4, 5, 4, 5}, {110, 140, 150, 140, 5, 0}, 0, 0, 0, 0,
+         {"e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 d3", "d4 Nf6 Nf3 d5 Bf4", "e4 c5 Nf3 d6 Bb5+", "c4 e5 g3"},
+         {"e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e5 Ndb5 d6", "e4 e5 Nf3 Nc6 Bb5 Nf6", "d4 Nf6 c4 e6 Nc3 Bb4", "d4 d5 c4 e6 Nf3 Nf6"}},
+        {{4, 4, 5, 4}, {120, 130, 140, 120, 0, 0}, 0, 0, 0, 2,
+         {"e4 c5 Nf3 Nc6 Bb5", "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6", "e4 e6 d4 d5 Nc3", "d4 d5 c4 e6 Nc3 Nf6 cxd5"},
+         {"e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 d4 d5", "d4 Nf6 c4 e6 Nf3 d5", "d4 Nf6 c4 g6 Nc3 d5"}},
+        {{5, 3, 5, 3}, {170, 100, 170, 80, -4, 0}, 4, 0, 4, 8,
+         {"b3 e5 Bb2 Nc6 e3", "b3 d5 Bb2 Nf6 e3", "b3 Nf6 Bb2"},
+         {"d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5", "e4 e5 Nf3 Nc6 Bb5 Nf6", "e4 c6 d4 d5", "d4 f5"}},
+        {{3, 5, 4, 5}, {100, 150, 130, 140, 0, 0}, 0, 0, 0, 0,
+         {"d4 d5 Bf4 Nf6 e3 c5 c3", "d4 Nf6 Nf3 d5 Bf4 c5 e3", "c4 e5 Nc3 Nf6"},
+         {"e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7", "e4 e6 d4 d5", "d4 Nf6 c4 e6 Nf3 d5"}},
+        {{4, 3, 4, 3}, {160, 110, 120, 90, 0, 0}, 4, 0, 2, 8,
+         {"e4 e5 Nc3 Nf6 f4", "e4 e5 Nc3 Nc6 Bc4", "e4 c5 c3", "d4 d5 Bf4"},
+         {"e4 c6 d4 d5 e5 Bf5", "e4 c6 d4 d5 Nc3 dxe4 Nxe4 Bf5", "e4 c6 d4 d5 exd5 cxd5", "d4 Nf6 c4 g6 Nc3 Bg7"}},
+        {{5, 3, 4, 4}, {170, 100, 140, 100, -6, 0}, 0, 0, 0, 6,
+         {"d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3", "d4 d5 c4 dxc4 Nf3", "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6"},
+         {"d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7", "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6", "e4 c6 d4 d5 Nc3 dxe4 Nxe4 Nd7"}},
+    };
+    return list;
+}
+
+struct Strength { int depth; long nodes; int noise, bookPlies; };
+constexpr Strength Strengths[4] = {{3, 5000, 84, 6}, {5, 16000, 62, 8}, {8, 60000, 32, 12}, {0, 60000, 0, 14}};
+
+}  // namespace
+
+std::string playerKey(const std::string& player, int level) { return player + "@" + std::to_string(level); }
+bool isPlayerKey(const std::string& key) { return key.find('@') != std::string::npos; }
+
+std::size_t beatenCount(const std::set<std::string>& beaten) {
+    return static_cast<std::size_t>(std::count_if(beaten.begin(), beaten.end(), [](const std::string& key) { return !isPlayerKey(key); }));
+}
+
+const std::vector<BotProfile>& players() {
+    static std::deque<std::string> keys;  // adresses stables pour BotProfile::key
+    static const std::vector<BotProfile> list = [] {
+        std::vector<BotProfile> made;
+        for (std::size_t i = 0; i < famousPlayers().size(); ++i) {
+            const FamousPlayer& player = famousPlayers()[i];
+            const Master& master = masters()[i];
+            for (int k = 0; k < 4; ++k) {
+                const Strength& force = Strengths[k];
+                keys.push_back(playerKey(player.key, PlayerLevels[k]));
+                // Des répliques neutres : on ne fait pas parler de vraies personnes.
+                BotProfile bot{keys.back().c_str(), player.name, PlayerLevels[k], player.opening, player.story, {},
+                               master.style, force.depth, force.nodes, force.noise,
+                               master.greed, master.queen, master.storm, master.checks, force.bookPlies, master.white, master.black,
+                               "Un bot qui imite ses ouvertures et son style.", "Une pièce de prise !", "Échec au roi !",
+                               "Perdu cette fois. Une revanche ?", "Victoire ! Très belle partie.", true};
+                std::copy(std::begin(master.traits), std::end(master.traits), bot.traits);
+                made.push_back(bot);
+            }
+        }
+        return made;
+    }();
+    return list;
+}
+
 const BotProfile& botByKey(const std::string& key) {
-    for (const BotProfile& bot : bots()) {
+    for (const BotProfile& bot : isPlayerKey(key) ? players() : bots()) {
         if (key == bot.key) return bot;
     }
     return bots().front();
@@ -144,10 +248,31 @@ std::optional<chess::Move> botMove(chess::Engine& engine, const BotProfile& bot,
         request.moves = game.moves;
         request.nodes = bot.nodes;
         request.milliseconds = milliseconds;
-        request.elo = bot.elo > 2850 ? 0 : bot.elo;
+        request.elo = bot.styled || bot.elo > 2850 ? 0 : bot.elo;
+        request.lines = bot.styled ? 5 : 1;
         const std::vector<chess::RootMove> found = strong::analyse(request, stop);
         if (found.empty()) return std::nullopt;
-        return found.front().move;
+        if (!bot.styled || chess::isMate(found.front().score)) return found.front().move;
+        // Parmi les coups qui se valent, celui qui ressemble le plus au joueur.
+        const bool white = position.sideToMove == chess::Color::White;
+        const chess::RootMove* chosen = &found.front();
+        int top = -chess::MateScore;
+        for (const chess::RootMove& root : found) {
+            if (root.score < found.front().score - 35) continue;
+            chess::Position next = position;
+            chess::Undo undo;
+            chess::makeMove(next, root.move, undo);
+            // Après le coup, l'évaluation est vue de l'adversaire.
+            const int taste = chess::evaluate(next, {}, {}) - chess::evaluate(next, white ? bot.style : chess::Style{}, white ? chess::Style{} : bot.style);
+            int value = root.score + std::clamp(taste, -30, 30) + static_cast<int>(random() % 9);
+            if (chess::isInCheck(next, next.sideToMove)) value += bot.checks;
+            if (position.squares[root.move.from].type == PieceType::Pawn) value += bot.storm;
+            if (value > top) {
+                top = value;
+                chosen = &root;
+            }
+        }
+        return chosen->move;
     }
     chess::Limits limits;
     limits.depth = bot.depth;

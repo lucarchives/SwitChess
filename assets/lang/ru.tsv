@@ -664,7 +664,7 @@ Lettres et chiffres dans les cases	Буквы и цифры на полях
 Affichés	Показаны
 Masqués	Скрыты
 Points sur les cases où la pièce peut aller	Точки на полях, куда может пойти фигура
-SwitChess 2.2, par lucarchives	SwitChess 2.2, автор lucarchives
+SwitChess 2.3, par lucarchives	SwitChess 2.3, автор lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	На основе Chess NX от DanyBOMB (MIT). Разбор и боты-мастера: Stockfish 11 (GPLv3). Фигуры: по мотивам Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Свободная программа по лицензии GPLv3. Неофициальный проект, не связан с Nintendo, Chess.com и Lichess.
 Modifier	Изменить
@@ -797,6 +797,15 @@ PARTIE EN COURS	ТЕКУЩАЯ ПАРТИЯ
 Coup {0}	Ход {0}
 Général	Общие
 Jouer contre un bot	Играть против бота
+Force	Сила
+Onglet	Вкладка
+Jouer contre son style	Сыграть против этого стиля
+Un bot qui imite ses ouvertures et son style.	Бот, который подражает дебютам и стилю.
+Une pièce de prise !	Фигура взята!
+Échec au roi !	Шах!
+Perdu cette fois. Une revanche ?	На этот раз поражение. Реванш?
+Victoire ! Très belle partie.	Победа! Очень красивая партия.
+Des bots qui imitent leurs ouvertures et leur style, à la force que vous choisissez	Боты, которые подражают их дебютам и стилю, с выбранной вами силой
 Débutants	Новички
 Amateurs	Любители
 Club	Клуб
@@ -1420,3 +1429,139 @@ Les deux fous se font face de loin.	Два слона смотрят друг н
 Le roi est à l'abri : place à l'attaque.	Король в безопасности: пора атаковать.
 Jouez d6 puis la dame en e8 pour préparer e5. Ensuite, avancez vos pions f et g contre le roi blanc.	Играйте d6, затем ферзь на e8, готовя e5. Потом двигайте пешки f и g на белого короля.
 f5 affaiblit la diagonale qui mène à g8 : surveillez les échecs de la dame ou du fou sur cette ligne.	f5 ослабляет диагональ к полю g8: берегитесь шахов ферзём или слоном по этой линии.
+Quatre cavaliers	Дебют четырёх коней
+Système Colle	Система Колле
+Attaque Trompowsky	Атака Тромповского
+Sicilienne Alapine	Сицилианская, вариант Алапина
+Attaque Larsen	Дебют Ларсена
+Gambit danois	Северный гамбит
+Défense berlinoise	Берлинская защита
+Défense Pirc	Защита Пирца
+Défense Alekhine	Защита Алехина
+Benoni moderne	Современный Бенони
+Défense ouest-indienne	Новоиндийская защита
+Sicilienne Sveshnikov	Сицилианская, вариант Свешникова
+Chaque camp sort d'abord ses cavaliers. Des coups naturels et peu de pièges : parfait pour débuter.	Обе стороны сначала выводят коней. Естественные ходы и мало ловушек: отлично для начала.
+Fou en g5 pour clouer le cavalier f6, puis cavalier en d5 : les Noirs ont du mal à se dégager.	Слон на g5, чтобы связать коня f6, затем конь на d5: чёрным трудно освободиться.
+Ne prenez pas e5 dès que le cavalier noir sort en f6 : celui de c6 reprendrait, et vous perdriez une pièce.	Не берите на e5, как только чёрный конь вышел на f6: конь c6 побьёт, и вы потеряете фигуру.
+Un schéma simple : fou en d3, pions en c3, d4 et e3, puis la poussée e4 qui libère toutes vos pièces.	Простая расстановка: слон на d3, пешки на c3, d4 и e3, затем ход e4, который освобождает все фигуры.
+Prenez en c5, puis poussez e4 : le fou c1 s'ouvre et le centre noir est attaqué. La dame ira en e2.	Возьмите на c5 и сыграйте e4: слон c1 откроется, а чёрный центр под ударом. Ферзь пойдёт на e2.
+Le fou c1 reste enfermé tant que e4 n'est pas joué. N'attendez pas trop, sinon il ne servira à rien.	Слон c1 заперт, пока не сыграно e4. Не ждите слишком долго, иначе он так и не поможет.
+On évite la théorie : le fou sort en g5 avant même les cavaliers.	Мы обходим теорию: слон выходит на g5 ещё раньше коней.
+Dame en d2, grand roque, puis avancez les pions f et g. Votre avance de développement vaut bien le fou.	Ферзь на d2, длинная рокировка, затем двигайте пешки f и g. Ваш перевес в развитии стоит слона.
+Si le cavalier noir saute en e4, votre fou est attaqué : reculez-le en f4.	Если чёрный конь прыгнет на e4, ваш слон под боем: отведите его на f4.
+Contre la sicilienne, on prépare d4 avec c3 pour bâtir un vrai centre, en évitant presque toute la théorie.	Против сицилианской готовим d4 ходом c3, чтобы построить настоящий центр и обойти почти всю теорию.
+Fou en c4 contre le cavalier d5, roque, puis dame en e2 pour tenir e5.	Слон на c4 против коня d5, рокировка, затем ферзь на e2, чтобы держать e5.
+Tant qu'un pion occupe c3, le cavalier b1 n'a pas sa meilleure case. Reprenez en d4 pour la libérer.	Пока пешка стоит на c3, у коня b1 нет лучшего поля. Побейте на d4, чтобы его освободить.
+Le fou en b2 surveille tout le centre. On laisse les Noirs s'y installer, puis on l'attaque.	Слон на b2 следит за всем центром. Мы даём чёрным занять его, а потом атакуем.
+Cavalier en f3, roque, puis visez e5 : c'est la case que toutes vos pièces attaquent.	Конь на f3, рокировка, затем цельтесь в e5: это поле атакуют все ваши фигуры.
+Après f4, la dame noire peut donner échec en h4 : répondez pion en g3, sans paniquer.	После f4 чёрный ферзь может дать шах на h4: спокойно ответьте пешкой на g3.
+On donne deux pions pour ouvrir deux diagonales à nos fous contre le roi noir.	Мы отдаём две пешки, чтобы открыть нашим слонам две диагонали против чёрного короля.
+Cavalier en f3, roque, dame en b3 : toutes vos pièces attaquent f7 et g7.	Конь на f3, рокировка, ферзь на b3: все ваши фигуры атакуют f7 и g7.
+Les Noirs peuvent rendre un pion avec d5 pour échanger les dames : la partie devient égale, sans attaque.	Чёрные могут вернуть пешку ходом d5 и разменять ферзей: игра становится равной, без атаки.
+On échange vite les dames pour atteindre une fin de partie très difficile à percer : le fameux mur de Berlin.	Мы рано меняем ферзей и получаем эндшпиль, который очень трудно пробить: знаменитую Берлинскую стену.
+Roi en e8 ou c8, gardez vos deux fous et freinez les pions blancs avec le cavalier et le pion h5.	Король на e8 или c8, берегите двух слонов и сдерживайте белые пешки конём и пешкой h5.
+N'essayez pas de garder le pion e4 : la tour arrive en e1 et votre roi est encore au centre.	Не пытайтесь удержать пешку e4: ладья придёт на e1, а ваш король ещё в центре.
+On laisse le centre aux Blancs pour mieux l'attaquer ensuite, avec le fou g7 et la poussée e5 ou c5.	Мы отдаём центр белым, чтобы атаковать его позже слоном g7 и ходом e5 или c5.
+Cavalier b8 en d7 ou fou en g4, puis poussez e5. À l'aile dame, b5 gagne de l'espace.	Конь b8 на d7 или слон на g4, затем e5. На ферзевом фланге b5 захватывает пространство.
+Contre le pion en f4 et une attaque directe, ne restez pas passif : frappez vite avec c5 ou e5.	Против пешки на f4 и прямой атаки не будьте пассивны: быстро бейте ходом c5 или e5.
+On attire les pions blancs en avant, puis on les attaque : plus ils avancent, plus ils sont fragiles.	Мы заманиваем белые пешки вперёд, а потом атакуем: чем дальше они идут, тем слабее становятся.
+Roquez, sortez le cavalier en c6 et faites pression sur d4 et e5.	Рокируйте, выведите коня на c6 и давите на d4 и e5.
+Si c4 chasse votre cavalier en b6, surveillez la poussée c5 : il doit toujours garder une case de repli.	Если c4 прогонит коня на b6, следите за ходом c5: у него всегда должно быть поле для отхода.
+Un jeu déséquilibré : les Blancs ont le centre, vous avez la grande diagonale et plus de pions à l'aile dame.	Несимметричная игра: у белых центр, у вас длинная диагональ и больше пешек на ферзевом фланге.
+Roquez, tour en e8 contre e4, puis a6 et b5 pour faire avancer vos pions.	Рокировка, ладья на e8 против e4, затем a6 и b5, чтобы двинуть пешки.
+Votre pion d6 est une faiblesse : si les Blancs réussissent la poussée e5, vous êtes en danger.	Ваша пешка d6 слаба: если белым удастся ход e5, вы в опасности.
+Le fou en b7 contrôle e4 sans engager de pion au centre. Une défense calme et très solide.	Слон на b7 держит e4, не занимая центр пешками. Спокойная и очень надёжная защита.
+Cavalier en e4, puis d5 ou f5 pour tenir cette case. Le cavalier b8 ira en d7.	Конь на e4, затем d5 или f5, чтобы удержать это поле. Конь b8 пойдёт на d7.
+Votre fou b7 n'est pas défendu : attention si le cavalier f3 s'en va en découvrant le fou g2.	Ваш слон b7 не защищён: осторожно, если конь f3 уйдёт и откроет слона g2.
+On accepte une case faible en d5 en échange d'un jeu très actif : pièces rapides et beaucoup d'espace.	Мы соглашаемся на слабое поле d5 ради очень активной игры: быстрые фигуры и много пространства.
+Fou en e7, roque, puis poussez f5 pour attaquer le centre blanc.	Слон на e7, рокировка, затем f5, чтобы атаковать белый центр.
+Le cavalier blanc rêve de la case d5 : ne le laissez pas s'y installer sans pouvoir l'échanger.	Белый конь мечтает о поле d5: не давайте ему там закрепиться, если не можете его разменять.
+Les quatre cavaliers sont sortis : la position est symétrique.	Все четыре коня вышли: позиция симметрична.
+Le fou met la pression sur le cavalier qui défend e5.	Слон давит на коня, который защищает e5.
+Le pion soutient d4 et libère le fou f1.	Пешка поддерживает d4 и освобождает слона f1.
+Ce cavalier prépare la poussée e4.	Этот конь готовит ход e4.
+Les Noirs surveillent e5 à leur tour.	Чёрные тоже следят за e5.
+Le fou sort dès le deuxième coup et menace d'abîmer les pions noirs.	Слон выходит уже вторым ходом и грозит испортить чёрные пешки.
+On prend tout le centre.	Мы занимаем весь центр.
+Les Noirs demandent au fou de se décider.	Чёрные просят слона определиться.
+On échange : les Noirs ont deux fous, mais on garde le centre.	Мы меняемся: у чёрных два слона, зато центр наш.
+La dame reprend sans abîmer les pions.	Ферзь бьёт, не портя пешек.
+Le cavalier sort et soutient d4.	Конь выходит и поддерживает d4.
+Les Noirs empêchent la poussée e5.	Чёрные не дают сыграть e5.
+La sicilienne : les Noirs contrôlent d4 depuis le côté.	Сицилианская: чёрные держат d4 сбоку.
+Les Noirs échangent au centre.	Чёрные меняются в центре.
+On se développe avant de reprendre.	Сначала развиваемся, потом отбиваем.
+Le pion reprend : le centre est à nous.	Пешка отбивает: центр наш.
+Les Noirs attaquent aussitôt e5.	Чёрные сразу атакуют e5.
+Le pion b ouvre la grande diagonale au fou.	Пешка b открывает слону длинную диагональ.
+Le fou attaque e5 de loin.	Слон издалека атакует e5.
+Le pion libère l'autre fou.	Пешка освобождает другого слона.
+Les Noirs défendent encore e5.	Чёрные ещё раз защищают e5.
+On ouvre le centre sans attendre.	Мы сразу вскрываем центр.
+Le gambit : on offre un pion pour aller plus vite.	Гамбит: предлагаем пешку, чтобы играть быстрее.
+Les Noirs prennent un deuxième pion.	Чёрные берут вторую пешку.
+Les deux fous visent le roi noir : c'est tout l'intérêt du gambit.	Оба слона смотрят на чёрного короля: в этом весь смысл гамбита.
+On prend le pion, mais il faudra bientôt le rendre.	Берём пешку, но скоро её придётся вернуть.
+Le cavalier recule en attaquant le fou.	Конь отходит с нападением на слона.
+Les Blancs échangent leur fou contre le cavalier.	Белые меняют слона на коня.
+Le pion reprend et ouvre la diagonale du fou c8.	Пешка отбивает и открывает диагональ слона c8.
+Les Blancs récupèrent leur pion.	Белые возвращают пешку.
+Le cavalier trouve une bonne case.	Конь находит хорошее поле.
+Les Blancs échangent les dames.	Белые меняют ферзей.
+Le roi ne peut plus roquer, mais sans les dames il ne craint presque rien.	Король больше не может рокировать, но без ферзей ему почти нечего бояться.
+Le pion contrôle d5 et prépare b5.	Пешка держит d5 и готовит b5.
+On provoque le pion e4 dès le premier coup.	Мы дразним пешку e4 с первого хода.
+On attaque le pion avancé.	Мы атакуем продвинутую пешку.
+Les Blancs défendent e5.	Белые защищают e5.
+On prépare le roque.	Готовим рокировку.
+On attaque d4 par le côté.	Атакуем d4 сбоку.
+Les Blancs avancent et gagnent de l'espace.	Белые идут вперёд и захватывают пространство.
+On attaque aussitôt d5.	Сразу атакуем d5.
+Les Blancs soutiennent d5.	Белые поддерживают d5.
+On échange pour ouvrir la colonne e.	Меняемся, чтобы открыть линию e.
+Les Blancs reprennent.	Белые отбивают.
+Les Blancs évitent le clouage en b4.	Белые избегают связки на b4.
+On prépare le fou en b7.	Готовим слона на b7.
+Le fou contrôle e4 de loin.	Слон издалека держит e4.
+Un cavalier de plus contre d4.	Ещё один конь против d4.
+Le coup clé : on chasse le cavalier et on prend de l'espace.	Ключевой ход: прогоняем коня и захватываем пространство.
+Le cavalier vise d6.	Конь смотрит на d6.
+On protège d6.	Защищаем d6.
+On chasse le cavalier.	Прогоняем коня.
+Le cavalier recule au bord.	Конь отходит на край.
+On gagne de l'espace et on menace une fourchette en b4.	Захватываем пространство и грозим вилкой на b4.
+Paul Morphy	Пол Морфи
+Alexandre Alekhine	Александр Алехин
+Mikhaïl Tal	Михаил Таль
+Boris Spassky	Борис Спасский
+Bobby Fischer	Бобби Фишер
+Anatoli Karpov	Анатолий Карпов
+Garry Kasparov	Гарри Каспаров
+Judit Polgár	Юдит Полгар
+Viswanathan Anand	Вишванатан Ананд
+Vladimir Kramnik	Владимир Крамник
+Magnus Carlsen	Магнус Карлсен
+Fabiano Caruana	Фабиано Каруана
+Hikaru Nakamura	Хикару Накамура
+Ding Liren	Дин Лижэнь
+GothamChess	GothamChess
+Beth Harmon	Бет Хармон
+Le génie américain du XIXe siècle. Il adorait les gambits et les attaques rapides, dont le gambit Evans.	Американский гений XIX века. Обожал гамбиты и быстрые атаки, в том числе гамбит Эванса.
+Champion du monde dès 1927. Il a joué cette défense en 1921, et elle porte son nom depuis.	Чемпион мира с 1927 года. Сыграл эту защиту в 1921 году, и с тех пор она носит его имя.
+Le magicien de Riga, champion du monde en 1960. La Benoni lui offrait les positions folles qu'il aimait.	Волшебник из Риги, чемпион мира 1960 года. Бенони давала ему безумные позиции, которые он любил.
+Champion du monde en 1969. En 1960, il a battu Bobby Fischer avec le gambit du roi.	Чемпион мира 1969 года. В 1960 году победил Бобби Фишера королевским гамбитом.
+Champion du monde en 1972. La Najdorf a été son arme contre e4 pendant presque toute sa carrière.	Чемпион мира 1972 года. Вариант Найдорфа был его оружием против e4 почти всю карьеру.
+Champion du monde de 1975 à 1985. Son jeu patient convenait parfaitement à la Caro-Kann.	Чемпион мира с 1975 по 1985 год. Его терпеливой игре идеально подходила защита Каро-Канн.
+Champion du monde en 1985. Il a remis l'écossaise à la mode en la jouant contre Karpov en 1990.	Чемпион мира 1985 года. Вернул моду на шотландскую партию, сыграв её против Карпова в 1990 году.
+La plus forte joueuse de l'histoire, numéro 8 mondiale à son sommet. Elle aimait attaquer avec l'est-indienne.	Сильнейшая шахматистка в истории, на пике восьмая в мире. Любила атаковать в староиндийской защите.
+Le champion indien, cinq fois champion du monde. L'espagnole l'a accompagné toute sa carrière.	Индийский чемпион, пятикратный чемпион мира. Испанская партия сопровождала его всю карьеру.
+En 2000, sa défense berlinoise a résisté à Kasparov, qui a perdu son titre.	В 2000 году его берлинская защита устояла против Каспарова, и тот потерял титул.
+Champion du monde de 2013 à 2023. Il a choisi la Sveshnikov contre Caruana en 2018.	Чемпион мира с 2013 по 2023 год. В 2018 году выбрал вариант Свешникова против Каруаны.
+Finaliste du championnat du monde 2018. La défense russe l'a aidé à se qualifier.	Претендент на мировой титул в 2018 году. Русская партия помогла ему отобраться.
+Cinq fois champion des États-Unis et vedette d'Internet. Il joue souvent b3 en partie éclair.	Пятикратный чемпион США и звезда интернета. В блице часто играет b3.
+Champion du monde en 2023. Il a gagné la sixième partie du match avec le système de Londres.	Чемпион мира 2023 года. Выиграл шестую партию матча лондонской системой.
+Levy Rozman, le professeur d'échecs le plus suivi d'Internet. Il conseille la viennoise aux débutants.	Леви Розман, самый популярный учитель шахмат в интернете. Советует новичкам венскую партию.
+L'héroïne de la série Le Jeu de la dame, dont le titre original est justement le gambit dame.	Героиня сериала «Ход королевы», оригинальное название которого и есть ферзевый гамбит.
+Grands joueurs	Великие игроки
+L'adversaire peut aussi jouer	Соперник может сыграть и так

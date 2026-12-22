@@ -15,7 +15,7 @@ constexpr int PuzzlesPerLevel = 5;
 struct Rank {
     const char* name;
     SDL_Color color;
-    chess::PieceType piece;
+    const char* icon;  // assets/images/rangs
 };
 const std::vector<Rank>& ranks();
 

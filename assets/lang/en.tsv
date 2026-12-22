@@ -664,7 +664,7 @@ Lettres et chiffres dans les cases	Letters and numbers in the squares
 Affichés	Shown
 Masqués	Hidden
 Points sur les cases où la pièce peut aller	Dots on the squares the piece can reach
-SwitChess 2.2, par lucarchives	SwitChess 2.2, by lucarchives
+SwitChess 2.3, par lucarchives	SwitChess 2.3, by lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Based on Chess NX by DanyBOMB (MIT). Review and Master bots: Stockfish 11 (GPLv3). Pieces: after Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Free software under the GPLv3 license. Unofficial project, not affiliated with Nintendo, Chess.com or Lichess.
 Modifier	Change
@@ -797,6 +797,15 @@ PARTIE EN COURS	GAME IN PROGRESS
 Coup {0}	Move {0}
 Général	General
 Jouer contre un bot	Play against a bot
+Force	Strength
+Onglet	Tab
+Jouer contre son style	Play against this style
+Un bot qui imite ses ouvertures et son style.	A bot imitating these openings and this style.
+Une pièce de prise !	A piece is captured!
+Échec au roi !	Check!
+Perdu cette fois. Une revanche ?	Lost this time. A rematch?
+Victoire ! Très belle partie.	Victory! A very fine game.
+Des bots qui imitent leurs ouvertures et leur style, à la force que vous choisissez	Bots imitating their openings and style, at the strength you choose
 Débutants	Beginners
 Amateurs	Amateurs
 Club	Club
@@ -1420,3 +1429,139 @@ Les deux fous se font face de loin.	The two bishops face each other from afar.
 Le roi est à l'abri : place à l'attaque.	The king is safe: time to attack.
 Jouez d6 puis la dame en e8 pour préparer e5. Ensuite, avancez vos pions f et g contre le roi blanc.	Play d6 then the queen to e8 to prepare e5. Then advance your f- and g-pawns against the white king.
 f5 affaiblit la diagonale qui mène à g8 : surveillez les échecs de la dame ou du fou sur cette ligne.	f5 weakens the diagonal leading to g8: watch for queen or bishop checks along that line.
+Quatre cavaliers	Four Knights Game
+Système Colle	Colle System
+Attaque Trompowsky	Trompowsky Attack
+Sicilienne Alapine	Alapin Sicilian
+Attaque Larsen	Larsen's Opening
+Gambit danois	Danish Gambit
+Défense berlinoise	Berlin Defense
+Défense Pirc	Pirc Defense
+Défense Alekhine	Alekhine's Defense
+Benoni moderne	Modern Benoni
+Défense ouest-indienne	Queen's Indian Defense
+Sicilienne Sveshnikov	Sveshnikov Sicilian
+Chaque camp sort d'abord ses cavaliers. Des coups naturels et peu de pièges : parfait pour débuter.	Both sides bring out their knights first. Natural moves and few traps: perfect for beginners.
+Fou en g5 pour clouer le cavalier f6, puis cavalier en d5 : les Noirs ont du mal à se dégager.	Bishop to g5 to pin the f6 knight, then knight to d5: Black has a hard time breaking free.
+Ne prenez pas e5 dès que le cavalier noir sort en f6 : celui de c6 reprendrait, et vous perdriez une pièce.	Don't take e5 as soon as Black's knight reaches f6: the c6 knight would recapture and you would lose a piece.
+Un schéma simple : fou en d3, pions en c3, d4 et e3, puis la poussée e4 qui libère toutes vos pièces.	A simple setup: bishop on d3, pawns on c3, d4 and e3, then the e4 push that frees all your pieces.
+Prenez en c5, puis poussez e4 : le fou c1 s'ouvre et le centre noir est attaqué. La dame ira en e2.	Take on c5, then push e4: the c1 bishop opens up and Black's center is under attack. The queen goes to e2.
+Le fou c1 reste enfermé tant que e4 n'est pas joué. N'attendez pas trop, sinon il ne servira à rien.	The c1 bishop stays locked in until e4 is played. Don't wait too long or it will never help you.
+On évite la théorie : le fou sort en g5 avant même les cavaliers.	We avoid theory: the bishop goes to g5 even before the knights.
+Dame en d2, grand roque, puis avancez les pions f et g. Votre avance de développement vaut bien le fou.	Queen to d2, castle queenside, then advance the f and g pawns. Your lead in development is worth the bishop.
+Si le cavalier noir saute en e4, votre fou est attaqué : reculez-le en f4.	If Black's knight jumps to e4, your bishop is attacked: move it back to f4.
+Contre la sicilienne, on prépare d4 avec c3 pour bâtir un vrai centre, en évitant presque toute la théorie.	Against the Sicilian, we prepare d4 with c3 to build a real center and avoid almost all the theory.
+Fou en c4 contre le cavalier d5, roque, puis dame en e2 pour tenir e5.	Bishop to c4 against the d5 knight, castle, then queen to e2 to hold e5.
+Tant qu'un pion occupe c3, le cavalier b1 n'a pas sa meilleure case. Reprenez en d4 pour la libérer.	While a pawn sits on c3, the b1 knight lacks its best square. Recapture on d4 to free it.
+Le fou en b2 surveille tout le centre. On laisse les Noirs s'y installer, puis on l'attaque.	The bishop on b2 watches the whole center. We let Black settle there, then attack it.
+Cavalier en f3, roque, puis visez e5 : c'est la case que toutes vos pièces attaquent.	Knight to f3, castle, then aim at e5: it is the square all your pieces attack.
+Après f4, la dame noire peut donner échec en h4 : répondez pion en g3, sans paniquer.	After f4, Black's queen can check on h4: answer calmly with the pawn to g3.
+On donne deux pions pour ouvrir deux diagonales à nos fous contre le roi noir.	We give up two pawns to open two diagonals for our bishops against the black king.
+Cavalier en f3, roque, dame en b3 : toutes vos pièces attaquent f7 et g7.	Knight to f3, castle, queen to b3: all your pieces attack f7 and g7.
+Les Noirs peuvent rendre un pion avec d5 pour échanger les dames : la partie devient égale, sans attaque.	Black can give back a pawn with d5 to trade queens: the game becomes equal, with no attack.
+On échange vite les dames pour atteindre une fin de partie très difficile à percer : le fameux mur de Berlin.	We trade queens early to reach an endgame that is very hard to crack: the famous Berlin Wall.
+Roi en e8 ou c8, gardez vos deux fous et freinez les pions blancs avec le cavalier et le pion h5.	King to e8 or c8, keep both bishops and hold back White's pawns with the knight and the h5 pawn.
+N'essayez pas de garder le pion e4 : la tour arrive en e1 et votre roi est encore au centre.	Don't try to keep the e4 pawn: the rook comes to e1 and your king is still in the center.
+On laisse le centre aux Blancs pour mieux l'attaquer ensuite, avec le fou g7 et la poussée e5 ou c5.	We leave the center to White to attack it later, with the g7 bishop and the e5 or c5 push.
+Cavalier b8 en d7 ou fou en g4, puis poussez e5. À l'aile dame, b5 gagne de l'espace.	Knight b8 to d7 or bishop to g4, then push e5. On the queenside, b5 gains space.
+Contre le pion en f4 et une attaque directe, ne restez pas passif : frappez vite avec c5 ou e5.	Against a pawn on f4 and a direct attack, don't stay passive: strike quickly with c5 or e5.
+On attire les pions blancs en avant, puis on les attaque : plus ils avancent, plus ils sont fragiles.	We lure White's pawns forward, then attack them: the further they go, the weaker they get.
+Roquez, sortez le cavalier en c6 et faites pression sur d4 et e5.	Castle, bring the knight to c6 and put pressure on d4 and e5.
+Si c4 chasse votre cavalier en b6, surveillez la poussée c5 : il doit toujours garder une case de repli.	If c4 chases your knight to b6, watch for the c5 push: it must always have a retreat square.
+Un jeu déséquilibré : les Blancs ont le centre, vous avez la grande diagonale et plus de pions à l'aile dame.	An unbalanced game: White has the center, you have the long diagonal and more pawns on the queenside.
+Roquez, tour en e8 contre e4, puis a6 et b5 pour faire avancer vos pions.	Castle, rook to e8 against e4, then a6 and b5 to advance your pawns.
+Votre pion d6 est une faiblesse : si les Blancs réussissent la poussée e5, vous êtes en danger.	Your d6 pawn is a weakness: if White manages to push e5, you are in danger.
+Le fou en b7 contrôle e4 sans engager de pion au centre. Une défense calme et très solide.	The bishop on b7 controls e4 without committing a pawn to the center. A calm and very solid defense.
+Cavalier en e4, puis d5 ou f5 pour tenir cette case. Le cavalier b8 ira en d7.	Knight to e4, then d5 or f5 to hold that square. The b8 knight goes to d7.
+Votre fou b7 n'est pas défendu : attention si le cavalier f3 s'en va en découvrant le fou g2.	Your b7 bishop is undefended: watch out if the f3 knight moves away and uncovers the g2 bishop.
+On accepte une case faible en d5 en échange d'un jeu très actif : pièces rapides et beaucoup d'espace.	We accept a weak square on d5 in return for very active play: fast pieces and plenty of space.
+Fou en e7, roque, puis poussez f5 pour attaquer le centre blanc.	Bishop to e7, castle, then push f5 to attack White's center.
+Le cavalier blanc rêve de la case d5 : ne le laissez pas s'y installer sans pouvoir l'échanger.	White's knight dreams of the d5 square: don't let it settle there unless you can trade it.
+Les quatre cavaliers sont sortis : la position est symétrique.	All four knights are out: the position is symmetrical.
+Le fou met la pression sur le cavalier qui défend e5.	The bishop puts pressure on the knight defending e5.
+Le pion soutient d4 et libère le fou f1.	The pawn supports d4 and frees the f1 bishop.
+Ce cavalier prépare la poussée e4.	This knight prepares the e4 push.
+Les Noirs surveillent e5 à leur tour.	Black watches e5 in turn.
+Le fou sort dès le deuxième coup et menace d'abîmer les pions noirs.	The bishop comes out on move two and threatens to damage Black's pawns.
+On prend tout le centre.	We take the whole center.
+Les Noirs demandent au fou de se décider.	Black asks the bishop to decide.
+On échange : les Noirs ont deux fous, mais on garde le centre.	We trade: Black has two bishops, but we keep the center.
+La dame reprend sans abîmer les pions.	The queen recaptures without damaging the pawns.
+Le cavalier sort et soutient d4.	The knight comes out and supports d4.
+Les Noirs empêchent la poussée e5.	Black prevents the e5 push.
+La sicilienne : les Noirs contrôlent d4 depuis le côté.	The Sicilian: Black controls d4 from the side.
+Les Noirs échangent au centre.	Black trades in the center.
+On se développe avant de reprendre.	We develop before recapturing.
+Le pion reprend : le centre est à nous.	The pawn recaptures: the center is ours.
+Les Noirs attaquent aussitôt e5.	Black attacks e5 right away.
+Le pion b ouvre la grande diagonale au fou.	The b pawn opens the long diagonal for the bishop.
+Le fou attaque e5 de loin.	The bishop attacks e5 from afar.
+Le pion libère l'autre fou.	The pawn frees the other bishop.
+Les Noirs défendent encore e5.	Black defends e5 again.
+On ouvre le centre sans attendre.	We open the center without waiting.
+Le gambit : on offre un pion pour aller plus vite.	The gambit: we offer a pawn to go faster.
+Les Noirs prennent un deuxième pion.	Black takes a second pawn.
+Les deux fous visent le roi noir : c'est tout l'intérêt du gambit.	Both bishops aim at the black king: that is the whole point of the gambit.
+On prend le pion, mais il faudra bientôt le rendre.	We take the pawn, but it will soon have to be returned.
+Le cavalier recule en attaquant le fou.	The knight retreats while attacking the bishop.
+Les Blancs échangent leur fou contre le cavalier.	White trades the bishop for the knight.
+Le pion reprend et ouvre la diagonale du fou c8.	The pawn recaptures and opens the c8 bishop's diagonal.
+Les Blancs récupèrent leur pion.	White wins the pawn back.
+Le cavalier trouve une bonne case.	The knight finds a good square.
+Les Blancs échangent les dames.	White trades queens.
+Le roi ne peut plus roquer, mais sans les dames il ne craint presque rien.	The king can no longer castle, but without queens it has little to fear.
+Le pion contrôle d5 et prépare b5.	The pawn controls d5 and prepares b5.
+On provoque le pion e4 dès le premier coup.	We provoke the e4 pawn from move one.
+On attaque le pion avancé.	We attack the advanced pawn.
+Les Blancs défendent e5.	White defends e5.
+On prépare le roque.	We prepare to castle.
+On attaque d4 par le côté.	We attack d4 from the side.
+Les Blancs avancent et gagnent de l'espace.	White advances and gains space.
+On attaque aussitôt d5.	We attack d5 right away.
+Les Blancs soutiennent d5.	White supports d5.
+On échange pour ouvrir la colonne e.	We trade to open the e-file.
+Les Blancs reprennent.	White recaptures.
+Les Blancs évitent le clouage en b4.	White avoids the pin on b4.
+On prépare le fou en b7.	We prepare the bishop on b7.
+Le fou contrôle e4 de loin.	The bishop controls e4 from afar.
+Un cavalier de plus contre d4.	One more knight against d4.
+Le coup clé : on chasse le cavalier et on prend de l'espace.	The key move: we chase the knight and gain space.
+Le cavalier vise d6.	The knight aims at d6.
+On protège d6.	We protect d6.
+On chasse le cavalier.	We chase the knight.
+Le cavalier recule au bord.	The knight retreats to the edge.
+On gagne de l'espace et on menace une fourchette en b4.	We gain space and threaten a fork on b4.
+Paul Morphy	Paul Morphy
+Alexandre Alekhine	Alexander Alekhine
+Mikhaïl Tal	Mikhail Tal
+Boris Spassky	Boris Spassky
+Bobby Fischer	Bobby Fischer
+Anatoli Karpov	Anatoly Karpov
+Garry Kasparov	Garry Kasparov
+Judit Polgár	Judit Polgár
+Viswanathan Anand	Viswanathan Anand
+Vladimir Kramnik	Vladimir Kramnik
+Magnus Carlsen	Magnus Carlsen
+Fabiano Caruana	Fabiano Caruana
+Hikaru Nakamura	Hikaru Nakamura
+Ding Liren	Ding Liren
+GothamChess	GothamChess
+Beth Harmon	Beth Harmon
+Le génie américain du XIXe siècle. Il adorait les gambits et les attaques rapides, dont le gambit Evans.	The American genius of the 19th century. He loved gambits and quick attacks, including the Evans Gambit.
+Champion du monde dès 1927. Il a joué cette défense en 1921, et elle porte son nom depuis.	World champion from 1927. He played this defense in 1921, and it has carried his name ever since.
+Le magicien de Riga, champion du monde en 1960. La Benoni lui offrait les positions folles qu'il aimait.	The Magician from Riga, world champion in 1960. The Benoni gave him the wild positions he loved.
+Champion du monde en 1969. En 1960, il a battu Bobby Fischer avec le gambit du roi.	World champion in 1969. In 1960 he beat Bobby Fischer with the King's Gambit.
+Champion du monde en 1972. La Najdorf a été son arme contre e4 pendant presque toute sa carrière.	World champion in 1972. The Najdorf was his weapon against e4 for almost his whole career.
+Champion du monde de 1975 à 1985. Son jeu patient convenait parfaitement à la Caro-Kann.	World champion from 1975 to 1985. His patient style suited the Caro-Kann perfectly.
+Champion du monde en 1985. Il a remis l'écossaise à la mode en la jouant contre Karpov en 1990.	World champion in 1985. He brought the Scotch back into fashion by playing it against Karpov in 1990.
+La plus forte joueuse de l'histoire, numéro 8 mondiale à son sommet. Elle aimait attaquer avec l'est-indienne.	The strongest woman player in history, number 8 in the world at her peak. She loved attacking with the King's Indian.
+Le champion indien, cinq fois champion du monde. L'espagnole l'a accompagné toute sa carrière.	The Indian champion, five times world champion. The Ruy Lopez has been with him all his career.
+En 2000, sa défense berlinoise a résisté à Kasparov, qui a perdu son titre.	In 2000, his Berlin Defense held firm against Kasparov, who lost his title.
+Champion du monde de 2013 à 2023. Il a choisi la Sveshnikov contre Caruana en 2018.	World champion from 2013 to 2023. He chose the Sveshnikov against Caruana in 2018.
+Finaliste du championnat du monde 2018. La défense russe l'a aidé à se qualifier.	World championship challenger in 2018. The Petrov Defense helped him qualify.
+Cinq fois champion des États-Unis et vedette d'Internet. Il joue souvent b3 en partie éclair.	Five-time US champion and Internet star. He often plays b3 in blitz games.
+Champion du monde en 2023. Il a gagné la sixième partie du match avec le système de Londres.	World champion in 2023. He won the sixth game of the match with the London System.
+Levy Rozman, le professeur d'échecs le plus suivi d'Internet. Il conseille la viennoise aux débutants.	Levy Rozman, the most followed chess teacher on the Internet. He recommends the Vienna to beginners.
+L'héroïne de la série Le Jeu de la dame, dont le titre original est justement le gambit dame.	The heroine of the series The Queen's Gambit, named after this very opening.
+Grands joueurs	Famous players
+L'adversaire peut aussi jouer	Your opponent can also play

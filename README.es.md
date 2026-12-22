@@ -25,6 +25,8 @@ las lecciones, los problemas y el análisis completo funcionan sin conexión; Ch
 
 - **18 bots** de 250 a 3000 Elo, cada uno con su personaje, su repertorio de aperturas y su estilo de juego.
   Los tres Maestros juegan con Stockfish 11.
+- **16 grandes jugadores**, de Morphy a Carlsen: bots que imitan sus aperturas y su estilo de juego, con 1200, 1600,
+  2000 o 2600 Elo.
 - **Dos jugadores en la misma consola**, con la pantalla táctil o con **un Joy-Con cada uno**. El tablero queda
   fijo o gira hacia quien mueve.
 - **Un reloj para cada jugador**: 3, 5, 10, 20 o 30 minutos, o sin límite, contra los bots y entre dos.
@@ -37,6 +39,7 @@ las lecciones, los problemas y el análisis completo funcionan sin conexión; Ch
 - **Deshacer una jugada** con X contra un bot, en el entrenamiento y entre dos.
 - **Al azar**: color o bot por sorteo, que se repite en cada revancha.
 
+![Jugar contra los grandes jugadores](apercu/14-grands-joueurs.png)
 ![Partida entre dos](apercu/11-a-deux.png)
 ![Tipo de partida, blitz y Chess960](apercu/13-modes.png)
 
@@ -45,7 +48,7 @@ las lecciones, los problemas y el análisis completo funcionan sin conexión; Ch
 - **Entrenamiento en directo** con blancas, negras o ambas: cada jugada se valora al momento, con las jugadas
   posibles, las amenazas, las mejores jugadas y las jugadas anticipadas. Cada ayuda se puede desactivar durante la partida.
 - **24 lecciones interactivas**: bases, táctica, mates, estrategia, finales y método.
-- **24 lecciones de aperturas** que explican cada jugada, y un explorador con 3865 variantes.
+- **36 lecciones de aperturas**, 18 por color, que explican cada jugada, la apertura de 16 grandes jugadores y un explorador con 3865 variantes.
 - **Problemas**: 100 niveles de dificultad creciente y 4676 posiciones sin conexión.
 - **Lichess y Chess.com en línea**: problemas del día, problemas de Lichess sin límite y por tema, y 273
   ejercicios de Lichess para resolver contra Stockfish.
@@ -86,7 +89,7 @@ tarjeta SD (`switch/ChessSkins`).
 
 Hace falta una Switch que ya ejecute homebrew.
 
-1. Descarga `SwitChess-2.2.0.zip` desde la [última versión publicada](https://github.com/lucarchives/SwitChess/releases/latest), o [compílalo](#compilación).
+1. Descarga `SwitChess-2.3.0.zip` desde la [última versión publicada](https://github.com/lucarchives/SwitChess/releases/latest), o [compílalo](#compilación).
 2. Extráelo en la raíz de la tarjeta SD. La aplicación queda en `switch/switchess.nro`.
 3. Abre **SwitChess** desde el Homebrew Menu.
 
@@ -133,7 +136,7 @@ Solo hace falta Docker.
 ```
 
 El script compila la aplicación, ejecuta las pruebas y crea `dist/switchess.nro` y el paquete para la tarjeta SD,
-`dist/SwitChess-2.2.0.zip`.
+`dist/SwitChess-2.3.0.zip`.
 
 | Carpeta | Contenido |
 | --- | --- |

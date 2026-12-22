@@ -664,7 +664,7 @@ Lettres et chiffres dans les cases	Letras y números en las casillas
 Affichés	Visibles
 Masqués	Ocultos
 Points sur les cases où la pièce peut aller	Puntos en las casillas a las que puede ir la pieza
-SwitChess 2.2, par lucarchives	SwitChess 2.2, por lucarchives
+SwitChess 2.3, par lucarchives	SwitChess 2.3, por lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Basado en Chess NX de DanyBOMB (MIT). Análisis y bots Maestros: Stockfish 11 (GPLv3). Piezas: a partir de Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Software libre bajo licencia GPLv3. Proyecto no oficial, sin relación con Nintendo, Chess.com ni Lichess.
 Modifier	Cambiar
@@ -797,6 +797,15 @@ PARTIE EN COURS	PARTIDA EN CURSO
 Coup {0}	Jugada {0}
 Général	General
 Jouer contre un bot	Jugar contra un bot
+Force	Fuerza
+Onglet	Pestaña
+Jouer contre son style	Jugar contra su estilo
+Un bot qui imite ses ouvertures et son style.	Un bot que imita sus aperturas y su estilo.
+Une pièce de prise !	¡Una pieza capturada!
+Échec au roi !	¡Jaque al rey!
+Perdu cette fois. Une revanche ?	Derrota esta vez. ¿Una revancha?
+Victoire ! Très belle partie.	¡Victoria! Una partida muy bonita.
+Des bots qui imitent leurs ouvertures et leur style, à la force que vous choisissez	Bots que imitan sus aperturas y su estilo, con la fuerza que usted elija
 Débutants	Principiantes
 Amateurs	Aficionados
 Club	Club
@@ -1420,3 +1429,139 @@ Les deux fous se font face de loin.	Los dos alfiles se enfrentan de lejos.
 Le roi est à l'abri : place à l'attaque.	El rey está a salvo: hora de atacar.
 Jouez d6 puis la dame en e8 pour préparer e5. Ensuite, avancez vos pions f et g contre le roi blanc.	Juegue d6 y luego la dama a e8 para preparar e5. Después avance sus peones f y g contra el rey blanco.
 f5 affaiblit la diagonale qui mène à g8 : surveillez les échecs de la dame ou du fou sur cette ligne.	f5 debilita la diagonal que lleva a g8: cuidado con los jaques de dama o alfil en esa línea.
+Quatre cavaliers	Cuatro caballos
+Système Colle	Sistema Colle
+Attaque Trompowsky	Ataque Trompowsky
+Sicilienne Alapine	Siciliana Alapin
+Attaque Larsen	Apertura Larsen
+Gambit danois	Gambito danés
+Défense berlinoise	Defensa berlinesa
+Défense Pirc	Defensa Pirc
+Défense Alekhine	Defensa Alekhine
+Benoni moderne	Benoni moderna
+Défense ouest-indienne	Defensa india de dama
+Sicilienne Sveshnikov	Siciliana Sveshnikov
+Chaque camp sort d'abord ses cavaliers. Des coups naturels et peu de pièges : parfait pour débuter.	Cada bando saca primero sus caballos. Jugadas naturales y pocas trampas: perfecto para empezar.
+Fou en g5 pour clouer le cavalier f6, puis cavalier en d5 : les Noirs ont du mal à se dégager.	Alfil a g5 para clavar el caballo de f6 y luego caballo a d5: a las negras les cuesta liberarse.
+Ne prenez pas e5 dès que le cavalier noir sort en f6 : celui de c6 reprendrait, et vous perdriez une pièce.	No capture en e5 en cuanto el caballo negro salga a f6: el de c6 recapturaría y perdería una pieza.
+Un schéma simple : fou en d3, pions en c3, d4 et e3, puis la poussée e4 qui libère toutes vos pièces.	Un esquema sencillo: alfil en d3, peones en c3, d4 y e3, y luego el avance e4 que libera todas sus piezas.
+Prenez en c5, puis poussez e4 : le fou c1 s'ouvre et le centre noir est attaqué. La dame ira en e2.	Capture en c5 y avance e4: el alfil de c1 se abre y el centro negro queda atacado. La dama irá a e2.
+Le fou c1 reste enfermé tant que e4 n'est pas joué. N'attendez pas trop, sinon il ne servira à rien.	El alfil de c1 sigue encerrado mientras no se juegue e4. No espere demasiado o nunca servirá.
+On évite la théorie : le fou sort en g5 avant même les cavaliers.	Evitamos la teoría: el alfil sale a g5 incluso antes que los caballos.
+Dame en d2, grand roque, puis avancez les pions f et g. Votre avance de développement vaut bien le fou.	Dama a d2, enroque largo y avance los peones f y g. Su ventaja de desarrollo bien vale el alfil.
+Si le cavalier noir saute en e4, votre fou est attaqué : reculez-le en f4.	Si el caballo negro salta a e4, su alfil está atacado: retírelo a f4.
+Contre la sicilienne, on prépare d4 avec c3 pour bâtir un vrai centre, en évitant presque toute la théorie.	Contra la siciliana, preparamos d4 con c3 para construir un centro de verdad y evitar casi toda la teoría.
+Fou en c4 contre le cavalier d5, roque, puis dame en e2 pour tenir e5.	Alfil a c4 contra el caballo de d5, enroque y dama a e2 para sostener e5.
+Tant qu'un pion occupe c3, le cavalier b1 n'a pas sa meilleure case. Reprenez en d4 pour la libérer.	Mientras haya un peón en c3, el caballo de b1 no tiene su mejor casilla. Recapture en d4 para liberarla.
+Le fou en b2 surveille tout le centre. On laisse les Noirs s'y installer, puis on l'attaque.	El alfil de b2 vigila todo el centro. Dejamos que las negras se instalen y luego lo atacamos.
+Cavalier en f3, roque, puis visez e5 : c'est la case que toutes vos pièces attaquent.	Caballo a f3, enroque y apunte a e5: es la casilla que atacan todas sus piezas.
+Après f4, la dame noire peut donner échec en h4 : répondez pion en g3, sans paniquer.	Tras f4, la dama negra puede dar jaque en h4: responda con el peón a g3, sin pánico.
+On donne deux pions pour ouvrir deux diagonales à nos fous contre le roi noir.	Damos dos peones para abrir dos diagonales a nuestros alfiles contra el rey negro.
+Cavalier en f3, roque, dame en b3 : toutes vos pièces attaquent f7 et g7.	Caballo a f3, enroque, dama a b3: todas sus piezas atacan f7 y g7.
+Les Noirs peuvent rendre un pion avec d5 pour échanger les dames : la partie devient égale, sans attaque.	Las negras pueden devolver un peón con d5 para cambiar las damas: la partida queda igualada, sin ataque.
+On échange vite les dames pour atteindre une fin de partie très difficile à percer : le fameux mur de Berlin.	Cambiamos pronto las damas para llegar a un final muy difícil de romper: el famoso muro de Berlín.
+Roi en e8 ou c8, gardez vos deux fous et freinez les pions blancs avec le cavalier et le pion h5.	Rey a e8 o c8, conserve sus dos alfiles y frene los peones blancos con el caballo y el peón de h5.
+N'essayez pas de garder le pion e4 : la tour arrive en e1 et votre roi est encore au centre.	No intente conservar el peón de e4: la torre llega a e1 y su rey sigue en el centro.
+On laisse le centre aux Blancs pour mieux l'attaquer ensuite, avec le fou g7 et la poussée e5 ou c5.	Dejamos el centro a las blancas para atacarlo después, con el alfil de g7 y el avance e5 o c5.
+Cavalier b8 en d7 ou fou en g4, puis poussez e5. À l'aile dame, b5 gagne de l'espace.	Caballo de b8 a d7 o alfil a g4, y luego avance e5. En el flanco de dama, b5 gana espacio.
+Contre le pion en f4 et une attaque directe, ne restez pas passif : frappez vite avec c5 ou e5.	Contra el peón en f4 y un ataque directo, no sea pasivo: golpee rápido con c5 o e5.
+On attire les pions blancs en avant, puis on les attaque : plus ils avancent, plus ils sont fragiles.	Atraemos los peones blancos hacia delante y luego los atacamos: cuanto más avanzan, más frágiles son.
+Roquez, sortez le cavalier en c6 et faites pression sur d4 et e5.	Enroque, saque el caballo a c6 y presione d4 y e5.
+Si c4 chasse votre cavalier en b6, surveillez la poussée c5 : il doit toujours garder une case de repli.	Si c4 expulsa su caballo a b6, vigile el avance c5: siempre debe tener una casilla de retirada.
+Un jeu déséquilibré : les Blancs ont le centre, vous avez la grande diagonale et plus de pions à l'aile dame.	Un juego desequilibrado: las blancas tienen el centro; usted, la gran diagonal y más peones en el flanco de dama.
+Roquez, tour en e8 contre e4, puis a6 et b5 pour faire avancer vos pions.	Enroque, torre a e8 contra e4, y luego a6 y b5 para avanzar sus peones.
+Votre pion d6 est une faiblesse : si les Blancs réussissent la poussée e5, vous êtes en danger.	Su peón de d6 es una debilidad: si las blancas logran el avance e5, corre peligro.
+Le fou en b7 contrôle e4 sans engager de pion au centre. Une défense calme et très solide.	El alfil de b7 controla e4 sin comprometer ningún peón en el centro. Una defensa tranquila y muy sólida.
+Cavalier en e4, puis d5 ou f5 pour tenir cette case. Le cavalier b8 ira en d7.	Caballo a e4 y luego d5 o f5 para sostener esa casilla. El caballo de b8 irá a d7.
+Votre fou b7 n'est pas défendu : attention si le cavalier f3 s'en va en découvrant le fou g2.	Su alfil de b7 no está defendido: cuidado si el caballo de f3 se va y descubre el alfil de g2.
+On accepte une case faible en d5 en échange d'un jeu très actif : pièces rapides et beaucoup d'espace.	Aceptamos una casilla débil en d5 a cambio de un juego muy activo: piezas rápidas y mucho espacio.
+Fou en e7, roque, puis poussez f5 pour attaquer le centre blanc.	Alfil a e7, enroque y avance f5 para atacar el centro blanco.
+Le cavalier blanc rêve de la case d5 : ne le laissez pas s'y installer sans pouvoir l'échanger.	El caballo blanco sueña con la casilla d5: no deje que se instale allí sin poder cambiarlo.
+Les quatre cavaliers sont sortis : la position est symétrique.	Los cuatro caballos han salido: la posición es simétrica.
+Le fou met la pression sur le cavalier qui défend e5.	El alfil presiona al caballo que defiende e5.
+Le pion soutient d4 et libère le fou f1.	El peón apoya d4 y libera el alfil de f1.
+Ce cavalier prépare la poussée e4.	Este caballo prepara el avance e4.
+Les Noirs surveillent e5 à leur tour.	Las negras también vigilan e5.
+Le fou sort dès le deuxième coup et menace d'abîmer les pions noirs.	El alfil sale en la segunda jugada y amenaza con estropear los peones negros.
+On prend tout le centre.	Tomamos todo el centro.
+Les Noirs demandent au fou de se décider.	Las negras piden al alfil que se decida.
+On échange : les Noirs ont deux fous, mais on garde le centre.	Cambiamos: las negras tienen dos alfiles, pero conservamos el centro.
+La dame reprend sans abîmer les pions.	La dama recaptura sin estropear los peones.
+Le cavalier sort et soutient d4.	El caballo sale y apoya d4.
+Les Noirs empêchent la poussée e5.	Las negras impiden el avance e5.
+La sicilienne : les Noirs contrôlent d4 depuis le côté.	La siciliana: las negras controlan d4 desde el lado.
+Les Noirs échangent au centre.	Las negras cambian en el centro.
+On se développe avant de reprendre.	Nos desarrollamos antes de recapturar.
+Le pion reprend : le centre est à nous.	El peón recaptura: el centro es nuestro.
+Les Noirs attaquent aussitôt e5.	Las negras atacan e5 enseguida.
+Le pion b ouvre la grande diagonale au fou.	El peón b abre la gran diagonal al alfil.
+Le fou attaque e5 de loin.	El alfil ataca e5 desde lejos.
+Le pion libère l'autre fou.	El peón libera el otro alfil.
+Les Noirs défendent encore e5.	Las negras defienden e5 otra vez.
+On ouvre le centre sans attendre.	Abrimos el centro sin esperar.
+Le gambit : on offre un pion pour aller plus vite.	El gambito: ofrecemos un peón para ir más rápido.
+Les Noirs prennent un deuxième pion.	Las negras capturan un segundo peón.
+Les deux fous visent le roi noir : c'est tout l'intérêt du gambit.	Los dos alfiles apuntan al rey negro: es la gracia del gambito.
+On prend le pion, mais il faudra bientôt le rendre.	Tomamos el peón, pero pronto habrá que devolverlo.
+Le cavalier recule en attaquant le fou.	El caballo retrocede atacando el alfil.
+Les Blancs échangent leur fou contre le cavalier.	Las blancas cambian su alfil por el caballo.
+Le pion reprend et ouvre la diagonale du fou c8.	El peón recaptura y abre la diagonal del alfil de c8.
+Les Blancs récupèrent leur pion.	Las blancas recuperan su peón.
+Le cavalier trouve une bonne case.	El caballo encuentra una buena casilla.
+Les Blancs échangent les dames.	Las blancas cambian las damas.
+Le roi ne peut plus roquer, mais sans les dames il ne craint presque rien.	El rey ya no puede enrocar, pero sin damas no teme casi nada.
+Le pion contrôle d5 et prépare b5.	El peón controla d5 y prepara b5.
+On provoque le pion e4 dès le premier coup.	Provocamos al peón de e4 desde la primera jugada.
+On attaque le pion avancé.	Atacamos el peón avanzado.
+Les Blancs défendent e5.	Las blancas defienden e5.
+On prépare le roque.	Preparamos el enroque.
+On attaque d4 par le côté.	Atacamos d4 desde el lado.
+Les Blancs avancent et gagnent de l'espace.	Las blancas avanzan y ganan espacio.
+On attaque aussitôt d5.	Atacamos d5 enseguida.
+Les Blancs soutiennent d5.	Las blancas apoyan d5.
+On échange pour ouvrir la colonne e.	Cambiamos para abrir la columna e.
+Les Blancs reprennent.	Las blancas recapturan.
+Les Blancs évitent le clouage en b4.	Las blancas evitan la clavada en b4.
+On prépare le fou en b7.	Preparamos el alfil en b7.
+Le fou contrôle e4 de loin.	El alfil controla e4 desde lejos.
+Un cavalier de plus contre d4.	Un caballo más contra d4.
+Le coup clé : on chasse le cavalier et on prend de l'espace.	La jugada clave: expulsamos al caballo y ganamos espacio.
+Le cavalier vise d6.	El caballo apunta a d6.
+On protège d6.	Protegemos d6.
+On chasse le cavalier.	Expulsamos al caballo.
+Le cavalier recule au bord.	El caballo retrocede al borde.
+On gagne de l'espace et on menace une fourchette en b4.	Ganamos espacio y amenazamos un doble en b4.
+Paul Morphy	Paul Morphy
+Alexandre Alekhine	Alexander Alekhine
+Mikhaïl Tal	Mikhail Tal
+Boris Spassky	Boris Spassky
+Bobby Fischer	Bobby Fischer
+Anatoli Karpov	Anatoly Karpov
+Garry Kasparov	Garry Kasparov
+Judit Polgár	Judit Polgár
+Viswanathan Anand	Viswanathan Anand
+Vladimir Kramnik	Vladimir Kramnik
+Magnus Carlsen	Magnus Carlsen
+Fabiano Caruana	Fabiano Caruana
+Hikaru Nakamura	Hikaru Nakamura
+Ding Liren	Ding Liren
+GothamChess	GothamChess
+Beth Harmon	Beth Harmon
+Le génie américain du XIXe siècle. Il adorait les gambits et les attaques rapides, dont le gambit Evans.	El genio estadounidense del siglo XIX. Adoraba los gambitos y los ataques rápidos, como el gambito Evans.
+Champion du monde dès 1927. Il a joué cette défense en 1921, et elle porte son nom depuis.	Campeón del mundo desde 1927. Jugó esta defensa en 1921 y desde entonces lleva su nombre.
+Le magicien de Riga, champion du monde en 1960. La Benoni lui offrait les positions folles qu'il aimait.	El mago de Riga, campeón del mundo en 1960. La Benoni le daba las posiciones locas que tanto le gustaban.
+Champion du monde en 1969. En 1960, il a battu Bobby Fischer avec le gambit du roi.	Campeón del mundo en 1969. En 1960 venció a Bobby Fischer con el gambito de rey.
+Champion du monde en 1972. La Najdorf a été son arme contre e4 pendant presque toute sa carrière.	Campeón del mundo en 1972. La Najdorf fue su arma contra e4 durante casi toda su carrera.
+Champion du monde de 1975 à 1985. Son jeu patient convenait parfaitement à la Caro-Kann.	Campeón del mundo de 1975 a 1985. Su juego paciente encajaba a la perfección con la Caro-Kann.
+Champion du monde en 1985. Il a remis l'écossaise à la mode en la jouant contre Karpov en 1990.	Campeón del mundo en 1985. Puso de moda otra vez la escocesa al jugarla contra Karpov en 1990.
+La plus forte joueuse de l'histoire, numéro 8 mondiale à son sommet. Elle aimait attaquer avec l'est-indienne.	La jugadora más fuerte de la historia, número 8 del mundo en su mejor momento. Le gustaba atacar con la india de rey.
+Le champion indien, cinq fois champion du monde. L'espagnole l'a accompagné toute sa carrière.	El campeón indio, cinco veces campeón del mundo. La española lo ha acompañado toda su carrera.
+En 2000, sa défense berlinoise a résisté à Kasparov, qui a perdu son titre.	En 2000, su defensa berlinesa resistió a Kasparov, que perdió su título.
+Champion du monde de 2013 à 2023. Il a choisi la Sveshnikov contre Caruana en 2018.	Campeón del mundo de 2013 a 2023. Eligió la Sveshnikov contra Caruana en 2018.
+Finaliste du championnat du monde 2018. La défense russe l'a aidé à se qualifier.	Aspirante al título mundial en 2018. La defensa rusa lo ayudó a clasificarse.
+Cinq fois champion des États-Unis et vedette d'Internet. Il joue souvent b3 en partie éclair.	Cinco veces campeón de Estados Unidos y estrella de Internet. A menudo juega b3 en partidas relámpago.
+Champion du monde en 2023. Il a gagné la sixième partie du match avec le système de Londres.	Campeón del mundo en 2023. Ganó la sexta partida del encuentro con el sistema Londres.
+Levy Rozman, le professeur d'échecs le plus suivi d'Internet. Il conseille la viennoise aux débutants.	Levy Rozman, el profesor de ajedrez más seguido de Internet. Recomienda la vienesa a los principiantes.
+L'héroïne de la série Le Jeu de la dame, dont le titre original est justement le gambit dame.	La heroína de la serie Gambito de dama, que lleva el nombre de esta misma apertura.
+Grands joueurs	Grandes jugadores
+L'adversaire peut aussi jouer	El rival también puede jugar
