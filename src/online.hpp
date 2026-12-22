@@ -45,6 +45,7 @@ public:
     void process(App& app);
     void open(App& app, const std::string& id);
     void leave(App& app);
+    void archive(App& app) const;  // range la partie finie dans l'historique
 
     OnlineGame game;
     std::vector<Listed> games;

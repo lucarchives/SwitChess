@@ -173,8 +173,12 @@ public:
         if (game.finished && input.action == Action::X && game.record.size() > 0) {
             ReviewSetup::Player mine{game.player, game.playerInfo, ""}, other{game.opponent, game.opponentInfo, ""};
             const bool white = game.side == Color::White;
-            return app.push(makeReviewScreen({game.record, white ? mine : other, white ? other : mine,
-                                              game.endMessage(), board_.flipped}));
+            ReviewSetup review{game.record, white ? mine : other, white ? other : mine, game.endMessage(), board_.flipped};
+            for (const FinishedGame& kept : app.history.games()) if (!game.id.empty() && kept.reference == game.id) review.game = kept.id;
+            review.mine = game.side;
+            review.opponent = game.opponent;
+            review.date = todayText();
+            return app.push(makeReviewScreen(std::move(review)));
         }
         if (browse(game.record, input.action)) return board_.show(app, game.record);
         if (const auto ply = moves_.update(app, input, game.record)) game.record.goTo(*ply);

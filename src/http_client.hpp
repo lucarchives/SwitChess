@@ -20,6 +20,9 @@ public:
     ~HttpClient();
     bool initialize();
     void get(const std::string& url, Callback callback);
+    // Gros fichier : suit les redirections HTTPS et laisse plus de temps.
+    void download(const std::string& url, Callback callback);
+    std::size_t received() const { return body_.size(); }
     void cancelAll();
     void update();  // à appeler à chaque image
     bool busy() const { return easy_ != nullptr || !queue_.empty(); }
@@ -29,6 +32,7 @@ private:
     struct Request {
         std::string url;
         Callback callback;
+        bool large = false;
     };
     void start();
     void release();

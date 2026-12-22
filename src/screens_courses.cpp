@@ -50,6 +50,7 @@ public:
         }
         const int chosen = focus_.update(app, input);
         if (input.action == Action::X || chosen == LichessId) return app.push(makeStudiesScreen());
+        if (input.action == Action::Y || chosen == FamousId) return app.push(makeFamousGamesScreen());
         if (const Course* course = courseAt(chosen)) app.push(makeCourseScreen(*course));
     }
 
@@ -81,11 +82,14 @@ public:
         const SDL_Rect more{940, 34, 300, 50};
         button(app, more, "Exercices de Lichess", focus_.id == LichessId);
         app.zone(more, LichessId);
-        footer(app, {{Action::Confirm, "Commencer"}, {Action::X, "Lichess"}, {Action::Back, "Retour"}});
+        const SDL_Rect famous{628, 34, 300, 50};
+        button(app, famous, "Parties célèbres", focus_.id == FamousId);
+        app.zone(famous, FamousId);
+        footer(app, {{Action::Confirm, "Commencer"}, {Action::Y, "Parties célèbres"}, {Action::X, "Lichess"}, {Action::Back, "Retour"}});
     }
 
 private:
-    static constexpr int LichessId = 300;
+    static constexpr int LichessId = 300, FamousId = 301;
     Focus focus_;
     bool first_ = true;
 };

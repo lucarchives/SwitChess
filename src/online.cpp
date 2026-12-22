@@ -2,6 +2,7 @@
 #include "lang.hpp"
 #include "app.hpp"
 #include "screens.hpp"
+#include "widgets.hpp"
 
 #include <algorithm>
 #include <cstdio>
@@ -161,6 +162,26 @@ void Online::open(App& app, const std::string& id) {
     app.push(makeOnlineGameScreen());
 }
 
+void Online::archive(App& app) const {
+    if (game.id.empty() || game.record.size() < 2 || game.status == "aborted" || game.status == "noStart") return;
+    FinishedGame kept;
+    kept.kind = FinishedGame::Lichess;
+    kept.reference = game.id;
+    kept.opponent = game.opponent;
+    kept.human = game.side;
+    kept.start = chess::toFen(game.record.at(0));
+    kept.result = game.winner.empty() ? chess::Result::Draw : game.winner == "white" ? chess::Result::WhiteWins : chess::Result::BlackWins;
+    kept.reason = game.status == "mate" ? chess::EndReason::Checkmate : game.status == "stalemate" ? chess::EndReason::Stalemate
+        : game.status == "outoftime" || game.status == "timeout" ? chess::EndReason::Time
+        : game.status == "resign" ? chess::EndReason::Resignation : chess::EndReason::None;
+    if (const Opening* opening = openingOf(app, game.record)) {
+        kept.eco = opening->eco;
+        kept.opening = opening->name;
+    }
+    for (const chess::Move& move : game.record.moves()) kept.moves += (kept.moves.empty() ? "" : " ") + chess::toUci(move);
+    app.history.add(std::move(kept));
+}
+
 void Online::leave(App& app) {
     app.lichess->setActiveGame({});
     game = OnlineGame{};
@@ -231,6 +252,7 @@ void Online::process(App& app) {
                         }
                     }
                     game.finished = true;
+                    archive(app);
                     app.audio.play(AudioCue::GameEnd);
                     break;
                 }
@@ -248,7 +270,10 @@ void Online::process(App& app) {
                 const bool wasFinished = game.finished;
                 const bool wasOffered = game.opponentOffersDraw;
                 if (!game.sync(json, full, app.now(), error)) app.toast(error);
-                if (game.finished && !wasFinished) app.audio.play(AudioCue::GameEnd);
+                if (game.finished && !wasFinished) {
+                    archive(app);
+                    app.audio.play(AudioCue::GameEnd);
+                }
                 if (game.opponentOffersDraw && !wasOffered) app.toast("L'adversaire propose la nulle (X pour répondre)");
                 break;
             }

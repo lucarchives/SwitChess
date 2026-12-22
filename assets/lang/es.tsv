@@ -472,7 +472,6 @@ Sommaire	Índice
 Niveau {0} sur {1}	Nivel {0} de {1}
 Votre niveau	Su nivel
 Résolus	Resueltos
-Réussite	Aciertos
 Record	Récord
 Du jour	Del día
 Surprise	Sorpresa
@@ -664,7 +663,6 @@ Lettres et chiffres dans les cases	Letras y números en las casillas
 Affichés	Visibles
 Masqués	Ocultos
 Points sur les cases où la pièce peut aller	Puntos en las casillas a las que puede ir la pieza
-SwitChess 2.3, par lucarchives	SwitChess 2.3, por lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Basado en Chess NX de DanyBOMB (MIT). Análisis y bots Maestros: Stockfish 11 (GPLv3). Piezas: a partir de Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Software libre bajo licencia GPLv3. Proyecto no oficial, sin relación con Nintendo, Chess.com ni Lichess.
 Modifier	Cambiar
@@ -674,7 +672,6 @@ Chaque leçon explique tous les coups, le plan et le piège à éviter	Cada lecc
 Avec les Blancs	Con blancas
 Avec les Noirs	Con negras
 Explorateur libre	Explorador libre
-Jouez les coups de votre choix : l'application vous dit le nom de l'ouverture et les réponses connues ({0} variantes)	Haga las jugadas que quiera: la aplicación le dice el nombre de la apertura y las respuestas conocidas ({0} variantes)
 Explorateur	Explorador
 Vous jouez les Blancs	Juega con blancas
 Vous jouez les Noirs	Juega con negras
@@ -806,6 +803,292 @@ Une pièce de prise !	¡Una pieza capturada!
 Perdu cette fois. Une revanche ?	Derrota esta vez. ¿Una revancha?
 Victoire ! Très belle partie.	¡Victoria! Una partida muy bonita.
 Des bots qui imitent leurs ouvertures et leur style, à la force que vous choisissez	Bots que imitan sus aperturas y su estilo, con la fuerza que usted elija
+Brunswick et Isouard	Brunswick e Isouard
+Opéra de Paris, 1858	Ópera de París, 1858
+Morphy joue dans une loge de l'Opéra contre un duc et un comte, qui se consultent. Presque chacun de ses coups amène une nouvelle pièce.	Morphy juega en un palco de la Ópera contra un duque y un conde, que se consultan. Casi cada jugada suya saca una pieza nueva.
+Morphy donne un cavalier : le roi noir est encore au centre et ses pièces dorment.	Morphy entrega un caballo: el rey negro sigue en el centro y sus piezas duermen.
+Le grand roque amène tout de suite la tour sur la colonne d, face au cavalier cloué.	El enroque largo lleva enseguida la torre a la columna d, frente al caballo clavado.
+Une tour contre un cavalier : garder l'initiative compte plus que le matériel.	Una torre por un caballo: la iniciativa vale más que el material.
+Le sacrifice de la dame ! Le cavalier est forcé de la prendre et libère la colonne d.	¡El sacrificio de dama! El caballo está obligado a tomarla y abre la columna d.
+Mat avec les deux dernières pièces de Morphy : une tour et un fou.	Mate con las dos últimas piezas de Morphy: una torre y un alfil.
+New York, 1956	Nueva York, 1956
+Bobby Fischer n'a que 13 ans. On appelle encore cette partie « la partie du siècle ».	Bobby Fischer solo tiene 13 años. Aún se la llama «la partida del siglo».
+Un cavalier au bord, mais empoisonné : si les Blancs le prennent, leur pion e4 tombe et leur roi reste au centre.	Un caballo en el borde, pero envenenado: si las blancas lo toman, cae su peón de e4 y su rey se queda en el centro.
+Fischer laisse sa dame ! Ses petites pièces vont poursuivre le roi blanc.	¡Fischer deja su dama! Sus piezas menores perseguirán al rey blanco.
+Le moulin : échec après échec, le cavalier se sert sans laisser le temps de répondre.	El molinete: jaque tras jaque, el caballo se sirve sin dar tiempo a responder.
+Fischer a repris deux fous et un pion, et la tour d1 reste attaquée.	Fischer ha recuperado dos alfiles y un peón, y la torre de d1 sigue atacada.
+Mat : la tour, les fous et le cavalier travaillent ensemble, et la dame blanche regarde de loin.	Mate: torre, alfiles y caballo colaboran, y la dama blanca mira desde lejos.
+Wijk aan Zee, 1999	Wijk aan Zee, 1999
+L'immortelle de Kasparov : le roi noir va traverser presque tout l'échiquier.	La inmortal de Kaspárov: el rey negro va a cruzar casi todo el tablero.
+Le sacrifice de tour qui lance tout : le roi noir n'aura plus jamais d'abri.	El sacrificio de torre que lo inicia todo: el rey negro no volverá a tener refugio.
+La deuxième tour est offerte aussi. La prendre laisse entrer la dame blanche avec échec.	También se ofrece la segunda torre. Tomarla deja entrar a la dama blanca con jaque.
+Kasparov menace mat en un coup, au bord de l'échiquier.	Kaspárov amenaza mate en una, en el borde del tablero.
+Un coup tranquille au milieu de la chasse : le fou attaque la dame, qui ne peut pas le prendre sans perdre.	Una jugada tranquila en plena cacería: el alfil ataca a la dama, que no puede tomarlo sin perder.
+Topalov abandonne. Pour beaucoup, c'est la plus belle partie de Kasparov.	Topalov abandona. Para muchos es la partida más bella de Kaspárov.
+Moscou, 1960	Moscú, 1960
+Sixième partie du championnat du monde. Tal défie Botvinnik, le champion en titre.	Sexta partida del campeonato del mundo. Tal desafía a Botvinnik, el campeón vigente.
+Le sacrifice qui a mis la salle en ébullition : le cavalier ouvre la diagonale du fou g7.	El sacrificio que revolucionó la sala: el caballo abre la diagonal del alfil de g7.
+Le pion avance avec des menaces partout : Botvinnik doit tout calculer.	El peón avanza con amenazas por todas partes: Botvinnik debe calcularlo todo.
+Tal récupère son matériel, avec une position plus facile à jouer.	Tal recupera su material, con una posición más fácil de jugar.
+Tal échange tout : dans la finale, son pion passé et son roi actif suffisent.	Tal lo cambia todo: en el final bastan su peón pasado y su rey activo.
+Botvinnik abandonne. Quelques semaines plus tard, à 23 ans, Tal est champion du monde.	Botvinnik abandona. Unas semanas después, a los 23 años, Tal es campeón del mundo.
+Olympiade de Nice, 1974	Olimpiada de Niza, 1974
+Pas de sacrifice ici : Karpov prend de l'espace et étouffe son adversaire, coup après coup.	Aquí no hay sacrificios: Kárpov gana espacio y asfixia a su rival, jugada a jugada.
+Le coup célèbre : le fou se cache en a7 et ferme la colonne, pendant que les tours se doublent derrière lui.	La jugada famosa: el alfil se esconde en a7 y cierra la columna, mientras las torres se doblan detrás.
+Karpov serre l'étau : les pièces noires n'ont presque plus de bonnes cases.	Kárpov aprieta el cerco: a las piezas negras casi no les quedan buenas casillas.
+Il veut échanger ce fou : les cases claires n'auront plus de gardien.	Quiere cambiar este alfil: las casillas blancas se quedarán sin guardián.
+La dame s'installe au cœur du camp noir, et rien ne peut la déloger.	La dama se instala en el corazón del campo negro y nada puede echarla.
+Unzicker abandonne sans avoir perdu de matériel : il ne peut presque plus bouger.	Unzicker abandona sin haber perdido material: casi no puede moverse.
+New York, 2016	Nueva York, 2016
+Dernière partie rapide du départage : Carlsen mène et joue pour garder son titre mondial.	Última partida rápida del desempate: Carlsen va ganando y defiende su título mundial.
+Le cavalier abandonne un pion, mais il prépare une fourchette en d4.	El caballo entrega un peón, pero prepara una horquilla en d4.
+La fourchette rapporte une tour contre un cavalier.	La horquilla gana una torre por un caballo.
+La tour prend la colonne ouverte, qui mène au roi noir.	La torre toma la columna abierta, que lleva al rey negro.
+La dame se sacrifie : quelle que soit la prise, c'est mat au coup suivant. Carlsen reste champion le jour de ses 26 ans.	La dama se sacrifica: se tome como se tome, es mate a la siguiente. Carlsen sigue siendo campeón el día que cumple 26 años.
+Belgrade, 1970	Belgrado, 1970
+L'URSS affronte le reste du monde. Spassky, champion du monde, joue au premier échiquier.	La URSS se enfrenta al resto del mundo. Spasski, campeón del mundo, juega en el primer tablero.
+Le cavalier saute en g4 : le roi blanc est resté au centre, et cela va coûter cher.	El caballo salta a g4: el rey blanco se quedó en el centro, y le saldrá caro.
+Spassky laisse son cavalier en prise pour ouvrir la colonne h.	Spasski deja su caballo en el aire para abrir la columna h.
+Une tour sacrifiée au fond du camp blanc, juste pour gagner un temps.	Una torre sacrificada al fondo del campo blanco, solo para ganar un tiempo.
+Voilà l'idée : le pion est à un pas de la promotion.	Esa es la idea: el peón está a un paso de coronar.
+Larsen abandonne après 17 coups seulement.	Larsen abandona tras solo 17 jugadas.
+Baden-Baden, 1925	Baden-Baden, 1925
+Alekhine comptait cette partie parmi ses plus belles, pour la longueur de sa combinaison.	Alekhine contaba esta partida entre las más bellas suyas por lo larga que es su combinación.
+Alekhine évite la répétition et part à l'attaque avec son pion h.	Alekhine evita la repetición y ataca con su peón h.
+Une tour en pleine prise ! La prendre ouvrirait à la dame noire la route du roi blanc.	¡Una torre en plena toma! Capturarla abriría a la dama negra el camino hacia el rey blanco.
+Le cavalier saute au cœur du camp blanc et attaque la dame.	El caballo salta al corazón del campo blanco y ataca a la dama.
+Même sans les dames, toutes les pièces noires frappent autour du roi.	Incluso sin damas, todas las piezas negras golpean alrededor del rey.
+La combinaison lancée quinze coups plus tôt gagne enfin une pièce : Réti abandonne.	La combinación iniciada quince jugadas antes gana por fin una pieza: Réti abandona.
+Barcelone, 2007	Barcelona, 2007
+Une partie qui semble calme, jusqu'à un coup que personne n'attend.	Una partida que parece tranquila, hasta una jugada que nadie espera.
+La dame se place sur la diagonale du roi blanc, et regarde aussi le fou b2.	La dama se sitúa en la diagonal del rey blanco y mira también al alfil de b2.
+La dame entière pour un pion ! Le roi blanc est tiré de son abri.	¡La dama entera por un peón! El rey blanco es arrastrado fuera de su refugio.
+Le roi ne peut plus rentrer : chaque échec le pousse plus loin.	El rey ya no puede volver: cada jaque lo empuja más lejos.
+Un coup calme, sans échec, et le filet se referme.	Una jugada tranquila, sin jaque, y la red se cierra.
+Krasenkow abandonne : le mat ne peut plus être évité.	Krasenkow abandona: el mate ya no se puede evitar.
+Brissago, 2004	Brissago, 2004
+Dernière partie du match : Kramnik doit absolument gagner pour rester champion du monde.	Última partida del encuentro: Krámnik tiene que ganar para seguir siendo campeón del mundo.
+Les dames sont échangées, mais Kramnik garde l'initiative à l'aile dame.	Se cambian las damas, pero Krámnik conserva la iniciativa en el flanco de dama.
+Le pion s'enfonce en b6 et prive les Noirs de la case c7.	El peón se clava en b6 y quita a las negras la casilla c7.
+Un pion contre un autre, et surtout une case de rêve pour le cavalier : d6.	Un peón por otro, y sobre todo una casilla de ensueño para el caballo: d6.
+Le roi monte lui-même à l'attaque : c'est lui qui va décider la partie.	El propio rey se suma al ataque: él decidirá la partida.
+Leko abandonne devant le mat. Le match finit à égalité, et Kramnik garde son titre.	Leko abandona ante el mate. El encuentro termina empatado y Krámnik conserva su título.
+Wijk aan Zee, 2013	Wijk aan Zee, 2013
+Anand, champion du monde en titre, gagne en 23 coups contre l'un des meilleurs joueurs de son époque.	Anand, campeón del mundo vigente, gana en 23 jugadas a uno de los mejores jugadores de su época.
+Au lieu de reprendre le cavalier, Anand lance l'attaque contre le roi.	En lugar de recuperar el caballo, Anand lanza el ataque contra el rey.
+Le fou se met en prise : ouvrir la diagonale vers le roi vaut bien une pièce.	El alfil se ofrece: abrir la diagonal hacia el rey bien vale una pieza.
+Encore une pièce offerte ! Les Blancs ne peuvent pas tout prendre.	¡Otra pieza ofrecida! Las blancas no pueden tomarlo todo.
+Anand oublie la tour perdue et ferme la diagonale de la dame blanche.	Anand olvida la torre perdida y cierra la diagonal de la dama blanca.
+Le fou coupe la dame blanche de la défense : l'attaque sur la colonne h est imparable.	El alfil aísla a la dama blanca de la defensa: el ataque por la columna h es imparable.
+Buenos Aires, 1994	Buenos Aires, 1994
+Un tournoi où toutes les parties commencent par une sicilienne. Shirov attaque, Judit Polgar contre-attaque.	Un torneo en el que todas las partidas empiezan con una siciliana. Shírov ataca, Judit Polgár contraataca.
+Un pion offert au bon moment : le cavalier noir gagne la case e5.	Un peón ofrecido en el momento justo: el caballo negro gana la casilla e5.
+Le pion e4 ne peut pas prendre ce cavalier : il protège sa dame du fou b7.	El peón de e4 no puede tomar este caballo: protege a su dama del alfil de b7.
+Le cavalier fonce en e3 et attaque la dame.	El caballo se lanza a e3 y ataca a la dama.
+Échec, et la tour a1 tombe au coup suivant.	Jaque, y la torre de a1 cae en la jugada siguiente.
+Shirov abandonne. Judit Polgar n'a que 18 ans.	Shírov abandona. Judit Polgár solo tiene 18 años.
+Saint-Louis, 2014	San Luis, 2014
+Troisième ronde de la coupe Sinquefield : Caruana a gagné les deux premières et affronte le champion du monde.	Tercera ronda de la Copa Sinquefield: Caruana ha ganado las dos primeras y se mide al campeón del mundo.
+Carlsen sacrifie une pièce pour attaquer. Caruana la prend et calcule plus loin que lui.	Carlsen sacrifica una pieza para atacar. Caruana la toma y calcula más lejos que él.
+Le coup clé : le fou attaque la dame et fait entrer la dernière tour.	La jugada clave: el alfil ataca a la dama y hace entrar la última torre.
+Le cavalier se sacrifie pour éloigner la dame de sa tour.	El caballo se sacrifica para alejar a la dama de su torre.
+La tour part la première : le roi blanc n'a plus d'abri.	La torre va primero: el rey blanco ya no tiene refugio.
+Carlsen abandonne. Caruana gagnera ses sept premières parties du tournoi.	Carlsen abandona. Caruana ganará sus siete primeras partidas del torneo.
+Championnat de Chine par équipes, 2017	Campeonato de China por equipos, 2017
+Ding Liren donne sa dame très tôt, puis chasse le roi blanc à travers l'échiquier.	Ding Liren entrega su dama muy pronto y luego persigue al rey blanco por todo el tablero.
+Ding laisse sa dame : le pion prend en c3, puis en b2 avec échec.	Ding deja su dama: el peón toma en c3 y luego en b2 con jaque.
+Une tour offerte au milieu de l'échiquier, pour enfermer le roi blanc.	Una torre ofrecida en medio del tablero, para encerrar al rey blanco.
+Les pions chassent le roi vers les pièces noires.	Los peones empujan al rey hacia las piezas negras.
+Un coup discret du roi, qui libère la colonne h pour la tour.	Una discreta jugada de rey, que libera la columna h para la torre.
+Bai Jinshi abandonne devant le mat.	Bai Jinshi abandona ante el mate.
+En ligne, 2026	En línea, 2026
+Une partie éclair jouée en ligne, contre un grand maître arménien.	Una partida relámpago en línea contra un gran maestro armenio.
+Le pion h part à l'assaut du roi.	El peón h se lanza al asalto del rey.
+La dame entre dans le camp noir.	La dama entra en el campo negro.
+Les cavaliers se regroupent près du roi : ils finiront le travail.	Los caballos se reúnen cerca del rey: ellos rematarán la tarea.
+Les dames sont parties, mais l'attaque continue.	Ya no hay damas, pero el ataque continúa.
+Mat avec une tour et deux cavaliers.	Mate con una torre y dos caballos.
+Moscou, 1968 (fiction)	Moscú, 1968 (ficción)
+La dernière partie de la série Le Jeu de la dame. Le début vient d'une vraie partie, Ivanchuk contre Wolff en 1993.	La última partida de la serie Gambito de dama. El inicio viene de una partida real, Ivanchuk contra Wolff en 1993.
+Ici, la série quitte la vraie partie : le cavalier saute en e6.	Aquí la serie se aparta de la partida real: el caballo salta a e6.
+Le pion est à une case de la promotion : tout va tourner autour de lui.	El peón está a una casilla de coronar: todo girará a su alrededor.
+Beth donne sa dame pour faire sauter la défense du roi.	Beth entrega su dama para reventar la defensa del rey.
+Le pion devient dame : Beth a retrouvé la sienne.	El peón se convierte en dama: Beth ha recuperado la suya.
+Le roi blanc s'échappe : Borgov abandonne et félicite Beth.	El rey blanco escapa: Borgov abandona y felicita a Beth.
+Mon profil	Mi perfil
+Calculé sur vos parties terminées depuis la version 2.4	Calculado con sus partidas terminadas desde la versión 2.4
+Mes parties	Mis partidas
+partie enregistrée	partida guardada
+parties enregistrées	partidas guardadas
+Mes erreurs	Mis errores
+Rien à revoir aujourd'hui	Nada que repasar hoy
+position à revoir	posición por repasar
+positions à revoir	posiciones por repasar
+Elo estimé	Elo estimado
+Encore {0} contre un bot	{0} más contra un bot
+Victoires, nulles, défaites	Victorias, tablas, derrotas
+Précision moyenne	Precisión media
+Faites le bilan d'une partie	Analice una partida
+partie analysée	partida analizada
+parties analysées	partidas analizadas
+résolu	resuelto
+résolus	resueltos
+Record : {0}	Récord: {0}
+Précision au fil des parties	Precisión a lo largo del tiempo
+La courbe apparaît après deux parties analysées.	La curva aparece tras dos partidas analizadas.
+{0} dernières parties	Últimas {0} partidas
+Vos meilleures ouvertures	Sus mejores aperturas
+Terminez une partie contre un bot pour les voir ici.	Termine una partida contra un bot para verlas aquí.
+Résultats contre les bots	Resultados contra los bots
+Vos adversaires les plus fréquents apparaîtront ici.	Sus rivales más frecuentes aparecerán aquí.
+{0} dans « Mes erreurs »	{0} en «Mis errores»
+3 minutes	3 minutos
+Le plus possible en trois minutes. Trois erreurs, et c'est fini.	Todos los que pueda en tres minutos. Tres errores y se acabó.
+5 minutes	5 minutos
+Un peu plus de temps pour réfléchir. Toujours trois erreurs au maximum.	Un poco más de tiempo para pensar. También tres errores como máximo.
+Survie	Supervivencia
+Sans pendule : allez le plus loin possible avant la troisième erreur.	Sin reloj: llegue lo más lejos posible antes del tercer error.
+Arrêter la série ?	¿Parar la serie?
+Votre score actuel sera gardé.	Se guardará su puntuación actual.
+Arrêter	Parar
+Nouveau record !	¡Nuevo récord!
+Votre record : {0}	Su récord: {0}
+Raté	Fallado
+Il fallait jouer {0}	Había que jugar {0}
+La série	La serie
+Difficulté atteinte	Dificultad máxima
+Ratés	Fallados
+Revoir les ratés	Repasar fallos
+Contre la montre	Contrarreloj
+Des problèmes de plus en plus durs, à la suite	Problemas cada vez más difíciles, uno tras otro
+Votre niveau tactique ne change pas dans ce mode.	Su nivel táctico no cambia en este modo.
+Parties célèbres	Partidas célebres
+Chrono	Reloj
+À jour	Al día
+{0} à revoir	{0} por repasar
+Révision, sans aide	Repaso, sin ayuda
+Raté {0} sur {1}	Fallado {0} de {1}
+A pour la suivante	A para la siguiente
+À revoir dans {0}	Repasar en {0}
+Révision terminée, à demain !	Repaso terminado, ¡hasta mañana!
+contre {0}	contra {0}
+L'histoire	La historia
+{0} sur {1} trouvés du premier coup	{0} de {1} a la primera
+Fin de la partie	Fin de la partida
+A pour deviner les coups à votre tour	A para adivinar usted las jugadas
+A pour le coup suivant	A para la jugada siguiente
+Le début de la partie...	El comienzo de la partida...
+L'adversaire répond...	El rival responde...
+Ce n'est pas le coup joué, réessayez	No es la jugada de la partida, inténtelo de nuevo
+Quel coup joue {0} ?	¿Qué juega {0}?
+Voir le coup	Ver la jugada
+Deviner	Adivinar
+{0} à trouver	{0} por encontrar
+Du premier coup : {0} sur {1}	A la primera: {0} de {1}
+Regardez-les commentées, ou devinez les coups des grands joueurs	Véalas comentadas o adivine las jugadas de los grandes
+{0} contre {1}	{0} contra {1}
+Regarder la partie	Ver la partida
+Deviner ses coups	Adivinar jugadas
+Aujourd'hui	Hoy
+Demain	Mañana
+Dans {0}	En {0}
+Gagnée	Ganada
+Perdue	Perdida
+ (bot SwitChess)	(bot SwitChess)
+Toutes	Todas
+Vos parties terminées apparaîtront ici.	Sus partidas terminadas aparecerán aquí.
+Aucune partie de ce type pour l'instant.	Aún no hay partidas de este tipo.
+Tout exporter	Exportar todo
+Partie	Partida
+Contre {0}	Contra {0}
+Exporter en PGN	Exportar en PGN
+Supprimer	Eliminar
+Partie illisible	Partida ilegible
+Supprimer cette partie ?	¿Eliminar esta partida?
+Elle disparaîtra aussi de vos statistiques.	También desaparecerá de sus estadísticas.
+Garder	Conservar
+Écriture impossible sur la carte SD	No se puede escribir en la tarjeta SD
+Enregistré : {0}	Guardado: {0}
+Vous aviez joué {0}	Usted jugó {0}
+Erreur {0} sur {1}	Error {0} de {1}
+Commise {0} fois	Cometido {0} veces
+Je vérifie votre coup...	Compruebo su jugada...
+Stockfish compare avec le meilleur.	Stockfish la compara con la mejor.
+Très bien, ce coup est aussi bon !	¡Muy bien, esta jugada es igual de buena!
+Trouvé, avec un coup de pouce	Encontrado, con una ayudita
+Erreur comprise : elle ne reviendra plus.	Error comprendido: ya no volverá.
+Prochaine révision : {0}	Próximo repaso: {0}
+Ce n'est pas assez bon	No es lo bastante buena
+Trouvez mieux	Encuentre algo mejor
+Jouez la pièce en bleu, ou Y pour voir le coup	Mueva la pieza azul, o Y para ver la jugada
+Tout coup presque aussi fort que le meilleur est accepté.	Se acepta toda jugada casi tan fuerte como la mejor.
+Erreur suivante	Error siguiente
+Révision terminée : {0} sur {1} du premier coup	Repaso terminado: {0} de {1} a la primera
+Oublier cette erreur ?	¿Olvidar este error?
+Elle ne reviendra plus dans vos révisions.	No volverá a aparecer en sus repasos.
+Oublier	Olvidar
+Vos propres erreurs deviennent des problèmes, qui reviennent quelques jours plus tard	Sus propios errores se convierten en problemas que vuelven unos días después
+À revoir aujourd'hui	Para repasar hoy
+Comprises	Comprendidos
+Analyse de vos parties	Análisis de sus partidas
+Toutes vos parties sont analysées. Jouez, et vos erreurs arriveront ici.	Todas sus partidas están analizadas. Juegue, y sus errores llegarán aquí.
+Encore {0} à analyser. Laissez cet écran ouvert, les erreurs s'ajoutent toutes seules.	Quedan {0} por analizar. Deje esta pantalla abierta, los errores se añaden solos.
+Aucune erreur enregistrée pour l'instant	Aún no hay errores guardados
+Comprise	Comprendido
+Revoir celle-ci	Repasar este
+leçon à réviser	lección pendiente
+leçons à réviser	lecciones pendientes
+erreur à revoir	error por repasar
+erreurs à revoir	errores por repasar
+Jouez d'abord une leçon de mémoire : elle reviendra ici	Juegue antes una lección de memoria: volverá aquí
+Rien à réviser aujourd'hui	Nada que repasar hoy
+Sa partie célèbre	Su partida célebre
+Réviser de mémoire	Repasar de memoria
+Vos leçons reviendront ici	Sus lecciones volverán aquí
+Jouez vos coups : le nom de l'ouverture et {0} variantes s'affichent	Juegue: aparecen el nombre de la apertura y {0} variantes
+Réviser	Repasar
+Donald Byrne	Donald Byrne
+Veselin Topalov	Veselin Topalov
+Mikhail Botvinnik	Mijaíl Botvínnik
+Wolfgang Unzicker	Wolfgang Unzicker
+Sergey Karjakin	Serguéi Kariakin
+Bent Larsen	Bent Larsen
+Richard Réti	Richard Réti
+Michal Krasenkow	Michał Krasenkow
+Peter Leko	Péter Lékó
+Levon Aronian	Levon Aronián
+Alexei Shirov	Alexéi Shírov
+Bai Jinshi	Bai Jinshi
+Haik Martirosyan	Haik Martirosyan
+Vasily Borgov	Vasily Borgov
+jour	día
+jours	días
+SwitChess {0}, par lucarchives	SwitChess {0}, por lucarchives
+Mise à jour	Actualización
+Version {0}	Versión {0}
+Version installée : {0}	Versión instalada: {0}
+Cherche une nouvelle version sur GitHub	Busca una versión nueva en GitHub
+Recherche d'une nouvelle version...	Buscando una versión nueva...
+SwitChess est à jour	SwitChess está actualizado
+Vous avez déjà la dernière version publiée.	Ya tiene la última versión publicada.
+Vérifier à nouveau	Comprobar de nuevo
+La version {0} est disponible	La versión {0} está disponible
+Téléchargement de {0} Mo depuis GitHub. Réglages, parties et progression sont conservés.	{0} MB para descargar desde GitHub. Los ajustes, las partidas y el progreso se conservan.
+Télécharger et installer	Descargar e instalar
+Téléchargement de la version {0}	Descargando la versión {0}
+{0} Mo sur {1}. Vous pouvez continuer à jouer pendant ce temps.	{0} MB de {1}. Puede seguir jugando mientras tanto.
+Installation...	Instalando...
+La version {0} est prête	La versión {0} está lista
+Elle sera mise en place à la fermeture de l'application. N'éteignez pas la console à ce moment-là.	Se instalará al cerrar la aplicación. No apague la consola en ese momento.
+Redémarrer SwitChess	Reiniciar SwitChess
+Mise à jour impossible	No se pudo actualizar
+Sur ordinateur, téléchargez la nouvelle version sur GitHub	En un ordenador, descargue la nueva versión desde GitHub
+Le fichier de mise à jour est abîmé	El archivo de actualización está dañado
+Trop de demandes, réessayez dans une heure	Demasiadas solicitudes, inténtelo dentro de una hora
+Réponse de GitHub illisible	Respuesta de GitHub ilegible
+Cette version n'a pas encore son fichier. Réessayez plus tard.	Esta versión aún no tiene su archivo. Inténtelo más tarde.
+Téléchargement incomplet	Descarga incompleta
+Écriture impossible : vérifiez la place libre sur la carte SD	No se pudo escribir: compruebe el espacio libre de la tarjeta SD
 Débutants	Principiantes
 Amateurs	Aficionados
 Club	Club

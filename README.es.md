@@ -49,6 +49,9 @@ las lecciones, los problemas y el análisis completo funcionan sin conexión; Ch
   posibles, las amenazas, las mejores jugadas y las jugadas anticipadas. Cada ayuda se puede desactivar durante la partida.
 - **24 lecciones interactivas**: bases, táctica, mates, estrategia, finales y método.
 - **36 lecciones de aperturas**, 18 por color, que explican cada jugada, la apertura de 16 grandes jugadores y un explorador con 3865 variantes.
+- **Repaso de aperturas**: una lección jugada de memoria vuelve tras 1, 3, 7, 16 y 35 días.
+- **16 partidas célebres comentadas**, para ver o adivinar jugada a jugada.
+- **Contrarreloj**: todos los problemas que puedas en 3 o 5 minutos, o en supervivencia, con tres errores como máximo.
 - **Problemas**: 100 niveles de dificultad creciente y 4676 posiciones sin conexión.
 - **Lichess y Chess.com en línea**: problemas del día, problemas de Lichess sin límite y por tema, y 273
   ejercicios de Lichess para resolver contra Stockfish.
@@ -58,14 +61,21 @@ las lecciones, los problemas y el análisis completo funcionan sin conexión; Ch
 ![Ejercicios y problemas de Lichess](apercu/04-lichess.png)
 ![Recorrido de problemas](apercu/06-problemes.png)
 ![Lecciones de aperturas](apercu/07-ouvertures.png)
+![Partidas célebres y contrarreloj](apercu/16-celebres.png)
 
 ### Analizar
 
 - **Análisis completo** calculado en la consola: jugadas brillantes, muy buenas jugadas, errores, ocasiones
   perdidas y errores graves, precisión por jugador y por fase, gráfica de evaluación y mejor jugada.
+- **Mis errores**: los errores graves, errores y ocasiones perdidas de tus partidas se convierten en problemas, que vuelven
+  unos días después hasta que los comprendas.
+- **Mis partidas**: las últimas 1000 partidas terminadas, con su análisis y exportación PGN a `switch/SwitChess/pgn`.
+- **Mi perfil**: Elo estimado, victorias, tablas y derrotas, precisión a lo largo del tiempo, mejores aperturas y resultados
+  contra cada bot.
 - **Perfiles de Chess.com**: puntuaciones y partidas de cada mes, con el análisis de la que elijas.
 
 ![Análisis de una partida](apercu/05-bilan.png)
+![Perfil, partidas y errores](apercu/15-profil.png)
 ![Chess.com y partidas en línea](apercu/08-en-ligne.png)
 
 ### En tu idioma
@@ -89,9 +99,12 @@ tarjeta SD (`switch/ChessSkins`).
 
 Hace falta una Switch que ya ejecute homebrew.
 
-1. Descarga `SwitChess-2.3.0.zip` desde la [última versión publicada](https://github.com/lucarchives/SwitChess/releases/latest), o [compílalo](#compilación).
+1. Descarga `SwitChess-2.4.0.zip` desde la [última versión publicada](https://github.com/lucarchives/SwitChess/releases/latest), o [compílalo](#compilación).
 2. Extráelo en la raíz de la tarjeta SD. La aplicación queda en `switch/switchess.nro`.
 3. Abre **SwitChess** desde el Homebrew Menu.
+
+**Actualizaciones:** desde la 2.4.0, abre Ajustes → Actualización. La aplicación busca aquí una versión nueva,
+la descarga y la instala al cerrarse. Los ajustes, las partidas y el progreso se conservan.
 
 Los ajustes y el progreso se guardan en `switch/SwitChess/`.
 
@@ -136,7 +149,7 @@ Solo hace falta Docker.
 ```
 
 El script compila la aplicación, ejecuta las pruebas y crea `dist/switchess.nro` y el paquete para la tarjeta SD,
-`dist/SwitChess-2.3.0.zip`.
+`dist/SwitChess-2.4.0.zip`.
 
 | Carpeta | Contenido |
 | --- | --- |

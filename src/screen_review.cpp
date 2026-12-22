@@ -34,7 +34,7 @@ public:
         if (!ready_) {
             if (input.action == Action::Back) return app.pop();
             ready_ = review_->ready();
-            if (ready_) app.audio.play(AudioCue::Notify);
+            if (ready_) finished(app);
             return;
         }
         if (summary_) {
@@ -78,6 +78,15 @@ public:
     }
 
 private:
+    // Analyse terminée : la précision va dans l'historique, les erreurs dans les révisions.
+    void finished(App& app) {
+        app.audio.play(AudioCue::Notify);
+        if (setup_.game > 0) app.history.reviewed(setup_.game, review_->side(Color::White).accuracy, review_->side(Color::Black).accuracy);
+        if (!setup_.mine) return;
+        const int added = app.revisions.collect(record_, review_->verdict(), *setup_.mine, setup_.opponent, setup_.date);
+        if (added > 0) app.toast(say("{0} dans « Mes erreurs »", {plural(added, "position à revoir", "positions à revoir")}));
+    }
+
     const ReviewedMove* current() const {
         return record_.view() == 0 ? nullptr : &review_->moves()[record_.view() - 1];
     }

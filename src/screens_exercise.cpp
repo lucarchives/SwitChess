@@ -21,6 +21,8 @@ public:
         const int chosen = focus_.update(app, input);
         if (chosen < 0) return;
         if (chosen == PathId) app.push(makePathScreen());
+        else if (chosen == RushId) app.push(makeRushScreen());
+        else if (chosen == MistakesId) app.push(makeMistakesScreen());
         else if (chosen == 100) app.push(makePuzzleScreen(PuzzleSource::ChessComDaily, {}));
         else if (chosen == 101) app.push(makePuzzleScreen(PuzzleSource::ChessComRandom, {}));
         else if (chosen == 102) app.push(makePuzzleScreen(PuzzleSource::LichessDaily, {}));
@@ -49,18 +51,22 @@ public:
         app.gfx.text("Continuer", path.x + path.w - 24, path.y + 147, 20, t.accent, Align::Right, true);
         app.zone(path, PathId);
 
-        const SDL_Rect stats{40, 312, 320, 148};
-        app.gfx.round(stats, 20, t.card);
-        app.gfx.text(std::to_string(s.puzzleRating), stats.x + 24, stats.y + 12, 42, t.text, Align::Left, true);
-        app.gfx.text("Votre niveau", stats.x + 296, stats.y + 16, 16, t.muted, Align::Right);
-        app.gfx.text(levelText(s.puzzleRating), stats.x + 296, stats.y + 36, 19, t.accent, Align::Right, true);
-        const int total = s.puzzlesSolved + s.puzzlesFailed;
-        const std::pair<const char*, std::string> values[3] = {
-            {"Résolus", std::to_string(s.puzzlesSolved)}, {"Réussite", total == 0 ? "-" : std::to_string(s.puzzlesSolved * 100 / total) + " %"},
-            {"Record", std::to_string(s.bestStreak)}};
-        for (int i = 0; i < 3; ++i) {
-            app.gfx.text(values[i].second, stats.x + 62 + i * 98, stats.y + 78, 23, t.text, Align::Center, true);
-            app.gfx.text(values[i].first, stats.x + 62 + i * 98, stats.y + 110, 16, t.muted, Align::Center);
+        const SDL_Rect stats{40, 308, 320, 64};
+        app.gfx.round(stats, 18, t.card);
+        app.gfx.text(std::to_string(s.puzzleRating), stats.x + 24, stats.y + 9, 36, t.text, Align::Left, true);
+        app.gfx.text("Votre niveau", stats.x + 296, stats.y + 9, 15, t.muted, Align::Right);
+        app.gfx.text(levelText(s.puzzleRating), stats.x + 296, stats.y + 29, 19, t.accent, Align::Right, true);
+        const std::size_t due = app.revisions.dueMistakes(today()).size();
+        const struct { int id; const char* icon; const char* name; std::string detail; bool lit; } extras[2] = {
+            {RushId, "progres/chrono", "Chrono", say("Record : {0}", {std::to_string(*std::max_element(s.rushBest.begin(), s.rushBest.end()))}), false},
+            {MistakesId, "progres/erreurs", "Mes erreurs", due == 0 ? tr("À jour") : say("{0} à revoir", {std::to_string(due)}), due > 0}};
+        for (int i = 0; i < 2; ++i) {
+            const SDL_Rect rect{40 + i * 164, 380, 156, 84};
+            card(app, rect, focus_.id == extras[i].id, 18);
+            app.gfx.image(extras[i].icon, {rect.x + 12, rect.y + 10, 34, 34});
+            app.gfx.text(extras[i].name, rect.x + 54, rect.y + 16, 18, t.text, Align::Left, true, 94);
+            app.gfx.text(extras[i].detail, rect.x + 14, rect.y + 53, 15, extras[i].lit ? t.accent : t.muted, Align::Left, extras[i].lit, 132);
+            app.zone(rect, extras[i].id);
         }
 
         const char* titles[4] = {"Du jour", "Surprise", "Du jour", "Sans limite"};
@@ -84,7 +90,7 @@ public:
     }
 
 private:
-    static constexpr int PathId = 200;
+    static constexpr int PathId = 200, RushId = 201, MistakesId = 202;
     Focus focus_{PathId};
 };
 
@@ -95,7 +101,9 @@ public:
 
     explicit ExerciseScreen(int level) : level_(level) {}
 
-    explicit ExerciseScreen(const Lesson& lesson) : lesson_(&lesson) {
+    explicit ExerciseScreen(std::vector<Puzzle> queue) : queue_(std::move(queue)) {}
+
+    ExerciseScreen(const Lesson& lesson, bool revision) : lesson_(&lesson), revision_(revision) {
         Puzzle puzzle;
         puzzle.start = chess::initialPosition();
         puzzle.moves = chess::parsePgn(lesson.line).moves;
@@ -128,7 +136,7 @@ public:
         if (const auto ply = moves_.update(app, input, record_)) record_.goTo(*ply);
         const bool myTurn = !done() && record_.atEnd() && (record_.size() % 2 == 1) == puzzle_.opponentFirst;
         if (done()) {
-            if (input.action == Action::Confirm) return levelDone() ? finishLevel(app) : next(app);
+            if (input.action == Action::Confirm) return levelDone() ? finishLevel(app) : revision_ ? nextRevision(app) : next(app);
             if (input.action == Action::X && lesson_ != nullptr) {
                 return app.replace(makeExplorerScreen(lesson_, puzzle_.moves.size()));
             }
@@ -151,7 +159,7 @@ public:
         app.gfx.round(head, 18, t.card);
         std::string title = puzzle_.title, detail;
         if (loading_) title = failed_ ? "Problème indisponible" : "Chargement...";
-        else if (lesson_ != nullptr) detail = std::string(lesson_->eco) + "  " + tr("Entraînement de mémoire");
+        else if (lesson_ != nullptr) detail = std::string(lesson_->eco) + "  " + tr(revision_ ? "Révision, sans aide" : "Entraînement de mémoire");
         else if (level_ >= 0) {
             title = levelName(level_);
             detail = say("Problème {0} sur {1}, difficulté {2}",
@@ -166,6 +174,7 @@ public:
             for (const PuzzleTheme& theme : puzzleThemes()) {
                 if (theme_ == theme.key) title = theme.name;
             }
+            if (!queue_.empty()) title = say("Raté {0} sur {1}", {std::to_string(queued_), std::to_string(queue_.size())});
             // Le thème exact n'est révélé qu'à la fin : ce serait un indice.
             detail = say("Difficulté {0}", {std::to_string(puzzle_.rating)});
             if (done()) detail += "  " + themeNames();
@@ -200,6 +209,7 @@ public:
             line1 = revealed_ ? "Voici la solution" : lesson_ != nullptr ? "Variante maîtrisée !"
                 : mistakes_ > 0 || helped_ ? "Résolu, avec un coup de pouce" : "Bravo, problème résolu !";
             line2 = revealed_ && !record_.atEnd() ? "R pour dérouler les coups"
+                : revision_ ? nextReview(app) + ". " + tr("A pour la suivante")
                 : lesson_ != nullptr ? "A pour recommencer, X pour explorer la suite"
                 : levelDone() ? "A pour voir votre résultat"
                 : ratingDelta_ == 0 ? "A pour continuer"
@@ -219,7 +229,7 @@ public:
         app.gfx.round(strip, 16, fill);
         app.gfx.text(line1, strip.x + 22, strip.y + 13, 24, ink, Align::Left, true, strip.w - 44);
         app.gfx.text(line2, strip.x + 22, strip.y + 47, 18, soft, Align::Left, false, strip.w - 44);
-        if (lesson_ != nullptr) app.gfx.paragraph(lessonText(), strip.x + 22, strip.y + 80, strip.w - 44, 18, soft);
+        if (lesson_ != nullptr && (!revision_ || done())) app.gfx.paragraph(lessonText(), strip.x + 22, strip.y + 80, strip.w - 44, 18, soft);
 
         const int top = strip.y + strip.h + 10;
         moves_.view = {SidePanel.x, top, SidePanel.w, 596 - top};
@@ -227,7 +237,7 @@ public:
         std::vector<Hint> commands;
         if (loading_) commands = {{Action::Back, "Retour"}};
         else if (done()) {
-            commands = {{Action::Confirm, lesson_ != nullptr ? "Recommencer" : "Suivant"},
+            commands = {{Action::Confirm, lesson_ != nullptr && !revision_ ? "Recommencer" : "Suivant"},
                         {Action::X, lesson_ != nullptr ? "Explorer" : "Rejouer"}};
         } else {
             commands = {{Action::X, "Indice"}, {Action::Y, "Solution"}};
@@ -239,8 +249,21 @@ public:
     }
 
 private:
+    // --- Révision des ouvertures
+    std::string nextReview(const App& app) const {
+        const auto card = app.revisions.openings().find(lesson_->name);
+        const int days = card == app.revisions.openings().end() ? 1 : std::max(1, card->second.due - today());
+        return say("À revoir dans {0}", {plural(static_cast<std::size_t>(days), "jour", "jours")});
+    }
+
+    void nextRevision(App& app) {
+        if (const Lesson* lesson = lessonToRevise(app)) return app.replace(makeLessonScreen(*lesson, true));
+        app.toast("Révision terminée, à demain !");
+        app.pop();
+    }
+
     bool fromLichess() const { return source_ == PuzzleSource::Lichess || source_ == PuzzleSource::LichessDaily; }
-    bool rated() const { return source_ == PuzzleSource::Local || fromLichess(); }
+    bool rated() const { return queue_.empty() && (source_ == PuzzleSource::Local || fromLichess()); }
 
     // Avant le premier coup l'idée, ensuite le sens du dernier coup ; un indice explique le coup cherché.
     std::string lessonText() const {
@@ -270,6 +293,10 @@ private:
         requested_ = true;
         failed_ = false;
         if (lesson_ != nullptr) return begin(puzzle_);
+        if (!queue_.empty()) {
+            if (queued_ >= queue_.size()) return app.pop();
+            return begin(queue_[queued_++]);
+        }
         if (source_ != PuzzleSource::Local) {
             // Le problème du jour ne change pas : après lui, on enchaîne au hasard.
             const bool daily = (source_ == PuzzleSource::ChessComDaily || source_ == PuzzleSource::LichessDaily) && puzzle_.moves.empty();
@@ -384,7 +411,12 @@ private:
 
     // Seule la première issue compte pour le classement.
     void score(App& app, bool solved) {
-        if (scored_ || lesson_ != nullptr || !rated()) return;
+        if (scored_) return;
+        if (lesson_ != nullptr) {  // de mémoire : la première issue décide de la prochaine révision
+            scored_ = true;
+            return app.revisions.opening(lesson_->name, solved, today());
+        }
+        if (!rated()) return;
         scored_ = true;
         if (level_ >= 0) results_.push_back(solved);
         Settings& s = app.settings;
@@ -405,6 +437,9 @@ private:
     PuzzleSource source_ = PuzzleSource::Local;
     std::string theme_;
     const Lesson* lesson_ = nullptr;
+    bool revision_ = false;
+    std::vector<Puzzle> queue_;  // problèmes imposés, à la suite
+    std::size_t queued_ = 0;
     int level_ = -1;             // niveau du parcours, ou -1
     std::vector<bool> results_;  // vrai : trouvé du premier coup
     Puzzle puzzle_;
@@ -423,5 +458,10 @@ std::unique_ptr<Screen> makePuzzlesScreen() { return std::make_unique<PuzzlesScr
 std::unique_ptr<Screen> makePuzzleScreen(PuzzleSource source, const std::string& theme) {
     return std::make_unique<ExerciseScreen>(source, theme);
 }
-std::unique_ptr<Screen> makeLessonScreen(const Lesson& lesson) { return std::make_unique<ExerciseScreen>(lesson); }
+std::unique_ptr<Screen> makePuzzlesScreen(std::vector<Puzzle> queue) { return std::make_unique<ExerciseScreen>(std::move(queue)); }
+std::unique_ptr<Screen> makeLessonScreen(const Lesson& lesson, bool revision) { return std::make_unique<ExerciseScreen>(lesson, revision); }
+const Lesson* lessonToRevise(const App& app) {
+    for (const std::string& name : app.revisions.dueOpenings(today())) if (const Lesson* lesson = lessonNamed(name)) return lesson;
+    return nullptr;
+}
 std::unique_ptr<Screen> makeLevelScreen(int level) { return std::make_unique<ExerciseScreen>(level); }

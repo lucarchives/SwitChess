@@ -1,6 +1,7 @@
 #pragma once
 
 #include <array>
+#include <map>
 #include <set>
 #include <string>
 #include <unordered_set>
@@ -44,6 +45,8 @@ struct Settings {
     std::unordered_set<std::string> solvedIds;
     std::set<std::string> beatenBots;
     std::set<std::string> coursesDone;  // leçons terminées
+    std::array<int, 3> rushBest{};  // contre la montre : 3 min, 5 min, survie
+    std::map<std::string, int> famousBest;  // partie célèbre : meilleur pourcentage de coups trouvés
     std::string pathStars;  // un chiffre de 0 à 3 par niveau du parcours
 
     void load(const std::string& directory);

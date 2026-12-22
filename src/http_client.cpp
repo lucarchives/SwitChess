@@ -4,7 +4,7 @@
 #include <utility>
 
 namespace {
-constexpr std::size_t MaxBody = 16 * 1024 * 1024;
+constexpr std::size_t MaxBody = 16 * 1024 * 1024, MaxDownload = 96 * 1024 * 1024;
 }
 
 HttpClient::~HttpClient() { shutdown(); }
@@ -17,6 +17,10 @@ bool HttpClient::initialize() {
 
 void HttpClient::get(const std::string& url, Callback callback) {
     queue_.push_back({url, std::move(callback)});
+}
+
+void HttpClient::download(const std::string& url, Callback callback) {
+    queue_.push_back({url, std::move(callback), true});
 }
 
 void HttpClient::release() {
@@ -40,7 +44,7 @@ void HttpClient::shutdown() {
 std::size_t HttpClient::write(char* data, std::size_t size, std::size_t count, void* self) {
     auto* client = static_cast<HttpClient*>(self);
     const std::size_t bytes = size * count;
-    if (client->body_.size() + bytes > MaxBody) return 0;
+    if (client->body_.size() + bytes > (client->current_.large ? MaxDownload : MaxBody)) return 0;
     client->body_.append(data, bytes);
     return bytes;
 }
@@ -56,13 +60,23 @@ void HttpClient::start() {
         return;
     }
     curl_easy_setopt(easy_, CURLOPT_URL, current_.url.c_str());
-    curl_easy_setopt(easy_, CURLOPT_USERAGENT, "SwitChess/2.3 (Nintendo Switch homebrew)");
+    curl_easy_setopt(easy_, CURLOPT_USERAGENT, "SwitChess/2.4 (Nintendo Switch homebrew)");
     curl_easy_setopt(easy_, CURLOPT_WRITEFUNCTION, write);
     curl_easy_setopt(easy_, CURLOPT_WRITEDATA, this);
     curl_easy_setopt(easy_, CURLOPT_ACCEPT_ENCODING, "");
-    curl_easy_setopt(easy_, CURLOPT_FOLLOWLOCATION, 0L);
+    curl_easy_setopt(easy_, CURLOPT_FOLLOWLOCATION, current_.large ? 1L : 0L);
+    curl_easy_setopt(easy_, CURLOPT_MAXREDIRS, 5L);
+#if LIBCURL_VERSION_NUM >= 0x075500
+    curl_easy_setopt(easy_, CURLOPT_REDIR_PROTOCOLS_STR, "https");
+#else
+    curl_easy_setopt(easy_, CURLOPT_REDIR_PROTOCOLS, static_cast<long>(CURLPROTO_HTTPS));
+#endif
     curl_easy_setopt(easy_, CURLOPT_CONNECTTIMEOUT_MS, 15000L);
-    curl_easy_setopt(easy_, CURLOPT_TIMEOUT_MS, 60000L);
+    curl_easy_setopt(easy_, CURLOPT_TIMEOUT_MS, current_.large ? 1800000L : 60000L);
+    if (current_.large) {  // abandonne seulement si plus rien n'arrive
+        curl_easy_setopt(easy_, CURLOPT_LOW_SPEED_LIMIT, 100L);
+        curl_easy_setopt(easy_, CURLOPT_LOW_SPEED_TIME, 60L);
+    }
     curl_easy_setopt(easy_, CURLOPT_NOSIGNAL, 1L);
     curl_multi_add_handle(multi_, easy_);
 }

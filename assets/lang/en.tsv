@@ -472,7 +472,6 @@ Sommaire	Contents
 Niveau {0} sur {1}	Level {0} of {1}
 Votre niveau	Your level
 Résolus	Solved
-Réussite	Success
 Record	Best
 Du jour	Daily
 Surprise	Surprise
@@ -664,7 +663,6 @@ Lettres et chiffres dans les cases	Letters and numbers in the squares
 Affichés	Shown
 Masqués	Hidden
 Points sur les cases où la pièce peut aller	Dots on the squares the piece can reach
-SwitChess 2.3, par lucarchives	SwitChess 2.3, by lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Based on Chess NX by DanyBOMB (MIT). Review and Master bots: Stockfish 11 (GPLv3). Pieces: after Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Free software under the GPLv3 license. Unofficial project, not affiliated with Nintendo, Chess.com or Lichess.
 Modifier	Change
@@ -674,7 +672,6 @@ Chaque leçon explique tous les coups, le plan et le piège à éviter	Each less
 Avec les Blancs	With White
 Avec les Noirs	With Black
 Explorateur libre	Free explorer
-Jouez les coups de votre choix : l'application vous dit le nom de l'ouverture et les réponses connues ({0} variantes)	Play any moves you like: the app tells you the opening's name and the known replies ({0} variations)
 Explorateur	Explorer
 Vous jouez les Blancs	You play White
 Vous jouez les Noirs	You play Black
@@ -806,6 +803,292 @@ Une pièce de prise !	A piece is captured!
 Perdu cette fois. Une revanche ?	Lost this time. A rematch?
 Victoire ! Très belle partie.	Victory! A very fine game.
 Des bots qui imitent leurs ouvertures et leur style, à la force que vous choisissez	Bots imitating their openings and style, at the strength you choose
+Brunswick et Isouard	Brunswick and Isouard
+Opéra de Paris, 1858	Paris Opera, 1858
+Morphy joue dans une loge de l'Opéra contre un duc et un comte, qui se consultent. Presque chacun de ses coups amène une nouvelle pièce.	Morphy plays in a box at the Opera against a duke and a count, who consult each other. Almost every one of his moves brings out a new piece.
+Morphy donne un cavalier : le roi noir est encore au centre et ses pièces dorment.	Morphy gives up a knight: the black king is still in the centre and his pieces are asleep.
+Le grand roque amène tout de suite la tour sur la colonne d, face au cavalier cloué.	Castling long puts the rook on the d-file at once, facing the pinned knight.
+Une tour contre un cavalier : garder l'initiative compte plus que le matériel.	A rook for a knight: keeping the initiative matters more than material.
+Le sacrifice de la dame ! Le cavalier est forcé de la prendre et libère la colonne d.	The queen sacrifice! The knight must take her and opens the d-file.
+Mat avec les deux dernières pièces de Morphy : une tour et un fou.	Mate with Morphy's last two pieces: a rook and a bishop.
+New York, 1956	New York, 1956
+Bobby Fischer n'a que 13 ans. On appelle encore cette partie « la partie du siècle ».	Bobby Fischer is only 13. This is still called “the Game of the Century”.
+Un cavalier au bord, mais empoisonné : si les Blancs le prennent, leur pion e4 tombe et leur roi reste au centre.	A knight on the rim, but poisoned: if White takes it, the e4 pawn falls and the white king stays in the centre.
+Fischer laisse sa dame ! Ses petites pièces vont poursuivre le roi blanc.	Fischer leaves his queen! His minor pieces will hunt the white king.
+Le moulin : échec après échec, le cavalier se sert sans laisser le temps de répondre.	The windmill: check after check, the knight helps itself without giving time to reply.
+Fischer a repris deux fous et un pion, et la tour d1 reste attaquée.	Fischer has won back two bishops and a pawn, and the d1 rook is still attacked.
+Mat : la tour, les fous et le cavalier travaillent ensemble, et la dame blanche regarde de loin.	Mate: rook, bishops and knight work together while the white queen watches from afar.
+Wijk aan Zee, 1999	Wijk aan Zee, 1999
+L'immortelle de Kasparov : le roi noir va traverser presque tout l'échiquier.	Kasparov's Immortal: the black king will cross almost the whole board.
+Le sacrifice de tour qui lance tout : le roi noir n'aura plus jamais d'abri.	The rook sacrifice that starts it all: the black king will never find shelter again.
+La deuxième tour est offerte aussi. La prendre laisse entrer la dame blanche avec échec.	The second rook is offered too. Taking it lets the white queen in with check.
+Kasparov menace mat en un coup, au bord de l'échiquier.	Kasparov threatens mate in one, at the edge of the board.
+Un coup tranquille au milieu de la chasse : le fou attaque la dame, qui ne peut pas le prendre sans perdre.	A quiet move in the middle of the chase: the bishop attacks the queen, who cannot take it without losing.
+Topalov abandonne. Pour beaucoup, c'est la plus belle partie de Kasparov.	Topalov resigns. For many, this is Kasparov's finest game.
+Moscou, 1960	Moscow, 1960
+Sixième partie du championnat du monde. Tal défie Botvinnik, le champion en titre.	Game six of the World Championship. Tal challenges Botvinnik, the reigning champion.
+Le sacrifice qui a mis la salle en ébullition : le cavalier ouvre la diagonale du fou g7.	The sacrifice that set the hall buzzing: the knight opens the diagonal of the g7 bishop.
+Le pion avance avec des menaces partout : Botvinnik doit tout calculer.	The pawn advances with threats everywhere: Botvinnik has to calculate it all.
+Tal récupère son matériel, avec une position plus facile à jouer.	Tal wins his material back, with a position that is easier to play.
+Tal échange tout : dans la finale, son pion passé et son roi actif suffisent.	Tal trades everything: in the endgame, his passed pawn and active king are enough.
+Botvinnik abandonne. Quelques semaines plus tard, à 23 ans, Tal est champion du monde.	Botvinnik resigns. A few weeks later, at 23, Tal is world champion.
+Olympiade de Nice, 1974	Nice Olympiad, 1974
+Pas de sacrifice ici : Karpov prend de l'espace et étouffe son adversaire, coup après coup.	No sacrifice here: Karpov takes space and smothers his opponent, move after move.
+Le coup célèbre : le fou se cache en a7 et ferme la colonne, pendant que les tours se doublent derrière lui.	The famous move: the bishop hides on a7 and closes the file while the rooks double behind it.
+Karpov serre l'étau : les pièces noires n'ont presque plus de bonnes cases.	Karpov tightens his grip: the black pieces have almost no good squares left.
+Il veut échanger ce fou : les cases claires n'auront plus de gardien.	He wants to trade this bishop: the light squares will lose their guard.
+La dame s'installe au cœur du camp noir, et rien ne peut la déloger.	The queen settles in the heart of Black's camp, and nothing can chase her away.
+Unzicker abandonne sans avoir perdu de matériel : il ne peut presque plus bouger.	Unzicker resigns without having lost any material: he can hardly move any more.
+New York, 2016	New York, 2016
+Dernière partie rapide du départage : Carlsen mène et joue pour garder son titre mondial.	Last rapid tiebreak game: Carlsen leads and plays to keep his world title.
+Le cavalier abandonne un pion, mais il prépare une fourchette en d4.	The knight gives up a pawn, but prepares a fork on d4.
+La fourchette rapporte une tour contre un cavalier.	The fork wins a rook for a knight.
+La tour prend la colonne ouverte, qui mène au roi noir.	The rook takes the open file, which leads to the black king.
+La dame se sacrifie : quelle que soit la prise, c'est mat au coup suivant. Carlsen reste champion le jour de ses 26 ans.	The queen sacrifices herself: whichever way she is taken, it is mate next move. Carlsen stays champion on his 26th birthday.
+Belgrade, 1970	Belgrade, 1970
+L'URSS affronte le reste du monde. Spassky, champion du monde, joue au premier échiquier.	The USSR faces the Rest of the World. Spassky, the world champion, plays on board one.
+Le cavalier saute en g4 : le roi blanc est resté au centre, et cela va coûter cher.	The knight jumps to g4: the white king has stayed in the centre, and that will cost dearly.
+Spassky laisse son cavalier en prise pour ouvrir la colonne h.	Spassky leaves his knight hanging to open the h-file.
+Une tour sacrifiée au fond du camp blanc, juste pour gagner un temps.	A rook sacrificed deep in White's camp, just to gain a tempo.
+Voilà l'idée : le pion est à un pas de la promotion.	Here is the idea: the pawn is one step from promotion.
+Larsen abandonne après 17 coups seulement.	Larsen resigns after only 17 moves.
+Baden-Baden, 1925	Baden-Baden, 1925
+Alekhine comptait cette partie parmi ses plus belles, pour la longueur de sa combinaison.	Alekhine counted this game among his finest for the length of its combination.
+Alekhine évite la répétition et part à l'attaque avec son pion h.	Alekhine avoids the repetition and attacks with his h-pawn.
+Une tour en pleine prise ! La prendre ouvrirait à la dame noire la route du roi blanc.	A rook left to be taken! Taking it would open the road to the white king for the black queen.
+Le cavalier saute au cœur du camp blanc et attaque la dame.	The knight jumps into the heart of White's camp and attacks the queen.
+Même sans les dames, toutes les pièces noires frappent autour du roi.	Even without queens, all the black pieces strike around the king.
+La combinaison lancée quinze coups plus tôt gagne enfin une pièce : Réti abandonne.	The combination begun fifteen moves earlier finally wins a piece: Réti resigns.
+Barcelone, 2007	Barcelona, 2007
+Une partie qui semble calme, jusqu'à un coup que personne n'attend.	A game that looks calm, until a move nobody expects.
+La dame se place sur la diagonale du roi blanc, et regarde aussi le fou b2.	The queen lines up with the white king, and eyes the b2 bishop too.
+La dame entière pour un pion ! Le roi blanc est tiré de son abri.	The whole queen for a pawn! The white king is dragged out of his shelter.
+Le roi ne peut plus rentrer : chaque échec le pousse plus loin.	The king cannot get back: every check pushes him further.
+Un coup calme, sans échec, et le filet se referme.	A calm move, without check, and the net closes.
+Krasenkow abandonne : le mat ne peut plus être évité.	Krasenkow resigns: mate can no longer be avoided.
+Brissago, 2004	Brissago, 2004
+Dernière partie du match : Kramnik doit absolument gagner pour rester champion du monde.	Last game of the match: Kramnik must win to remain world champion.
+Les dames sont échangées, mais Kramnik garde l'initiative à l'aile dame.	The queens are off, but Kramnik keeps the initiative on the queenside.
+Le pion s'enfonce en b6 et prive les Noirs de la case c7.	The pawn digs in on b6 and takes the c7 square away from Black.
+Un pion contre un autre, et surtout une case de rêve pour le cavalier : d6.	A pawn for a pawn, and above all a dream square for the knight: d6.
+Le roi monte lui-même à l'attaque : c'est lui qui va décider la partie.	The king himself joins the attack: he will decide the game.
+Leko abandonne devant le mat. Le match finit à égalité, et Kramnik garde son titre.	Leko resigns in the face of mate. The match ends level, and Kramnik keeps his title.
+Wijk aan Zee, 2013	Wijk aan Zee, 2013
+Anand, champion du monde en titre, gagne en 23 coups contre l'un des meilleurs joueurs de son époque.	Anand, the reigning world champion, wins in 23 moves against one of the best players of his time.
+Au lieu de reprendre le cavalier, Anand lance l'attaque contre le roi.	Instead of taking the knight back, Anand launches his attack on the king.
+Le fou se met en prise : ouvrir la diagonale vers le roi vaut bien une pièce.	The bishop offers itself: opening the diagonal to the king is worth a piece.
+Encore une pièce offerte ! Les Blancs ne peuvent pas tout prendre.	Another piece offered! White cannot take everything.
+Anand oublie la tour perdue et ferme la diagonale de la dame blanche.	Anand forgets the lost rook and shuts the white queen's diagonal.
+Le fou coupe la dame blanche de la défense : l'attaque sur la colonne h est imparable.	The bishop cuts the white queen off from the defence: the attack on the h-file cannot be stopped.
+Buenos Aires, 1994	Buenos Aires, 1994
+Un tournoi où toutes les parties commencent par une sicilienne. Shirov attaque, Judit Polgar contre-attaque.	A tournament where every game starts with a Sicilian. Shirov attacks, Judit Polgar strikes back.
+Un pion offert au bon moment : le cavalier noir gagne la case e5.	A pawn offered at the right moment: the black knight gains the e5 square.
+Le pion e4 ne peut pas prendre ce cavalier : il protège sa dame du fou b7.	The e4 pawn cannot take this knight: it shields its queen from the b7 bishop.
+Le cavalier fonce en e3 et attaque la dame.	The knight charges to e3 and attacks the queen.
+Échec, et la tour a1 tombe au coup suivant.	Check, and the a1 rook falls next move.
+Shirov abandonne. Judit Polgar n'a que 18 ans.	Shirov resigns. Judit Polgar is only 18.
+Saint-Louis, 2014	Saint Louis, 2014
+Troisième ronde de la coupe Sinquefield : Caruana a gagné les deux premières et affronte le champion du monde.	Round three of the Sinquefield Cup: Caruana has won the first two and faces the world champion.
+Carlsen sacrifie une pièce pour attaquer. Caruana la prend et calcule plus loin que lui.	Carlsen sacrifices a piece to attack. Caruana takes it and calculates further than he does.
+Le coup clé : le fou attaque la dame et fait entrer la dernière tour.	The key move: the bishop attacks the queen and brings in the last rook.
+Le cavalier se sacrifie pour éloigner la dame de sa tour.	The knight sacrifices itself to lure the queen away from her rook.
+La tour part la première : le roi blanc n'a plus d'abri.	The rook goes first: the white king has no shelter left.
+Carlsen abandonne. Caruana gagnera ses sept premières parties du tournoi.	Carlsen resigns. Caruana will win his first seven games of the tournament.
+Championnat de Chine par équipes, 2017	Chinese Team Championship, 2017
+Ding Liren donne sa dame très tôt, puis chasse le roi blanc à travers l'échiquier.	Ding Liren gives up his queen very early, then hunts the white king across the board.
+Ding laisse sa dame : le pion prend en c3, puis en b2 avec échec.	Ding leaves his queen: the pawn takes on c3, then on b2 with check.
+Une tour offerte au milieu de l'échiquier, pour enfermer le roi blanc.	A rook offered in the middle of the board, to lock in the white king.
+Les pions chassent le roi vers les pièces noires.	The pawns drive the king towards the black pieces.
+Un coup discret du roi, qui libère la colonne h pour la tour.	A discreet king move, which frees the h-file for the rook.
+Bai Jinshi abandonne devant le mat.	Bai Jinshi resigns in the face of mate.
+En ligne, 2026	Online, 2026
+Une partie éclair jouée en ligne, contre un grand maître arménien.	A blitz game played online against an Armenian grandmaster.
+Le pion h part à l'assaut du roi.	The h-pawn storms towards the king.
+La dame entre dans le camp noir.	The queen enters Black's camp.
+Les cavaliers se regroupent près du roi : ils finiront le travail.	The knights gather near the king: they will finish the job.
+Les dames sont parties, mais l'attaque continue.	The queens are gone, but the attack goes on.
+Mat avec une tour et deux cavaliers.	Mate with a rook and two knights.
+Moscou, 1968 (fiction)	Moscow, 1968 (fiction)
+La dernière partie de la série Le Jeu de la dame. Le début vient d'une vraie partie, Ivanchuk contre Wolff en 1993.	The last game of the series The Queen's Gambit. The start comes from a real game, Ivanchuk against Wolff in 1993.
+Ici, la série quitte la vraie partie : le cavalier saute en e6.	Here the series leaves the real game: the knight jumps to e6.
+Le pion est à une case de la promotion : tout va tourner autour de lui.	The pawn is one square from promotion: everything will revolve around it.
+Beth donne sa dame pour faire sauter la défense du roi.	Beth gives up her queen to blow open the king's defence.
+Le pion devient dame : Beth a retrouvé la sienne.	The pawn becomes a queen: Beth has hers back.
+Le roi blanc s'échappe : Borgov abandonne et félicite Beth.	The white king escapes: Borgov resigns and congratulates Beth.
+Mon profil	My profile
+Calculé sur vos parties terminées depuis la version 2.4	Based on your games finished since version 2.4
+Mes parties	My games
+partie enregistrée	game saved
+parties enregistrées	games saved
+Mes erreurs	My mistakes
+Rien à revoir aujourd'hui	Nothing to review today
+position à revoir	position to review
+positions à revoir	positions to review
+Elo estimé	Estimated Elo
+Encore {0} contre un bot	{0} more against a bot
+Victoires, nulles, défaites	Wins, draws, losses
+Précision moyenne	Average accuracy
+Faites le bilan d'une partie	Run a game review
+partie analysée	game analysed
+parties analysées	games analysed
+résolu	solved
+résolus	solved
+Record : {0}	Best: {0}
+Précision au fil des parties	Accuracy over time
+La courbe apparaît après deux parties analysées.	The curve appears after two analysed games.
+{0} dernières parties	Last {0} games
+Vos meilleures ouvertures	Your best openings
+Terminez une partie contre un bot pour les voir ici.	Finish a game against a bot to see them here.
+Résultats contre les bots	Results against bots
+Vos adversaires les plus fréquents apparaîtront ici.	Your most frequent opponents will appear here.
+{0} dans « Mes erreurs »	{0} added to “My mistakes”
+3 minutes	3 minutes
+Le plus possible en trois minutes. Trois erreurs, et c'est fini.	As many as possible in three minutes. Three mistakes and it is over.
+5 minutes	5 minutes
+Un peu plus de temps pour réfléchir. Toujours trois erreurs au maximum.	A little more time to think. Still three mistakes at most.
+Survie	Survival
+Sans pendule : allez le plus loin possible avant la troisième erreur.	No clock: go as far as you can before the third mistake.
+Arrêter la série ?	Stop the run?
+Votre score actuel sera gardé.	Your current score will be kept.
+Arrêter	Stop
+Nouveau record !	New record!
+Votre record : {0}	Your best: {0}
+Raté	Missed
+Il fallait jouer {0}	The move was {0}
+La série	Your run
+Difficulté atteinte	Top difficulty
+Ratés	Missed
+Revoir les ratés	Review missed
+Contre la montre	Against the clock
+Des problèmes de plus en plus durs, à la suite	Harder and harder puzzles, one after another
+Votre niveau tactique ne change pas dans ce mode.	Your tactics level does not change in this mode.
+Parties célèbres	Famous games
+Chrono	Clock
+À jour	Up to date
+{0} à revoir	{0} to review
+Révision, sans aide	Review, without help
+Raté {0} sur {1}	Missed {0} of {1}
+A pour la suivante	A for the next one
+À revoir dans {0}	Review in {0}
+Révision terminée, à demain !	Review finished, see you tomorrow!
+contre {0}	against {0}
+L'histoire	The story
+{0} sur {1} trouvés du premier coup	{0} of {1} found first time
+Fin de la partie	End of the game
+A pour deviner les coups à votre tour	A to guess the moves yourself
+A pour le coup suivant	A for the next move
+Le début de la partie...	The start of the game...
+L'adversaire répond...	The opponent replies...
+Ce n'est pas le coup joué, réessayez	That was not the move played, try again
+Quel coup joue {0} ?	What does {0} play?
+Voir le coup	See the move
+Deviner	Guess
+{0} à trouver	{0} to find
+Du premier coup : {0} sur {1}	First time: {0} of {1}
+Regardez-les commentées, ou devinez les coups des grands joueurs	Watch them with comments, or guess the great players' moves
+{0} contre {1}	{0} against {1}
+Regarder la partie	Watch the game
+Deviner ses coups	Guess the moves
+Aujourd'hui	Today
+Demain	Tomorrow
+Dans {0}	In {0}
+Gagnée	Won
+Perdue	Lost
+ (bot SwitChess)	(SwitChess bot)
+Toutes	All
+Vos parties terminées apparaîtront ici.	Your finished games will appear here.
+Aucune partie de ce type pour l'instant.	No game of this kind yet.
+Tout exporter	Export all
+Partie	Game
+Contre {0}	Against {0}
+Exporter en PGN	Export as PGN
+Supprimer	Delete
+Partie illisible	Unreadable game
+Supprimer cette partie ?	Delete this game?
+Elle disparaîtra aussi de vos statistiques.	It will also leave your statistics.
+Garder	Keep
+Écriture impossible sur la carte SD	Cannot write to the SD card
+Enregistré : {0}	Saved: {0}
+Vous aviez joué {0}	You played {0}
+Erreur {0} sur {1}	Mistake {0} of {1}
+Commise {0} fois	Made {0} times
+Je vérifie votre coup...	Checking your move...
+Stockfish compare avec le meilleur.	Stockfish compares it with the best one.
+Très bien, ce coup est aussi bon !	Very good, this move is just as strong!
+Trouvé, avec un coup de pouce	Found, with a little help
+Erreur comprise : elle ne reviendra plus.	Mistake understood: it will not come back.
+Prochaine révision : {0}	Next review: {0}
+Ce n'est pas assez bon	Not good enough
+Trouvez mieux	Find better
+Jouez la pièce en bleu, ou Y pour voir le coup	Play the blue piece, or Y to see the move
+Tout coup presque aussi fort que le meilleur est accepté.	Any move almost as strong as the best is accepted.
+Erreur suivante	Next mistake
+Révision terminée : {0} sur {1} du premier coup	Review finished: {0} of {1} first time
+Oublier cette erreur ?	Forget this mistake?
+Elle ne reviendra plus dans vos révisions.	It will not come back in your reviews.
+Oublier	Forget
+Vos propres erreurs deviennent des problèmes, qui reviennent quelques jours plus tard	Your own mistakes become puzzles that come back a few days later
+À revoir aujourd'hui	To review today
+Comprises	Understood
+Analyse de vos parties	Analysis of your games
+Toutes vos parties sont analysées. Jouez, et vos erreurs arriveront ici.	All your games are analysed. Play, and your mistakes will arrive here.
+Encore {0} à analyser. Laissez cet écran ouvert, les erreurs s'ajoutent toutes seules.	{0} left to analyse. Leave this screen open, the mistakes add themselves.
+Aucune erreur enregistrée pour l'instant	No mistakes saved yet
+Comprise	Understood
+Revoir celle-ci	Review this one
+leçon à réviser	lesson to review
+leçons à réviser	lessons to review
+erreur à revoir	mistake to review
+erreurs à revoir	mistakes to review
+Jouez d'abord une leçon de mémoire : elle reviendra ici	Play a lesson from memory first: it will come back here
+Rien à réviser aujourd'hui	Nothing to review today
+Sa partie célèbre	Their famous game
+Réviser de mémoire	Review from memory
+Vos leçons reviendront ici	Your lessons will come back here
+Jouez vos coups : le nom de l'ouverture et {0} variantes s'affichent	Play your moves: the opening's name and {0} variations appear
+Réviser	Review
+Donald Byrne	Donald Byrne
+Veselin Topalov	Veselin Topalov
+Mikhail Botvinnik	Mikhail Botvinnik
+Wolfgang Unzicker	Wolfgang Unzicker
+Sergey Karjakin	Sergey Karjakin
+Bent Larsen	Bent Larsen
+Richard Réti	Richard Réti
+Michal Krasenkow	Michal Krasenkow
+Peter Leko	Peter Leko
+Levon Aronian	Levon Aronian
+Alexei Shirov	Alexei Shirov
+Bai Jinshi	Bai Jinshi
+Haik Martirosyan	Haik Martirosyan
+Vasily Borgov	Vasily Borgov
+jour	day
+jours	days
+SwitChess {0}, par lucarchives	SwitChess {0}, by lucarchives
+Mise à jour	Update
+Version {0}	Version {0}
+Version installée : {0}	Installed version: {0}
+Cherche une nouvelle version sur GitHub	Looks for a new version on GitHub
+Recherche d'une nouvelle version...	Looking for a new version...
+SwitChess est à jour	SwitChess is up to date
+Vous avez déjà la dernière version publiée.	You already have the latest published version.
+Vérifier à nouveau	Check again
+La version {0} est disponible	Version {0} is available
+Téléchargement de {0} Mo depuis GitHub. Réglages, parties et progression sont conservés.	{0} MB to download from GitHub. Settings, games and progress are kept.
+Télécharger et installer	Download and install
+Téléchargement de la version {0}	Downloading version {0}
+{0} Mo sur {1}. Vous pouvez continuer à jouer pendant ce temps.	{0} MB of {1}. You can keep playing in the meantime.
+Installation...	Installing...
+La version {0} est prête	Version {0} is ready
+Elle sera mise en place à la fermeture de l'application. N'éteignez pas la console à ce moment-là.	It will be put in place when the app closes. Do not turn off the console at that moment.
+Redémarrer SwitChess	Restart SwitChess
+Mise à jour impossible	Update failed
+Sur ordinateur, téléchargez la nouvelle version sur GitHub	On a computer, download the new version from GitHub
+Le fichier de mise à jour est abîmé	The update file is damaged
+Trop de demandes, réessayez dans une heure	Too many requests, try again in an hour
+Réponse de GitHub illisible	Unreadable reply from GitHub
+Cette version n'a pas encore son fichier. Réessayez plus tard.	This version does not have its file yet. Try again later.
+Téléchargement incomplet	Incomplete download
+Écriture impossible : vérifiez la place libre sur la carte SD	Could not write: check the free space on the SD card
 Débutants	Beginners
 Amateurs	Amateurs
 Club	Club

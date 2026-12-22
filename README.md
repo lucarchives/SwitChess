@@ -50,6 +50,9 @@ puzzles and full game reviews work offline; Chess.com and Lichess features need 
   threats, best moves and premoves. Each aid can be switched off during the game.
 - **24 interactive lessons**: basics, tactics, checkmates, strategy, endgames and method.
 - **36 opening lessons**, 18 per colour, that explain every move, the opening of 16 famous players, and an explorer with 3,865 variations.
+- **Opening review**: a lesson played from memory comes back after 1, 3, 7, 16 then 35 days.
+- **16 famous games with comments**, to watch or to guess move by move.
+- **Against the clock**: as many puzzles as you can in 3 or 5 minutes, or in survival mode, with three mistakes at most.
 - **Puzzles**: 100 levels of increasing difficulty and 4,676 offline positions.
 - **Lichess and Chess.com online**: daily puzzles, unlimited Lichess puzzles by theme, and
   273 Lichess practice exercises to solve against Stockfish.
@@ -59,14 +62,20 @@ puzzles and full game reviews work offline; Chess.com and Lichess features need 
 ![Lichess exercises and puzzles](apercu/04-lichess.png)
 ![Puzzle path](apercu/06-problemes.png)
 ![Opening lessons](apercu/07-ouvertures.png)
+![Famous games and puzzles against the clock](apercu/16-celebres.png)
 
 ### Review
 
 - **Full game review** on the console: brilliant moves, great moves, mistakes, missed chances and
   blunders, accuracy for each player and phase, evaluation graph and best move.
+- **My mistakes**: the blunders, mistakes and missed chances of your games become puzzles, which come back a few days later
+  until you have understood them.
+- **My games**: the last 1,000 finished games, with their review and PGN export to `switch/SwitChess/pgn`.
+- **My profile**: estimated Elo, wins, draws and losses, accuracy over time, best openings and results against each bot.
 - **Chess.com profiles**: ratings and monthly game archives, with a review of any game.
 
 ![Game review](apercu/05-bilan.png)
+![Profile, games and mistakes](apercu/15-profil.png)
 ![Chess.com and online games](apercu/08-en-ligne.png)
 
 ### In your language
@@ -90,9 +99,12 @@ SD card (`switch/ChessSkins`).
 
 You need a Switch that can already run homebrew.
 
-1. Get `SwitChess-2.3.0.zip` from the [latest release](https://github.com/lucarchives/SwitChess/releases/latest), or [build it](#build).
+1. Get `SwitChess-2.4.0.zip` from the [latest release](https://github.com/lucarchives/SwitChess/releases/latest), or [build it](#build).
 2. Extract it to the root of the SD card. The app goes to `switch/switchess.nro`.
 3. Open **SwitChess** from the Homebrew Menu.
+
+**Updates:** from 2.4.0 on, open Settings → Update. The app looks for a new release here, downloads it and
+installs it when it closes. Settings, games and progress are kept.
 
 Settings and progress are stored in `switch/SwitChess/`.
 
@@ -137,7 +149,7 @@ Docker is the only requirement.
 ```
 
 The script compiles the app, runs the tests and writes `dist/switchess.nro` and the SD card package
-`dist/SwitChess-2.3.0.zip`.
+`dist/SwitChess-2.4.0.zip`.
 
 | Folder | Contents |
 | --- | --- |

@@ -81,6 +81,9 @@ public:
     const SideReview& side(chess::Color color) const { return verdict_.sides[static_cast<int>(color)]; }
     // Évaluation vue des Blancs après ply demi-coups.
     int scoreAt(std::size_t ply) const { return verdict_.evaluations[ply].score; }
+    const Verdict& verdict() const { return verdict_; }
+    std::size_t plies() const { return record_.size(); }
+    const GameRecord& record() const { return record_; }
 
 private:
     void work();

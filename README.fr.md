@@ -52,6 +52,9 @@ Lichess demandent le Wi-Fi.
   pendant la partie.
 - **24 leçons interactives** : bases, tactique, mats, stratégie, finales et méthode.
 - **36 leçons d'ouverture**, 18 par couleur, où chaque coup est expliqué, l'ouverture de 16 grands joueurs et un explorateur de 3 865 variantes.
+- **Révision des ouvertures** : une leçon jouée de mémoire revient après 1, 3, 7, 16 puis 35 jours.
+- **16 parties célèbres commentées**, à regarder ou à deviner coup par coup.
+- **Contre la montre** : le plus de problèmes possible en 3 ou 5 minutes, ou en survie, avec trois erreurs au maximum.
 - **Problèmes** : 100 niveaux de plus en plus difficiles et 4 676 positions hors ligne.
 - **Lichess et Chess.com en ligne** : problèmes du jour, problèmes Lichess sans limite et par thème, et
   273 exercices de Lichess à résoudre contre Stockfish.
@@ -61,14 +64,21 @@ Lichess demandent le Wi-Fi.
 ![Exercices et problèmes de Lichess](apercu/04-lichess.png)
 ![Parcours de problèmes](apercu/06-problemes.png)
 ![Leçons d'ouverture](apercu/07-ouvertures.png)
+![Parties célèbres et contre-la-montre](apercu/16-celebres.png)
 
 ### Revoir
 
 - **Bilan complet** calculé sur la console : coups brillants, très bons coups, erreurs, coups manqués et
   gaffes, précision par joueur et par phase, courbe d'évaluation et meilleur coup.
+- **Mes erreurs** : les gaffes, erreurs et coups manqués de vos parties deviennent des problèmes, qui reviennent quelques
+  jours plus tard jusqu'à être compris.
+- **Mes parties** : les 1 000 dernières parties finies, avec leur bilan et l'export PGN dans `switch/SwitChess/pgn`.
+- **Mon profil** : Elo estimé, victoires, nulles et défaites, précision au fil des parties, meilleures ouvertures et résultats
+  contre chaque bot.
 - **Profils Chess.com** : classements et parties de chaque mois, avec le bilan de la partie de votre choix.
 
 ![Bilan de partie](apercu/05-bilan.png)
+![Profil, parties et erreurs](apercu/15-profil.png)
 ![Chess.com et parties en ligne](apercu/08-en-ligne.png)
 
 ### Dans votre langue
@@ -92,9 +102,12 @@ et chinois traditionnel. Elle suit la langue de la console, et vous pouvez en ch
 
 Il faut une Switch qui lance déjà des homebrews.
 
-1. Récupérez `SwitChess-2.3.0.zip` dans la [dernière Release](https://github.com/lucarchives/SwitChess/releases/latest), ou [compilez-le](#compilation).
+1. Récupérez `SwitChess-2.4.0.zip` dans la [dernière Release](https://github.com/lucarchives/SwitChess/releases/latest), ou [compilez-le](#compilation).
 2. Extrayez-le à la racine de la carte SD. L'application va dans `switch/switchess.nro`.
 3. Ouvrez **SwitChess** depuis le Homebrew Menu.
+
+**Mises à jour :** à partir de la 2.4.0, ouvrez Réglages → Mise à jour. L'application cherche une nouvelle Release ici,
+la télécharge et l'installe à sa fermeture. Réglages, parties et progression sont conservés.
 
 Les réglages et la progression sont enregistrés dans `switch/SwitChess/`.
 
@@ -140,7 +153,7 @@ Seul Docker est nécessaire.
 ```
 
 Le script compile l'application, lance les tests et produit `dist/switchess.nro` ainsi que le paquet pour
-la carte SD, `dist/SwitChess-2.3.0.zip`.
+la carte SD, `dist/SwitChess-2.4.0.zip`.
 
 | Dossier | Contenu |
 | --- | --- |

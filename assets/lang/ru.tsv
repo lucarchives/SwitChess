@@ -472,7 +472,6 @@ Sommaire	Содержание
 Niveau {0} sur {1}	Уровень {0} из {1}
 Votre niveau	Ваш уровень
 Résolus	Решено
-Réussite	Успех
 Record	Рекорд
 Du jour	Задача дня
 Surprise	Сюрприз
@@ -664,7 +663,6 @@ Lettres et chiffres dans les cases	Буквы и цифры на полях
 Affichés	Показаны
 Masqués	Скрыты
 Points sur les cases où la pièce peut aller	Точки на полях, куда может пойти фигура
-SwitChess 2.3, par lucarchives	SwitChess 2.3, автор lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	На основе Chess NX от DanyBOMB (MIT). Разбор и боты-мастера: Stockfish 11 (GPLv3). Фигуры: по мотивам Green Chess (CC BY-SA 3.0).
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Свободная программа по лицензии GPLv3. Неофициальный проект, не связан с Nintendo, Chess.com и Lichess.
 Modifier	Изменить
@@ -674,7 +672,6 @@ Chaque leçon explique tous les coups, le plan et le piège à éviter	Кажд�
 Avec les Blancs	За белых
 Avec les Noirs	За чёрных
 Explorateur libre	Свободный обзор
-Jouez les coups de votre choix : l'application vous dit le nom de l'ouverture et les réponses connues ({0} variantes)	Делайте любые ходы: приложение назовёт дебют и известные ответы (вариантов: {0})
 Explorateur	Обзор
 Vous jouez les Blancs	Вы играете белыми
 Vous jouez les Noirs	Вы играете чёрными
@@ -806,6 +803,292 @@ Une pièce de prise !	Фигура взята!
 Perdu cette fois. Une revanche ?	На этот раз поражение. Реванш?
 Victoire ! Très belle partie.	Победа! Очень красивая партия.
 Des bots qui imitent leurs ouvertures et leur style, à la force que vous choisissez	Боты, которые подражают их дебютам и стилю, с выбранной вами силой
+Brunswick et Isouard	Герцог Брауншвейгский и Изуар
+Opéra de Paris, 1858	Парижская опера, 1858
+Morphy joue dans une loge de l'Opéra contre un duc et un comte, qui se consultent. Presque chacun de ses coups amène une nouvelle pièce.	Морфи играет в ложе Оперы против герцога и графа, которые совещаются. Почти каждый его ход вводит в игру новую фигуру.
+Morphy donne un cavalier : le roi noir est encore au centre et ses pièces dorment.	Морфи отдаёт коня: чёрный король ещё в центре, а его фигуры спят.
+Le grand roque amène tout de suite la tour sur la colonne d, face au cavalier cloué.	Длинная рокировка сразу ставит ладью на линию d, против связанного коня.
+Une tour contre un cavalier : garder l'initiative compte plus que le matériel.	Ладья за коня: инициатива важнее материала.
+Le sacrifice de la dame ! Le cavalier est forcé de la prendre et libère la colonne d.	Жертва ферзя! Конь обязан взять и открывает линию d.
+Mat avec les deux dernières pièces de Morphy : une tour et un fou.	Мат двумя последними фигурами Морфи: ладьёй и слоном.
+New York, 1956	Нью-Йорк, 1956
+Bobby Fischer n'a que 13 ans. On appelle encore cette partie « la partie du siècle ».	Бобби Фишеру всего 13 лет. Эту партию до сих пор называют «партией века».
+Un cavalier au bord, mais empoisonné : si les Blancs le prennent, leur pion e4 tombe et leur roi reste au centre.	Конь на краю, но отравленный: если белые возьмут, пешка e4 падёт, а король останется в центре.
+Fischer laisse sa dame ! Ses petites pièces vont poursuivre le roi blanc.	Фишер оставляет ферзя! Его лёгкие фигуры погонятся за белым королём.
+Le moulin : échec après échec, le cavalier se sert sans laisser le temps de répondre.	Мельница: шах за шахом конь собирает добычу, не давая времени ответить.
+Fischer a repris deux fous et un pion, et la tour d1 reste attaquée.	Фишер отыграл двух слонов и пешку, а ладья d1 всё ещё под ударом.
+Mat : la tour, les fous et le cavalier travaillent ensemble, et la dame blanche regarde de loin.	Мат: ладья, слоны и конь действуют вместе, а белый ферзь смотрит издалека.
+Wijk aan Zee, 1999	Вейк-ан-Зее, 1999
+L'immortelle de Kasparov : le roi noir va traverser presque tout l'échiquier.	Бессмертная партия Каспарова: чёрный король пройдёт почти через всю доску.
+Le sacrifice de tour qui lance tout : le roi noir n'aura plus jamais d'abri.	Жертва ладьи, с которой всё начинается: чёрный король больше не найдёт укрытия.
+La deuxième tour est offerte aussi. La prendre laisse entrer la dame blanche avec échec.	Предложена и вторая ладья. Если взять, белый ферзь ворвётся с шахом.
+Kasparov menace mat en un coup, au bord de l'échiquier.	Каспаров грозит матом в один ход, на краю доски.
+Un coup tranquille au milieu de la chasse : le fou attaque la dame, qui ne peut pas le prendre sans perdre.	Тихий ход посреди погони: слон нападает на ферзя, который не может взять его без потерь.
+Topalov abandonne. Pour beaucoup, c'est la plus belle partie de Kasparov.	Топалов сдаётся. Для многих это лучшая партия Каспарова.
+Moscou, 1960	Москва, 1960
+Sixième partie du championnat du monde. Tal défie Botvinnik, le champion en titre.	Шестая партия матча на первенство мира. Таль бросает вызов чемпиону Ботвиннику.
+Le sacrifice qui a mis la salle en ébullition : le cavalier ouvre la diagonale du fou g7.	Жертва, взволновавшая зал: конь открывает диагональ слона g7.
+Le pion avance avec des menaces partout : Botvinnik doit tout calculer.	Пешка идёт вперёд, угрозы повсюду: Ботвиннику нужно всё рассчитать.
+Tal récupère son matériel, avec une position plus facile à jouer.	Таль отыгрывает материал, и его позицию легче играть.
+Tal échange tout : dans la finale, son pion passé et son roi actif suffisent.	Таль меняет всё: в эндшпиле хватит проходной пешки и активного короля.
+Botvinnik abandonne. Quelques semaines plus tard, à 23 ans, Tal est champion du monde.	Ботвинник сдаётся. Через несколько недель 23-летний Таль станет чемпионом мира.
+Olympiade de Nice, 1974	Олимпиада в Ницце, 1974
+Pas de sacrifice ici : Karpov prend de l'espace et étouffe son adversaire, coup après coup.	Здесь нет жертв: Карпов захватывает пространство и душит соперника ход за ходом.
+Le coup célèbre : le fou se cache en a7 et ferme la colonne, pendant que les tours se doublent derrière lui.	Знаменитый ход: слон прячется на a7 и закрывает линию, а за ним сдваиваются ладьи.
+Karpov serre l'étau : les pièces noires n'ont presque plus de bonnes cases.	Карпов сжимает тиски: у чёрных фигур почти не осталось хороших полей.
+Il veut échanger ce fou : les cases claires n'auront plus de gardien.	Он хочет разменять этого слона: белые поля останутся без защитника.
+La dame s'installe au cœur du camp noir, et rien ne peut la déloger.	Ферзь встаёт в самом сердце чёрного лагеря, и прогнать его нечем.
+Unzicker abandonne sans avoir perdu de matériel : il ne peut presque plus bouger.	Унцикер сдаётся, не потеряв материала: ему почти нечем ходить.
+New York, 2016	Нью-Йорк, 2016
+Dernière partie rapide du départage : Carlsen mène et joue pour garder son titre mondial.	Последняя быстрая партия тай-брейка: Карлсен ведёт и защищает титул чемпиона мира.
+Le cavalier abandonne un pion, mais il prépare une fourchette en d4.	Конь отдаёт пешку, но готовит вилку на d4.
+La fourchette rapporte une tour contre un cavalier.	Вилка выигрывает ладью за коня.
+La tour prend la colonne ouverte, qui mène au roi noir.	Ладья занимает открытую линию, ведущую к чёрному королю.
+La dame se sacrifie : quelle que soit la prise, c'est mat au coup suivant. Carlsen reste champion le jour de ses 26 ans.	Ферзь жертвует собой: как ни бери, следующим ходом мат. Карлсен остаётся чемпионом в свой 26-й день рождения.
+Belgrade, 1970	Белград, 1970
+L'URSS affronte le reste du monde. Spassky, champion du monde, joue au premier échiquier.	СССР против сборной мира. Чемпион мира Спасский играет на первой доске.
+Le cavalier saute en g4 : le roi blanc est resté au centre, et cela va coûter cher.	Конь прыгает на g4: белый король остался в центре, и это дорого обойдётся.
+Spassky laisse son cavalier en prise pour ouvrir la colonne h.	Спасский оставляет коня под боем, чтобы открыть линию h.
+Une tour sacrifiée au fond du camp blanc, juste pour gagner un temps.	Ладья пожертвована в глубине белого лагеря ради одного темпа.
+Voilà l'idée : le pion est à un pas de la promotion.	Вот замысел: пешка в шаге от превращения.
+Larsen abandonne après 17 coups seulement.	Ларсен сдаётся всего через 17 ходов.
+Baden-Baden, 1925	Баден-Баден, 1925
+Alekhine comptait cette partie parmi ses plus belles, pour la longueur de sa combinaison.	Алехин считал эту партию одной из лучших за длину комбинации.
+Alekhine évite la répétition et part à l'attaque avec son pion h.	Алехин уклоняется от повторения и атакует пешкой h.
+Une tour en pleine prise ! La prendre ouvrirait à la dame noire la route du roi blanc.	Ладья под боем! Взять её — значит открыть чёрному ферзю дорогу к белому королю.
+Le cavalier saute au cœur du camp blanc et attaque la dame.	Конь врывается в сердце белого лагеря и нападает на ферзя.
+Même sans les dames, toutes les pièces noires frappent autour du roi.	Даже без ферзей все чёрные фигуры бьют вокруг короля.
+La combinaison lancée quinze coups plus tôt gagne enfin une pièce : Réti abandonne.	Комбинация, начатая пятнадцать ходов назад, наконец выигрывает фигуру: Рети сдаётся.
+Barcelone, 2007	Барселона, 2007
+Une partie qui semble calme, jusqu'à un coup que personne n'attend.	Партия кажется спокойной, пока не случается ход, которого никто не ждёт.
+La dame se place sur la diagonale du roi blanc, et regarde aussi le fou b2.	Ферзь встаёт на диагональ белого короля и смотрит ещё и на слона b2.
+La dame entière pour un pion ! Le roi blanc est tiré de son abri.	Целый ферзь за пешку! Белого короля вытаскивают из укрытия.
+Le roi ne peut plus rentrer : chaque échec le pousse plus loin.	Король уже не вернётся: каждый шах гонит его дальше.
+Un coup calme, sans échec, et le filet se referme.	Спокойный ход без шаха, и сеть затягивается.
+Krasenkow abandonne : le mat ne peut plus être évité.	Красенков сдаётся: мата уже не избежать.
+Brissago, 2004	Бриссаго, 2004
+Dernière partie du match : Kramnik doit absolument gagner pour rester champion du monde.	Последняя партия матча: Крамник обязан победить, чтобы остаться чемпионом мира.
+Les dames sont échangées, mais Kramnik garde l'initiative à l'aile dame.	Ферзи разменяны, но Крамник сохраняет инициативу на ферзевом фланге.
+Le pion s'enfonce en b6 et prive les Noirs de la case c7.	Пешка вбивается на b6 и отнимает у чёрных поле c7.
+Un pion contre un autre, et surtout une case de rêve pour le cavalier : d6.	Пешка за пешку, а главное — поле мечты для коня: d6.
+Le roi monte lui-même à l'attaque : c'est lui qui va décider la partie.	Король сам идёт в атаку: он и решит партию.
+Leko abandonne devant le mat. Le match finit à égalité, et Kramnik garde son titre.	Леко сдаётся перед матом. Матч закончен вничью, и Крамник сохраняет титул.
+Wijk aan Zee, 2013	Вейк-ан-Зее, 2013
+Anand, champion du monde en titre, gagne en 23 coups contre l'un des meilleurs joueurs de son époque.	Действующий чемпион мира Ананд побеждает за 23 хода одного из лучших игроков своего времени.
+Au lieu de reprendre le cavalier, Anand lance l'attaque contre le roi.	Вместо того чтобы взять коня, Ананд начинает атаку на короля.
+Le fou se met en prise : ouvrir la diagonale vers le roi vaut bien une pièce.	Слон подставляется: открытая диагональ к королю стоит фигуры.
+Encore une pièce offerte ! Les Blancs ne peuvent pas tout prendre.	Ещё одна фигура в дар! Белые не могут взять всё.
+Anand oublie la tour perdue et ferme la diagonale de la dame blanche.	Ананд забывает о потерянной ладье и закрывает диагональ белого ферзя.
+Le fou coupe la dame blanche de la défense : l'attaque sur la colonne h est imparable.	Слон отрезает белого ферзя от защиты: атаку по линии h не остановить.
+Buenos Aires, 1994	Буэнос-Айрес, 1994
+Un tournoi où toutes les parties commencent par une sicilienne. Shirov attaque, Judit Polgar contre-attaque.	Турнир, где все партии начинаются с сицилианской. Широв атакует, Юдит Полгар контратакует.
+Un pion offert au bon moment : le cavalier noir gagne la case e5.	Пешка отдана вовремя: чёрный конь получает поле e5.
+Le pion e4 ne peut pas prendre ce cavalier : il protège sa dame du fou b7.	Пешка e4 не может взять коня: она прикрывает своего ферзя от слона b7.
+Le cavalier fonce en e3 et attaque la dame.	Конь врывается на e3 и нападает на ферзя.
+Échec, et la tour a1 tombe au coup suivant.	Шах, и следующим ходом падает ладья a1.
+Shirov abandonne. Judit Polgar n'a que 18 ans.	Широв сдаётся. Юдит Полгар всего 18 лет.
+Saint-Louis, 2014	Сент-Луис, 2014
+Troisième ronde de la coupe Sinquefield : Caruana a gagné les deux premières et affronte le champion du monde.	Третий тур Кубка Синкфилда: Каруана выиграл первые два и встречается с чемпионом мира.
+Carlsen sacrifie une pièce pour attaquer. Caruana la prend et calcule plus loin que lui.	Карлсен жертвует фигуру ради атаки. Каруана берёт её и считает дальше.
+Le coup clé : le fou attaque la dame et fait entrer la dernière tour.	Ключевой ход: слон нападает на ферзя и вводит в игру последнюю ладью.
+Le cavalier se sacrifie pour éloigner la dame de sa tour.	Конь жертвует собой, чтобы увести ферзя от ладьи.
+La tour part la première : le roi blanc n'a plus d'abri.	Ладья идёт первой: у белого короля больше нет укрытия.
+Carlsen abandonne. Caruana gagnera ses sept premières parties du tournoi.	Карлсен сдаётся. Каруана выиграет первые семь партий турнира.
+Championnat de Chine par équipes, 2017	Командный чемпионат Китая, 2017
+Ding Liren donne sa dame très tôt, puis chasse le roi blanc à travers l'échiquier.	Дин Лижэнь очень рано отдаёт ферзя, а затем гонит белого короля через всю доску.
+Ding laisse sa dame : le pion prend en c3, puis en b2 avec échec.	Дин оставляет ферзя: пешка берёт на c3, затем на b2 с шахом.
+Une tour offerte au milieu de l'échiquier, pour enfermer le roi blanc.	Ладья предложена посреди доски, чтобы запереть белого короля.
+Les pions chassent le roi vers les pièces noires.	Пешки гонят короля навстречу чёрным фигурам.
+Un coup discret du roi, qui libère la colonne h pour la tour.	Скромный ход королём, который освобождает линию h для ладьи.
+Bai Jinshi abandonne devant le mat.	Бай Цзиньши сдаётся перед матом.
+En ligne, 2026	Онлайн, 2026
+Une partie éclair jouée en ligne, contre un grand maître arménien.	Блиц-партия онлайн против армянского гроссмейстера.
+Le pion h part à l'assaut du roi.	Пешка h идёт на штурм короля.
+La dame entre dans le camp noir.	Ферзь вторгается в чёрный лагерь.
+Les cavaliers se regroupent près du roi : ils finiront le travail.	Кони собираются возле короля: они и закончат дело.
+Les dames sont parties, mais l'attaque continue.	Ферзей нет, но атака продолжается.
+Mat avec une tour et deux cavaliers.	Мат ладьёй и двумя конями.
+Moscou, 1968 (fiction)	Москва, 1968 (вымысел)
+La dernière partie de la série Le Jeu de la dame. Le début vient d'une vraie partie, Ivanchuk contre Wolff en 1993.	Последняя партия сериала «Ход королевы». Начало взято из настоящей партии Иванчук — Вольф, 1993.
+Ici, la série quitte la vraie partie : le cavalier saute en e6.	Здесь сериал расходится с настоящей партией: конь прыгает на e6.
+Le pion est à une case de la promotion : tout va tourner autour de lui.	Пешка в одном шаге от превращения: теперь всё будет вокруг неё.
+Beth donne sa dame pour faire sauter la défense du roi.	Бет отдаёт ферзя, чтобы взломать защиту короля.
+Le pion devient dame : Beth a retrouvé la sienne.	Пешка становится ферзём: Бет вернула своего.
+Le roi blanc s'échappe : Borgov abandonne et félicite Beth.	Белый король ускользает: Боргов сдаётся и поздравляет Бет.
+Mon profil	Мой профиль
+Calculé sur vos parties terminées depuis la version 2.4	По партиям, завершённым начиная с версии 2.4
+Mes parties	Мои партии
+partie enregistrée	партия сохранена
+parties enregistrées	партии сохранены|партий сохранено
+Mes erreurs	Мои ошибки
+Rien à revoir aujourd'hui	Сегодня повторять нечего
+position à revoir	позиция к повторению
+positions à revoir	позиции к повторению|позиций к повторению
+Elo estimé	Примерный Эло
+Encore {0} contre un bot	Ещё {0} против бота
+Victoires, nulles, défaites	Победы, ничьи, поражения
+Précision moyenne	Средняя точность
+Faites le bilan d'une partie	Разберите партию
+partie analysée	партия разобрана
+parties analysées	партии разобраны|партий разобрано
+résolu	решена
+résolus	решены|решено
+Record : {0}	Рекорд: {0}
+Précision au fil des parties	Точность по партиям
+La courbe apparaît après deux parties analysées.	График появится после двух разобранных партий.
+{0} dernières parties	Последние партии: {0}
+Vos meilleures ouvertures	Ваши лучшие дебюты
+Terminez une partie contre un bot pour les voir ici.	Доиграйте партию против бота, чтобы увидеть их здесь.
+Résultats contre les bots	Результаты против ботов
+Vos adversaires les plus fréquents apparaîtront ici.	Здесь появятся ваши самые частые соперники.
+{0} dans « Mes erreurs »	{0} в «Моих ошибках»
+3 minutes	3 минуты
+Le plus possible en trois minutes. Trois erreurs, et c'est fini.	Как можно больше за три минуты. Три ошибки — и конец.
+5 minutes	5 минут
+Un peu plus de temps pour réfléchir. Toujours trois erreurs au maximum.	Чуть больше времени на раздумья. Ошибок по-прежнему не больше трёх.
+Survie	Выживание
+Sans pendule : allez le plus loin possible avant la troisième erreur.	Без часов: пройдите как можно дальше до третьей ошибки.
+Arrêter la série ?	Остановить серию?
+Votre score actuel sera gardé.	Текущий результат сохранится.
+Arrêter	Остановить
+Nouveau record !	Новый рекорд!
+Votre record : {0}	Ваш рекорд: {0}
+Raté	Мимо
+Il fallait jouer {0}	Надо было сыграть {0}
+La série	Серия
+Difficulté atteinte	Макс. сложность
+Ratés	Ошибки
+Revoir les ratés	Разобрать ошибки
+Contre la montre	На время
+Des problèmes de plus en plus durs, à la suite	Задачи всё сложнее, одна за другой
+Votre niveau tactique ne change pas dans ce mode.	Ваш тактический уровень в этом режиме не меняется.
+Parties célèbres	Знаменитые партии
+Chrono	На время
+À jour	Всё готово
+{0} à revoir	Повторить: {0}
+Révision, sans aide	Повторение, без подсказок
+Raté {0} sur {1}	Ошибка {0} из {1}
+A pour la suivante	A — дальше
+À revoir dans {0}	Повторить через {0}
+Révision terminée, à demain !	Повторение окончено, до завтра!
+contre {0}	против: {0}
+L'histoire	История
+{0} sur {1} trouvés du premier coup	С первого раза: {0} из {1}
+Fin de la partie	Конец партии
+A pour deviner les coups à votre tour	A — угадывать ходы самому
+A pour le coup suivant	A — следующий ход
+Le début de la partie...	Начало партии...
+L'adversaire répond...	Соперник отвечает...
+Ce n'est pas le coup joué, réessayez	В партии сыграли иначе, попробуйте ещё
+Quel coup joue {0} ?	Как пойдёт {0}?
+Voir le coup	Показать ход
+Deviner	Угадать
+{0} à trouver	Осталось найти: {0}
+Du premier coup : {0} sur {1}	С первого раза: {0} из {1}
+Regardez-les commentées, ou devinez les coups des grands joueurs	Смотрите их с пояснениями или угадывайте ходы великих
+{0} contre {1}	{0} — {1}
+Regarder la partie	Смотреть партию
+Deviner ses coups	Угадывать ходы
+Aujourd'hui	Сегодня
+Demain	Завтра
+Dans {0}	Через {0}
+Gagnée	Победа
+Perdue	Поражение
+ (bot SwitChess)	(бот SwitChess)
+Toutes	Все
+Vos parties terminées apparaîtront ici.	Здесь появятся ваши завершённые партии.
+Aucune partie de ce type pour l'instant.	Таких партий пока нет.
+Tout exporter	Экспорт всех
+Partie	Партия
+Contre {0}	Против: {0}
+Exporter en PGN	Экспорт в PGN
+Supprimer	Удалить
+Partie illisible	Партия не читается
+Supprimer cette partie ?	Удалить эту партию?
+Elle disparaîtra aussi de vos statistiques.	Она исчезнет и из вашей статистики.
+Garder	Оставить
+Écriture impossible sur la carte SD	Не удалось записать на карту SD
+Enregistré : {0}	Сохранено: {0}
+Vous aviez joué {0}	Вы сыграли {0}
+Erreur {0} sur {1}	Ошибка {0} из {1}
+Commise {0} fois	Повторений: {0}
+Je vérifie votre coup...	Проверяю ваш ход...
+Stockfish compare avec le meilleur.	Stockfish сравнивает его с лучшим.
+Très bien, ce coup est aussi bon !	Отлично, этот ход не хуже!
+Trouvé, avec un coup de pouce	Найдено, с небольшой помощью
+Erreur comprise : elle ne reviendra plus.	Ошибка усвоена: больше не вернётся.
+Prochaine révision : {0}	Следующее повторение: {0}
+Ce n'est pas assez bon	Недостаточно хорошо
+Trouvez mieux	Найдите лучше
+Jouez la pièce en bleu, ou Y pour voir le coup	Ходите синей фигурой, Y — показать ход
+Tout coup presque aussi fort que le meilleur est accepté.	Принимается любой ход почти не хуже лучшего.
+Erreur suivante	Следующая ошибка
+Révision terminée : {0} sur {1} du premier coup	Повторение окончено: {0} из {1} с первого раза
+Oublier cette erreur ?	Забыть эту ошибку?
+Elle ne reviendra plus dans vos révisions.	Она больше не появится в повторениях.
+Oublier	Забыть
+Vos propres erreurs deviennent des problèmes, qui reviennent quelques jours plus tard	Ваши ошибки становятся задачами и возвращаются через несколько дней
+À revoir aujourd'hui	Повторить сегодня
+Comprises	Усвоены
+Analyse de vos parties	Разбор ваших партий
+Toutes vos parties sont analysées. Jouez, et vos erreurs arriveront ici.	Все ваши партии разобраны. Играйте, и ошибки появятся здесь.
+Encore {0} à analyser. Laissez cet écran ouvert, les erreurs s'ajoutent toutes seules.	Ещё {0} на разбор. Оставьте этот экран открытым, ошибки добавятся сами.
+Aucune erreur enregistrée pour l'instant	Сохранённых ошибок пока нет
+Comprise	Усвоена
+Revoir celle-ci	Повторить эту
+leçon à réviser	урок к повторению
+leçons à réviser	урока к повторению|уроков к повторению
+erreur à revoir	ошибка к повторению
+erreurs à revoir	ошибки к повторению|ошибок к повторению
+Jouez d'abord une leçon de mémoire : elle reviendra ici	Сначала сыграйте урок по памяти: он вернётся сюда
+Rien à réviser aujourd'hui	Сегодня повторять нечего
+Sa partie célèbre	Знаменитая партия
+Réviser de mémoire	Повторить по памяти
+Vos leçons reviendront ici	Ваши уроки вернутся сюда
+Jouez vos coups : le nom de l'ouverture et {0} variantes s'affichent	Ходите: появятся название дебюта и варианты ({0})
+Réviser	Повторить
+Donald Byrne	Дональд Бирн
+Veselin Topalov	Веселин Топалов
+Mikhail Botvinnik	Михаил Ботвинник
+Wolfgang Unzicker	Вольфганг Унцикер
+Sergey Karjakin	Сергей Карякин
+Bent Larsen	Бент Ларсен
+Richard Réti	Рихард Рети
+Michal Krasenkow	Михал Красенков
+Peter Leko	Петер Леко
+Levon Aronian	Левон Аронян
+Alexei Shirov	Алексей Широв
+Bai Jinshi	Бай Цзиньши
+Haik Martirosyan	Айк Мартиросян
+Vasily Borgov	Василий Боргов
+jour	день
+jours	дня|дней
+SwitChess {0}, par lucarchives	SwitChess {0}, автор lucarchives
+Mise à jour	Обновление
+Version {0}	Версия {0}
+Version installée : {0}	Установленная версия: {0}
+Cherche une nouvelle version sur GitHub	Ищет новую версию на GitHub
+Recherche d'une nouvelle version...	Поиск новой версии...
+SwitChess est à jour	У вас последняя версия SwitChess
+Vous avez déjà la dernière version publiée.	Более новых версий пока не опубликовано.
+Vérifier à nouveau	Проверить снова
+La version {0} est disponible	Доступна версия {0}
+Téléchargement de {0} Mo depuis GitHub. Réglages, parties et progression sont conservés.	Загрузка с GitHub: {0} МБ. Настройки, партии и прогресс сохранятся.
+Télécharger et installer	Скачать и установить
+Téléchargement de la version {0}	Загрузка версии {0}
+{0} Mo sur {1}. Vous pouvez continuer à jouer pendant ce temps.	{0} МБ из {1}. Тем временем можно продолжать играть.
+Installation...	Установка...
+La version {0} est prête	Версия {0} готова
+Elle sera mise en place à la fermeture de l'application. N'éteignez pas la console à ce moment-là.	Она будет установлена при закрытии приложения. Не выключайте консоль в этот момент.
+Redémarrer SwitChess	Перезапустить SwitChess
+Mise à jour impossible	Не удалось обновить
+Sur ordinateur, téléchargez la nouvelle version sur GitHub	На компьютере скачайте новую версию с GitHub
+Le fichier de mise à jour est abîmé	Файл обновления повреждён
+Trop de demandes, réessayez dans une heure	Слишком много запросов, повторите через час
+Réponse de GitHub illisible	Не удалось прочитать ответ GitHub
+Cette version n'a pas encore son fichier. Réessayez plus tard.	У этой версии ещё нет файла. Повторите позже.
+Téléchargement incomplet	Загрузка не завершена
+Écriture impossible : vérifiez la place libre sur la carte SD	Не удалось записать: проверьте свободное место на карте SD
 Débutants	Новички
 Amateurs	Любители
 Club	Клуб

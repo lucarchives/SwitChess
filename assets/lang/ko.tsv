@@ -472,7 +472,6 @@ Sommaire	목차
 Niveau {0} sur {1}	레벨 {0}/{1}
 Votre niveau	당신의 수준
 Résolus	푼 문제
-Réussite	정답률
 Record	최고
 Du jour	오늘의 퍼즐
 Surprise	깜짝 퍼즐
@@ -664,7 +663,6 @@ Lettres et chiffres dans les cases	칸 안의 글자와 숫자
 Affichés	표시
 Masqués	숨김
 Points sur les cases où la pièce peut aller	기물이 갈 수 있는 칸에 점 표시
-SwitChess 2.3, par lucarchives	SwitChess 2.3, 제작 lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	DanyBOMB의 Chess NX(MIT) 기반. 분석과 마스터 봇: Stockfish 11(GPLv3). 기물: Green Chess(CC BY-SA 3.0) 바탕.
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	GPLv3 라이선스의 자유 소프트웨어. Nintendo, Chess.com, Lichess와 무관한 비공식 프로젝트입니다.
 Modifier	변경
@@ -674,7 +672,6 @@ Chaque leçon explique tous les coups, le plan et le piège à éviter	레슨마
 Avec les Blancs	백으로
 Avec les Noirs	흑으로
 Explorateur libre	자유 탐색
-Jouez les coups de votre choix : l'application vous dit le nom de l'ouverture et les réponses connues ({0} variantes)	원하는 수를 두면 오프닝 이름과 알려진 응수를 알려 줍니다 (변화 {0}개)
 Explorateur	탐색
 Vous jouez les Blancs	백으로 둡니다
 Vous jouez les Noirs	흑으로 둡니다
@@ -806,6 +803,292 @@ Une pièce de prise !	기물을 잡았습니다!
 Perdu cette fois. Une revanche ?	이번엔 졌습니다. 다시 둘까요?
 Victoire ! Très belle partie.	승리! 아주 멋진 경기였습니다.
 Des bots qui imitent leurs ouvertures et leur style, à la force que vous choisissez	오프닝과 스타일을 따라 하는 봇, 강도는 직접 고를 수 있습니다
+Brunswick et Isouard	브라운슈바이크 공작과 이주아르 백작
+Opéra de Paris, 1858	파리 오페라 극장, 1858년
+Morphy joue dans une loge de l'Opéra contre un duc et un comte, qui se consultent. Presque chacun de ses coups amène une nouvelle pièce.	모피는 오페라 극장 관람석에서 서로 상의하는 공작과 백작을 상대합니다. 거의 매 수마다 새 기물이 나옵니다.
+Morphy donne un cavalier : le roi noir est encore au centre et ses pièces dorment.	모피가 나이트를 내줍니다. 흑 킹은 아직 중앙에 있고 기물들은 잠들어 있습니다.
+Le grand roque amène tout de suite la tour sur la colonne d, face au cavalier cloué.	퀸사이드 캐슬링으로 룩이 바로 d파일에 와서 핀에 걸린 나이트를 겨눕니다.
+Une tour contre un cavalier : garder l'initiative compte plus que le matériel.	나이트를 위해 룩을 내줍니다. 기물보다 주도권이 중요합니다.
+Le sacrifice de la dame ! Le cavalier est forcé de la prendre et libère la colonne d.	퀸 희생! 나이트는 잡을 수밖에 없고 d파일이 열립니다.
+Mat avec les deux dernières pièces de Morphy : une tour et un fou.	모피에게 남은 마지막 두 기물, 룩과 비숍으로 메이트입니다.
+New York, 1956	뉴욕, 1956년
+Bobby Fischer n'a que 13 ans. On appelle encore cette partie « la partie du siècle ».	바비 피셔는 겨우 13살입니다. 지금도 ‘세기의 대국’이라 불립니다.
+Un cavalier au bord, mais empoisonné : si les Blancs le prennent, leur pion e4 tombe et leur roi reste au centre.	가장자리의 나이트지만 독이 있습니다. 백이 잡으면 e4 폰이 떨어지고 킹은 중앙에 남습니다.
+Fischer laisse sa dame ! Ses petites pièces vont poursuivre le roi blanc.	피셔가 퀸을 내줍니다! 소기물들이 백 킹을 쫓습니다.
+Le moulin : échec après échec, le cavalier se sert sans laisser le temps de répondre.	풍차입니다. 체크를 이어 가며 나이트가 쉴 틈 없이 기물을 잡습니다.
+Fischer a repris deux fous et un pion, et la tour d1 reste attaquée.	피셔는 비숍 둘과 폰 하나를 되찾았고 d1 룩도 여전히 공격받고 있습니다.
+Mat : la tour, les fous et le cavalier travaillent ensemble, et la dame blanche regarde de loin.	메이트. 룩, 비숍, 나이트가 힘을 합치고 백 퀸은 멀리서 바라볼 뿐입니다.
+Wijk aan Zee, 1999	베이크안제이, 1999년
+L'immortelle de Kasparov : le roi noir va traverser presque tout l'échiquier.	카스파로프의 불멸의 대국. 흑 킹이 거의 온 판을 가로지르게 됩니다.
+Le sacrifice de tour qui lance tout : le roi noir n'aura plus jamais d'abri.	모든 것의 시작인 룩 희생. 흑 킹은 다시는 안전한 곳을 찾지 못합니다.
+La deuxième tour est offerte aussi. La prendre laisse entrer la dame blanche avec échec.	두 번째 룩도 내놓습니다. 잡으면 백 퀸이 체크로 들어옵니다.
+Kasparov menace mat en un coup, au bord de l'échiquier.	카스파로프가 판 가장자리에서 한 수 메이트를 노립니다.
+Un coup tranquille au milieu de la chasse : le fou attaque la dame, qui ne peut pas le prendre sans perdre.	추격 중의 조용한 한 수. 비숍이 퀸을 공격하지만 퀸은 손해 없이 잡을 수 없습니다.
+Topalov abandonne. Pour beaucoup, c'est la plus belle partie de Kasparov.	토팔로프 기권. 많은 이들이 카스파로프 최고의 대국으로 꼽습니다.
+Moscou, 1960	모스크바, 1960년
+Sixième partie du championnat du monde. Tal défie Botvinnik, le champion en titre.	세계 선수권 제6국. 탈이 현 챔피언 보트빈니크에게 도전합니다.
+Le sacrifice qui a mis la salle en ébullition : le cavalier ouvre la diagonale du fou g7.	장내를 들끓게 한 희생. 나이트가 g7 비숍의 대각선을 엽니다.
+Le pion avance avec des menaces partout : Botvinnik doit tout calculer.	폰이 전진하며 곳곳에 위협이 생깁니다. 보트빈니크는 모두 계산해야 합니다.
+Tal récupère son matériel, avec une position plus facile à jouer.	탈은 기물을 되찾고 두기 더 쉬운 형세를 얻습니다.
+Tal échange tout : dans la finale, son pion passé et son roi actif suffisent.	탈이 모두 교환합니다. 엔드게임에서는 통과한 폰과 활발한 킹이면 충분합니다.
+Botvinnik abandonne. Quelques semaines plus tard, à 23 ans, Tal est champion du monde.	보트빈니크 기권. 몇 주 뒤 23살의 탈이 세계 챔피언이 됩니다.
+Olympiade de Nice, 1974	니스 올림피아드, 1974년
+Pas de sacrifice ici : Karpov prend de l'espace et étouffe son adversaire, coup après coup.	여기에는 희생이 없습니다. 카르포프는 공간을 차지하고 한 수씩 상대를 조입니다.
+Le coup célèbre : le fou se cache en a7 et ferme la colonne, pendant que les tours se doublent derrière lui.	유명한 한 수. 비숍이 a7에 숨어 파일을 막고 그 뒤에서 룩이 겹칩니다.
+Karpov serre l'étau : les pièces noires n'ont presque plus de bonnes cases.	카르포프가 더 조입니다. 흑 기물에게는 좋은 칸이 거의 남지 않았습니다.
+Il veut échanger ce fou : les cases claires n'auront plus de gardien.	이 비숍을 교환하려 합니다. 밝은 칸을 지킬 기물이 없어집니다.
+La dame s'installe au cœur du camp noir, et rien ne peut la déloger.	퀸이 흑 진영 한가운데 자리 잡고, 아무도 쫓아낼 수 없습니다.
+Unzicker abandonne sans avoir perdu de matériel : il ne peut presque plus bouger.	운치커는 기물 손실 없이 기권합니다. 거의 움직일 수가 없습니다.
+New York, 2016	뉴욕, 2016년
+Dernière partie rapide du départage : Carlsen mène et joue pour garder son titre mondial.	타이브레이크 마지막 래피드. 앞서 있는 칼센이 세계 타이틀을 지키려 합니다.
+Le cavalier abandonne un pion, mais il prépare une fourchette en d4.	나이트가 폰을 내주지만 d4 포크를 준비합니다.
+La fourchette rapporte une tour contre un cavalier.	포크로 나이트를 주고 룩을 얻습니다.
+La tour prend la colonne ouverte, qui mène au roi noir.	룩이 흑 킹으로 이어지는 열린 파일을 차지합니다.
+La dame se sacrifie : quelle que soit la prise, c'est mat au coup suivant. Carlsen reste champion le jour de ses 26 ans.	퀸을 희생합니다. 어떻게 잡아도 다음 수에 메이트. 칼센은 26번째 생일에 챔피언 자리를 지킵니다.
+Belgrade, 1970	베오그라드, 1970년
+L'URSS affronte le reste du monde. Spassky, champion du monde, joue au premier échiquier.	소련 대 세계 연합. 세계 챔피언 스파스키가 1번 보드에 앉습니다.
+Le cavalier saute en g4 : le roi blanc est resté au centre, et cela va coûter cher.	나이트가 g4로 뜁니다. 중앙에 남은 백 킹은 큰 대가를 치릅니다.
+Spassky laisse son cavalier en prise pour ouvrir la colonne h.	스파스키는 h파일을 열려고 나이트를 그대로 둡니다.
+Une tour sacrifiée au fond du camp blanc, juste pour gagner un temps.	백 진영 깊숙이 룩을 희생합니다. 오직 한 템포를 벌기 위해서입니다.
+Voilà l'idée : le pion est à un pas de la promotion.	이것이 노림수입니다. 폰이 승격까지 한 걸음 남았습니다.
+Larsen abandonne après 17 coups seulement.	라르센은 단 17수 만에 기권합니다.
+Baden-Baden, 1925	바덴바덴, 1925년
+Alekhine comptait cette partie parmi ses plus belles, pour la longueur de sa combinaison.	알레힌은 콤비네이션의 길이 때문에 이 대국을 자신의 걸작으로 꼽았습니다.
+Alekhine évite la répétition et part à l'attaque avec son pion h.	알레힌은 반복을 피하고 h폰으로 공격에 나섭니다.
+Une tour en pleine prise ! La prendre ouvrirait à la dame noire la route du roi blanc.	잡으라고 내놓은 룩! 잡으면 흑 퀸에게 백 킹으로 가는 길이 열립니다.
+Le cavalier saute au cœur du camp blanc et attaque la dame.	나이트가 백 진영 한가운데로 뛰어들어 퀸을 공격합니다.
+Même sans les dames, toutes les pièces noires frappent autour du roi.	퀸이 없어도 흑의 모든 기물이 킹 주위를 공격합니다.
+La combinaison lancée quinze coups plus tôt gagne enfin une pièce : Réti abandonne.	15수 전에 시작된 콤비네이션이 마침내 기물을 얻고, 레티가 기권합니다.
+Barcelone, 2007	바르셀로나, 2007년
+Une partie qui semble calme, jusqu'à un coup que personne n'attend.	평온해 보이는 대국. 아무도 예상 못 한 한 수가 나오기 전까지는요.
+La dame se place sur la diagonale du roi blanc, et regarde aussi le fou b2.	퀸이 백 킹의 대각선에 서고 b2 비숍도 노립니다.
+La dame entière pour un pion ! Le roi blanc est tiré de son abri.	폰 하나에 퀸을 통째로! 백 킹이 은신처에서 끌려 나옵니다.
+Le roi ne peut plus rentrer : chaque échec le pousse plus loin.	킹은 돌아갈 수 없습니다. 체크마다 더 멀리 밀려납니다.
+Un coup calme, sans échec, et le filet se referme.	체크도 없는 조용한 한 수로 그물이 닫힙니다.
+Krasenkow abandonne : le mat ne peut plus être évité.	크라센코프 기권. 메이트를 더는 피할 수 없습니다.
+Brissago, 2004	브리사고, 2004년
+Dernière partie du match : Kramnik doit absolument gagner pour rester champion du monde.	매치 마지막 대국. 크람니크는 반드시 이겨야 챔피언으로 남습니다.
+Les dames sont échangées, mais Kramnik garde l'initiative à l'aile dame.	퀸은 교환됐지만 크람니크가 퀸사이드에서 주도권을 유지합니다.
+Le pion s'enfonce en b6 et prive les Noirs de la case c7.	폰이 b6에 박혀 흑에게서 c7 칸을 빼앗습니다.
+Un pion contre un autre, et surtout une case de rêve pour le cavalier : d6.	폰과 폰의 교환, 그리고 무엇보다 나이트에게 꿈같은 칸 d6.
+Le roi monte lui-même à l'attaque : c'est lui qui va décider la partie.	킹이 직접 공격에 나섭니다. 이 대국은 킹이 결정합니다.
+Leko abandonne devant le mat. Le match finit à égalité, et Kramnik garde son titre.	메이트를 앞두고 레코가 기권합니다. 매치는 무승부로 끝나 크람니크가 타이틀을 지킵니다.
+Wijk aan Zee, 2013	베이크안제이, 2013년
+Anand, champion du monde en titre, gagne en 23 coups contre l'un des meilleurs joueurs de son époque.	현 세계 챔피언 아난드가 당대 최고 기사 중 한 명을 23수 만에 이깁니다.
+Au lieu de reprendre le cavalier, Anand lance l'attaque contre le roi.	나이트를 되잡는 대신 아난드는 킹을 공격합니다.
+Le fou se met en prise : ouvrir la diagonale vers le roi vaut bien une pièce.	비숍을 내놓습니다. 킹으로 가는 대각선은 기물 하나의 가치가 있습니다.
+Encore une pièce offerte ! Les Blancs ne peuvent pas tout prendre.	기물을 또 내놓습니다! 백은 모두 잡을 수 없습니다.
+Anand oublie la tour perdue et ferme la diagonale de la dame blanche.	아난드는 잃은 룩을 잊고 백 퀸의 대각선을 막습니다.
+Le fou coupe la dame blanche de la défense : l'attaque sur la colonne h est imparable.	비숍이 백 퀸을 수비에서 끊어 냅니다. h파일 공격은 막을 수 없습니다.
+Buenos Aires, 1994	부에노스아이레스, 1994년
+Un tournoi où toutes les parties commencent par une sicilienne. Shirov attaque, Judit Polgar contre-attaque.	모든 대국이 시칠리안으로 시작하는 대회. 시로프의 공격에 유디트 폴가르가 반격합니다.
+Un pion offert au bon moment : le cavalier noir gagne la case e5.	알맞은 때의 폰 희생. 흑 나이트가 e5 칸을 얻습니다.
+Le pion e4 ne peut pas prendre ce cavalier : il protège sa dame du fou b7.	e4 폰은 이 나이트를 잡을 수 없습니다. b7 비숍으로부터 퀸을 지키고 있으니까요.
+Le cavalier fonce en e3 et attaque la dame.	나이트가 e3로 돌진해 퀸을 공격합니다.
+Échec, et la tour a1 tombe au coup suivant.	체크, 그리고 다음 수에 a1 룩이 떨어집니다.
+Shirov abandonne. Judit Polgar n'a que 18 ans.	시로프 기권. 유디트 폴가르는 겨우 18살입니다.
+Saint-Louis, 2014	세인트루이스, 2014년
+Troisième ronde de la coupe Sinquefield : Caruana a gagné les deux premières et affronte le champion du monde.	싱크필드컵 3라운드. 앞선 두 판을 이긴 카루아나가 세계 챔피언을 만납니다.
+Carlsen sacrifie une pièce pour attaquer. Caruana la prend et calcule plus loin que lui.	칼센이 공격을 위해 기물을 희생합니다. 카루아나는 잡고 더 멀리 계산합니다.
+Le coup clé : le fou attaque la dame et fait entrer la dernière tour.	핵심 한 수. 비숍이 퀸을 공격하고 마지막 룩이 들어옵니다.
+Le cavalier se sacrifie pour éloigner la dame de sa tour.	나이트를 희생해 퀸을 룩에게서 떼어 놓습니다.
+La tour part la première : le roi blanc n'a plus d'abri.	룩이 먼저 갑니다. 백 킹에게는 더 이상 은신처가 없습니다.
+Carlsen abandonne. Caruana gagnera ses sept premières parties du tournoi.	칼센 기권. 카루아나는 이 대회 첫 일곱 판을 모두 이깁니다.
+Championnat de Chine par équipes, 2017	중국 단체 선수권, 2017년
+Ding Liren donne sa dame très tôt, puis chasse le roi blanc à travers l'échiquier.	딩리런은 일찍 퀸을 내준 뒤 온 판을 가로질러 백 킹을 쫓습니다.
+Ding laisse sa dame : le pion prend en c3, puis en b2 avec échec.	딩이 퀸을 내줍니다. 폰이 c3를 잡고 이어 b2를 체크로 잡습니다.
+Une tour offerte au milieu de l'échiquier, pour enfermer le roi blanc.	판 한가운데 룩을 내놓아 백 킹을 가둡니다.
+Les pions chassent le roi vers les pièces noires.	폰들이 킹을 흑 기물 쪽으로 몰아갑니다.
+Un coup discret du roi, qui libère la colonne h pour la tour.	눈에 띄지 않는 킹의 한 수. 룩을 위해 h파일을 비웁니다.
+Bai Jinshi abandonne devant le mat.	메이트를 앞두고 바이진스가 기권합니다.
+En ligne, 2026	온라인, 2026년
+Une partie éclair jouée en ligne, contre un grand maître arménien.	아르메니아 그랜드마스터를 상대로 온라인에서 둔 블리츠입니다.
+Le pion h part à l'assaut du roi.	h폰이 킹을 향해 돌격합니다.
+La dame entre dans le camp noir.	퀸이 흑 진영에 들어갑니다.
+Les cavaliers se regroupent près du roi : ils finiront le travail.	나이트들이 킹 가까이 모입니다. 마무리는 그들의 몫입니다.
+Les dames sont parties, mais l'attaque continue.	퀸은 사라졌지만 공격은 계속됩니다.
+Mat avec une tour et deux cavaliers.	룩 하나와 나이트 둘로 메이트입니다.
+Moscou, 1968 (fiction)	모스크바, 1968년 (허구)
+La dernière partie de la série Le Jeu de la dame. Le début vient d'une vraie partie, Ivanchuk contre Wolff en 1993.	드라마 〈퀸스 갬빗〉의 마지막 대국. 초반은 1993년 이반추크 대 볼프의 실제 대국입니다.
+Ici, la série quitte la vraie partie : le cavalier saute en e6.	여기서 드라마는 실제 대국을 벗어납니다. 나이트가 e6로 뜁니다.
+Le pion est à une case de la promotion : tout va tourner autour de lui.	폰이 승격까지 한 칸 남았습니다. 모든 것이 이 폰을 중심으로 돌아갑니다.
+Beth donne sa dame pour faire sauter la défense du roi.	베스가 퀸을 내주고 킹의 수비를 무너뜨립니다.
+Le pion devient dame : Beth a retrouvé la sienne.	폰이 퀸이 됩니다. 베스가 퀸을 되찾았습니다.
+Le roi blanc s'échappe : Borgov abandonne et félicite Beth.	백 킹이 빠져나가고, 보르고프는 기권하며 베스를 축하합니다.
+Mon profil	내 프로필
+Calculé sur vos parties terminées depuis la version 2.4	버전 2.4부터 끝낸 경기로 계산
+Mes parties	내 경기
+partie enregistrée	저장된 경기 {0}
+parties enregistrées	저장된 경기 {0}
+Mes erreurs	내 실수
+Rien à revoir aujourd'hui	오늘은 복습할 것이 없습니다
+position à revoir	복습할 포지션 {0}
+positions à revoir	복습할 포지션 {0}
+Elo estimé	추정 Elo
+Encore {0} contre un bot	봇과 {0} 더
+Victoires, nulles, défaites	승, 무, 패
+Précision moyenne	평균 정확도
+Faites le bilan d'une partie	경기를 분석해 보세요
+partie analysée	{0}경기 분석됨
+parties analysées	{0}경기 분석됨
+résolu	{0}문제 해결
+résolus	{0}문제 해결
+Record : {0}	최고: {0}
+Précision au fil des parties	정확도 변화
+La courbe apparaît après deux parties analysées.	두 경기를 분석하면 그래프가 나타납니다.
+{0} dernières parties	최근 {0}경기
+Vos meilleures ouvertures	가장 잘하는 오프닝
+Terminez une partie contre un bot pour les voir ici.	봇과의 경기를 끝내면 여기에 표시됩니다.
+Résultats contre les bots	봇 상대 전적
+Vos adversaires les plus fréquents apparaîtront ici.	자주 만난 상대가 여기에 표시됩니다.
+{0} dans « Mes erreurs »	{0}을(를) ‘내 실수’에 추가
+3 minutes	3분
+Le plus possible en trois minutes. Trois erreurs, et c'est fini.	3분 동안 최대한 많이. 실수 세 번이면 끝입니다.
+5 minutes	5분
+Un peu plus de temps pour réfléchir. Toujours trois erreurs au maximum.	생각할 시간이 조금 더 있습니다. 실수는 역시 세 번까지입니다.
+Survie	서바이벌
+Sans pendule : allez le plus loin possible avant la troisième erreur.	시계 없음. 세 번째 실수 전까지 최대한 멀리 가세요.
+Arrêter la série ?	연속 풀이를 멈출까요?
+Votre score actuel sera gardé.	현재 점수는 저장됩니다.
+Arrêter	멈추기
+Nouveau record !	신기록!
+Votre record : {0}	내 최고 기록: {0}
+Raté	틀림
+Il fallait jouer {0}	정답은 {0}
+La série	이번 기록
+Difficulté atteinte	최고 난이도
+Ratés	틀림
+Revoir les ratés	틀린 문제 보기
+Contre la montre	타임 어택
+Des problèmes de plus en plus durs, à la suite	점점 어려워지는 문제를 이어서 풉니다
+Votre niveau tactique ne change pas dans ce mode.	이 모드에서는 전술 수준이 바뀌지 않습니다.
+Parties célèbres	명국
+Chrono	시간제
+À jour	완료
+{0} à revoir	복습 {0}
+Révision, sans aide	복습, 도움 없이
+Raté {0} sur {1}	틀린 문제 {0}/{1}
+A pour la suivante	A로 다음
+À revoir dans {0}	{0} 복습
+Révision terminée, à demain !	복습 완료, 내일 만나요!
+contre {0}	상대: {0}
+L'histoire	이야기
+{0} sur {1} trouvés du premier coup	한 번에 맞힘: {0}/{1}
+Fin de la partie	경기 끝
+A pour deviner les coups à votre tour	A로 직접 수 맞히기
+A pour le coup suivant	A로 다음 수
+Le début de la partie...	경기의 시작...
+L'adversaire répond...	상대가 응수합니다...
+Ce n'est pas le coup joué, réessayez	실제로 둔 수가 아닙니다. 다시 해 보세요
+Quel coup joue {0} ?	{0}의 수는?
+Voir le coup	수 보기
+Deviner	맞히기
+{0} à trouver	남은 수: {0}
+Du premier coup : {0} sur {1}	한 번에 맞힘: {0}/{1}
+Regardez-les commentées, ou devinez les coups des grands joueurs	해설과 함께 보거나 명인의 수를 맞혀 보세요
+{0} contre {1}	{0} 대 {1}
+Regarder la partie	경기 보기
+Deviner ses coups	수 맞히기
+Aujourd'hui	오늘
+Demain	내일
+Dans {0}	{0}
+Gagnée	승리
+Perdue	패배
+ (bot SwitChess)	(SwitChess 봇)
+Toutes	전체
+Vos parties terminées apparaîtront ici.	끝낸 경기가 여기에 표시됩니다.
+Aucune partie de ce type pour l'instant.	이 종류의 경기는 아직 없습니다.
+Tout exporter	모두 내보내기
+Partie	경기
+Contre {0}	상대: {0}
+Exporter en PGN	PGN으로 내보내기
+Supprimer	삭제
+Partie illisible	읽을 수 없는 경기
+Supprimer cette partie ?	이 경기를 삭제할까요?
+Elle disparaîtra aussi de vos statistiques.	통계에서도 사라집니다.
+Garder	유지
+Écriture impossible sur la carte SD	SD 카드에 쓸 수 없습니다
+Enregistré : {0}	저장됨: {0}
+Vous aviez joué {0}	내가 둔 수: {0}
+Erreur {0} sur {1}	실수 {0}/{1}
+Commise {0} fois	{0}번 반복
+Je vérifie votre coup...	수를 확인하는 중...
+Stockfish compare avec le meilleur.	Stockfish가 최선의 수와 비교합니다.
+Très bien, ce coup est aussi bon !	훌륭합니다, 이 수도 똑같이 좋습니다!
+Trouvé, avec un coup de pouce	찾았습니다 (도움 있음)
+Erreur comprise : elle ne reviendra plus.	이해한 실수입니다. 다시 나오지 않습니다.
+Prochaine révision : {0}	다음 복습: {0}
+Ce n'est pas assez bon	아직 부족합니다
+Trouvez mieux	더 좋은 수를 찾으세요
+Jouez la pièce en bleu, ou Y pour voir le coup	파란 기물을 움직이거나 Y로 수 보기
+Tout coup presque aussi fort que le meilleur est accepté.	최선과 거의 같은 수라면 정답입니다.
+Erreur suivante	다음 실수
+Révision terminée : {0} sur {1} du premier coup	복습 완료: 한 번에 맞힘 {0}/{1}
+Oublier cette erreur ?	이 실수를 잊을까요?
+Elle ne reviendra plus dans vos révisions.	복습에 다시 나오지 않습니다.
+Oublier	잊기
+Vos propres erreurs deviennent des problèmes, qui reviennent quelques jours plus tard	내 실수가 문제가 되어 며칠 뒤 다시 나옵니다
+À revoir aujourd'hui	오늘 복습
+Comprises	이해함
+Analyse de vos parties	내 경기 분석
+Toutes vos parties sont analysées. Jouez, et vos erreurs arriveront ici.	모든 경기를 분석했습니다. 경기를 두면 실수가 여기로 옵니다.
+Encore {0} à analyser. Laissez cet écran ouvert, les erreurs s'ajoutent toutes seules.	{0} 더 분석합니다. 이 화면을 열어 두면 실수가 저절로 추가됩니다.
+Aucune erreur enregistrée pour l'instant	저장된 실수가 아직 없습니다
+Comprise	이해함
+Revoir celle-ci	이것 복습
+leçon à réviser	복습할 레슨 {0}
+leçons à réviser	복습할 레슨 {0}
+erreur à revoir	복습할 실수 {0}
+erreurs à revoir	복습할 실수 {0}
+Jouez d'abord une leçon de mémoire : elle reviendra ici	먼저 레슨을 외워서 두세요. 여기로 돌아옵니다
+Rien à réviser aujourd'hui	오늘은 복습할 것이 없습니다
+Sa partie célèbre	그의 명국
+Réviser de mémoire	외워서 복습
+Vos leçons reviendront ici	레슨이 여기로 돌아옵니다
+Jouez vos coups : le nom de l'ouverture et {0} variantes s'affichent	수를 두면 오프닝 이름과 {0}개 변화가 나타납니다
+Réviser	복습
+Donald Byrne	도널드 번
+Veselin Topalov	베셀린 토팔로프
+Mikhail Botvinnik	미하일 보트빈니크
+Wolfgang Unzicker	볼프강 운치커
+Sergey Karjakin	세르게이 카랴킨
+Bent Larsen	벤트 라르센
+Richard Réti	리하르트 레티
+Michal Krasenkow	미하우 크라센코프
+Peter Leko	페테르 레코
+Levon Aronian	레본 아로니안
+Alexei Shirov	알렉세이 시로프
+Bai Jinshi	바이진스
+Haik Martirosyan	하이크 마르티로샨
+Vasily Borgov	바실리 보르고프
+jour	{0}일 후
+jours	{0}일 후
+SwitChess {0}, par lucarchives	SwitChess {0}, 제작 lucarchives
+Mise à jour	업데이트
+Version {0}	버전 {0}
+Version installée : {0}	설치된 버전: {0}
+Cherche une nouvelle version sur GitHub	GitHub에서 새 버전을 찾습니다
+Recherche d'une nouvelle version...	새 버전을 찾는 중...
+SwitChess est à jour	SwitChess가 최신 버전입니다
+Vous avez déjà la dernière version publiée.	이미 공개된 최신 버전을 사용하고 있습니다.
+Vérifier à nouveau	다시 확인
+La version {0} est disponible	버전 {0}을(를) 사용할 수 있습니다
+Téléchargement de {0} Mo depuis GitHub. Réglages, parties et progression sont conservés.	GitHub에서 {0} MB를 다운로드합니다. 설정, 대국, 진행 상황은 유지됩니다.
+Télécharger et installer	다운로드 및 설치
+Téléchargement de la version {0}	버전 {0} 다운로드 중
+{0} Mo sur {1}. Vous pouvez continuer à jouer pendant ce temps.	{1} MB 중 {0} MB. 그동안 계속 플레이할 수 있습니다.
+Installation...	설치 중...
+La version {0} est prête	버전 {0} 준비 완료
+Elle sera mise en place à la fermeture de l'application. N'éteignez pas la console à ce moment-là.	앱을 닫을 때 적용됩니다. 그 순간에는 본체의 전원을 끄지 마세요.
+Redémarrer SwitChess	SwitChess 다시 시작
+Mise à jour impossible	업데이트할 수 없습니다
+Sur ordinateur, téléchargez la nouvelle version sur GitHub	컴퓨터에서는 GitHub에서 새 버전을 다운로드하세요
+Le fichier de mise à jour est abîmé	업데이트 파일이 손상되었습니다
+Trop de demandes, réessayez dans une heure	요청이 너무 많습니다. 한 시간 후 다시 시도하세요
+Réponse de GitHub illisible	GitHub 응답을 읽을 수 없습니다
+Cette version n'a pas encore son fichier. Réessayez plus tard.	이 버전에는 아직 파일이 없습니다. 나중에 다시 시도하세요.
+Téléchargement incomplet	다운로드가 완료되지 않았습니다
+Écriture impossible : vérifiez la place libre sur la carte SD	쓸 수 없습니다. SD 카드의 남은 공간을 확인하세요
 Débutants	초보자
 Amateurs	아마추어
 Club	클럽

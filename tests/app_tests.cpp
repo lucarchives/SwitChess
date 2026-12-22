@@ -1,13 +1,16 @@
 // Pilote la vraie application sans écran : manette, tactile, dialogues, captures.
-// usage: app_tests dossier_captures themes|jeu|entrainement|bots|bilan|etude|lecons|divers [pseudo_chesscom]
+// usage: app_tests dossier_captures themes|jeu|entrainement|bots|bilan|etude|lecons|progres|divers [pseudo_chesscom]
 // Le pseudo, avec « divers », active les tests réseau.
 #include "app.hpp"
+#include "bots.hpp"
 #include "courses.hpp"
+#include "famous_games.hpp"
 #include "game_record.hpp"
 #include "lang.hpp"
 #include "live_review.hpp"
 #include "openings.hpp"
 #include "practice.hpp"
+#include "review.hpp"
 #include "screens.hpp"
 
 #include <SDL.h>
@@ -16,6 +19,7 @@
 #include <cstdlib>
 #include <filesystem>
 #include <iostream>
+#include <map>
 #include <sstream>
 #include <stdexcept>
 #include <tuple>
@@ -665,6 +669,28 @@ void testOpenings() {
     press(Action::Back);
 }
 
+// Tous les états de la mise à jour, avec des réponses simulées.
+void updateStates(const std::string& prefix) {
+    Updater& updater = app->updater;
+    for (int i = 0; i < 200 && updater.busy(); ++i) wait(20);
+    shot(prefix + "echec");  // les tests tournent sans réseau
+    require(updater.state() == Updater::State::Failed, "sans réseau, la mise à jour le dit");
+    const auto answer = [](const char* version) {
+        return HttpResponse{200, std::string(R"({"tag_name":"V)") + version + R"(","assets":[{"name":"SwitChess-99.0.0.zip","size":9355304,"browser_download_url":"https://github.com/lucarchives/SwitChess/releases/download/V99.0.0/SwitChess-99.0.0.zip"}]})", ""};
+    };
+    updater.checked(answer("1.0.0"));
+    shot(prefix + "a-jour");
+    updater.checked(answer("99.0.0"));
+    shot(prefix + "disponible");
+    press(Action::Confirm);
+    require(updater.state() == Updater::State::Available, "un ordinateur ne se remplace pas tout seul");
+    for (const char* error : {"Trop de demandes, réessayez dans une heure", "Réponse de GitHub illisible", "Téléchargement incomplet", "Le fichier de mise à jour est abîmé",
+                              "Cette version n'a pas encore son fichier. Réessayez plus tard.", "Écriture impossible : vérifiez la place libre sur la carte SD"}) {
+        updater.checked({0, "", error});
+        inspect(error);
+    }
+}
+
 void testSettings() {
     press(Action::Y);
     Screen* const settings = screen();
@@ -677,6 +703,11 @@ void testSettings() {
     app->settings.language = "fr";
     app->applyLanguage();
     if (screen() != settings) press(Action::Back);
+    app->push(makeUpdateScreen());
+    app->frame({});
+    updateStates("18-maj-");
+    press(Action::Back);
+    require(screen() == settings, "retour aux réglages");
     press(Action::R);
     require(screen() != settings, "R passe à l'onglet Apparence");
     touch(970, 56);
@@ -1053,7 +1084,145 @@ void testThemes() {
 
 // Chaque langue sur les écrans principaux : rien ne manque, rien ne déborde.
 // Une langue demandée seule passe aussi par toutes les leçons et par un bilan (plus long).
+// Des parties finies : la première contient de vraies fautes des Noirs.
+void fillHistory() {
+    const std::tuple<const char*, const char*, chess::Color, chess::Result, double> played[] = {
+        {"nora", "e4 e5 Nf3 d6 d4 Bg4 dxe5 Bxf3 Qxf3 dxe5 Bc4 Nf6 Qb3 Qe7 Nc3 c6 Bg5 b5 Nxb5 cxb5 Bxb5+ Nbd7 O-O-O Rd8 Rxd7 Rxd7 Rd1 Qe6 Bxd7+ Nxd7 Qb8+ Nxb8 Rd8#", chess::Color::Black, chess::Result::WhiteWins, -1},
+        {"leo", "e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d3 d6", chess::Color::White, chess::Result::WhiteWins, 61},
+        {"leo", "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6", chess::Color::White, chess::Result::Draw, 68},
+        {"nora", "d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7", chess::Color::Black, chess::Result::BlackWins, 74},
+        {"morphy@1600", "e4 e6 d4 d5 Nc3 Nf6 Bg5 Be7", chess::Color::White, chess::Result::BlackWins, 72},
+        {"leo", "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6", chess::Color::White, chess::Result::WhiteWins, 83},
+    };
+    int day = 1;
+    for (const auto& [bot, line, human, result, accuracy] : played) {
+        FinishedGame game;
+        game.opponent = bot;
+        game.human = human;
+        game.result = result;
+        game.reason = result == chess::Result::Draw ? chess::EndReason::Repetition : chess::EndReason::Resignation;
+        game.date = "2026-12-0" + std::to_string(day++);
+        game.seconds = day % 2 == 0 ? 300 : 0;
+        game.increment = day % 4 == 0 ? 3 : 0;
+        game.start = chess::toFen(chess::initialPosition());
+        GameRecord record;
+        const Opening* opening = nullptr;
+        for (const chess::Move& move : chess::parsePgn(line).moves) {
+            record.play(move);
+            if (const Opening* found = app->openings.find(record.last())) opening = found;
+            game.moves += (game.moves.empty() ? "" : " ") + chess::toUci(move);
+        }
+        if (opening != nullptr) {
+            game.eco = opening->eco;
+            game.opening = opening->name;
+        }
+        const int id = app->history.add(game);
+        if (accuracy >= 0) app->history.reviewed(id, accuracy, accuracy);
+    }
+}
+
+// Une gaffe connue, sans attendre l'analyse.
+void addMistake() {
+    const FinishedGame& game = app->history.games().front();
+    const GameRecord record = recordOf(game);
+    Verdict verdict;
+    verdict.moves.resize(record.size());
+    verdict.moves[17].quality = Quality::Blunder;  // 9... b5
+    verdict.moves[17].best = chess::parseUci("e7c7");
+    app->revisions.collect(record, verdict, game.human, opponentName(game), game.date);
+}
+
+// Profil, parties, erreurs, chrono et parties célèbres, dans la langue en cours.
+void testProgressTexts(const std::string& prefix, bool brief) {
+    // La langue précédente a déjà résolu l'erreur : elle doit être à revoir aujourd'hui.
+    while (!app->revisions.mistakes().empty()) app->revisions.forget(std::string(app->revisions.mistakes().front().position));
+    addMistake();
+    const auto open = [&](std::unique_ptr<Screen> opened, const std::string& name) {
+        app->push(std::move(opened));
+        wait(30);
+        shot(prefix + name);
+    };
+    const auto close = [&] {
+        app->pop();
+        app->frame({});
+    };
+    open(makeProfileScreen(), "profil");
+    close();
+    open(makeHistoryScreen(), "parties");
+    press(Action::Confirm);
+    inspect("actions sur une partie");
+    press(Action::Up);
+    press(Action::Confirm);
+    inspect("supprimer une partie");
+    press(Action::Back);
+    close();
+    open(makeMistakesScreen(), "erreurs");
+    press(Action::X);
+    inspect("oublier une erreur");
+    press(Action::Back);
+    press(Action::Plus);
+    shot(prefix + "erreur");
+    press(Action::X);
+    inspect("erreur, indice");
+    press(Action::Y);
+    shot(prefix + "erreur-solution");
+    close();
+    close();
+    open(makeRushScreen(), "chrono");
+    press(Action::Confirm);
+    wait(400);
+    shot(prefix + "chrono-partie");
+    press(Action::Back);
+    inspect("arrêter la série");
+    press(Action::Right);
+    press(Action::Confirm);
+    require(app->hit(1000, 546) == 700, "la série est arrêtée");
+    shot(prefix + "chrono-fin");
+    close();
+    close();
+    open(makeFamousGamesScreen(), "celebres");
+    close();
+    for (const FamousGame& game : famousGames()) {
+        openFamousGame(*app, game);
+        inspect(std::string("partie célèbre ") + game.player);
+        press(Action::Confirm);
+        wait(20);
+        for (const FamousGame::Note& note : game.notes) {
+            while (screen()->record()->view() < static_cast<std::size_t>(note.ply)) app->top()->update(*app, [] { Input next; next.action = Action::R; return next; }());
+            inspect(std::string("partie célèbre ") + game.player + " " + std::to_string(note.ply));
+        }
+        if (&game == &famousGames().front()) shot(prefix + "celebre");
+        close();
+        if (brief) break;
+    }
+    openFamousGame(*app, famousGames().front());
+    press(Action::Right);
+    press(Action::Confirm);
+    wait(30);
+    inspect("partie célèbre à deviner");
+    close();
+    app->push(makeLessonScreen(openingLessons()[0], true));
+    wait(20);
+    shot(prefix + "revision");
+    close();
+    if (brief) return;
+    shot(prefix + "accueil");
+    open(makePuzzlesScreen(), "problemes");
+    close();
+    open(makeOpeningsScreen(), "ouvertures");
+    press(Action::R);
+    press(Action::R);
+    press(Action::Confirm);
+    inspect("grand joueur et sa partie");
+    press(Action::Back);
+    close();
+    open(makeCoursesScreen(), "lecons");
+    close();
+}
+
 void testLanguages(const std::string& only) {
+    fillHistory();
+    app->revisions.opening(openingLessons()[0].name, false, today() - 1);
     ReviewSetup review;
     for (const chess::Move& move : chess::parsePgn("e4 e5 Bc4 Nc6 Qh5 Nf6 Qxf7#").moves) review.record.play(move);
     review.white.name = "Alice";
@@ -1221,6 +1390,7 @@ void testLanguages(const std::string& only) {
                 close();
             }
         }
+        if (only.empty()) testProgressTexts(prefix, true);
         open(makeChessComScreen(), "chesscom");
         close();
         open(makeLichessScreen(), "lichess");
@@ -1229,6 +1399,9 @@ void testLanguages(const std::string& only) {
         press(Action::Confirm);
         shot(prefix + "langues");
         close();
+        close();
+        open(makeUpdateScreen(), "maj");
+        updateStates(prefix + "maj-");
         close();
         open(makeAppearanceScreen(), "apparence");
         close();
@@ -1252,6 +1425,270 @@ void testLanguages(const std::string& only) {
     }
     app->settings.language = "fr";
     app->applyLanguage();
+}
+
+void testMistakes() {
+    Screen* const list = screen();
+    for (int i = 0; i < 900 && app->revisions.mistakes().empty(); ++i) wait(100);
+    require(!app->revisions.mistakes().empty() && app->history.games().front().reviewed(), "la partie en attente est analysée toute seule");
+    wait(100);
+    shot("83-erreurs");
+    const std::size_t due = app->revisions.dueMistakes(today()).size();
+    press(Action::Plus);
+    require(screen() != list, "la révision commence");
+    shot("84-erreur");
+    const auto position = [] { return chess::toFen(screen()->record()->at(0)); };
+    const auto play = [](const std::string& uci) {
+        const bool flipped = screen()->record()->at(0).sideToMove == chess::Color::Black;
+        const auto at = [&](const std::string& square) {
+            const int x = squareX(square), y = squareY(square);
+            touch(flipped ? 720 - x : x, flipped ? 720 - y : y);
+        };
+        at(uci.substr(0, 2));
+        at(uci.substr(2, 2));
+    };
+    const Mistake first = *app->revisions.find(position());
+    play(first.played);  // la même erreur est refusée sans calcul
+    require(screen()->record()->size() == 0, "le coup de la partie est refusé");
+    shot("85-erreur-refusee");
+    wait(900);
+    play(first.best);
+    require(screen()->record()->size() == 1 && app->revisions.find(first.position)->card.due == today() + 1, "trouvé au second essai : à revoir demain");
+    shot("86-erreur-trouvee");
+    if (due > 1) {
+        press(Action::Confirm);
+        const Mistake second = *app->revisions.find(position());
+        // Un autre coup légal, quelconque : Stockfish juge sans bloquer.
+        for (const chess::Move& move : chess::legalMoves(screen()->record()->at(0))) {
+            const std::string uci = chess::toUci(move);
+            if (uci == second.best || uci == second.played || uci.size() > 4) continue;
+            play(uci);
+            break;
+        }
+        inspect("vérification d'un coup");
+        for (int i = 0; i < 80 && screen()->record()->size() == 0; ++i) wait(50);
+        wait(900);
+        if (screen()->record()->size() == 0) press(Action::Y);
+        require(screen()->record()->size() == 1, "solution montrée");
+        shot("87-erreur-solution");
+    }
+    press(Action::Back);
+    require(screen() == list, "retour aux erreurs");
+}
+
+void testRush() {
+    app->push(makeRushScreen());
+    shot("88-chrono");
+    Screen* const modes = screen();
+    press(Action::Confirm);
+    Screen* const rush = screen();
+    require(rush != modes, "la série commence");
+    const auto ready = [] {
+        for (int i = 0; i < 60; ++i) {
+            wait(30);
+            if (screen()->record() != nullptr && screen()->record()->size() % 2 == 1) return;
+        }
+    };
+    const auto side = [&](const std::string& uci) {
+        const bool flipped = screen()->record()->last().sideToMove == chess::Color::Black;
+        const auto at = [&](const std::string& square) { touch(flipped ? 720 - squareX(square) : squareX(square), flipped ? 720 - squareY(square) : squareY(square)); };
+        at(uci.substr(0, 2));
+        at(uci.substr(2, 2));
+    };
+    // Les vraies solutions, retrouvées par la position de départ.
+    std::map<std::string, Puzzle> solutions;
+    for (std::size_t i = 0; i < app->puzzles.size(); ++i) {
+        Puzzle puzzle;
+        if (app->puzzles.read(i, puzzle) && puzzle.rating < 900) solutions[chess::toFen(puzzle.start)] = puzzle;
+    }
+    const auto solve = [&] {
+        const auto found = solutions.find(chess::toFen(screen()->record()->at(0)));
+        require(found != solutions.end(), "solution connue");
+        const Puzzle& puzzle = found->second;
+        for (int guard = 0; guard < 200; ++guard) {
+            const GameRecord& record = *screen()->record();
+            if (chess::toFen(record.at(0)) != found->first) return;  // problème suivant
+            const std::size_t ply = record.size();
+            if (ply < puzzle.moves.size() && (ply % 2 == 1) == puzzle.opponentFirst) {
+                const std::string uci = chess::toUci(puzzle.moves[ply]);
+                side(uci);
+                if (uci.size() > 4) press(Action::Confirm);
+            }
+            wait(30);
+        }
+    };
+    // N'importe quel coup légal qui n'est presque jamais la solution : la tour ou le roi le plus loin.
+    const auto miss = [&] {
+        const chess::Position& position = screen()->record()->last();
+        const auto moves = chess::legalMoves(position);
+        side(chess::toUci(moves.back()));
+    };
+    const int rating = app->settings.puzzleRating;
+    ready();
+    for (int i = 0; i < 7; ++i) {
+        solve();
+        ready();
+    }
+    shot("89-chrono-partie");
+    press(Action::Back);
+    require(app->dialogOpen(), "arrêter demande confirmation");
+    inspect("arrêter la série");
+    press(Action::Confirm);
+    for (int i = 0; i < 12 && app->hit(1000, 546) != 700; ++i) {
+        ready();
+        if (app->hit(1000, 546) != 700) miss();
+        wait(30);
+        if (i == 0) inspect("problème raté");
+        wait(1250);
+    }
+    require(app->hit(1000, 546) == 700, "trois erreurs arrêtent la série");
+    shot("90-chrono-fin");
+    require(app->settings.rushBest[0] >= 5, "record gardé : " + std::to_string(app->settings.rushBest[0]));
+    require(app->settings.puzzleRating == rating, "le niveau tactique ne bouge pas");
+    press(Action::X);
+    require(screen() != rush, "revoir les problèmes ratés");
+    wait(1000);
+    shot("91-chrono-rates");
+    press(Action::Back);
+    press(Action::Back);
+    require(screen() == modes, "retour aux modes");
+    press(Action::Back);
+}
+
+void testFamous() {
+    app->push(makeFamousGamesScreen());
+    shot("92-celebres");
+    Screen* const list = screen();
+    press(Action::Confirm);
+    require(app->dialogOpen(), "choix du mode");
+    shot("93-celebre-choix");
+    press(Action::Confirm);
+    require(screen() != list, "la partie s'ouvre");
+    shot("94-celebre-histoire");
+    for (int i = 0; i < 25; ++i) press(Action::R);
+    shot("95-celebre-commentaire");
+    while (!screen()->record()->atEnd()) press(Action::R);
+    shot("96-celebre-fin");
+    press(Action::Confirm);  // deviner
+    wait(100);
+    for (int i = 0; i < 400 && screen()->record()->size() < 6; ++i) wait(50);
+    wait(250);
+    shot("97-celebre-deviner");
+    tapMove("h2h3");
+    require(screen()->record()->size() == 6, "mauvais coup refusé");
+    inspect("coup célèbre raté");
+    wait(800);
+    const std::vector<chess::Move> moves = chess::parsePgn(famousGameOf("morphy")->line).moves;
+    for (int guard = 0; guard < 200 && screen()->record()->size() < moves.size(); ++guard) {
+        const std::size_t ply = screen()->record()->size();
+        if (ply % 2 == 0) {
+            tapMove(chess::toUci(moves[ply]));
+            if (screen()->record()->size() == ply) press(Action::Confirm);  // commentaire en pause
+        } else {
+            press(Action::Confirm);
+            wait(700);
+        }
+    }
+    require(screen()->record()->size() == moves.size(), "partie devinée jusqu'au bout");
+    shot("98-celebre-score");
+    const int score = app->settings.famousBest.at("morphy");
+    require(score > 80 && score < 100, "un seul coup raté : " + std::to_string(score));
+    press(Action::Back);
+    require(screen() == list, "retour à la liste");
+    shot("92-celebres-score");
+    press(Action::Back);
+}
+
+void testProgress() {
+    Screen* const home = screen();
+    touch(600, 84);
+    require(screen() != home, "la carte du haut ouvre le profil");
+    shot("80-profil-vide");
+    press(Action::X);
+    shot("80-parties-vides");
+    press(Action::Back);
+    press(Action::Back);
+    // Une vraie partie abandonnée entre dans l'historique.
+    GameSetup setup;
+    setup.opponent = "leo";
+    app->push(makeGameScreen(setup));
+    wait(250);
+    tapMove("e2e4");
+    for (int i = 0; i < 200 && screen()->record()->size() < 2; ++i) wait(50);
+    press(Action::Plus);
+    press(Action::Left);
+    press(Action::Confirm);
+    press(Action::Right);
+    press(Action::Confirm);
+    wait(100);
+    require(app->history.games().size() == 1 && app->history.games()[0].points() == 0 && app->history.games()[0].opponent == "leo", "partie abandonnée rangée");
+    app->pop();
+    app->frame({});
+    app->history.remove(app->history.games()[0].id);
+    GameSetup two;
+    two.bot = false;
+    app->push(makeGameScreen(two));
+    wait(250);
+    for (const char* move : {"f2f3", "e7e5", "g2g4", "d8h4"}) tapMove(move);
+    require(app->history.games().size() == 1 && app->history.games()[0].reason == chess::EndReason::Checkmate, "mat à deux rangé");
+    app->pop();
+    app->frame({});
+    app->history.remove(app->history.games()[0].id);
+    fillHistory();
+    app->push(makeProfileScreen());
+    shot("81-profil");
+    press(Action::X);
+    Screen* const games = screen();
+    shot("82-parties");
+    press(Action::R);
+    inspect("parties contre un bot");
+    press(Action::R);
+    shot("82-parties-a-deux");
+    press(Action::L);
+    press(Action::L);
+    press(Action::Confirm);
+    require(app->dialogOpen(), "actions sur une partie");
+    shot("82-partie-choix");
+    press(Action::Confirm);
+    require(screen() != games, "le bilan s'ouvre");
+    wait(100);
+    press(Action::Back);
+    press(Action::X);
+    inspect("export PGN");
+    press(Action::Back);
+    press(Action::Y);
+    testMistakes();
+    press(Action::Back);
+    press(Action::Back);
+    require(screen() == home, "retour à l'accueil");
+    shot("99-accueil-a-revoir");
+    testRush();
+    testFamous();
+    // Une leçon sue de mémoire revient à la révision.
+    app->push(makeOpeningsScreen());
+    wait(20);
+    press(Action::Y);
+    inspect("rien à réviser");
+    app->revisions.opening(openingLessons()[0].name, false, today() - 1);
+    app->revisions.opening(openingLessons()[1].name, true, today());
+    wait(3200);  // le message précédent s'efface
+    shot("99-ouvertures");
+    app->push(makePuzzlesScreen());
+    shot("99-problemes");
+    app->pop();
+    app->frame({});
+    Screen* const openings = screen();
+    press(Action::Y);
+    require(screen() != openings, "la révision commence");
+    wait(800);
+    shot("99-revision");
+    press(Action::Back);
+    press(Action::Back);
+    app->push(makeCoursesScreen());
+    touch(778, 58);
+    shot("99-lecons-celebres");
+    press(Action::Back);
+    press(Action::Back);
 }
 
 void testQuit() {
@@ -1296,6 +1733,14 @@ int main(int argc, char** argv) {
                 testTraining();
             } else if (part == "lecons") {
                 testCourses();
+            } else if (part.rfind("progres-", 0) == 0) {  // « progres-de » : une seule langue
+                app->settings.language = part.substr(8);
+                app->applyLanguage();
+                fillHistory();
+                app->revisions.opening(openingLessons()[0].name, false, today() - 1);
+                testProgressTexts("71-" + part.substr(8) + "-", false);
+            } else if (part == "progres") {
+                testProgress();
             } else if (part == "bots") {
                 testBotGame();
             } else if (part == "bilan") {

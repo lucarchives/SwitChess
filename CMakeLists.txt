@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.13)
-project(SwitChess VERSION 2.3.0 LANGUAGES CXX)
+project(SwitChess VERSION 2.4.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -8,7 +8,7 @@ if(NOT CMAKE_BUILD_TYPE)
 endif()
 
 find_package(PkgConfig REQUIRED)
-pkg_check_modules(DEPS REQUIRED IMPORTED_TARGET sdl2 SDL2_image SDL2_ttf libcurl)
+pkg_check_modules(DEPS REQUIRED IMPORTED_TARGET sdl2 SDL2_image SDL2_ttf libcurl zlib)
 find_package(Threads)
 
 add_library(switchess-core STATIC
@@ -17,7 +17,7 @@ add_library(switchess-core STATIC
     src/notation.cpp src/online.cpp src/lessons.cpp src/puzzle_path.cpp src/screen_pace.cpp src/screen_path.cpp src/openings.cpp src/puzzles.cpp src/review.cpp src/live_review.cpp src/screen_game.cpp
     src/screen_review.cpp src/screen_training.cpp src/courses.cpp src/screens_courses.cpp src/practice.cpp src/screens_practice.cpp src/strong_engine.cpp
     src/screens_chesscom.cpp src/screens_exercise.cpp src/screens_lichess.cpp src/screens_menu.cpp
-    src/screens_openings.cpp src/saved_game.cpp src/settings.cpp src/texture_packs.cpp src/widgets.cpp)
+    src/screens_openings.cpp src/history.cpp src/revisions.cpp src/famous_games.cpp src/screen_profile.cpp src/screens_history.cpp src/screen_rush.cpp src/screens_famous.cpp src/saved_game.cpp src/settings.cpp src/texture_packs.cpp src/updater.cpp src/screen_update.cpp src/widgets.cpp)
 
 # Stockfish 11 (GPLv3), écrit pour C++11.
 file(GLOB STOCKFISH third_party/stockfish/*.cpp third_party/stockfish/syzygy/*.cpp)
@@ -32,6 +32,7 @@ endif()
 target_link_libraries(switchess-core PUBLIC stockfish)
 
 target_include_directories(switchess-core PUBLIC src)
+target_compile_definitions(switchess-core PRIVATE SWITCHESS_VERSION="${PROJECT_VERSION}")
 target_compile_options(switchess-core PRIVATE -Wall -Wextra -Wno-missing-field-initializers)
 
 if(CMAKE_SYSTEM_NAME STREQUAL "NintendoSwitch")
@@ -74,7 +75,7 @@ else()
     add_test(NAME donnees-et-notation COMMAND core_tests)
     add_test(NAME lecons COMMAND core_tests lecons)
     add_test(NAME lichess COMMAND lichess_tests)
-    foreach(PART langues themes jeu entrainement bots bilan etude lecons divers)
+    foreach(PART langues themes jeu entrainement bots bilan etude lecons progres divers)
         add_test(NAME application-${PART} COMMAND app_tests "${CMAKE_BINARY_DIR}/captures" ${PART})
         set_tests_properties(application-${PART} PROPERTIES
                              ENVIRONMENT "SDL_VIDEODRIVER=dummy;SDL_AUDIODRIVER=dummy")

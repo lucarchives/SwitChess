@@ -7,7 +7,7 @@ You need a Switch that can already run homebrew.
    If the computer asks, merge the folders. Your other apps are kept.
 2. Put the SD card back in the console and open the Homebrew Menu.
 3. Start SwitChess.
-To update: do the same and replace the file. Settings and progress are kept.
+To update: open Settings, then Update, in the app. Or do the same and replace the file. Settings and progress are kept.
 To uninstall: delete switch/switchess.nro and the switch/SwitChess folder.
 
 FRANÇAIS
@@ -16,7 +16,7 @@ Il faut une Switch qui lance déjà des homebrews.
    Si l'ordinateur le demande, fusionnez les dossiers. Vos autres applications sont conservées.
 2. Remettez la carte SD dans la console et ouvrez le Homebrew Menu.
 3. Lancez SwitChess.
-Mise à jour : même chose, en remplaçant le fichier. Réglages et progression sont conservés.
+Mise à jour : dans l'application, Réglages puis Mise à jour. Ou même chose, en remplaçant le fichier. Réglages et progression sont conservés.
 Désinstallation : supprimez switch/switchess.nro et le dossier switch/SwitChess.
 
 ESPAÑOL
@@ -25,7 +25,7 @@ Hace falta una Switch que ya ejecute homebrew.
    Si el ordenador lo pregunta, combina las carpetas. Tus otras aplicaciones se conservan.
 2. Vuelve a poner la tarjeta SD en la consola y abre el Homebrew Menu.
 3. Inicia SwitChess.
-Para actualizar: haz lo mismo y reemplaza el archivo. Los ajustes y el progreso se conservan.
+Para actualizar: en la aplicación, Ajustes y luego Actualización. O haz lo mismo y reemplaza el archivo. Los ajustes y el progreso se conservan.
 Para desinstalar: borra switch/switchess.nro y la carpeta switch/SwitChess.
 
 РУССКИЙ
@@ -34,5 +34,5 @@ Para desinstalar: borra switch/switchess.nro y la carpeta switch/SwitChess.
    Если компьютер спросит, объедините папки. Другие приложения сохранятся.
 2. Вставьте карту SD в консоль и откройте Homebrew Menu.
 3. Запустите SwitChess.
-Обновление: сделайте то же самое, заменив файл. Настройки и прогресс сохранятся.
+Обновление: в приложении откройте «Настройки», затем «Обновление». Или сделайте то же самое, заменив файл. Настройки и прогресс сохранятся.
 Удаление: удалите switch/switchess.nro и папку switch/SwitChess.

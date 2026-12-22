@@ -87,6 +87,7 @@ public:
             case 8: app.push(makePuzzlesScreen()); break;
             case 9: app.push(makeChessComScreen()); break;
             case 10: app.push(makeSettingsScreen()); break;
+            case 11: app.push(makeProfileScreen()); break;
             default: break;
         }
     }
@@ -113,11 +114,16 @@ public:
             {"Niveau tactique", std::to_string(app.settings.puzzleRating)}, {"Résolus", std::to_string(app.settings.puzzlesSolved)},
             {"Série", std::to_string(app.settings.puzzleStreak)},
             {"Bots battus", std::to_string(beatenCount(app.settings.beatenBots)) + "/" + std::to_string(bots().size())}};
+        // Une seule carte : elle ouvre le profil.
+        const SDL_Rect profile{508, 40, 724, 88};
+        card(app, profile, focus_.id == 11, 22);
+        app.gfx.image("progres/profil", {profile.x + 14, profile.y + 12, 64, 64});
+        app.gfx.text("Mon profil", profile.x + 90, profile.y + 30, 21, t.text, Align::Left, true, 120);
+        app.zone(profile, 11);
         for (int i = 0; i < 4; ++i) {
-            const SDL_Rect box{620 + i * 157, 44, 145, 80};
-            card(app, box);
-            app.gfx.text(stats[i].second, box.x + 72, box.y + 9, 30, i == 3 ? t.accent : t.text, Align::Center, true);
-            app.gfx.text(stats[i].first, box.x + 72, box.y + 50, 16, t.muted, Align::Center);
+            const SDL_Rect box{724 + i * 126, 44, 126, 80};
+            app.gfx.text(stats[i].second, box.x + 63, box.y + 10, 28, i == 3 ? t.accent : t.text, Align::Center, true);
+            app.gfx.text(stats[i].first, box.x + 63, box.y + 50, 15, t.muted, Align::Center, false, 120);
         }
 
         const SDL_Rect hero{48, 150, 440, 462};
@@ -137,6 +143,7 @@ public:
         app.gfx.text(waiting != nullptr ? "Jouer contre un bot" : "Choisir un autre bot", other.x + other.w / 2, other.y + 11, 20, t.text, Align::Center, true, other.w - 24);
         app.zone(other, 1);
 
+        const std::size_t openings = app.revisions.dueOpenings(today()).size(), mistakes = app.revisions.dueMistakes(today()).size();
         for (int i = 0; i < 9; ++i) {
             const SDL_Rect rect{508 + i % 3 * 244, 150 + i / 3 * 158, 236, 146};
             const bool focused = focus_.id == i + 2;
@@ -145,7 +152,11 @@ public:
             app.gfx.text(tiles[i].title, rect.x + 18, rect.y + 86, 23, t.text, Align::Left, true, 206);
             const bool pending = (i == 0 && app.saved.at(SavedGames::Bot)) || (i == 1 && app.saved.at(SavedGames::Hotseat)) ||
                                  (i == 3 && app.saved.at(SavedGames::Training));
-            app.gfx.text(pending ? "Partie à reprendre" : tiles[i].subtitle, rect.x + 18, rect.y + 116, 16, pending ? t.accent : t.muted, Align::Left, pending, 206);
+            // Ce qui attend aujourd'hui passe avant la description.
+            const std::size_t due = i == 5 ? openings : i == 6 ? mistakes : 0;
+            const std::string subtitle = pending ? "Partie à reprendre" : due == 0 ? tiles[i].subtitle
+                : i == 5 ? plural(due, "leçon à réviser", "leçons à réviser") : plural(due, "erreur à revoir", "erreurs à revoir");
+            app.gfx.text(subtitle, rect.x + 18, rect.y + 116, 16, pending || due > 0 ? t.accent : t.muted, Align::Left, pending || due > 0, 206);
             app.zone(rect, i + 2);
         }
         footer(app, {{Action::Confirm, "Choisir"}, {Action::X, "Bots"}, {Action::Y, "Réglages"}, {Action::Plus, "Quitter"}});
@@ -632,6 +643,7 @@ public:
             case 3: s.coordinates = !s.coordinates; break;
             case 4: s.legalMoves = !s.legalMoves; break;
             case 5: return app.push(std::make_unique<LanguageScreen>(app));
+            case 6: return app.push(makeUpdateScreen());
             default: break;
         }
         if (!s.save()) app.toast("Enregistrement des réglages impossible");
@@ -654,9 +666,10 @@ public:
             say("Exemple : {0}", {local ? localSan("Nf3") + ", " + localSan("Qxd5+") : "Nf3, Qxd5+"}));
         row(app, 3, 3, "Coordonnées sur le plateau", s.coordinates ? "Affichées" : "Masquées", "Lettres et chiffres dans les cases");
         row(app, 4, 4, "Coups possibles", s.legalMoves ? "Affichés" : "Masqués", "Points sur les cases où la pièce peut aller");
-        const SDL_Rect about{40, 550, 1200, 104};
+        row(app, 5, 6, "Mise à jour", say("Version {0}", {update::currentVersion()}), "Cherche une nouvelle version sur GitHub");
+        const SDL_Rect about{40, 552, 1200, 102};
         app.gfx.round(about, 18, t.card);
-        app.gfx.text("SwitChess 2.3, par lucarchives", about.x + 24, about.y + 14, 21, t.text, Align::Left, true);
+        app.gfx.text(say("SwitChess {0}, par lucarchives", {update::currentVersion()}), about.x + 24, about.y + 14, 21, t.text, Align::Left, true);
         app.gfx.text("Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).",
                      about.x + 24, about.y + 45, 16, t.muted, Align::Left, false, about.w - 48);
         app.gfx.text("Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.",
@@ -667,13 +680,13 @@ public:
 private:
     void row(App& app, int line, int id, const std::string& label, const std::string& value, const std::string& detail) {
         const Theme& t = app.theme();
-        const SDL_Rect rect{40, 104 + line * 88, 1200, 78};
-        static const char* icons[5] = {"reglages/langue", "reglages/sons", "reglages/notation", "reglages/coordonnees", "entrainement/coups"};
+        const SDL_Rect rect{40, 104 + line * 73, 1200, 66};
+        static const char* icons[6] = {"reglages/langue", "reglages/sons", "reglages/notation", "reglages/coordonnees", "entrainement/coups", "reglages/maj"};
         card(app, rect, focus_.id == id, 18);
-        app.gfx.image(icons[line], {rect.x + 15, rect.y + 14, 50, 50});
-        app.gfx.text(label, rect.x + 82, rect.y + 14, 22, t.text, Align::Left, true, 600);
-        app.gfx.text(detail, rect.x + 82, rect.y + 43, 17, t.muted, Align::Left, false, 600);
-        app.gfx.text(value, rect.x + rect.w - 28, rect.y + 25, 22, t.accent, Align::Right, true, 520);
+        app.gfx.image(icons[line], {rect.x + 16, rect.y + 10, 46, 46});
+        app.gfx.text(label, rect.x + 82, rect.y + 8, 22, t.text, Align::Left, true, 600);
+        app.gfx.text(detail, rect.x + 82, rect.y + 37, 17, t.muted, Align::Left, false, 600);
+        app.gfx.text(value, rect.x + rect.w - 28, rect.y + 19, 22, t.accent, Align::Right, true, 520);
         app.zone(rect, id);
     }
 

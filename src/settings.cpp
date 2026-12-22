@@ -53,6 +53,17 @@ void Settings::load(const std::string& directory) {
             std::istringstream names(value);
             for (std::string name; std::getline(names, name, ',');) if (!name.empty()) coursesDone.insert(name);
         }
+        else if (key == "chrono") {
+            std::istringstream values(value);
+            for (int& best : rushBest) if (!(values >> best) || best < 0) best = 0;
+        }
+        else if (key == "celebres") {
+            std::istringstream items(value);
+            for (std::string item; std::getline(items, item, ',');) {
+                const std::size_t colon = item.find(':');
+                if (colon != std::string::npos) famousBest[item.substr(0, colon)] = std::clamp(std::atoi(item.c_str() + colon + 1), 0, 100);
+            }
+        }
         else if (key == "parcours") {
             for (const char c : value) if (c >= '0' && c <= '3' && pathStars.size() < 100) pathStars += c;
         }
@@ -97,6 +108,8 @@ bool Settings::save() const {
         for (const bool on : trainAids) file << on;
         file << "\nlecons=";
         for (const std::string& name : coursesDone) file << name << ',';
+        file << "\nchrono=" << rushBest[0] << ' ' << rushBest[1] << ' ' << rushBest[2] << "\ncelebres=";
+        for (const auto& [key, best] : famousBest) file << key << ':' << best << ',';
         file << "\nparcours=" << pathStars << '\n';
         file.flush();
         if (!file) return false;

@@ -10,13 +10,21 @@
 #include "puzzles.hpp"
 #include "puzzle_path.hpp"
 #include "courses.hpp"
+#include "famous_games.hpp"
+#include "files.hpp"
+#include "history.hpp"
 #include "joycon.hpp"
+#include "revisions.hpp"
 #include "practice.hpp"
 #include "live_review.hpp"
 #include "review.hpp"
 #include "saved_game.hpp"
 #include "settings.hpp"
 #include "strong_engine.hpp"
+
+#include "updater.hpp"
+
+#include <zlib.h>
 
 #include <filesystem>
 #include <fstream>
@@ -34,6 +42,174 @@ const std::string source = SOURCE_DIR;
 
 void require(bool condition, const std::string& message) {
     if (!condition) throw std::runtime_error(message);
+}
+
+std::string uciOf(const GameRecord& record) {
+    std::string text;
+    for (const chess::Move& move : record.moves()) text += (text.empty() ? "" : " ") + chess::toUci(move);
+    return text;
+}
+
+void testHistory() {
+    const auto folder = std::filesystem::temp_directory_path() / "switchess-historique";
+    std::filesystem::remove_all(folder);
+    std::filesystem::create_directories(folder);
+    History history;
+    history.load(folder.string());
+    require(history.games().empty() && history.statistics().elo == 0, "historique vide");
+    const auto game = [](const char* bot, const char* line, chess::Color human, chess::Result result) {
+        FinishedGame kept;
+        kept.opponent = bot;
+        kept.human = human;
+        kept.start = chess::toFen(chess::initialPosition());
+        kept.result = result;
+        kept.reason = chess::EndReason::Resignation;
+        kept.eco = "B90";
+        kept.opening = "Sicilian Defense: Najdorf Variation";
+        GameRecord record;
+        for (const chess::Move& move : chess::parsePgn(line).moves) record.play(move);
+        kept.moves = uciOf(record);
+        return kept;
+    };
+    const char* line = "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6";
+    history.add(game("leo", line, chess::Color::White, chess::Result::WhiteWins));
+    history.add(game("leo", line, chess::Color::White, chess::Result::BlackWins));
+    require(history.statistics().elo == 0, "pas d'Elo avant trois parties");
+    history.add(game("leo", line, chess::Color::Black, chess::Result::Draw));
+    FinishedGame helped = game("nora", line, chess::Color::White, chess::Result::WhiteWins);
+    helped.helped = true;
+    const int helpedId = history.add(helped);
+    FinishedGame online = game("Quel\tqu\"un", line, chess::Color::Black, chess::Result::BlackWins);
+    online.kind = FinishedGame::Lichess;
+    online.reference = "abcd1234";
+    require(history.add(online) > 0 && history.add(online) == 0, "une partie Lichess n'est rangée qu'une fois");
+    history.reviewed(1, 81.5, 60.25);
+    Statistics stats = history.statistics();
+    require(stats.all.won == 2 && stats.all.drawn == 1 && stats.all.lost == 1, "bilan des parties, sans celle qui a été aidée");
+    require(stats.bots.size() == 1 && stats.bots[0].tally.total() == 3 && stats.eloGames == 3, "parties contre les bots");
+    require(std::abs(stats.elo - botByKey("leo").elo) < 40, "Elo à égalité : celui de l'adversaire, trouvé " + std::to_string(stats.elo));
+    require(stats.accuracy.size() == 1 && stats.accuracy[0] == 81.5, "précision de la personne");
+    require(stats.openings.size() == 2 && stats.openings[0].name == "Sicilian Defense", "ouvertures par famille et par couleur");
+
+    // Départs Chess960 : la partie doit survivre à l'écriture, roques compris.
+    for (const int number : {0, 518, 534, 959}) {
+        FinishedGame random;
+        random.kind = FinishedGame::Hotseat;
+        random.sided = false;
+        random.chess960 = true;
+        random.startNumber = number;
+        GameRecord record(chess::chess960Position(number));
+        unsigned seed = 11 + static_cast<unsigned>(number);
+        for (int ply = 0; ply < 80; ++ply) {
+            const auto moves = chess::legalMoves(record.last());
+            if (moves.empty()) break;
+            seed = seed * 1103515245U + 12345U;
+            const auto castle = std::find_if(moves.begin(), moves.end(), [&](const chess::Move& m) { return chess::toSan(record.last(), m).rfind("O-O", 0) == 0; });
+            record.play(castle != moves.end() ? *castle : moves[(seed >> 16) % moves.size()]);
+        }
+        random.start = chess::toFen(record.at(0));
+        random.moves = uciOf(record);
+        const int id = history.add(random);
+        History again;
+        again.load(folder.string());
+        const FinishedGame* found = again.find(id);
+        require(found != nullptr && chess::positionKey(recordOf(*found).last()) == chess::positionKey(record.last()), "partie Chess960 relue " + std::to_string(number));
+        const std::string pgn = toPgn(*found, {"Blancs", "Noirs"});
+        const auto parsed = chess::parsePgn(pgn);
+        require(parsed.valid && parsed.moves.size() == record.size(), "PGN Chess960 relu " + std::to_string(number));
+    }
+    History reloaded;
+    reloaded.load(folder.string());
+    require(reloaded.games().size() == history.games().size() && reloaded.find(1)->accuracy[0] == 81.5 && reloaded.find(5)->reference == "abcd1234", "historique relu");
+    const std::string pgn = toPgn(*reloaded.find(5), {"Quelqu\"un", "Vous"});
+    require(pgn.find("[White \"Quelqu\\\"un\"]") != std::string::npos && pgn.find("[Result \"0-1\"]") != std::string::npos && pgn.find("5. Nc3 a6 0-1") != std::string::npos, "étiquettes PGN");
+    require(!reloaded.writePgn("essai.pgn", pgn).empty() && std::filesystem::file_size(folder / "pgn/essai.pgn") == pgn.size(), "fichier PGN écrit");
+    reloaded.remove(helpedId);
+    require(reloaded.find(helpedId) == nullptr && reloaded.games().size() + 1 == history.games().size(), "partie supprimée");
+    // Console éteinte en pleine écriture : seule la dernière partie se perd.
+    const std::size_t count = reloaded.games().size();
+    std::filesystem::resize_file(folder / "historique.txt", std::filesystem::file_size(folder / "historique.txt") - 9);
+    History cut;
+    cut.load(folder.string());
+    require(cut.games().size() + 1 >= count, "ligne coupée");
+    const int added = cut.add(game("leo", line, chess::Color::White, chess::Result::WhiteWins));
+    reloaded.load(folder.string());
+    require(reloaded.find(added) != nullptr && reloaded.games().size() == cut.games().size(), "la partie suivante reste lisible");
+    for (const FinishedGame& kept : reloaded.games()) recordOf(kept);
+    std::filesystem::remove_all(folder);
+}
+
+void testRevisions() {
+    Card card;
+    int day = 100;
+    for (const int wait : {1, 3, 7, 16, 35, 35}) {
+        card.answer(true, day);
+        require(card.due == day + wait, "intervalle de révision");
+        day = card.due;
+    }
+    card.answer(false, day);
+    require(card.due == day + 1 && card.step == 0, "un échec revient le lendemain");
+    require(today() > 20000 && todayText().size() == 10, "date du jour");
+
+    const auto folder = std::filesystem::temp_directory_path() / "switchess-revisions";
+    std::filesystem::remove_all(folder);
+    std::filesystem::create_directories(folder);
+    Revisions revisions;
+    revisions.load(folder.string());
+    revisions.opening("Partie italienne", true, 100);
+    revisions.opening("Partie italienne", true, 100);  // deux fois le même jour : une seule compte
+    revisions.opening("Gambit dame", false, 100);
+    require(revisions.dueOpenings(100).empty() && revisions.dueOpenings(101).size() == 2, "ouvertures à réviser");
+    revisions.opening("Partie italienne", true, 101);
+    Revisions reread;
+    reread.load(folder.string());
+    require(reread.dueOpenings(101).size() == 1 && reread.dueOpenings(104).size() == 2, "révisions relues");
+
+    GameRecord record;
+    for (const chess::Move& move : chess::parsePgn("e4 e5 Qh5 Nc6 Bc4 Nf6 Qxf7#").moves) record.play(move);
+    Verdict verdict;
+    verdict.moves.resize(record.size());
+    verdict.moves[5].quality = Quality::Blunder;
+    verdict.moves[5].best = chess::parseUci("g7g6");
+    require(reread.collect(record, verdict, chess::Color::White, "Léo", "2026-12-01") == 0, "les fautes de l'adversaire ne comptent pas");
+    require(reread.collect(record, verdict, chess::Color::Black, "Léo", "2026-12-01") == 1, "une gaffe à revoir");
+    require(reread.collect(record, verdict, chess::Color::Black, "Léo", "2026-12-01") == 0 && reread.mistakes()[0].seen == 1, "même partie, même gaffe");
+    const std::string position = reread.dueMistakes(100).at(0);
+    day = 100;
+    for (int i = 0; i < Mistake::Learned + 1; ++i) {
+        reread.answer(position, true, day);
+        reread.answer(position, true, day);
+        day = reread.find(position)->card.due;
+    }
+    require(reread.learned() == 1 && reread.dueMistakes(9999).empty(), "erreur comprise");
+    revisions.load(folder.string());
+    require(revisions.learned() == 1 && revisions.find(position)->best == "g7g6" && revisions.find(position)->opponent == "Léo", "erreurs relues");
+    require(revisions.collect(record, verdict, chess::Color::Black, "Nora", "2026-12-20") == 0 && revisions.learned() == 0 && revisions.dueMistakes(100).size() == 1, "refaite : elle revient");
+    std::filesystem::remove_all(folder);
+}
+
+void testFamousGames() {
+    require(famousGames().size() == famousPlayers().size(), "une partie par grand joueur");
+    std::set<std::string> mated;
+    for (const FamousPlayer& player : famousPlayers()) {
+        const FamousGame* game = famousGameOf(player.key);
+        require(game != nullptr, std::string("partie célèbre de ") + player.key);
+        const auto parsed = chess::parsePgn(game->line);
+        GameRecord record;
+        for (const chess::Move& move : parsed.moves) record.play(move);
+        std::istringstream words(game->line);
+        std::size_t count = 0;
+        for (std::string san; words >> san; ++count) require(count < record.size() && record.sans()[count] == san, std::string(player.key) + " : " + san);
+        require(count == record.size(), std::string("coups de ") + player.key);
+        if (record.status().reason == chess::EndReason::Checkmate) mated.insert(player.key);
+        int last = game->from;
+        for (const FamousGame::Note& note : game->notes) {
+            require(note.ply > last, std::string("commentaires dans l'ordre : ") + player.key);
+            last = note.ply;
+        }
+        require(last == static_cast<int>(record.size()), std::string("la conclusion est au dernier coup : ") + player.key);
+    }
+    require(mated == std::set<std::string>{"morphy", "fischer", "gotham"}, "parties finies par un mat");
 }
 
 void testSavedGames() {
@@ -608,6 +784,93 @@ void testLanguages() {
     setLanguage("fr", assets);
 }
 
+std::string bytes(std::uint32_t value, int count) {
+    std::string text;
+    for (int i = 0; i < count; ++i) text += static_cast<char>(value >> (8 * i) & 255);
+    return text;
+}
+
+// Zip d'un seul fichier, comprimé comme ceux des Releases.
+std::string zipOf(const std::string& name, const std::string& content) {
+    std::string packed(compressBound(content.size()) + 64, 0);
+    z_stream stream{};
+    require(deflateInit2(&stream, 9, Z_DEFLATED, -MAX_WBITS, 8, Z_DEFAULT_STRATEGY) == Z_OK, "zlib");
+    stream.next_in = reinterpret_cast<Bytef*>(const_cast<char*>(content.data()));
+    stream.avail_in = static_cast<uInt>(content.size());
+    stream.next_out = reinterpret_cast<Bytef*>(packed.data());
+    stream.avail_out = static_cast<uInt>(packed.size());
+    require(deflate(&stream, Z_FINISH) == Z_STREAM_END, "compression");
+    packed.resize(stream.total_out);
+    deflateEnd(&stream);
+    const std::uint32_t crc = crc32(0, reinterpret_cast<const Bytef*>(content.data()), static_cast<uInt>(content.size()));
+    const std::string common = bytes(20, 2) + bytes(0, 2) + bytes(8, 2) + bytes(0, 4) + bytes(crc, 4) + bytes(packed.size(), 4) +
+                               bytes(content.size(), 4) + bytes(name.size(), 2) + bytes(0, 2);
+    const std::string local = bytes(0x04034b50, 4) + common + name + packed;
+    const std::string central = bytes(0x02014b50, 4) + bytes(20, 2) + common + bytes(0, 2) + bytes(0, 2) + bytes(0, 2) + bytes(0, 4) + bytes(0, 4) + name;
+    return local + central + bytes(0x06054b50, 4) + bytes(0, 4) + bytes(1, 2) + bytes(1, 2) + bytes(central.size(), 4) + bytes(local.size(), 4) + bytes(0, 2);
+}
+
+void testUpdate() {
+    namespace fs = std::filesystem;
+    require(update::newer("V2.4.0", "2.3.0") && update::newer("2.10", "2.9.9") && update::newer("3", "2.9"), "version plus récente");
+    require(!update::newer("V2.4.0", "2.4.0") && !update::newer("2.3.9", "2.4") && !update::newer("", "2.4") && !update::newer("beta", "2.4"), "version identique, ancienne ou illisible");
+
+    std::string content(0x10, 'x');
+    content += "NRO0";
+    for (int i = 0; i < 50000; ++i) content += static_cast<char>(i * i >> 3);
+    const std::string zip = zipOf("switch/switchess.nro", content);
+    std::string out, error;
+    require(update::extract(zip, out, error) && out == content, "programme extrait du zip");
+    require(!update::extract(zipOf("switch/autre.nro", content), out, error) && !error.empty(), "zip sans le programme");
+    require(!update::extract(zipOf("switch/switchess.nro", std::string(5000, 'x')), out, error), "fichier qui n'est pas un programme Switch");
+    // Un zip coupé ou modifié ne doit jamais donner un programme différent ni sortir du tampon.
+    for (std::size_t size = 0; size < zip.size(); size += 97) require(!update::extract(zip.substr(0, size), out, error), "zip coupé");
+    for (std::size_t at = 0; at < zip.size(); at += 1 + (at > 200 && at + 200 < zip.size() ? 60 : 0)) {
+        std::string broken = zip;
+        broken[at] = static_cast<char>(broken[at] ^ 0xFF);
+        if (update::extract(broken, out, error)) require(out == content, "zip abîmé accepté");
+        else require(out.empty(), "rien n'est gardé d'un zip abîmé");
+    }
+
+    const fs::path folder = fs::temp_directory_path() / "switchess-maj";
+    fs::remove_all(folder);
+    fs::create_directories(folder);
+    const std::string program = (folder / "jeu.nro").string();
+    const auto write = [](const std::string& path, const char* text) { std::ofstream(path) << text; };
+    const auto read = [](const std::string& path) { std::string text; std::ifstream(path) >> text; return text; };
+    write(program, "ancien");
+    require(!update::apply(program) && read(program) == "ancien", "rien à installer");
+    require(!update::apply(""), "programme inconnu");
+    write(program + ".new", "nouveau");
+    require(update::apply(program) && read(program) == "nouveau", "nouveau programme en place");
+    require(!fs::exists(program + ".new") && !fs::exists(program + ".old"), "aucun reste");
+    write(program + ".new", "reste");
+    write(program + ".old", "reste");
+    update::clean(program);
+    require(read(program) == "nouveau" && !fs::exists(program + ".new") && !fs::exists(program + ".old"), "restes effacés au démarrage");
+
+    Updater updater;
+    updater.initialize(program, false);
+    const auto answer = [](const std::string& tag, const std::string& url) {
+        return HttpResponse{200, R"({"tag_name":")" + tag + R"(","assets":[{"name":"notes.txt","size":3,"browser_download_url":"https://github.com/x"},{"name":"SwitChess-99.0.0.zip","size":)" +
+                                     "1234" + R"(,"browser_download_url":")" + url + R"("}]})", ""};
+    };
+    const std::string good = "https://github.com/lucarchives/SwitChess/releases/download/V99.0.0/SwitChess-99.0.0.zip";
+    updater.checked(answer("V1.0.0", good));
+    require(updater.state() == Updater::State::UpToDate, "déjà à jour");
+    updater.checked(answer("V99.0.0", "https://exemple.test/SwitChess-99.0.0.zip"));
+    require(updater.state() == Updater::State::Failed, "adresse hors du dépôt refusée");
+    updater.checked({404, "{}", ""});
+    require(updater.state() == Updater::State::Failed, "réponse 404");
+    updater.checked({0, "", "Réseau indisponible"});
+    require(updater.error() == "Réseau indisponible", "sans réseau");
+    updater.checked(answer("V99.0.0", good));
+    require(updater.state() == Updater::State::Available && updater.version() == "99.0.0" && updater.size() == 1234, "nouvelle version trouvée");
+    updater.downloaded({200, "court", ""});
+    require(updater.state() == Updater::State::Failed && read(program) == "nouveau", "téléchargement incomplet refusé");
+    fs::remove_all(folder);
+}
+
 int main(int argc, char** argv) {
     try {
         setLanguage("fr", std::string(SOURCE_DIR) + "/assets");
@@ -618,6 +881,9 @@ int main(int argc, char** argv) {
         }
         testSan();
         testSavedGames();
+        testHistory();
+        testRevisions();
+        testFamousGames();
         testPgn();
         testRecord();
         testLanguages();
@@ -634,6 +900,7 @@ int main(int argc, char** argv) {
         testOnline();
         testClock();
         testSettings();
+        testUpdate();
         strong::shutdown();
     } catch (const std::exception& error) {
         std::cerr << "ÉCHEC : " << error.what() << '\n';

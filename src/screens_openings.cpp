@@ -1,6 +1,7 @@
 // Choix d'une ouverture et explorateur de variantes.
 #include "board_view.hpp"
 #include "bots.hpp"
+#include "famous_games.hpp"
 #include "screens.hpp"
 #include "widgets.hpp"
 
@@ -21,6 +22,10 @@ public:
         if (input.action == Action::Back) return app.pop();
         const int chosen = focus_.update(app, input);
         if (chosen == ExplorerId || input.action == Action::X) return app.push(makeExplorerScreen(nullptr));
+        if (chosen == ReviseId || input.action == Action::Y) {
+            if (const Lesson* lesson = lessonToRevise(app)) return app.push(makeLessonScreen(*lesson, true));
+            return app.toast(app.revisions.openings().empty() ? "Jouez d'abord une leçon de mémoire : elle reviendra ici" : "Rien à réviser aujourd'hui");
+        }
         if (input.action == Action::L) return open((tab_ + 2) % 3);
         if (input.action == Action::R) return open((tab_ + 1) % 3);
         if (chosen >= TabId && chosen < TabId + 3) return open(chosen - TabId);
@@ -28,9 +33,10 @@ public:
         const FamousPlayer* player = chosen >= PlayerId ? &famousPlayers()[chosen - PlayerId] : nullptr;
         const Lesson& lesson = player != nullptr ? *lessonNamed(player->opening) : openingLessons()[chosen];
         std::vector<std::string> options{"Apprendre pas à pas", "S'entraîner de mémoire"};
-        if (player != nullptr) options.push_back("Jouer contre son style");
+        if (player != nullptr) options.insert(options.end(), {"Jouer contre son style", "Sa partie célèbre"});
         app.ask(player != nullptr ? player->name : lesson.name, player != nullptr ? player->story : lesson.idea, options,
                 [&app, &lesson, player](int choice) {
+                    if (choice == 3) return openFamousGame(app, *famousGameOf(player->key));
                     if (choice == 2) {
                         app.settings.bot = playerKey(player->key, PlayerLevels[1]);
                         return app.push(makeBotsScreen());
@@ -56,19 +62,27 @@ public:
         }
         if (tab_ == 2) drawPlayers(app);
         else drawLessons(app);
-        const SDL_Rect explorer{40, 576, 1192, 78};
+        const std::size_t due = app.revisions.dueOpenings(today()).size();
+        const SDL_Rect revise{844, 576, 388, 78};
+        card(app, revise, focus_.id == ReviseId, 18);
+        app.gfx.image("progres/revision", {revise.x + 16, revise.y + 13, 52, 52});
+        app.gfx.text("Réviser de mémoire", revise.x + 86, revise.y + 12, 22, t.text, Align::Left, true, 286);
+        app.gfx.text(due > 0 ? plural(due, "leçon à réviser", "leçons à réviser") : app.revisions.openings().empty() ? tr("Vos leçons reviendront ici") : tr("Rien à réviser aujourd'hui"),
+                     revise.x + 86, revise.y + 44, 17, due > 0 ? t.accent : t.muted, Align::Left, due > 0, 286);
+        app.zone(revise, ReviseId);
+        const SDL_Rect explorer{40, 576, 790, 78};
         card(app, explorer, focus_.id == ExplorerId, 18);
         app.gfx.image("lecons/strategie", {explorer.x + 16, explorer.y + 13, 52, 52});
         app.gfx.text("Explorateur libre", explorer.x + 86, explorer.y + 12, 24, t.text, Align::Left, true);
-        app.gfx.text(say("Jouez les coups de votre choix : l'application vous dit le nom de l'ouverture et les réponses connues ({0} variantes)",
+        app.gfx.text(say("Jouez vos coups : le nom de l'ouverture et {0} variantes s'affichent",
                          {std::to_string(app.openings.size())}),
-                     explorer.x + 86, explorer.y + 44, 18, t.muted, Align::Left, false, 1086);
+                     explorer.x + 86, explorer.y + 44, 17, t.muted, Align::Left, false, 690);
         app.zone(explorer, ExplorerId);
-        footer(app, {{Action::Confirm, "Ouvrir"}, {Action::L, "Précédent"}, {Action::R, "Suivant"}, {Action::X, "Explorateur"}, {Action::Back, "Retour"}});
+        footer(app, {{Action::Confirm, "Ouvrir"}, {Action::L, "Précédent"}, {Action::R, "Suivant"}, {Action::X, "Explorateur"}, {Action::Y, "Réviser"}, {Action::Back, "Retour"}});
     }
 
 private:
-    static constexpr int TabId = 400, PlayerId = 500, ExplorerId = 1000;
+    static constexpr int TabId = 400, PlayerId = 500, ExplorerId = 1000, ReviseId = 1001;
 
     void open(int tab) {
         tab_ = tab;
@@ -87,7 +101,11 @@ private:
             const SDL_Rect rect{40 + n % 3 * 402, 156 + n / 3 * 69, 388, 61};
             ++n;
             card(app, rect, focus_.id == i, 15);
-            app.gfx.text(lessons[i].name, rect.x + 18, rect.y + 7, 20, t.text, Align::Left, true, 354);
+            const auto known = app.revisions.openings().find(lessons[i].name);
+            const bool studied = known != app.revisions.openings().end();
+            app.gfx.text(lessons[i].name, rect.x + 18, rect.y + 7, 20, t.text, Align::Left, true, studied ? 318 : 354);
+            // Verte : sue de mémoire ; dorée : à réviser.
+            if (studied) app.gfx.circle(rect.x + rect.w - 24, rect.y + 20, 8, known->second.due <= today() ? Gold : Good);
             app.gfx.text(lessons[i].eco, rect.x + 18, rect.y + 33, 16, t.accent, Align::Left, true);
             app.gfx.text(app.san(firstMoves(lessons[i])), rect.x + 60, rect.y + 33, 16, t.muted, Align::Left, false, 215);
             app.gfx.text(lessons[i].level, rect.x + rect.w - 16, rect.y + 33, 16, levelColor(t, lessons[i]), Align::Right, true);

@@ -14,6 +14,8 @@
 bool App::initialize(const AppPaths& paths, bool hidden, bool network, std::string& error) {
     settings.load(paths.data);
     saved.load(paths.data);
+    history.load(paths.data);
+    revisions.load(paths.data);
     assets_ = paths.assets;
     if (!gfx.initialize(paths.assets, hidden, error)) return false;
     applyLanguage();
@@ -33,6 +35,7 @@ bool App::initialize(const AppPaths& paths, bool hidden, bool network, std::stri
     if (network) {
         if (!http.initialize() || !lichess->initialize(warning)) toast("Réseau indisponible");
     }
+    updater.initialize(paths.program, network);
     screens_.push_back(makeHomeScreen());
     transitionAt_ = SDL_GetTicks();
     return true;
@@ -42,6 +45,7 @@ void App::shutdown() {
     screens_.clear();
     dialog_.reset();
     http.shutdown();
+    updater.shutdown();
     if (lichess) lichess->shutdown();
     strong::shutdown();
     audio.shutdown();
@@ -84,6 +88,7 @@ bool App::frame(const Input& raw) {
     now_ = SDL_GetTicks();
     if (raw.quit) running_ = false;
     http.update();
+    updater.update();
     if (lichess) {
         lichess->update();
         online.process(*this);

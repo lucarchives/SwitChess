@@ -472,7 +472,6 @@ Sommaire	目录
 Niveau {0} sur {1}	第{0}级，共{1}级
 Votre niveau	你的等级
 Résolus	已解出
-Réussite	正确率
 Record	最高
 Du jour	每日一题
 Surprise	随机
@@ -664,7 +663,6 @@ Lettres et chiffres dans les cases	格子里的字母和数字
 Affichés	显示
 Masqués	隐藏
 Points sur les cases où la pièce peut aller	在棋子可走的格子上显示圆点
-SwitChess 2.3, par lucarchives	SwitChess 2.3，作者 lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	基于DanyBOMB的Chess NX（MIT）。复盘与大师机器人：Stockfish 11（GPLv3）。棋子：改编自Green Chess（CC BY-SA 3.0）。
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	采用GPLv3许可的自由软件。非官方项目，与Nintendo、Chess.com或Lichess无关。
 Modifier	更改
@@ -674,7 +672,6 @@ Chaque leçon explique tous les coups, le plan et le piège à éviter	每一课
 Avec les Blancs	执白
 Avec les Noirs	执黑
 Explorateur libre	自由探索
-Jouez les coups de votre choix : l'application vous dit le nom de l'ouverture et les réponses connues ({0} variantes)	随意走棋：应用会告诉你开局名称和已知的应着（{0}个变化）
 Explorateur	探索
 Vous jouez les Blancs	你执白
 Vous jouez les Noirs	你执黑
@@ -806,6 +803,292 @@ Une pièce de prise !	吃掉一子！
 Perdu cette fois. Une revanche ?	这次输了。再来一局？
 Victoire ! Très belle partie.	胜利！非常精彩的一局。
 Des bots qui imitent leurs ouvertures et leur style, à la force que vous choisissez	模仿他们开局和棋风的机器人，棋力由您选择
+Brunswick et Isouard	不伦瑞克公爵与伊苏阿尔伯爵
+Opéra de Paris, 1858	巴黎歌剧院，1858年
+Morphy joue dans une loge de l'Opéra contre un duc et un comte, qui se consultent. Presque chacun de ses coups amène une nouvelle pièce.	莫菲在歌剧院包厢里对阵一起商量的公爵和伯爵。他几乎每一步都调动一个新棋子。
+Morphy donne un cavalier : le roi noir est encore au centre et ses pièces dorment.	莫菲弃马：黑王还在中心，棋子还在沉睡。
+Le grand roque amène tout de suite la tour sur la colonne d, face au cavalier cloué.	长易位让车立刻来到d线，正对被牵制的马。
+Une tour contre un cavalier : garder l'initiative compte plus que le matériel.	用车换马：主动权比子力更重要。
+Le sacrifice de la dame ! Le cavalier est forcé de la prendre et libère la colonne d.	弃后！马只能吃，d线随之打开。
+Mat avec les deux dernières pièces de Morphy : une tour et un fou.	莫菲用最后两个棋子将杀：一车一象。
+New York, 1956	纽约，1956年
+Bobby Fischer n'a que 13 ans. On appelle encore cette partie « la partie du siècle ».	鲍比·菲舍尔年仅13岁。这盘棋至今被称为“世纪之局”。
+Un cavalier au bord, mais empoisonné : si les Blancs le prennent, leur pion e4 tombe et leur roi reste au centre.	边线上的马，但有毒：白方若吃，e4兵就会丢，王也留在中心。
+Fischer laisse sa dame ! Ses petites pièces vont poursuivre le roi blanc.	菲舍尔弃后！他的轻子将追击白王。
+Le moulin : échec après échec, le cavalier se sert sans laisser le temps de répondre.	风车战术：一次次将军，马不断吃子，不给对方喘息。
+Fischer a repris deux fous et un pion, et la tour d1 reste attaquée.	菲舍尔夺回了两个象和一个兵，d1车仍受攻击。
+Mat : la tour, les fous et le cavalier travaillent ensemble, et la dame blanche regarde de loin.	将杀：车、象、马通力合作，白后只能远远看着。
+Wijk aan Zee, 1999	维克安泽，1999年
+L'immortelle de Kasparov : le roi noir va traverser presque tout l'échiquier.	卡斯帕罗夫的不朽之局：黑王几乎要穿过整个棋盘。
+Le sacrifice de tour qui lance tout : le roi noir n'aura plus jamais d'abri.	一切从这个弃车开始：黑王再也找不到藏身之处。
+La deuxième tour est offerte aussi. La prendre laisse entrer la dame blanche avec échec.	第二个车也送上。若吃掉，白后将带将军杀入。
+Kasparov menace mat en un coup, au bord de l'échiquier.	卡斯帕罗夫在棋盘边缘威胁一步杀。
+Un coup tranquille au milieu de la chasse : le fou attaque la dame, qui ne peut pas le prendre sans perdre.	追击中的一步静着：象攻击后，而后吃它就会输。
+Topalov abandonne. Pour beaucoup, c'est la plus belle partie de Kasparov.	托帕洛夫认输。许多人认为这是卡斯帕罗夫最精彩的一局。
+Moscou, 1960	莫斯科，1960年
+Sixième partie du championnat du monde. Tal défie Botvinnik, le champion en titre.	世界冠军赛第六局。塔尔挑战卫冕冠军鲍特维尼克。
+Le sacrifice qui a mis la salle en ébullition : le cavalier ouvre la diagonale du fou g7.	让全场沸腾的弃子：马打开了g7象的斜线。
+Le pion avance avec des menaces partout : Botvinnik doit tout calculer.	兵向前推进，处处是威胁：鲍特维尼克必须全部算清。
+Tal récupère son matériel, avec une position plus facile à jouer.	塔尔夺回子力，局面也更好下。
+Tal échange tout : dans la finale, son pion passé et son roi actif suffisent.	塔尔全部兑换：残局中，通路兵和活跃的王就够了。
+Botvinnik abandonne. Quelques semaines plus tard, à 23 ans, Tal est champion du monde.	鲍特维尼克认输。几周后，23岁的塔尔成为世界冠军。
+Olympiade de Nice, 1974	尼斯奥林匹克团体赛，1974年
+Pas de sacrifice ici : Karpov prend de l'espace et étouffe son adversaire, coup après coup.	这里没有弃子：卡尔波夫占据空间，一步步让对手窒息。
+Le coup célèbre : le fou se cache en a7 et ferme la colonne, pendant que les tours se doublent derrière lui.	著名的一步：象藏到a7封住直线，双车在它身后重叠。
+Karpov serre l'étau : les pièces noires n'ont presque plus de bonnes cases.	卡尔波夫越收越紧：黑子几乎没有好格子了。
+Il veut échanger ce fou : les cases claires n'auront plus de gardien.	他想兑掉这个象：白格将失去守卫。
+La dame s'installe au cœur du camp noir, et rien ne peut la déloger.	后驻扎在黑方阵营中心，谁也赶不走。
+Unzicker abandonne sans avoir perdu de matériel : il ne peut presque plus bouger.	温齐克没有丢子就认输：他几乎动弹不得。
+New York, 2016	纽约，2016年
+Dernière partie rapide du départage : Carlsen mène et joue pour garder son titre mondial.	加赛最后一盘快棋：卡尔森领先，要保住世界冠军头衔。
+Le cavalier abandonne un pion, mais il prépare une fourchette en d4.	马弃掉一个兵，却准备在d4捉双。
+La fourchette rapporte une tour contre un cavalier.	捉双以马换得一车。
+La tour prend la colonne ouverte, qui mène au roi noir.	车占领通向黑王的开放线。
+La dame se sacrifie : quelle que soit la prise, c'est mat au coup suivant. Carlsen reste champion le jour de ses 26 ans.	后自我牺牲：无论怎么吃，下一步都是将杀。卡尔森在26岁生日当天卫冕。
+Belgrade, 1970	贝尔格莱德，1970年
+L'URSS affronte le reste du monde. Spassky, champion du monde, joue au premier échiquier.	苏联对世界联队。世界冠军斯帕斯基坐镇第一台。
+Le cavalier saute en g4 : le roi blanc est resté au centre, et cela va coûter cher.	马跃至g4：白王留在中心，将付出沉重代价。
+Spassky laisse son cavalier en prise pour ouvrir la colonne h.	斯帕斯基任由马被吃，以打开h线。
+Une tour sacrifiée au fond du camp blanc, juste pour gagner un temps.	在白方阵营深处弃车，只为争得一先。
+Voilà l'idée : le pion est à un pas de la promotion.	这就是意图：兵离升变只差一步。
+Larsen abandonne après 17 coups seulement.	拉尔森仅17步就认输。
+Baden-Baden, 1925	巴登巴登，1925年
+Alekhine comptait cette partie parmi ses plus belles, pour la longueur de sa combinaison.	阿廖欣把这盘棋列为自己的杰作，因为组合极其漫长。
+Alekhine évite la répétition et part à l'attaque avec son pion h.	阿廖欣避开重复，用h兵发起进攻。
+Une tour en pleine prise ! La prendre ouvrirait à la dame noire la route du roi blanc.	车送到嘴边！吃掉它，就为黑后打开通向白王的路。
+Le cavalier saute au cœur du camp blanc et attaque la dame.	马跃入白方阵营中心，攻击后。
+Même sans les dames, toutes les pièces noires frappent autour du roi.	即使没有后，黑方所有棋子仍围着王进攻。
+La combinaison lancée quinze coups plus tôt gagne enfin une pièce : Réti abandonne.	十五步前开始的组合终于赢得一子：雷蒂认输。
+Barcelone, 2007	巴塞罗那，2007年
+Une partie qui semble calme, jusqu'à un coup que personne n'attend.	一盘看似平静的棋，直到出现谁也没料到的一步。
+La dame se place sur la diagonale du roi blanc, et regarde aussi le fou b2.	后占据通向白王的斜线，同时盯着b2象。
+La dame entière pour un pion ! Le roi blanc est tiré de son abri.	用整个后换一个兵！白王被拖出藏身处。
+Le roi ne peut plus rentrer : chaque échec le pousse plus loin.	王再也回不去：每次将军都把它赶得更远。
+Un coup calme, sans échec, et le filet se referme.	一步不将军的静着，网收拢了。
+Krasenkow abandonne : le mat ne peut plus être évité.	克拉森科夫认输：将杀已无法避免。
+Brissago, 2004	布里萨戈，2004年
+Dernière partie du match : Kramnik doit absolument gagner pour rester champion du monde.	对抗赛最后一局：克拉姆尼克必须取胜才能保住世界冠军。
+Les dames sont échangées, mais Kramnik garde l'initiative à l'aile dame.	后已兑换，但克拉姆尼克在后翼保持主动。
+Le pion s'enfonce en b6 et prive les Noirs de la case c7.	兵楔入b6，夺走黑方的c7格。
+Un pion contre un autre, et surtout une case de rêve pour le cavalier : d6.	以兵换兵，更重要的是马得到梦想之格：d6。
+Le roi monte lui-même à l'attaque : c'est lui qui va décider la partie.	王亲自加入进攻：它将决定这盘棋。
+Leko abandonne devant le mat. Le match finit à égalité, et Kramnik garde son titre.	莱科在将杀前认输。对抗赛打平，克拉姆尼克保住头衔。
+Wijk aan Zee, 2013	维克安泽，2013年
+Anand, champion du monde en titre, gagne en 23 coups contre l'un des meilleurs joueurs de son époque.	现任世界冠军阿南德23步战胜当时最强的棋手之一。
+Au lieu de reprendre le cavalier, Anand lance l'attaque contre le roi.	阿南德没有吃回马，而是向王发起进攻。
+Le fou se met en prise : ouvrir la diagonale vers le roi vaut bien une pièce.	象主动送吃：打开通向王的斜线值一个子。
+Encore une pièce offerte ! Les Blancs ne peuvent pas tout prendre.	又送一子！白方无法全部吃掉。
+Anand oublie la tour perdue et ferme la diagonale de la dame blanche.	阿南德不顾丢掉的车，封住白后的斜线。
+Le fou coupe la dame blanche de la défense : l'attaque sur la colonne h est imparable.	象把白后与防守隔开：h线的进攻势不可挡。
+Buenos Aires, 1994	布宜诺斯艾利斯，1994年
+Un tournoi où toutes les parties commencent par une sicilienne. Shirov attaque, Judit Polgar contre-attaque.	一项所有对局都以西西里防御开局的比赛。希洛夫进攻，尤迪特·波尔加反击。
+Un pion offert au bon moment : le cavalier noir gagne la case e5.	弃兵恰逢其时：黑马得到e5格。
+Le pion e4 ne peut pas prendre ce cavalier : il protège sa dame du fou b7.	e4兵不能吃这个马：它在为后挡住b7象。
+Le cavalier fonce en e3 et attaque la dame.	马冲到e3，攻击后。
+Échec, et la tour a1 tombe au coup suivant.	将军，下一步a1车就丢了。
+Shirov abandonne. Judit Polgar n'a que 18 ans.	希洛夫认输。尤迪特·波尔加年仅18岁。
+Saint-Louis, 2014	圣路易斯，2014年
+Troisième ronde de la coupe Sinquefield : Caruana a gagné les deux premières et affronte le champion du monde.	辛克菲尔德杯第三轮：卡鲁阿纳前两轮全胜，迎战世界冠军。
+Carlsen sacrifie une pièce pour attaquer. Caruana la prend et calcule plus loin que lui.	卡尔森弃子进攻。卡鲁阿纳吃下，并且算得更远。
+Le coup clé : le fou attaque la dame et fait entrer la dernière tour.	关键一步：象攻击后，并让最后一个车投入战斗。
+Le cavalier se sacrifie pour éloigner la dame de sa tour.	马自我牺牲，把后从车旁引开。
+La tour part la première : le roi blanc n'a plus d'abri.	车先上：白王再也没有藏身之处。
+Carlsen abandonne. Caruana gagnera ses sept premières parties du tournoi.	卡尔森认输。卡鲁阿纳将赢下本届赛事的前七局。
+Championnat de Chine par équipes, 2017	中国国际象棋甲级联赛，2017年
+Ding Liren donne sa dame très tôt, puis chasse le roi blanc à travers l'échiquier.	丁立人很早就弃后，随后满盘追击白王。
+Ding laisse sa dame : le pion prend en c3, puis en b2 avec échec.	丁立人弃后：兵先吃c3，再带将军吃b2。
+Une tour offerte au milieu de l'échiquier, pour enfermer le roi blanc.	在棋盘中央送车，把白王困住。
+Les pions chassent le roi vers les pièces noires.	兵把王赶向黑方的棋子。
+Un coup discret du roi, qui libère la colonne h pour la tour.	一步不起眼的王着，为车让出h线。
+Bai Jinshi abandonne devant le mat.	白金石在将杀前认输。
+En ligne, 2026	线上，2026年
+Une partie éclair jouée en ligne, contre un grand maître arménien.	在线对阵一位亚美尼亚特级大师的闪电棋。
+Le pion h part à l'assaut du roi.	h兵向王发起冲锋。
+La dame entre dans le camp noir.	后杀入黑方阵营。
+Les cavaliers se regroupent près du roi : ils finiront le travail.	两马聚到王的附近：它们将完成最后一击。
+Les dames sont parties, mais l'attaque continue.	后已不在，进攻仍在继续。
+Mat avec une tour et deux cavaliers.	一车双马将杀。
+Moscou, 1968 (fiction)	莫斯科，1968年（虚构）
+La dernière partie de la série Le Jeu de la dame. Le début vient d'une vraie partie, Ivanchuk contre Wolff en 1993.	剧集《后翼弃兵》的最后一局。开头取自1993年伊万丘克对沃尔夫的真实对局。
+Ici, la série quitte la vraie partie : le cavalier saute en e6.	剧集在此离开真实对局：马跃至e6。
+Le pion est à une case de la promotion : tout va tourner autour de lui.	兵离升变只差一格：一切都将围绕它展开。
+Beth donne sa dame pour faire sauter la défense du roi.	贝丝弃后，炸开王的防线。
+Le pion devient dame : Beth a retrouvé la sienne.	兵升变为后：贝丝的后回来了。
+Le roi blanc s'échappe : Borgov abandonne et félicite Beth.	白王逃脱：博尔戈夫认输并祝贺贝丝。
+Mon profil	我的资料
+Calculé sur vos parties terminées depuis la version 2.4	根据2.4版以来完成的对局计算
+Mes parties	我的对局
+partie enregistrée	已保存{0}局
+parties enregistrées	已保存{0}局
+Mes erreurs	我的失误
+Rien à revoir aujourd'hui	今天没有要复习的
+position à revoir	{0}个局面待复习
+positions à revoir	{0}个局面待复习
+Elo estimé	估算等级分
+Encore {0} contre un bot	再与机器人下{0}
+Victoires, nulles, défaites	胜、和、负
+Précision moyenne	平均准确率
+Faites le bilan d'une partie	请复盘一局棋
+partie analysée	已分析{0}局
+parties analysées	已分析{0}局
+résolu	已解出{0}题
+résolus	已解出{0}题
+Record : {0}	最佳：{0}
+Précision au fil des parties	准确率变化
+La courbe apparaît après deux parties analysées.	分析两局后显示曲线。
+{0} dernières parties	最近{0}局
+Vos meilleures ouvertures	你最擅长的开局
+Terminez une partie contre un bot pour les voir ici.	与机器人下完一局后会显示在这里。
+Résultats contre les bots	对机器人战绩
+Vos adversaires les plus fréquents apparaîtront ici.	最常遇到的对手会显示在这里。
+{0} dans « Mes erreurs »	{0}已加入“我的失误”
+3 minutes	3分钟
+Le plus possible en trois minutes. Trois erreurs, et c'est fini.	三分钟内尽量多解。错三次就结束。
+5 minutes	5分钟
+Un peu plus de temps pour réfléchir. Toujours trois erreurs au maximum.	思考时间稍多一些。同样最多错三次。
+Survie	生存
+Sans pendule : allez le plus loin possible avant la troisième erreur.	没有棋钟：在第三次失误前走得越远越好。
+Arrêter la série ?	停止本轮？
+Votre score actuel sera gardé.	当前得分会保留。
+Arrêter	停止
+Nouveau record !	新纪录！
+Votre record : {0}	你的纪录：{0}
+Raté	错误
+Il fallait jouer {0}	应走{0}
+La série	本轮
+Difficulté atteinte	最高难度
+Ratés	错题
+Revoir les ratés	重看错题
+Contre la montre	限时挑战
+Des problèmes de plus en plus durs, à la suite	难度越来越高的习题，一题接一题
+Votre niveau tactique ne change pas dans ce mode.	此模式不影响你的战术等级。
+Parties célèbres	名局
+Chrono	限时
+À jour	已完成
+{0} à revoir	待复习{0}
+Révision, sans aide	复习，无提示
+Raté {0} sur {1}	错题{0}/{1}
+A pour la suivante	按A继续下一个
+À revoir dans {0}	{0}复习
+Révision terminée, à demain !	复习结束，明天见！
+contre {0}	对阵{0}
+L'histoire	背景
+{0} sur {1} trouvés du premier coup	一次猜中：{0}/{1}
+Fin de la partie	对局结束
+A pour deviner les coups à votre tour	按A自己猜着法
+A pour le coup suivant	按A看下一步
+Le début de la partie...	对局开始...
+L'adversaire répond...	对手应着...
+Ce n'est pas le coup joué, réessayez	实战不是这步，再试一次
+Quel coup joue {0} ?	{0}会走哪一步？
+Voir le coup	查看着法
+Deviner	猜棋
+{0} à trouver	还要找{0}
+Du premier coup : {0} sur {1}	一次猜中：{0}/{1}
+Regardez-les commentées, ou devinez les coups des grands joueurs	看讲解，或猜猜大师的着法
+{0} contre {1}	{0}对{1}
+Regarder la partie	观看对局
+Deviner ses coups	猜着法
+Aujourd'hui	今天
+Demain	明天
+Dans {0}	{0}
+Gagnée	胜
+Perdue	负
+ (bot SwitChess)	（SwitChess机器人）
+Toutes	全部
+Vos parties terminées apparaîtront ici.	你完成的对局会显示在这里。
+Aucune partie de ce type pour l'instant.	还没有这类对局。
+Tout exporter	全部导出
+Partie	对局
+Contre {0}	对阵{0}
+Exporter en PGN	导出为PGN
+Supprimer	删除
+Partie illisible	对局无法读取
+Supprimer cette partie ?	删除这局棋？
+Elle disparaîtra aussi de vos statistiques.	它也会从统计中消失。
+Garder	保留
+Écriture impossible sur la carte SD	无法写入SD卡
+Enregistré : {0}	已保存：{0}
+Vous aviez joué {0}	你走了{0}
+Erreur {0} sur {1}	失误{0}/{1}
+Commise {0} fois	犯过{0}次
+Je vérifie votre coup...	正在检查你的着法...
+Stockfish compare avec le meilleur.	Stockfish正在与最佳着法比较。
+Très bien, ce coup est aussi bon !	很好，这步同样出色！
+Trouvé, avec un coup de pouce	找到了，用了一点帮助
+Erreur comprise : elle ne reviendra plus.	已掌握：不会再出现。
+Prochaine révision : {0}	下次复习：{0}
+Ce n'est pas assez bon	还不够好
+Trouvez mieux	找出更好的着法
+Jouez la pièce en bleu, ou Y pour voir le coup	走蓝色的棋子，或按Y查看着法
+Tout coup presque aussi fort que le meilleur est accepté.	与最佳着法几乎同样强的着法都算对。
+Erreur suivante	下一个失误
+Révision terminée : {0} sur {1} du premier coup	复习结束：一次答对{0}/{1}
+Oublier cette erreur ?	忘掉这个失误？
+Elle ne reviendra plus dans vos révisions.	它不会再出现在复习中。
+Oublier	忘掉
+Vos propres erreurs deviennent des problèmes, qui reviennent quelques jours plus tard	你自己的失误变成习题，几天后再次出现
+À revoir aujourd'hui	今天复习
+Comprises	已掌握
+Analyse de vos parties	分析你的对局
+Toutes vos parties sont analysées. Jouez, et vos erreurs arriveront ici.	你的对局已全部分析。继续下棋，失误会出现在这里。
+Encore {0} à analyser. Laissez cet écran ouvert, les erreurs s'ajoutent toutes seules.	还有{0}待分析。保持此画面打开，失误会自动添加。
+Aucune erreur enregistrée pour l'instant	还没有保存的失误
+Comprise	已掌握
+Revoir celle-ci	复习这个
+leçon à réviser	{0}课待复习
+leçons à réviser	{0}课待复习
+erreur à revoir	{0}个失误待复习
+erreurs à revoir	{0}个失误待复习
+Jouez d'abord une leçon de mémoire : elle reviendra ici	先凭记忆下一课：它会回到这里
+Rien à réviser aujourd'hui	今天没有要复习的
+Sa partie célèbre	代表名局
+Réviser de mémoire	凭记忆复习
+Vos leçons reviendront ici	你的课程会回到这里
+Jouez vos coups : le nom de l'ouverture et {0} variantes s'affichent	走棋即显示开局名称和{0}个变化
+Réviser	复习
+Donald Byrne	唐纳德·伯恩
+Veselin Topalov	韦塞林·托帕洛夫
+Mikhail Botvinnik	米哈伊尔·鲍特维尼克
+Wolfgang Unzicker	沃尔夫冈·温齐克
+Sergey Karjakin	谢尔盖·卡尔亚金
+Bent Larsen	本特·拉尔森
+Richard Réti	理查德·雷蒂
+Michal Krasenkow	米哈尔·克拉森科夫
+Peter Leko	彼得·莱科
+Levon Aronian	列翁·阿罗尼扬
+Alexei Shirov	阿列克谢·希洛夫
+Bai Jinshi	白金石
+Haik Martirosyan	海克·马尔季罗相
+Vasily Borgov	瓦西里·博尔戈夫
+jour	{0}天后
+jours	{0}天后
+SwitChess {0}, par lucarchives	SwitChess {0}，作者 lucarchives
+Mise à jour	更新
+Version {0}	版本 {0}
+Version installée : {0}	已安装版本：{0}
+Cherche une nouvelle version sur GitHub	在 GitHub 上查找新版本
+Recherche d'une nouvelle version...	正在查找新版本...
+SwitChess est à jour	SwitChess 已是最新版本
+Vous avez déjà la dernière version publiée.	您使用的已经是最新发布的版本。
+Vérifier à nouveau	重新检查
+La version {0} est disponible	版本 {0} 可用
+Téléchargement de {0} Mo depuis GitHub. Réglages, parties et progression sont conservés.	将从 GitHub 下载 {0} MB。设置、对局和进度都会保留。
+Télécharger et installer	下载并安装
+Téléchargement de la version {0}	正在下载版本 {0}
+{0} Mo sur {1}. Vous pouvez continuer à jouer pendant ce temps.	{0} MB，共 {1} MB。下载期间可以继续下棋。
+Installation...	正在安装...
+La version {0} est prête	版本 {0} 已准备好
+Elle sera mise en place à la fermeture de l'application. N'éteignez pas la console à ce moment-là.	关闭应用时会完成替换。届时请勿关闭主机电源。
+Redémarrer SwitChess	重新启动 SwitChess
+Mise à jour impossible	无法更新
+Sur ordinateur, téléchargez la nouvelle version sur GitHub	在电脑上，请从 GitHub 下载新版本
+Le fichier de mise à jour est abîmé	更新文件已损坏
+Trop de demandes, réessayez dans une heure	请求过多，请一小时之后再试
+Réponse de GitHub illisible	无法读取 GitHub 的回复
+Cette version n'a pas encore son fichier. Réessayez plus tard.	此版本还没有文件，请稍等再试。
+Téléchargement incomplet	下载不完整
+Écriture impossible : vérifiez la place libre sur la carte SD	无法写入：请检查 SD 卡的剩余空间
 Débutants	新手
 Amateurs	业余
 Club	俱乐部

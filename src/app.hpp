@@ -4,6 +4,7 @@
 #include "audio.hpp"
 #include "chesscom.hpp"
 #include "gfx.hpp"
+#include "history.hpp"
 #include "http_client.hpp"
 #include "input.hpp"
 #include "lichess_client.hpp"
@@ -11,9 +12,11 @@
 #include "openings.hpp"
 #include "practice.hpp"
 #include "puzzles.hpp"
+#include "revisions.hpp"
 #include "saved_game.hpp"
 #include "settings.hpp"
 #include "texture_packs.hpp"
+#include "updater.hpp"
 
 #include <functional>
 #include <memory>
@@ -39,6 +42,7 @@ struct AppPaths {
     std::string assets;
     std::string data;
     std::string skins;
+    std::string program;  // fichier à remplacer lors d'une mise à jour, vide sur ordinateur
 };
 
 class App {
@@ -88,9 +92,13 @@ public:
     AudioPlayer audio;
     Settings settings;
     SavedGames saved;
+    History history;
+    Revisions revisions;
     OpeningBook openings;
     PuzzleSet puzzles;
     HttpClient http;
+    Updater updater;
+    bool restart = false;  // relancer après la fermeture
     chesscom::Client chesscom{http};
     LichessLibrary library{http};
     std::unique_ptr<lichess::LichessClient> lichess;

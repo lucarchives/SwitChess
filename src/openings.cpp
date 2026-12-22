@@ -95,6 +95,8 @@ const std::pair<const char*, const char*> families[] = {
     {"Ruy Lopez", "Partie espagnole"},
     {"French Defense", "Défense française"},
     {"Queen's Gambit", "Gambit dame"},
+    {"Queen's Gambit Declined", "Gambit dame refusé"},
+    {"Queen's Gambit Accepted", "Gambit dame accepté"},
     {"Italian Game", "Partie italienne"},
     {"English Opening", "Ouverture anglaise"},
     {"King's Gambit", "Gambit du roi"},

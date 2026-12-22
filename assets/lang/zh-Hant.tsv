@@ -121,7 +121,7 @@ Partie Lichess en cours contre {0}	正在進行的Lichess對局，對手：{0}
 L'adversaire propose la nulle (X pour répondre)	對手提議和棋（按X回應）
 Fichier d'ouvertures introuvable	找不到開局檔案
 Fichier d'ouvertures vide	開局檔案為空
-Défense sicilienne	西西裡防禦
+Défense sicilienne	西西里防禦
 Gambit dame	后翼棄兵
 Partie du pion dame	后兵開局
 Défense semi-slave	半斯拉夫防禦
@@ -162,7 +162,7 @@ Défense du rat	老鼠防禦
 Attaque Trompowsky	特龍波夫斯基進攻
 Gambit Benko	別恩科棄兵
 Gambit Englund	英倫德棄兵
-Attaque Richter-Veresov	裡赫特-維列索夫進攻
+Attaque Richter-Veresov	里赫特-維列索夫進攻
 Défense Owen	歐文防禦
 Défense anglaise	英國防禦
 Attaque Torre	托雷進攻
@@ -472,7 +472,6 @@ Sommaire	目錄
 Niveau {0} sur {1}	第{0}級，共{1}級
 Votre niveau	你的等級
 Résolus	已解出
-Réussite	正確率
 Record	最高
 Du jour	每日一題
 Surprise	隨機
@@ -664,7 +663,6 @@ Lettres et chiffres dans les cases	格子裡的字母和數字
 Affichés	顯示
 Masqués	隱藏
 Points sur les cases où la pièce peut aller	在棋子可走的格子上顯示圓點
-SwitChess 2.3, par lucarchives	SwitChess 2.3，作者 lucarchives
 Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	基於DanyBOMB的Chess NX（MIT）。覆盤與大師機器人：Stockfish 11（GPLv3）。棋子：改編自Green Chess（CC BY-SA 3.0）。
 Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	採用GPLv3許可的自由軟體。非官方專案，與Nintendo、Chess.com或Lichess無關。
 Modifier	更改
@@ -674,7 +672,6 @@ Chaque leçon explique tous les coups, le plan et le piège à éviter	每一課
 Avec les Blancs	執白
 Avec les Noirs	執黑
 Explorateur libre	自由探索
-Jouez les coups de votre choix : l'application vous dit le nom de l'ouverture et les réponses connues ({0} variantes)	隨意走棋：應用程式會告訴你開局名稱和已知的應著（{0}個變化）
 Explorateur	探索
 Vous jouez les Blancs	你執白
 Vous jouez les Noirs	你執黑
@@ -806,6 +803,292 @@ Une pièce de prise !	吃掉一子！
 Perdu cette fois. Une revanche ?	這次輸了。再來一局？
 Victoire ! Très belle partie.	勝利！非常精彩的一局。
 Des bots qui imitent leurs ouvertures et leur style, à la force que vous choisissez	模仿他們開局和棋風的機器人，棋力由您選擇
+Brunswick et Isouard	不倫瑞克公爵與伊蘇阿爾伯爵
+Opéra de Paris, 1858	巴黎歌劇院，1858年
+Morphy joue dans une loge de l'Opéra contre un duc et un comte, qui se consultent. Presque chacun de ses coups amène une nouvelle pièce.	莫菲在歌劇院包廂裡對陣一起商量的公爵和伯爵。他幾乎每一步都調動一個新棋子。
+Morphy donne un cavalier : le roi noir est encore au centre et ses pièces dorment.	莫菲棄馬：黑王還在中心，棋子還在沈睡。
+Le grand roque amène tout de suite la tour sur la colonne d, face au cavalier cloué.	長易位讓車立刻來到d線，正對被牽制的馬。
+Une tour contre un cavalier : garder l'initiative compte plus que le matériel.	用車換馬：主動權比子力更重要。
+Le sacrifice de la dame ! Le cavalier est forcé de la prendre et libère la colonne d.	棄后！馬只能吃，d線隨之打開。
+Mat avec les deux dernières pièces de Morphy : une tour et un fou.	莫菲用最後兩個棋子將殺：一車一象。
+New York, 1956	紐約，1956年
+Bobby Fischer n'a que 13 ans. On appelle encore cette partie « la partie du siècle ».	鮑比·菲捨爾年僅13歲。這盤棋至今被稱為“世紀之局”。
+Un cavalier au bord, mais empoisonné : si les Blancs le prennent, leur pion e4 tombe et leur roi reste au centre.	邊線上的馬，但有毒：白方若吃，e4兵就會丟，王也留在中心。
+Fischer laisse sa dame ! Ses petites pièces vont poursuivre le roi blanc.	菲捨爾棄后！他的輕子將追擊白王。
+Le moulin : échec après échec, le cavalier se sert sans laisser le temps de répondre.	風車戰術：一次次將軍，馬不斷吃子，不給對方喘息。
+Fischer a repris deux fous et un pion, et la tour d1 reste attaquée.	菲捨爾奪回了兩個象和一個兵，d1車仍受攻擊。
+Mat : la tour, les fous et le cavalier travaillent ensemble, et la dame blanche regarde de loin.	將殺：車、象、馬通力合作，白后只能遠遠看著。
+Wijk aan Zee, 1999	維克安澤，1999年
+L'immortelle de Kasparov : le roi noir va traverser presque tout l'échiquier.	卡斯帕羅夫的不朽之局：黑王幾乎要穿過整個棋盤。
+Le sacrifice de tour qui lance tout : le roi noir n'aura plus jamais d'abri.	一切從這個棄車開始：黑王再也找不到藏身之處。
+La deuxième tour est offerte aussi. La prendre laisse entrer la dame blanche avec échec.	第二個車也送上。若吃掉，白后將帶將軍殺入。
+Kasparov menace mat en un coup, au bord de l'échiquier.	卡斯帕羅夫在棋盤邊緣威脅一步殺。
+Un coup tranquille au milieu de la chasse : le fou attaque la dame, qui ne peut pas le prendre sans perdre.	追擊中的一步靜著：象攻擊后，而后吃它就會輸。
+Topalov abandonne. Pour beaucoup, c'est la plus belle partie de Kasparov.	托帕洛夫認輸。許多人認為這是卡斯帕羅夫最精彩的一局。
+Moscou, 1960	莫斯科，1960年
+Sixième partie du championnat du monde. Tal défie Botvinnik, le champion en titre.	世界冠軍賽第六局。塔爾挑戰衛冕冠軍鮑特維尼克。
+Le sacrifice qui a mis la salle en ébullition : le cavalier ouvre la diagonale du fou g7.	讓全場沸騰的棄子：馬打開了g7象的斜線。
+Le pion avance avec des menaces partout : Botvinnik doit tout calculer.	兵向前推進，處處是威脅：鮑特維尼克必須全部算清。
+Tal récupère son matériel, avec une position plus facile à jouer.	塔爾奪回子力，局面也更好下。
+Tal échange tout : dans la finale, son pion passé et son roi actif suffisent.	塔爾全部兌換：殘局中，通路兵和活躍的王就夠了。
+Botvinnik abandonne. Quelques semaines plus tard, à 23 ans, Tal est champion du monde.	鮑特維尼克認輸。幾周後，23歲的塔爾成為世界冠軍。
+Olympiade de Nice, 1974	尼斯奧林匹克團體賽，1974年
+Pas de sacrifice ici : Karpov prend de l'espace et étouffe son adversaire, coup après coup.	這裡沒有棄子：卡爾波夫佔據空間，一步步讓對手窒息。
+Le coup célèbre : le fou se cache en a7 et ferme la colonne, pendant que les tours se doublent derrière lui.	著名的一步：象藏到a7封住直線，雙車在它身後重疊。
+Karpov serre l'étau : les pièces noires n'ont presque plus de bonnes cases.	卡爾波夫越收越緊：黑子幾乎沒有好格子了。
+Il veut échanger ce fou : les cases claires n'auront plus de gardien.	他想兌掉這個象：白格將失去守衛。
+La dame s'installe au cœur du camp noir, et rien ne peut la déloger.	后駐紮在黑方陣營中心，誰也趕不走。
+Unzicker abandonne sans avoir perdu de matériel : il ne peut presque plus bouger.	溫齊克沒有丟子就認輸：他幾乎動彈不得。
+New York, 2016	紐約，2016年
+Dernière partie rapide du départage : Carlsen mène et joue pour garder son titre mondial.	加賽最後一盤快棋：卡爾森領先，要保住世界冠軍頭銜。
+Le cavalier abandonne un pion, mais il prépare une fourchette en d4.	馬棄掉一個兵，卻準備在d4捉雙。
+La fourchette rapporte une tour contre un cavalier.	捉雙以馬換得一車。
+La tour prend la colonne ouverte, qui mène au roi noir.	車佔領通向黑王的開放線。
+La dame se sacrifie : quelle que soit la prise, c'est mat au coup suivant. Carlsen reste champion le jour de ses 26 ans.	后自我犧牲：無論怎麼吃，下一步都是將殺。卡爾森在26歲生日當天衛冕。
+Belgrade, 1970	貝爾格萊德，1970年
+L'URSS affronte le reste du monde. Spassky, champion du monde, joue au premier échiquier.	蘇聯對世界聯隊。世界冠軍斯帕斯基坐鎮第一台。
+Le cavalier saute en g4 : le roi blanc est resté au centre, et cela va coûter cher.	馬躍至g4：白王留在中心，將付出沈重代價。
+Spassky laisse son cavalier en prise pour ouvrir la colonne h.	斯帕斯基任由馬被吃，以打開h線。
+Une tour sacrifiée au fond du camp blanc, juste pour gagner un temps.	在白方陣營深處棄車，只為爭得一先。
+Voilà l'idée : le pion est à un pas de la promotion.	這就是意圖：兵離升變只差一步。
+Larsen abandonne après 17 coups seulement.	拉爾森僅17步就認輸。
+Baden-Baden, 1925	巴登巴登，1925年
+Alekhine comptait cette partie parmi ses plus belles, pour la longueur de sa combinaison.	阿廖欣把這盤棋列為自己的傑作，因為組合極其漫長。
+Alekhine évite la répétition et part à l'attaque avec son pion h.	阿廖欣避開重復，用h兵發起進攻。
+Une tour en pleine prise ! La prendre ouvrirait à la dame noire la route du roi blanc.	車送到嘴邊！吃掉它，就為黑后打開通向白王的路。
+Le cavalier saute au cœur du camp blanc et attaque la dame.	馬躍入白方陣營中心，攻擊后。
+Même sans les dames, toutes les pièces noires frappent autour du roi.	即使沒有后，黑方所有棋子仍圍著王進攻。
+La combinaison lancée quinze coups plus tôt gagne enfin une pièce : Réti abandonne.	十五步前開始的組合終於贏得一子：雷蒂認輸。
+Barcelone, 2007	巴塞羅那，2007年
+Une partie qui semble calme, jusqu'à un coup que personne n'attend.	一盤看似平靜的棋，直到出現誰也沒料到的一步。
+La dame se place sur la diagonale du roi blanc, et regarde aussi le fou b2.	后佔據通向白王的斜線，同時盯著b2象。
+La dame entière pour un pion ! Le roi blanc est tiré de son abri.	用整個后換一個兵！白王被拖出藏身處。
+Le roi ne peut plus rentrer : chaque échec le pousse plus loin.	王再也回不去：每次將軍都把它趕得更遠。
+Un coup calme, sans échec, et le filet se referme.	一步不將軍的靜著，網收攏了。
+Krasenkow abandonne : le mat ne peut plus être évité.	克拉森科夫認輸：將殺已無法避免。
+Brissago, 2004	布里薩戈，2004年
+Dernière partie du match : Kramnik doit absolument gagner pour rester champion du monde.	對抗賽最後一局：克拉姆尼克必須取勝才能保住世界冠軍。
+Les dames sont échangées, mais Kramnik garde l'initiative à l'aile dame.	后已兌換，但克拉姆尼克在后翼保持主動。
+Le pion s'enfonce en b6 et prive les Noirs de la case c7.	兵楔入b6，奪走黑方的c7格。
+Un pion contre un autre, et surtout une case de rêve pour le cavalier : d6.	以兵換兵，更重要的是馬得到夢想之格：d6。
+Le roi monte lui-même à l'attaque : c'est lui qui va décider la partie.	王親自加入進攻：它將決定這盤棋。
+Leko abandonne devant le mat. Le match finit à égalité, et Kramnik garde son titre.	萊科在將殺前認輸。對抗賽打平，克拉姆尼克保住頭銜。
+Wijk aan Zee, 2013	維克安澤，2013年
+Anand, champion du monde en titre, gagne en 23 coups contre l'un des meilleurs joueurs de son époque.	現任世界冠軍阿南德23步戰勝當時最強的棋手之一。
+Au lieu de reprendre le cavalier, Anand lance l'attaque contre le roi.	阿南德沒有吃回馬，而是向王發起進攻。
+Le fou se met en prise : ouvrir la diagonale vers le roi vaut bien une pièce.	象主動送吃：打開通向王的斜線值一個子。
+Encore une pièce offerte ! Les Blancs ne peuvent pas tout prendre.	又送一子！白方無法全部吃掉。
+Anand oublie la tour perdue et ferme la diagonale de la dame blanche.	阿南德不顧丟掉的車，封住白后的斜線。
+Le fou coupe la dame blanche de la défense : l'attaque sur la colonne h est imparable.	象把白后與防守隔開：h線的進攻勢不可擋。
+Buenos Aires, 1994	布宜諾斯艾利斯，1994年
+Un tournoi où toutes les parties commencent par une sicilienne. Shirov attaque, Judit Polgar contre-attaque.	一項所有對局都以西西里防禦開局的比賽。希洛夫進攻，尤迪特·波爾加反擊。
+Un pion offert au bon moment : le cavalier noir gagne la case e5.	棄兵恰逢其時：黑馬得到e5格。
+Le pion e4 ne peut pas prendre ce cavalier : il protège sa dame du fou b7.	e4兵不能吃這個馬：它在為后擋住b7象。
+Le cavalier fonce en e3 et attaque la dame.	馬衝到e3，攻擊后。
+Échec, et la tour a1 tombe au coup suivant.	將軍，下一步a1車就丟了。
+Shirov abandonne. Judit Polgar n'a que 18 ans.	希洛夫認輸。尤迪特·波爾加年僅18歲。
+Saint-Louis, 2014	聖路易斯，2014年
+Troisième ronde de la coupe Sinquefield : Caruana a gagné les deux premières et affronte le champion du monde.	辛克菲爾德杯第三輪：卡魯阿納前兩輪全勝，迎戰世界冠軍。
+Carlsen sacrifie une pièce pour attaquer. Caruana la prend et calcule plus loin que lui.	卡爾森棄子進攻。卡魯阿納吃下，並且算得更遠。
+Le coup clé : le fou attaque la dame et fait entrer la dernière tour.	關鍵一步：象攻擊后，並讓最後一個車投入戰鬥。
+Le cavalier se sacrifie pour éloigner la dame de sa tour.	馬自我犧牲，把后從車旁引開。
+La tour part la première : le roi blanc n'a plus d'abri.	車先上：白王再也沒有藏身之處。
+Carlsen abandonne. Caruana gagnera ses sept premières parties du tournoi.	卡爾森認輸。卡魯阿納將贏下本屆賽事的前七局。
+Championnat de Chine par équipes, 2017	中國國際象棋甲級聯賽，2017年
+Ding Liren donne sa dame très tôt, puis chasse le roi blanc à travers l'échiquier.	丁立人很早就棄后，隨後滿盤追擊白王。
+Ding laisse sa dame : le pion prend en c3, puis en b2 avec échec.	丁立人棄后：兵先吃c3，再帶將軍吃b2。
+Une tour offerte au milieu de l'échiquier, pour enfermer le roi blanc.	在棋盤中央送車，把白王困住。
+Les pions chassent le roi vers les pièces noires.	兵把王趕向黑方的棋子。
+Un coup discret du roi, qui libère la colonne h pour la tour.	一步不起眼的王著，為車讓出h線。
+Bai Jinshi abandonne devant le mat.	白金石在將殺前認輸。
+En ligne, 2026	線上，2026年
+Une partie éclair jouée en ligne, contre un grand maître arménien.	線上對陣一位亞美尼亞特級大師的閃電棋。
+Le pion h part à l'assaut du roi.	h兵向王發起衝鋒。
+La dame entre dans le camp noir.	后殺入黑方陣營。
+Les cavaliers se regroupent près du roi : ils finiront le travail.	兩馬聚到王的附近：它們將完成最後一擊。
+Les dames sont parties, mais l'attaque continue.	后已不在，進攻仍在繼續。
+Mat avec une tour et deux cavaliers.	一車雙馬將殺。
+Moscou, 1968 (fiction)	莫斯科，1968年（虛構）
+La dernière partie de la série Le Jeu de la dame. Le début vient d'une vraie partie, Ivanchuk contre Wolff en 1993.	劇集《后翼棄兵》的最後一局。開頭取自1993年伊萬丘克對沃爾夫的真實對局。
+Ici, la série quitte la vraie partie : le cavalier saute en e6.	劇集在此離開真實對局：馬躍至e6。
+Le pion est à une case de la promotion : tout va tourner autour de lui.	兵離升變只差一格：一切都將圍繞它展開。
+Beth donne sa dame pour faire sauter la défense du roi.	貝絲棄后，炸開王的防線。
+Le pion devient dame : Beth a retrouvé la sienne.	兵升變為后：貝絲的后回來了。
+Le roi blanc s'échappe : Borgov abandonne et félicite Beth.	白王逃脫：博爾戈夫認輸並祝賀貝絲。
+Mon profil	我的資料
+Calculé sur vos parties terminées depuis la version 2.4	根據2.4版以來完成的對局計算
+Mes parties	我的對局
+partie enregistrée	已儲存{0}局
+parties enregistrées	已儲存{0}局
+Mes erreurs	我的失誤
+Rien à revoir aujourd'hui	今天沒有要復習的
+position à revoir	{0}個局面待復習
+positions à revoir	{0}個局面待復習
+Elo estimé	估算等級分
+Encore {0} contre un bot	再與機器人下{0}
+Victoires, nulles, défaites	勝、和、負
+Précision moyenne	平均準確率
+Faites le bilan d'une partie	請覆盤一局棋
+partie analysée	已分析{0}局
+parties analysées	已分析{0}局
+résolu	已解出{0}題
+résolus	已解出{0}題
+Record : {0}	最佳：{0}
+Précision au fil des parties	準確率變化
+La courbe apparaît après deux parties analysées.	分析兩局後顯示曲線。
+{0} dernières parties	最近{0}局
+Vos meilleures ouvertures	你最擅長的開局
+Terminez une partie contre un bot pour les voir ici.	與機器人下完一局後會顯示在這裡。
+Résultats contre les bots	對機器人戰績
+Vos adversaires les plus fréquents apparaîtront ici.	最常遇到的對手會顯示在這裡。
+{0} dans « Mes erreurs »	{0}已加入“我的失誤”
+3 minutes	3分鐘
+Le plus possible en trois minutes. Trois erreurs, et c'est fini.	三分鐘內盡量多解。錯三次就結束。
+5 minutes	5分鐘
+Un peu plus de temps pour réfléchir. Toujours trois erreurs au maximum.	思考時間稍多一些。同樣最多錯三次。
+Survie	生存
+Sans pendule : allez le plus loin possible avant la troisième erreur.	沒有棋鐘：在第三次失誤前走得越遠越好。
+Arrêter la série ?	停止本輪？
+Votre score actuel sera gardé.	當前得分會保留。
+Arrêter	停止
+Nouveau record !	新紀錄！
+Votre record : {0}	你的紀錄：{0}
+Raté	錯誤
+Il fallait jouer {0}	應走{0}
+La série	本輪
+Difficulté atteinte	最高難度
+Ratés	錯題
+Revoir les ratés	重看錯題
+Contre la montre	限時挑戰
+Des problèmes de plus en plus durs, à la suite	難度越來越高的習題，一題接一題
+Votre niveau tactique ne change pas dans ce mode.	此模式不影響你的戰術等級。
+Parties célèbres	名局
+Chrono	限時
+À jour	已完成
+{0} à revoir	待復習{0}
+Révision, sans aide	復習，無提示
+Raté {0} sur {1}	錯題{0}/{1}
+A pour la suivante	按A繼續下一個
+À revoir dans {0}	{0}復習
+Révision terminée, à demain !	復習結束，明天見！
+contre {0}	對陣{0}
+L'histoire	背景
+{0} sur {1} trouvés du premier coup	一次猜中：{0}/{1}
+Fin de la partie	對局結束
+A pour deviner les coups à votre tour	按A自己猜著法
+A pour le coup suivant	按A看下一步
+Le début de la partie...	對局開始...
+L'adversaire répond...	對手應著...
+Ce n'est pas le coup joué, réessayez	實戰不是這步，再試一次
+Quel coup joue {0} ?	{0}會走哪一步？
+Voir le coup	查看著法
+Deviner	猜棋
+{0} à trouver	還要找{0}
+Du premier coup : {0} sur {1}	一次猜中：{0}/{1}
+Regardez-les commentées, ou devinez les coups des grands joueurs	看講解，或猜猜大師的著法
+{0} contre {1}	{0}對{1}
+Regarder la partie	觀看對局
+Deviner ses coups	猜著法
+Aujourd'hui	今天
+Demain	明天
+Dans {0}	{0}
+Gagnée	勝
+Perdue	負
+ (bot SwitChess)	（SwitChess機器人）
+Toutes	全部
+Vos parties terminées apparaîtront ici.	你完成的對局會顯示在這裡。
+Aucune partie de ce type pour l'instant.	還沒有這類對局。
+Tout exporter	全部導出
+Partie	對局
+Contre {0}	對陣{0}
+Exporter en PGN	導出為PGN
+Supprimer	刪除
+Partie illisible	對局無法讀取
+Supprimer cette partie ?	刪除這局棋？
+Elle disparaîtra aussi de vos statistiques.	它也會從統計中消失。
+Garder	保留
+Écriture impossible sur la carte SD	無法寫入SD卡
+Enregistré : {0}	已儲存：{0}
+Vous aviez joué {0}	你走了{0}
+Erreur {0} sur {1}	失誤{0}/{1}
+Commise {0} fois	犯過{0}次
+Je vérifie votre coup...	正在檢查你的著法...
+Stockfish compare avec le meilleur.	Stockfish正在與最佳著法比較。
+Très bien, ce coup est aussi bon !	很好，這步同樣出色！
+Trouvé, avec un coup de pouce	找到了，用了一點幫助
+Erreur comprise : elle ne reviendra plus.	已掌握：不會再出現。
+Prochaine révision : {0}	下次復習：{0}
+Ce n'est pas assez bon	還不夠好
+Trouvez mieux	找出更好的著法
+Jouez la pièce en bleu, ou Y pour voir le coup	走藍色的棋子，或按Y查看著法
+Tout coup presque aussi fort que le meilleur est accepté.	與最佳著法幾乎同樣強的著法都算對。
+Erreur suivante	下一個失誤
+Révision terminée : {0} sur {1} du premier coup	復習結束：一次答對{0}/{1}
+Oublier cette erreur ?	忘掉這個失誤？
+Elle ne reviendra plus dans vos révisions.	它不會再出現在復習中。
+Oublier	忘掉
+Vos propres erreurs deviennent des problèmes, qui reviennent quelques jours plus tard	你自己的失誤變成習題，幾天後再次出現
+À revoir aujourd'hui	今天復習
+Comprises	已掌握
+Analyse de vos parties	分析你的對局
+Toutes vos parties sont analysées. Jouez, et vos erreurs arriveront ici.	你的對局已全部分析。繼續下棋，失誤會出現在這裡。
+Encore {0} à analyser. Laissez cet écran ouvert, les erreurs s'ajoutent toutes seules.	還有{0}待分析。保持此畫面打開，失誤會自動添加。
+Aucune erreur enregistrée pour l'instant	還沒有儲存的失誤
+Comprise	已掌握
+Revoir celle-ci	復習這個
+leçon à réviser	{0}課待復習
+leçons à réviser	{0}課待復習
+erreur à revoir	{0}個失誤待復習
+erreurs à revoir	{0}個失誤待復習
+Jouez d'abord une leçon de mémoire : elle reviendra ici	先憑記憶下一課：它會回到這裡
+Rien à réviser aujourd'hui	今天沒有要復習的
+Sa partie célèbre	代表名局
+Réviser de mémoire	憑記憶復習
+Vos leçons reviendront ici	你的課程會回到這裡
+Jouez vos coups : le nom de l'ouverture et {0} variantes s'affichent	走棋即顯示開局名稱和{0}個變化
+Réviser	復習
+Donald Byrne	唐納德·伯恩
+Veselin Topalov	韋塞林·托帕洛夫
+Mikhail Botvinnik	米哈伊爾·鮑特維尼克
+Wolfgang Unzicker	沃爾夫岡·溫齊克
+Sergey Karjakin	謝爾蓋·卡爾亞金
+Bent Larsen	本特·拉爾森
+Richard Réti	理查德·雷蒂
+Michal Krasenkow	米哈爾·克拉森科夫
+Peter Leko	彼得·萊科
+Levon Aronian	列翁·阿羅尼揚
+Alexei Shirov	阿列克謝·希洛夫
+Bai Jinshi	白金石
+Haik Martirosyan	海克·馬爾季羅相
+Vasily Borgov	瓦西裡·博爾戈夫
+jour	{0}天後
+jours	{0}天後
+SwitChess {0}, par lucarchives	SwitChess {0}，作者 lucarchives
+Mise à jour	更新
+Version {0}	版本 {0}
+Version installée : {0}	已安裝版本：{0}
+Cherche une nouvelle version sur GitHub	在 GitHub 上查找新版本
+Recherche d'une nouvelle version...	正在查找新版本...
+SwitChess est à jour	SwitChess 已是最新版本
+Vous avez déjà la dernière version publiée.	您使用的已經是最新發佈的版本。
+Vérifier à nouveau	重新檢查
+La version {0} est disponible	版本 {0} 可用
+Téléchargement de {0} Mo depuis GitHub. Réglages, parties et progression sont conservés.	將從 GitHub 下載 {0} MB。設定、對局和進度都會保留。
+Télécharger et installer	下載並安裝
+Téléchargement de la version {0}	正在下載版本 {0}
+{0} Mo sur {1}. Vous pouvez continuer à jouer pendant ce temps.	{0} MB，共 {1} MB。下載期間可以繼續下棋。
+Installation...	正在安裝...
+La version {0} est prête	版本 {0} 已準備好
+Elle sera mise en place à la fermeture de l'application. N'éteignez pas la console à ce moment-là.	關閉應用時會完成替換。屆時請勿關閉主機電源。
+Redémarrer SwitChess	重新啟動 SwitChess
+Mise à jour impossible	無法更新
+Sur ordinateur, téléchargez la nouvelle version sur GitHub	在電腦上，請從 GitHub 下載新版本
+Le fichier de mise à jour est abîmé	更新檔案已損壞
+Trop de demandes, réessayez dans une heure	請求過多，請一小時之後再試
+Réponse de GitHub illisible	無法讀取 GitHub 的回覆
+Cette version n'a pas encore son fichier. Réessayez plus tard.	此版本還沒有檔案，請稍等再試。
+Téléchargement incomplet	下載不完整
+Écriture impossible : vérifiez la place libre sur la carte SD	無法寫入：請檢查 SD 卡的剩餘空間
 Débutants	新手
 Amateurs	業餘
 Club	俱樂部
@@ -1272,10 +1555,10 @@ Le roi est à l'abri en cinq coups.	五步棋王就安全了。
 Les Noirs roquent aussi.	黑方也易位。
 Jouez b3 et le fou en b2 : vos deux fous croisent leurs regards sur le centre. Puis poussez d4 ou d3.	走b3，象到b2：你的兩個象在中心交叉火力。然後推進d4或d3。
 Si les Noirs prennent en c4, ne vous pressez pas : dame en a4 ou cavalier en a3 récupèrent le pion.	如果黑方吃c4，不用急：后到a4或馬到a3就能奪回兵。
-Sicilienne Najdorf	西西裡納道爾夫變例
+Sicilienne Najdorf	西西里納道爾夫變例
 On échange un pion du côté contre un pion du centre, puis a6 prépare e5 ou b5. Très combatif.	我們用邊兵換中心兵，然後a6準備e5或b5。非常激烈。
 Les Blancs prennent le centre.	白方佔據中心。
-La sicilienne : on contrôle d4 depuis le côté.	西西裡防禦：我們從側面控制d4。
+La sicilienne : on contrôle d4 depuis le côté.	西西里防禦：我們從側面控制d4。
 Les Blancs préparent d4.	白方準備d4。
 Le pion contrôle e5 et ouvre la route du fou c8.	兵控制e5，並為c8象開路。
 Les Blancs ouvrent le centre.	白方打開中心。
@@ -1286,7 +1569,7 @@ Les Blancs défendent e4.	白方保護e4。
 Le coup de Najdorf : plus aucune pièce blanche ne peut venir en b5.	納道爾夫之著：白方棋子再也不能到b5。
 Poussez e5 ou e6, puis b5 et le fou en b7. Votre tour en c8 profitera de la colonne c ouverte.	推進e5或e6，然後b5，象到b7。你在c8的車將利用開放的c線。
 Votre roi reste longtemps au centre : contre le fou en g5 et le pion f4, développez-vous avant d'attaquer.	你的王會長時間留在中心：面對g5象和f4兵，先出子再進攻。
-Sicilienne dragon	西西裡龍式變例
+Sicilienne dragon	西西里龍式變例
 Le fou en g7 domine la grande diagonale. Les rois roquent souvent de côtés opposés : course à l'attaque !	g7的象統治大斜線。雙方常常異向易位：一場進攻競賽！
 On contrôle d4 depuis le côté.	我們從側面控制d4。
 On contrôle e5 et on libère le fou c8.	我們控制e5並放出c8象。
@@ -1432,7 +1715,7 @@ f5 affaiblit la diagonale qui mène à g8 : surveillez les échecs de la dame ou
 Quatre cavaliers	四馬開局
 Système Colle	科勒體系
 Attaque Trompowsky	特羅姆波夫斯基攻擊
-Sicilienne Alapine	西西裡阿拉平變例
+Sicilienne Alapine	西西里阿拉平變例
 Attaque Larsen	拉爾森開局
 Gambit danois	丹麥棄兵
 Défense berlinoise	柏林防禦
@@ -1440,7 +1723,7 @@ Défense Pirc	皮爾茨防禦
 Défense Alekhine	阿廖欣防禦
 Benoni moderne	現代別諾尼
 Défense ouest-indienne	新印度防禦
-Sicilienne Sveshnikov	西西裡斯維什尼科夫變例
+Sicilienne Sveshnikov	西西里斯維什尼科夫變例
 Chaque camp sort d'abord ses cavaliers. Des coups naturels et peu de pièges : parfait pour débuter.	雙方都先出馬。走法自然，陷阱很少：非常適合入門。
 Fou en g5 pour clouer le cavalier f6, puis cavalier en d5 : les Noirs ont du mal à se dégager.	象到g5牽制f6的馬，再把馬走到d5：黑方很難擺脫。
 Ne prenez pas e5 dès que le cavalier noir sort en f6 : celui de c6 reprendrait, et vous perdriez une pièce.	黑馬剛到f6時不要吃e5：c6的馬會吃回，你會丟一子。
@@ -1450,7 +1733,7 @@ Le fou c1 reste enfermé tant que e4 n'est pas joué. N'attendez pas trop, sinon
 On évite la théorie : le fou sort en g5 avant même les cavaliers.	避開理論：象比馬更早走到g5。
 Dame en d2, grand roque, puis avancez les pions f et g. Votre avance de développement vaut bien le fou.	后到d2，長易位，然後推進f兵和g兵。你的出子優勢抵得上那只象。
 Si le cavalier noir saute en e4, votre fou est attaqué : reculez-le en f4.	如果黑馬跳到e4，你的象受到攻擊：把它退到f4。
-Contre la sicilienne, on prépare d4 avec c3 pour bâtir un vrai centre, en évitant presque toute la théorie.	對付西西裡防禦，先走c3準備d4，建立真正的中心，幾乎避開所有理論。
+Contre la sicilienne, on prépare d4 avec c3 pour bâtir un vrai centre, en évitant presque toute la théorie.	對付西西里防禦，先走c3準備d4，建立真正的中心，幾乎避開所有理論。
 Fou en c4 contre le cavalier d5, roque, puis dame en e2 pour tenir e5.	象到c4對付d5的馬，易位，再把后走到e2守住e5。
 Tant qu'un pion occupe c3, le cavalier b1 n'a pas sa meilleure case. Reprenez en d4 pour la libérer.	只要c3有兵，b1的馬就沒有最好的格子。在d4吃回，把它騰出來。
 Le fou en b2 surveille tout le centre. On laisse les Noirs s'y installer, puis on l'attaque.	b2的象監視整個中心。先讓黑方佔據，再去攻擊。
@@ -1489,7 +1772,7 @@ On échange : les Noirs ont deux fous, mais on garde le centre.	兌子：黑方�
 La dame reprend sans abîmer les pions.	后吃回，兵形沒有受損。
 Le cavalier sort et soutient d4.	馬出動並支持d4。
 Les Noirs empêchent la poussée e5.	黑方阻止e5的挺進。
-La sicilienne : les Noirs contrôlent d4 depuis le côté.	西西裡防禦：黑方從側面控制d4。
+La sicilienne : les Noirs contrôlent d4 depuis le côté.	西西里防禦：黑方從側面控制d4。
 Les Noirs échangent au centre.	黑方在中心兌子。
 On se développe avant de reprendre.	先出子，再吃回。
 Le pion reprend : le centre est à nous.	兵吃回：中心歸我們。
@@ -1537,7 +1820,7 @@ Mikhaïl Tal	米哈伊爾·塔爾
 Boris Spassky	鮑裡斯·斯帕斯基
 Bobby Fischer	鮑比·菲捨爾
 Anatoli Karpov	阿納托利·卡爾波夫
-Garry Kasparov	加裡·卡斯帕羅夫
+Garry Kasparov	加里·卡斯帕羅夫
 Judit Polgár	小波爾加
 Viswanathan Anand	維斯瓦納坦·阿南德
 Vladimir Kramnik	弗拉基米爾·克拉姆尼克
@@ -1556,7 +1839,7 @@ Champion du monde de 1975 à 1985. Son jeu patient convenait parfaitement à la 
 Champion du monde en 1985. Il a remis l'écossaise à la mode en la jouant contre Karpov en 1990.	1985年世界冠軍。1990年他對卡爾波夫走蘇格蘭開局，讓它重新流行。
 La plus forte joueuse de l'histoire, numéro 8 mondiale à son sommet. Elle aimait attaquer avec l'est-indienne.	史上最強的女棋手，最高排名世界第8。她喜歡用古印度防禦進攻。
 Le champion indien, cinq fois champion du monde. L'espagnole l'a accompagné toute sa carrière.	印度冠軍，五次世界冠軍。西班牙開局陪伴了他整個生涯。
-En 2000, sa défense berlinoise a résisté à Kasparov, qui a perdu son titre.	2000年，他的柏林防禦擋住了卡斯帕羅夫，后者失去了冠軍頭銜。
+En 2000, sa défense berlinoise a résisté à Kasparov, qui a perdu son titre.	2000年，他的柏林防禦擋住了卡斯帕羅夫，後者失去了冠軍頭銜。
 Champion du monde de 2013 à 2023. Il a choisi la Sveshnikov contre Caruana en 2018.	2013年到2023年的世界冠軍。2018年他對卡魯阿納選擇了斯維什尼科夫變例。
 Finaliste du championnat du monde 2018. La défense russe l'a aidé à se qualifier.	2018年世界冠軍賽的挑戰者。俄羅斯防禦幫助他獲得資格。
 Cinq fois champion des États-Unis et vedette d'Internet. Il joue souvent b3 en partie éclair.	五次美國冠軍，網路明星。他在超快棋中常走b3。

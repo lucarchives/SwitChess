@@ -159,8 +159,33 @@ private:
         status_.reason = reason;
         status_.result = result;
         app.saved.forget(SavedGames::slotOf(setup_));
+        archive(app);
         app.audio.play(AudioCue::GameEnd);
         if (setup_.bot && !setup_.training) react(app, false, false);
+    }
+
+    // Range la partie finie dans l'historique.
+    void archive(App& app) {
+        if (archived_ != 0 || record_.size() < 2) return;
+        FinishedGame game;
+        game.kind = setup_.training ? FinishedGame::Training : setup_.bot ? FinishedGame::Bot : FinishedGame::Hotseat;
+        if (setup_.bot) game.opponent = setup_.opponent;
+        game.sided = setup_.bot;
+        game.human = setup_.human;
+        game.seconds = setup_.seconds;
+        game.increment = setup_.increment;
+        game.chess960 = setup_.chess960;
+        game.startNumber = setup_.startNumber;
+        game.start = chess::toFen(setup_.start);
+        game.result = status_.result;
+        game.reason = status_.reason;
+        game.helped = helped_ || !(setup_.chess960 || record_.keyAt(0) == chess::positionKey(chess::initialPosition()));
+        if (const Opening* opening = openingOf(app, record_)) {
+            game.eco = opening->eco;
+            game.opening = opening->name;
+        }
+        for (const chess::Move& move : record_.moves()) game.moves += (game.moves.empty() ? "" : " ") + chess::toUci(move);
+        archived_ = app.history.add(std::move(game));
     }
 
     static chess::Result winFor(Color color) { return color == Color::White ? chess::Result::WhiteWins : chess::Result::BlackWins; }
@@ -452,6 +477,7 @@ private:
         status_ = record_.status();
         turnAt_ = app.now();
         keep(app);
+        if (status_.result != chess::Result::Ongoing) archive(app);
         // Le mat a déjà son propre son.
         if (status_.result == chess::Result::Draw) app.toast(endText(status_));
         if (setup_.bot && !setup_.training) react(app, byBot, capture);
@@ -533,7 +559,12 @@ private:
             human.name = "Vous";
             bot = {profile_.name, std::to_string(profile_.elo), profile_.key};
         }
-        app.push(makeReviewScreen({record_, white, black, endText(status_), !setup_.autoRotate && setup_.human == Color::Black}));
+        ReviewSetup review{record_, white, black, endText(status_), !setup_.autoRotate && setup_.human == Color::Black};
+        review.game = archived_;
+        if (setup_.bot) review.mine = setup_.human;
+        review.opponent = setup_.bot ? profile_.name : "";
+        review.date = todayText();
+        app.push(makeReviewScreen(std::move(review)));
     }
 
     void leave(App& app, int player) {
@@ -564,6 +595,7 @@ private:
     bool judging_ = false;
     std::string line_;
     Uint32 turnAt_ = 0;
+    int archived_ = 0;  // numéro dans l'historique
     bool started_ = false, helped_ = false;
 };
 
