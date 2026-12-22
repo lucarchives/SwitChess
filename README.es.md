@@ -106,6 +106,8 @@ Hace falta una Switch que ya ejecute homebrew.
 **Actualizaciones:** desde la 2.4.0, abre Ajustes → Actualización. La aplicación busca aquí una versión nueva,
 la descarga y la instala al cerrarse. Los ajustes, las partidas y el progreso se conservan.
 
+![Actualización desde los ajustes](apercu/17-mise-a-jour.png)
+
 Los ajustes y el progreso se guardan en `switch/SwitChess/`.
 
 ## Controles

@@ -106,6 +106,8 @@ You need a Switch that can already run homebrew.
 **Updates:** from 2.4.0 on, open Settings → Update. The app looks for a new release here, downloads it and
 installs it when it closes. Settings, games and progress are kept.
 
+![Updating from the settings](apercu/17-mise-a-jour.png)
+
 Settings and progress are stored in `switch/SwitChess/`.
 
 ## Controls

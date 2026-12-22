@@ -109,6 +109,8 @@ Il faut une Switch qui lance déjà des homebrews.
 **Mises à jour :** à partir de la 2.4.0, ouvrez Réglages → Mise à jour. L'application cherche une nouvelle Release ici,
 la télécharge et l'installe à sa fermeture. Réglages, parties et progression sont conservés.
 
+![Mise à jour depuis les réglages](apercu/17-mise-a-jour.png)
+
 Les réglages et la progression sont enregistrés dans `switch/SwitChess/`.
 
 ## Commandes
