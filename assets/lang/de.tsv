@@ -1,0 +1,1389 @@
+Son indisponible	Ton nicht verfügbar
+Réseau indisponible	Netzwerk nicht verfügbar
+Clavier indisponible	Tastatur nicht verfügbar
+Annuler	Abbrechen
+Valider	OK
+Son illisible : {0}.	Ton nicht lesbar: {0}.
+Promouvoir en	Umwandeln in
+janvier	Januar
+février	Februar
+mars	März
+avril	April
+mai	Mai
+juin	Juni
+juillet	Juli
+août	August
+septembre	September
+octobre	Oktober
+novembre	November
+décembre	Dezember
+Rapide	Schnellschach
+Différé	Fernschach
+Problèmes	Aufgaben
+Problème chess.com	Chess.com-Aufgabe
+Victoire	Sieg
+Échec et mat	Schachmatt
+Abandon	Aufgabe
+Temps écoulé	Zeit abgelaufen
+Partie quittée	Partie verlassen
+Défaite	Niederlage
+Nulle par accord	Remis vereinbart
+Répétition	Stellungswiederholung
+Pat	Patt
+Matériel insuffisant	Ungenügendes Material
+Règle des 50 coups	50-Züge-Regel
+Temps / matériel insuffisant	Zeit / ungenügendes Material
+Différé, {0} j/coup	Fernschach, {0} T/Zug
+{0} min	{0} min
+{0} s	{0} s
+{0} {1}	{0} {1}
+Introuvable sur chess.com	Nicht gefunden auf chess.com
+Trop de requêtes, réessayez dans une minute	Zu viele Anfragen, versuchen Sie es in einer Minute erneut
+chess.com a répondu par une erreur {0}	chess.com meldet Fehler {0}
+Réponse de chess.com illisible	Antwort von chess.com nicht lesbar
+Ce problème chess.com est illisible	Diese Aufgabe von chess.com ist nicht lesbar
+Image illisible : {0}	Bild nicht lesbar: {0}
+Le serveur ne répond pas	Der Server antwortet nicht
+Connexion impossible ({0})	Verbindung fehlgeschlagen ({0})
+{0} j/coup	{0} T/Zug
+illimité	unbegrenzt
+Limite de requêtes Lichess atteinte. Attendez une minute.	Anfragelimit von Lichess erreicht. Warten Sie eine Minute.
+Connexion Lichess refusée ou expirée. Reconnectez-vous.	Lichess-Anmeldung abgelehnt oder abgelaufen. Melden Sie sich neu an.
+Accès refusé : le jeton doit avoir la permission board:play.	Zugriff verweigert: Der Token braucht die Berechtigung board:play.
+Connexion à Lichess impossible : {0}	Verbindung zu Lichess nicht möglich: {0}
+Connexion à Lichess impossible.	Verbindung zu Lichess nicht möglich.
+Lichess a refusé la demande (HTTP {0}).	Lichess hat die Anfrage abgelehnt (HTTP {0}).
+Réseau indisponible.	Netzwerk nicht verfügbar.
+Le jeton Lichess enregistré est invalide.	Der gespeicherte Lichess-Token ist ungültig.
+Lecture du jeton Lichess impossible.	Lichess-Token nicht lesbar.
+Connexion à Lichess...	Verbindung zu Lichess...
+Ce jeton Lichess n'est pas valide.	Dieser Lichess-Token ist ungültig.
+Vérification du jeton déjà en cours.	Der Token wird bereits geprüft.
+Vérification du jeton Lichess...	Lichess-Token wird geprüft...
+Vérification du jeton annulée.	Token-Prüfung abgebrochen.
+Déconnecté de Lichess.	Von Lichess abgemeldet.
+Déconnecté, mais le fichier du jeton n'a pas pu être supprimé.	Abgemeldet, aber die Token-Datei konnte nicht gelöscht werden.
+Erreur du client réseau Lichess.	Fehler im Lichess-Netzwerkclient.
+Pseudo Lichess invalide.	Ungültiger Lichess-Name.
+Connectez-vous à Lichess pour chercher une partie.	Melden Sie sich bei Lichess an, um eine Partie zu suchen.
+Recherche par correspondance publiée sur Lichess ; elle y reste visible.	Fernschach-Suche auf Lichess veröffentlicht; sie bleibt dort sichtbar.
+Recherche d'un adversaire : {0}	Gegnersuche: {0}
+Recherche annulée avant l'envoi.	Suche vor dem Senden abgebrochen.
+Attente arrêtée, mais Lichess garde la recherche par correspondance active.	Warten beendet, aber Lichess behält die Fernschach-Suche.
+Recherche annulée.	Suche abgebrochen.
+Le coup n'a pas pu être envoyé.	Der Zug konnte nicht gesendet werden.
+Connectez-vous d'abord à Lichess.	Melden Sie sich zuerst bei Lichess an.
+Requête Lichess impossible.	Lichess-Anfrage nicht möglich.
+Flux Lichess indisponible.	Lichess-Stream nicht verfügbar.
+Message Lichess illisible.	Lichess-Nachricht nicht lesbar.
+Défi reçu de {0}.	Herausforderung von {0} erhalten.
+Ce défi n'est plus disponible.	Diese Herausforderung ist nicht mehr verfügbar.
+La partie commence.	Die Partie beginnt.
+Partie terminée.	Partie beendet.
+Adversaire déconnecté. La partie continue.	Gegner getrennt. Die Partie geht weiter.
+Adversaire reconnecté.	Gegner wieder verbunden.
+Jeton Lichess invalide ou expiré.	Lichess-Token ungültig oder abgelaufen.
+Jeton refusé ou permissions insuffisantes.	Token abgelehnt oder Berechtigungen fehlen.
+Jeton enregistré invalide ou expiré ; reconnectez-vous.	Gespeicherter Token ungültig oder abgelaufen; melden Sie sich neu an.
+Le jeton enregistré n'a pas accès au compte.	Der gespeicherte Token hat keinen Zugriff auf das Konto.
+Réponse de compte Lichess illisible.	Kontoantwort von Lichess nicht lesbar.
+Réponse Lichess sans nom d'utilisateur.	Antwort von Lichess ohne Benutzernamen.
+Connecté : {0}	Angemeldet: {0}
+Défi envoyé.	Herausforderung gesendet.
+Recherche par correspondance créée.	Fernschach-Suche erstellt.
+Jeton Lichess révoqué.	Lichess-Token widerrufen.
+La recherche s'est terminée sans adversaire.	Die Suche endete ohne Gegner.
+Limite de requêtes Lichess atteinte. Reconnexion dans une minute.	Anfragelimit von Lichess erreicht. Neue Verbindung in einer Minute.
+Connexion interrompue, reconnexion automatique.	Verbindung unterbrochen, wird automatisch wiederhergestellt.
+Lichess injoignable pour vérifier le jeton : {0}	Lichess für die Token-Prüfung nicht erreichbar: {0}
+Création du dossier de réglages impossible.	Einstellungsordner konnte nicht erstellt werden.
+Enregistrement du jeton impossible.	Token konnte nicht gespeichert werden.
+Protection du fichier du jeton impossible.	Token-Datei konnte nicht geschützt werden.
+rapide 10+0	Schnellschach 10+0
+classique 30+0	Klassisch 30+0
+correspondance	Fernschach
+Stockfish niveau {0}	Stockfish Stufe {0}
+Anonyme	Anonym
+Position de départ non prise en charge	Startstellung nicht unterstützt
+Coup Lichess illisible	Lichess-Zug nicht lesbar
+Partie Lichess impossible à synchroniser (variante ?)	Lichess-Partie nicht synchronisierbar (Variante?)
+Mise à jour Lichess incomplète	Lichess-Update unvollständig
+Partie nulle	Remis
+Partie annulée	Partie abgebrochen
+échec et mat	Schachmatt
+abandon	Aufgabe
+pat	Patt
+temps écoulé	Zeit abgelaufen
+{0}, {1}	{0}, {1}
+{0} j	{0} T
+Adversaire	Gegner
+Partie Lichess en cours contre {0}	Laufende Lichess-Partie gegen {0}
+L'adversaire propose la nulle (X pour répondre)	Der Gegner bietet Remis an (X zum Antworten)
+Fichier d'ouvertures introuvable	Eröffnungsdatei nicht gefunden
+Fichier d'ouvertures vide	Eröffnungsdatei ist leer
+Défense sicilienne	Sizilianische Verteidigung
+Gambit dame	Damengambit
+Partie du pion dame	Damenbauernspiel
+Défense semi-slave	Halbslawische Verteidigung
+Défense Benoni	Benoni-Verteidigung
+Défense néo-Grünfeld	Neo-Grünfeld-Verteidigung
+Défense ouest-indienne	Damenindische Verteidigung
+Défense Alekhine	Aljechin-Verteidigung
+Défense indienne	Indische Verteidigung
+Partie des quatre cavaliers	Vierspringerspiel
+Partie des trois cavaliers	Dreispringerspiel
+Ouverture Zukertort	Zukertort-Eröffnung
+Défense Philidor	Philidor-Verteidigung
+Défense Nimzowitsch	Nimzowitsch-Verteidigung
+Gambit viennois	Wiener Gambit
+Partie du fou	Läuferspiel
+Défense moderne	Moderne Verteidigung
+Partie du pion roi	Königsbauernspiel
+Ouverture du pion roi	Königsbauerneröffnung
+Ouverture du cavalier roi	Königsspringerspiel
+Ouverture Van Geet	Van-Geet-Eröffnung
+Défense ptérodactyle	Pterodaktylus-Verteidigung
+Défense Pirc	Pirc-Verteidigung
+Ouverture Bird	Bird-Eröffnung
+Défense Tarrasch	Tarrasch-Verteidigung
+Ouverture polonaise	Polnische Eröffnung
+Défense polonaise	Polnische Verteidigung
+Gambit Blackmar-Diemer	Blackmar-Diemer-Gambit
+Défense bogo-indienne	Bogoljubow-Indische Verteidigung
+Attaque est-indienne	Königsindischer Angriff
+Ouverture hongroise	Ungarische Eröffnung
+Ouverture Grob	Grob-Eröffnung
+Attaque Nimzo-Larsen	Nimzowitsch-Larsen-Angriff
+Partie du centre	Mittelgambit
+Gambit letton	Lettisches Gambit
+Ouverture Ponziani	Ponziani-Eröffnung
+Défense vieille-indienne	Altindische Verteidigung
+Défense du rat	Ratten-Verteidigung
+Attaque Trompowsky	Trompowsky-Angriff
+Gambit Benko	Wolga-Gambit
+Gambit Englund	Englund-Gambit
+Attaque Richter-Veresov	Richter-Weressow-Angriff
+Défense Owen	Owen-Verteidigung
+Défense anglaise	Englische Verteidigung
+Attaque Torre	Torre-Angriff
+Défense du lion	Löwen-Verteidigung
+Gambit danois	Nordisches Gambit
+Système Colle	Colle-System
+Gambit de l'éléphant	Elefantengambit
+Ouverture portugaise	Portugiesische Eröffnung
+Système Rapport-Jobava	Rapport-Jobava-System
+Défense Saint-Georges	St.-Georgs-Verteidigung
+Mats élémentaires	Grundlegende Matts
+Mats	Mattbilder
+Tableaux de mat 1	Mattmuster 1
+Tableaux de mat 2	Mattmuster 2
+Tableaux de mat 3	Mattmuster 3
+Tableaux de mat 4	Mattmuster 4
+Mats difficiles	Schwierige Matts
+La découverte	Abzugsangriff
+L'échec double	Doppelschach
+La surcharge	Überlastung
+Coup intermédiaire	Zwischenzug
+Les rayons X	Röntgenangriff
+Le zugzwang	Zugzwang
+Tactique avancée	Fortgeschrittene Taktik
+L'interception	Verstellung
+Le cadeau grec	Griechisches Geschenk
+La déviation	Ablenkung
+L'attraction	Hinlenkung
+Sous-promotion	Unterverwandlung
+Le desperado	Desperado
+Le contre-échec	Gegenschach
+Saper la défense	Unterminierung
+Le dégagement	Räumung
+Les cases clés	Schlüsselfelder
+Finales de pions	Bauernendspiele
+Dame contre pion	Dame gegen Bauer
+Tours : les bases	Türme: Grundlagen
+Finales de tours	Turmendspiele
+Tours : la suite	Türme: Aufbau
+Tours en pratique	Türme in der Praxis
+coup	Zug
+coups	Zügen
+Faites échec et mat.	Setzen Sie matt.
+Faites échec et mat en {0}.	Setzen Sie in {0} matt.
+Menez un pion à promotion sans rien perdre.	Wandeln Sie einen Bauern um, ohne etwas zu verlieren.
+Rétablissez l'égalité en {0}.	Gleichen Sie in {0} aus.
+Tenez la nulle pendant {0}.	Halten Sie das Remis in {0}.
+Obtenez un avantage gagnant en {0}.	Erreichen Sie Gewinnstellung in {0}.
+Prenez l'avantage en {0}.	Erlangen Sie Vorteil in {0}.
+Problème Lichess	Lichess-Aufgabe
+Introuvable sur Lichess	Nicht gefunden auf Lichess
+Lichess a répondu par une erreur {0}	Lichess meldet Fehler {0}
+Ce problème Lichess est illisible	Diese Lichess-Aufgabe ist nicht lesbar
+Aucun exercice lisible dans cette série	Keine lesbare Übung in dieser Serie
+Bois	Holz
+Pierre	Stein
+Bronze	Bronze
+Argent	Silber
+Or	Gold
+Platine	Platin
+Émeraude	Smaragd
+Rubis	Rubin
+Diamant	Diamant
+Légende	Legende
+{0}, niveau {1}	{0}, Stufe {1}
+Entraînement adapté	Angepasstes Training
+Tous les thèmes, à votre niveau	Alle Themen, auf Ihrem Niveau
+Mat en 1	Matt in 1
+Un seul coup suffit	Ein einziger Zug genügt
+Mat en 2	Matt in 2
+Deux coups pour mater	Zwei Züge bis zum Matt
+Mat en 3	Matt in 3
+Calculez plus loin	Rechnen Sie weiter
+Fourchette	Gabel
+Attaquer deux cibles à la fois	Zwei Ziele zugleich angreifen
+Clouage	Fesselung
+Une pièce ne peut plus bouger	Eine Figur kann nicht mehr ziehen
+Enfilade	Spieß
+La pièce importante doit s'écarter	Die wichtige Figur muss weichen
+Attaque à la découverte	Abzugsangriff
+Démasquer une menace	Eine Drohung aufdecken
+Sacrifice	Opfer
+Donner pour mieux recevoir	Geben, um mehr zu bekommen
+Déviation	Ablenkung
+Éloigner un défenseur	Einen Verteidiger weglocken
+Pièce en prise	Hängende Figur
+Punir une pièce non défendue	Eine ungedeckte Figur bestrafen
+Mat du couloir	Grundreihenmatt
+Profiter de la dernière rangée	Die letzte Reihe ausnutzen
+Promotion	Umwandlung
+Pousser le pion jusqu'au bout	Den Bauern bis ans Ende bringen
+Finale de pions	Bauernendspiel
+Roi, opposition et tempo	König, Opposition und Tempo
+Finale de tours	Turmendspiel
+La finale la plus fréquente	Das häufigste Endspiel
+Toutes les finales	Alle Endspiele
+Peu de pièces, beaucoup de précision	Wenige Figuren, viel Präzision
+Fichier de problèmes introuvable ou vide	Aufgabendatei fehlt oder ist leer
+un pion	einen Bauern
+un cavalier	einen Springer
+un fou	einen Läufer
+une tour	einen Turm
+la dame	die Dame
+une pièce	eine Figur
+Brillants	Brillant
+{0} est brillant	{0} ist brillant
+Très bons	Sehr gut
+{0} est un très bon coup	{0} ist ein sehr guter Zug
+Meilleurs	Beste
+{0} est le meilleur coup	{0} ist der beste Zug
+Excellents	Exzellent
+{0} est excellent	{0} ist exzellent
+Bons	Gut
+{0} est un bon coup	{0} ist ein guter Zug
+Théorie	Theorie
+{0} est un coup de théorie	{0} ist ein Theoriezug
+Imprécisions	Ungenauigkeiten
+{0} est une imprécision	{0} ist eine Ungenauigkeit
+Erreurs	Fehler
+{0} est une erreur	{0} ist ein Fehler
+Coups manqués	Verpasst
+{0} est une occasion manquée	{0} ist eine verpasste Chance
+Gaffes	Patzer
+{0} est une gaffe	{0} ist ein Patzer
+Forcés	Erzwungen
+{0} était le seul coup légal	{0} war der einzige legale Zug
+Échec et mat !	Schachmatt!
+Coup connu des livres d'ouvertures.	Bekannter Zug aus Eröffnungsbüchern.
+{0}.	{0}.
+Il n'y avait pas d'autre choix.	Es gab keine andere Wahl.
+du matériel	Material
+Offre {0}, et la position le justifie.	Bietet {0} an, und die Stellung rechtfertigt es.
+Le seul coup qui garde tout l'avantage.	Der einzige Zug, der den ganzen Vorteil behält.
+Le seul coup qui tient vraiment la position.	Der einzige Zug, der die Stellung wirklich hält.
+Le mat est en vue, en {0}.	Matt ist in Sicht, in {0}.
+Gagne {0}.	Gewinnt {0}.
+Solide, même s'il existait un peu mieux.	Solide, auch wenn es etwas Besseres gab.
+Rien à redire.	Nichts auszusetzen.
+Un mat en {0} était possible.	Ein Matt in {0} war möglich.
+Permet un mat en {0}.	Erlaubt ein Matt in {0}.
+Laisse {0} en prise en {1}.	Lässt {0} auf {1} hängen.
+On pouvait gagner {0} en {1}.	Sie konnten {0} auf {1} gewinnen.
+L'avantage s'envole.	Der Vorteil verfliegt.
+L'adversaire prend l'avantage.	Der Gegner übernimmt den Vorteil.
+La position devient un peu plus difficile.	Die Stellung wird etwas schwieriger.
+La position se dégrade nettement.	Die Stellung verschlechtert sich deutlich.
+A pour rejouer	A für eine neue Partie
+Position libre	Freie Stellung
+Bilan complet de la partie	Vollständige Analyse
+Bilan	Analyse
+Annuler le coup	Zug zurück
+Retourner	Drehen
+Quitter	Beenden
+Précédent	Zurück
+Suivant	Weiter
+Dernier coup	Letzter Zug
+Rejouer	Nochmal
+Les deux manettes sont prêtes	Beide Controller sind bereit
+Manette déconnectée : reconnectez-la, ou jouez au tactile	Controller getrennt: neu verbinden oder per Touch spielen
+C'est au joueur {0} de jouer	Spieler {0} ist am Zug
+Pré-coup impossible : à vous de jouer	Premove nicht möglich: Sie sind am Zug
+Bilan en direct	Live-Analyse
+Jouez : chaque coup sera jugé et expliqué ici.	Spielen Sie: Jeder Zug wird hier bewertet und erklärt.
+Analyse en cours...	Analyse läuft...
+Meilleur : {0}. X pour l'annuler.	Besser: {0}. X nimmt zurück.
+Meilleur : {0}	Besser: {0}
+Pré-coups : {0}  (B annule)	Premoves: {0}  (B bricht ab)
+Pré-coup : {0}  (B annule)	Premove: {0}  (B bricht ab)
+Menace : {0}	Drohung: {0}
+Menace : {0}, mat en {1}	Drohung: {0}, matt in {1}
+Pièce attaquée en {0}	Angegriffene Figur auf {0}
+aucune menace	keine Drohung
+Coups	Züge
+Menaces	Drohungen
+Conseils	Tipps
+Pré-coups	Premoves
+Aides	Hilfen
+Blancs	Weiß
+Noirs	Schwarz
+Joueur 1	Spieler 1
+Joueur 2	Spieler 2
+Vous	Sie
+Précision {0}	Genauigkeit {0}
+{0}, précision {1}	{0}, Genauigkeit {1}
+Coup {0} sur {1}, partie en pause	Zug {0} von {1}, Partie pausiert
+Trait aux Blancs	Weiß am Zug
+Trait aux Noirs	Schwarz am Zug
+À vous de jouer	Sie sind am Zug
+{0} réfléchit...	{0} denkt nach...
+Échec ! {0}	Schach! {0}
+Partie nulle. On remet ça ?	Remis. Noch eine Partie?
+Nouveau bot battu : {0} !	Neuer Bot besiegt: {0}!
+Aucun coup à annuler	Kein Zug zum Zurücknehmen
+Quitter la partie ?	Partie verlassen?
+La partie en cours sera perdue.	Die laufende Partie geht verloren.
+Continuer à jouer	Weiterspielen
+Terminez d'abord le niveau précédent	Beenden Sie zuerst die vorige Stufe
+Parcours	Pfad
+{0} étoiles sur {1}	{0} von {1} Sternen
+Difficulté {0}	Schwierigkeit {0}
+5 problèmes. Trouvez-en au moins 3 du premier coup pour débloquer la suite, 5 pour trois étoiles.	5 Aufgaben. Lösen Sie mindestens 3 im ersten Versuch, um weiterzukommen, 5 für drei Sterne.
+Verrouillé : terminez le niveau précédent pour l'ouvrir.	Gesperrt: Beenden Sie die vorige Stufe, um sie zu öffnen.
+Verrouillé	Gesperrt
+Jouer	Spielen
+Rang précédent	Voriger Rang
+Rang suivant	Nächster Rang
+Retour	Zurück
+Aucun moment clé après celui-ci	Kein Schlüsselmoment danach
+Aucun moment clé avant celui-ci	Kein Schlüsselmoment davor
+Choisissez d'abord une erreur	Wählen Sie zuerst einen Fehler
+Trouvez mieux que {0}	Finden Sie Besseres als {0}
+Jouez la pièce en bleu	Ziehen Sie die blaue Figur
+Oui, c'était le meilleur coup !	Ja, das war der beste Zug!
+Ce n'est pas le meilleur coup, essayez encore	Nicht der beste Zug, versuchen Sie es nochmal
+Bilan de la partie	Partieanalyse
+Analyse des coups...	Züge werden analysiert...
+Partie à deux	Partie zu zweit
+Précision	Genauigkeit
+Ouverture	Eröffnung
+Milieu de jeu	Mittelspiel
+Finale	Endspiel
+Précision par phase	Genauigkeit je Phase
+Revoir les coups	Züge durchgehen
+Bien joué	Gut gespielt
+Position de départ	Startstellung
+Avancez coup par coup, ou sautez d'un moment clé à l'autre avec haut et bas.	Gehen Sie Zug für Zug vor oder springen Sie mit oben und unten zwischen Schlüsselmomenten.
+Réessayer	Nochmal
+Continuer	Weiter
+Indice	Tipp
+Abandonner	Aufgeben
+Reculer	Zurück
+Avancer	Vor
+Masquer la flèche	Pfeil ausblenden
+Meilleur coup	Bester Zug
+Entraînement	Training
+Les aides restent modifiables pendant la partie	Die Hilfen lassen sich während der Partie ändern
+Vous jouez	Sie spielen
+Hasard	Zufall
+Les deux	Beide
+Sans adversaire	Ohne Gegner
+Vous déplacez les deux camps, pour essayer une idée ou refaire une partie.	Sie ziehen für beide Seiten, um eine Idee zu testen oder eine Partie nachzuspielen.
+Commencer	Starten
+Chaque coup est jugé et expliqué dès qu'il est joué	Jeder Zug wird sofort bewertet und erklärt
+Coups possibles	Mögliche Züge
+Les cases où va la pièce que vous touchez	Die Felder, die Ihre berührte Figur erreicht
+Vos pièces en danger, et ce que prépare l'adversaire	Ihre Figuren in Gefahr und was der Gegner plant
+Meilleurs coups	Beste Züge
+Les trois meilleurs coups selon Stockfish	Die drei besten Züge laut Stockfish
+Préparez vos coups pendant que l'adversaire réfléchit	Bereiten Sie Züge vor, während der Gegner denkt
+Choisir	Auswählen
+Bot au hasard	Zufälliger Bot
+Partie lue partiellement	Partie teilweise gelesen
+Jouer d'ici	Ab hier spielen
+Partie en cours, consultation seule	Laufende Partie, nur Ansicht
+Partie nulle ({0})	Remis ({0})
+Victoire des Blancs ({0})	Weiß gewinnt ({0})
+Victoire des Noirs ({0})	Schwarz gewinnt ({0})
+Données publiques en lecture seule	Öffentliche Daten, nur Lesen
+Record {0}	Rekord {0}
+partie	Partie
+parties	Partien
+Parties en cours	Laufende Partien
+Parties de {0}	Partien {0}
+variante masquée	Variante ausgeblendet
+variantes masquées	Varianten ausgeblendet
+Chargement des parties...	Partien werden geladen...
+Aucune partie ici	Keine Partien hier
+Revoir	Ansehen
+Mois précédent	Voriger Monat
+Mois suivant	Nächster Monat
+Terminées	Beendet
+En cours	Laufend
+Autre joueur	Anderer Spieler
+Retrouvez votre compte chess.com	Finden Sie Ihr chess.com-Konto
+Impossible d'ouvrir ce profil	Profil kann nicht geöffnet werden
+Chargement du profil...	Profil wird geladen...
+Indiquez seulement votre pseudo : classements, parties et bilan complet.	Nur Ihr Benutzername genügt: Wertungen, Partien und vollständige Analyse.
+Chess.com ne laisse aucune application tierce jouer des coups.	Chess.com erlaubt keiner fremden App, Züge zu spielen.
+Pour affronter quelqu'un en ligne, passez par Lichess depuis l'accueil.	Um online zu spielen, nutzen Sie Lichess auf dem Startbildschirm.
+Saisir mon pseudo	Namen eingeben
+Changer de pseudo	Namen ändern
+À suivre sur chess.com	Weiter auf chess.com
+Pseudo chess.com	Chess.com-Name
+Votre pseudo public, sans mot de passe.	Ihr öffentlicher Name, ohne Passwort.
+Ce pseudo n'est pas valide	Dieser Name ist ungültig
+Leçons	Lektionen
+{0} sur {1}	{0} von {1}
+leçon terminée	Lektion beendet
+leçons terminées	Lektionen beendet
+Exercices de Lichess	Lichess-Übungen
+À retenir	Merken
+À vous	Sie sind dran
+Les Blancs jouent	Weiß zieht
+Les Noirs jouent	Schwarz zieht
+Bravo !	Bravo!
+Pas tout à fait	Nicht ganz
+Ce n'est pas l'idée de la leçon. Réessayez, ou demandez un indice.	Das ist nicht die Idee der Lektion. Versuchen Sie es nochmal oder nehmen Sie einen Tipp.
+Très bien. Continuez !	Sehr gut. Weiter so!
+Trouvez le coup sur l'échiquier.	Finden Sie den Zug auf dem Brett.
+Terminer la leçon	Lektion beenden
+Montrer le coup	Zug zeigen
+Il reste un exercice à réussir	Eine Übung ist noch offen
+Leçon terminée. C'était la dernière !	Lektion beendet. Das war die letzte!
+Leçon terminée	Lektion beendet
+Leçon suivante : {0}.	Nächste Lektion: {0}.
+Sommaire	Übersicht
+{0} positions disponibles hors ligne	{0} Stellungen offline verfügbar
+Niveau {0} sur {1}	Stufe {0} von {1}
+Votre niveau	Ihr Niveau
+Résolus	Gelöst
+Réussite	Erfolg
+Record	Rekord
+Du jour	Des Tages
+Surprise	Zufällig
+Sans limite	Endlos
+Ce thème sur Lichess	Dieses Thema auf Lichess
+Quitter le niveau ?	Stufe verlassen?
+Il faudra recommencer ses cinq problèmes.	Sie müssen dann ihre fünf Aufgaben neu beginnen.
+Problème indisponible	Aufgabe nicht verfügbar
+Chargement...	Laden...
+Entraînement de mémoire	Gedächtnistraining
+Problème {0} sur {1}, difficulté {2}	Aufgabe {0} von {1}, Schwierigkeit {2}
+Problème Lichess, difficulté {0}	Lichess-Aufgabe, Schwierigkeit {0}
+Problème chess.com, non classé	Chess.com-Aufgabe, ohne Wertung
+Vous avez les Blancs	Sie haben Weiß
+Vous avez les Noirs	Sie haben Schwarz
+Niveau {0}	Niveau {0}
+Récupération du problème sur {0}	Aufgabe wird von {0} geladen
+A pour réessayer	A für neuen Versuch
+Un instant	Einen Moment
+Voici la solution	Hier ist die Lösung
+Variante maîtrisée !	Variante gemeistert!
+Résolu, avec un coup de pouce	Gelöst, mit etwas Hilfe
+Bravo, problème résolu !	Bravo, Aufgabe gelöst!
+R pour dérouler les coups	R zeigt die Züge
+A pour recommencer, X pour explorer la suite	A startet neu, X erkundet weiter
+A pour voir votre résultat	A zeigt Ihr Ergebnis
+A pour continuer	A zum Fortfahren
+Niveau {0}. A pour continuer	Niveau {0}. A zum Fortfahren
+Ce n'est pas le coup de la variante	Das ist nicht der Zug der Variante
+Ce n'est pas le bon coup	Das ist nicht der richtige Zug
+Réessayez, ou X pour un indice	Nochmal, oder X für einen Tipp
+Jouez la variante de mémoire	Spielen Sie die Variante auswendig
+Trouvez le meilleur coup	Finden Sie den besten Zug
+Bien vu, continuez	Gut gesehen, weiter so
+Coup {0} sur {1}	Zug {0} von {1}
+Jouez la pièce en bleu, ou X pour voir le coup	Ziehen Sie die blaue Figur, oder X zeigt den Zug
+Recommencer	Neu starten
+Explorer	Erkunden
+Solution	Lösung
+Et ensuite ? {0}	Wie weiter? {0}
+Le but du coup : {0}	Ziel des Zuges: {0}
+Aucun problème disponible pour ce thème	Keine Aufgabe zu diesem Thema
+{0} du premier coup sur 5.	{0} von 5 im ersten Versuch.
+problème trouvé	Aufgabe gelöst
+problèmes trouvés	Aufgaben gelöst
+Niveau à refaire	Stufe wiederholen
+Il en faut 3 pour passer au suivant.	Sie brauchen 3, um weiterzukommen.
+Retour au parcours	Zurück zum Pfad
+Nouveau rang : {0} !	Neuer Rang: {0}!
+Niveau réussi !	Stufe geschafft!
+Vous gagnez {0}.	Sie erhalten {0}.
+étoile	Stern
+étoiles	Sterne
+Niveau suivant	Nächste Stufe
+Une recherche est déjà en cours	Es läuft bereits eine Suche
+Défier un joueur	Spieler herausfordern
+Pseudo Lichess, partie amicale 10+0.	Lichess-Name, freie Partie 10+0.
+Défi envoyé à {0}	Herausforderung an {0} gesendet
+Se déconnecter de Lichess ?	Von Lichess abmelden?
+Le jeton sera révoqué et effacé de la console.	Der Token wird widerrufen und von der Konsole gelöscht.
+Rester connecté	Angemeldet bleiben
+Se déconnecter	Abmelden
+Défi de {0}	Herausforderung von {0}
+Cadence : {0}	Bedenkzeit: {0}
+Refuser	Ablehnen
+Accepter	Annehmen
+Jouer en ligne	Online spielen
+Connecté à Lichess : {0}	Bei Lichess angemeldet: {0}
+Avec un compte Lichess gratuit	Mit einem kostenlosen Lichess-Konto
+Rapide 10+0	Schnellschach 10+0
+Classique 30+0	Klassisch 30+0
+Correspondance	Fernschach
+10 minutes chacun	10 Minuten pro Spieler
+30 minutes chacun	30 Minuten pro Spieler
+Un jour par coup	Ein Tag pro Zug
+Partie amicale 10+0 par pseudo	Freie Partie 10+0 per Name
+Révoque le jeton enregistré	Widerruft den gespeicherten Token
+Recherche d'un adversaire	Gegnersuche
+X pour annuler	X zum Abbrechen
+Reprendre	Fortsetzen
+Défis reçus	Erhaltene Herausforderungen
+L'ordinateur n'intervient jamais dans vos parties en ligne.	Der Computer greift nie in Ihre Online-Partien ein.
+Annuler la recherche	Suche abbrechen
+Rien pour l'instant	Im Moment nichts
+Connecter votre compte	Konto verbinden
+Sur un téléphone ou un ordinateur, ouvrez	Öffnen Sie auf Handy oder Computer
+Créez un jeton avec la seule permission	Erstellen Sie einen Token nur mit der Berechtigung
+Jouer des parties avec l'API board (board:play)	Spiele mit der Board-API spielen (board:play)
+Saisissez ce jeton ici	Geben Sie den Token hier ein
+Il est enregistré en clair sur la carte SD : ne la prêtez pas sans vous déconnecter	Er liegt unverschlüsselt auf der SD-Karte: Melden Sie sich ab, bevor Sie sie verleihen
+Vérification...	Prüfung...
+Saisir le jeton	Token eingeben
+Saisir	Eingeben
+Jeton Lichess	Lichess-Token
+Jeton personnel avec la permission board:play.	Persönlicher Token mit der Berechtigung board:play.
+Abandonner ?	Aufgeben?
+La partie sera perdue.	Die Partie geht verloren.
+Connexion à la partie...	Verbindung zur Partie...
+Envoi du coup...	Zug wird gesendet...
+Au tour de l'adversaire	Gegner am Zug
+X pour le bilan complet, A pour revenir au menu	X für die Analyse, A zurück zum Menü
+Nulle proposée par l'adversaire, X pour répondre	Der Gegner bietet Remis an, X zum Antworten
+Nulle proposée avec votre prochain coup	Remisangebot mit Ihrem nächsten Zug
+Adversaire déconnecté	Gegner getrennt
+Nulle	Remis
+Accepter la nulle ?	Remis annehmen?
+Votre adversaire propose de partager le point.	Ihr Gegner möchte den Punkt teilen.
+La nulle sera proposée avec votre prochain coup	Remis wird mit Ihrem nächsten Zug angeboten
+Proposition de nulle retirée	Remisangebot zurückgezogen
+Elle continue sur Lichess et votre pendule tourne. Vous pourrez la reprendre.	Sie läuft auf Lichess weiter, und Ihre Uhr tickt. Sie können sie fortsetzen.
+Rester	Bleiben
+Quitter SwitChess ?	SwitChess beenden?
+Vos réglages et votre progression sont enregistrés.	Einstellungen und Fortschritt sind gespeichert.
+Bilan en direct, menaces	Live-Analyse, Drohungen
+À deux	Zu zweit
+Côte à côte	Seite an Seite
+En ligne	Online
+En direct sur Lichess	Live auf Lichess
+Tactique, finales, méthode	Taktik, Endspiele, Methode
+Ouvertures	Eröffnungen
+Apprendre et explorer	Lernen und erkunden
+Tactiques à votre niveau	Taktik auf Ihrem Niveau
+Parties et bilan complet	Partien und Analyse
+Apparence	Aussehen
+Thèmes et pièces	Themen und Figuren
+Réglages	Einstellungen
+Sons et notation	Ton und Notation
+par lucarchives	von lucarchives
+Niveau tactique	Taktikniveau
+Série	Serie
+Bots battus	Bots besiegt
+VOTRE ADVERSAIRE	IHR GEGNER
+Jouer contre {0}	Gegen {0} spielen
+Choisir un autre bot	Anderen Bot wählen
+Bots	Bots
+Choisissez votre adversaire	Wählen Sie Ihren Gegner
+bot battu	Bot besiegt
+bots battus	Bots besiegt
+Attaque	Angriff
+Défense	Verteidigung
+Il faut deux Joy-Con ou deux manettes. Sinon, choisissez Tactile	Zwei Joy-Con oder zwei Controller sind nötig. Sonst wählen Sie Touch
+Au tactile, ou chacun son Joy-Con	Per Touch oder mit je einem Joy-Con
+Plateau fixe	Festes Brett
+Rotation automatique	Automatische Drehung
+Le joueur 1 reste en bas	Spieler 1 bleibt unten
+Le plateau se tourne vers le joueur au trait	Das Brett dreht sich zum Spieler am Zug
+Détachez les Joy-Con et tenez-les de côté, un par joueur : le stick déplace le curseur, le bouton de droite valide, celui du bas annule, celui du haut reprend le coup. Deux manettes complètes conviennent aussi, et le tactile reste actif.	Lösen Sie die Joy-Con und halten Sie sie quer, einen pro Spieler: Der Stick bewegt den Cursor, die rechte Taste bestätigt, die untere bricht ab, die obere nimmt den Zug zurück. Zwei ganze Controller gehen auch, und Touch bleibt aktiv.
+Posez la console entre vous ou passez-la à chaque coup : touchez une pièce puis sa case, ou faites-la glisser. La manette reste active, commune aux deux joueurs.	Legen Sie die Konsole zwischen sich oder geben Sie sie nach jedem Zug weiter: Figur und Zielfeld antippen oder ziehen. Der Controller bleibt für beide Spieler aktiv.
+Couleur du joueur 1	Farbe von Spieler 1
+Commandes	Steuerung
+Tactile	Touch
+2 Joy-Con	2 Joy-Con
+Commencer la partie	Partie starten
+Enregistrement des réglages impossible	Einstellungen konnten nicht gespeichert werden
+Combinez librement thème, plateau et pièces	Thema, Brett und Figuren frei kombinieren
+Skin de la carte SD	Skin von der SD-Karte
+{0} dans switch/ChessSkins	{0} in switch/ChessSkins
+skin	Skin
+skins	Skins
+Aucun	Keiner
+Thème de l'interface	Thema der Oberfläche
+Plateau	Brett
+Pièces	Figuren
+Appliquer	Anwenden
+Ajoutez un skin dans switch/ChessSkins sur la carte SD	Legen Sie einen Skin in switch/ChessSkins auf der SD-Karte ab
+Skin incomplet : {0}, {1}	Skin unvollständig: {0}, {1}
+fichier absent	Datei fehlt
+fichiers absents	Dateien fehlen
+invalide	ungültig
+invalides	ungültig
+Langue	Sprache
+Choisissez la langue de l'application	Wählen Sie die Sprache der App
+Langue de la console	Sprache der Konsole
+Automatique	Automatisch
+Langue, affichage, sons et notation	Sprache, Anzeige, Ton und Notation
+Suit la langue de la console	Folgt der Sprache der Konsole
+Choisie dans l'application	In der App gewählt
+Ouvrir	Öffnen
+Thèmes, plateaux et pièces	Themen, Bretter und Figuren
+Sons	Ton
+Activés	An
+Coupés	Aus
+Coups, prises, échecs et fin de partie	Züge, Schlagen, Schach und Partieende
+Notation des coups	Zugnotation
+Locale ({0})	Lokal ({0})
+Internationale ({0})	International ({0})
+Exemple : {0}	Beispiel: {0}
+Coordonnées sur le plateau	Koordinaten auf dem Brett
+Affichées	An
+Masquées	Aus
+Lettres et chiffres dans les cases	Buchstaben und Zahlen auf den Feldern
+Affichés	An
+Masqués	Aus
+Points sur les cases où la pièce peut aller	Punkte auf den Feldern, die die Figur erreicht
+SwitChess 2.0, par lucarchives	SwitChess 2.0, von lucarchives
+Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Basiert auf Chess NX von DanyBOMB (MIT). Analyse und Meister-Bots: Stockfish 11 (GPLv3). Figuren: nach Green Chess (CC BY-SA 3.0).
+Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Freie Software unter der GPLv3. Inoffizielles Projekt, ohne Verbindung zu Nintendo, Chess.com oder Lichess.
+Modifier	Ändern
+Apprendre pas à pas	Schritt für Schritt lernen
+S'entraîner de mémoire	Auswendig üben
+Chaque leçon explique tous les coups, le plan et le piège à éviter	Jede Lektion erklärt alle Züge, den Plan und die Falle
+Avec les Blancs	Mit Weiß
+Avec les Noirs	Mit Schwarz
+Explorateur libre	Freier Explorer
+Jouez les coups de votre choix : l'application vous dit le nom de l'ouverture et les réponses connues ({0} variantes)	Spielen Sie beliebige Züge: Die App nennt die Eröffnung und die bekannten Antworten ({0} Varianten)
+Explorateur	Explorer
+Vous jouez les Blancs	Sie spielen Weiß
+Vous jouez les Noirs	Sie spielen Schwarz
+Introduction	Einführung
+L'idée	Die Idee
+Appuyez sur A pour jouer le premier coup. Chaque coup sera expliqué.	Drücken Sie A für den ersten Zug. Jeder Zug wird erklärt.
+Votre coup	Ihr Zug
+L'adversaire	Der Gegner
+Et ensuite ?	Wie weiter?
+Piège à éviter	Falle vermeiden
+À vous : jouez-la de mémoire	Jetzt Sie: auswendig spielen
+Coup suivant	Nächster Zug
+Explorer d'ici	Ab hier erkunden
+S'entraîner	Üben
+Fin des coups connus : à vous d'inventer la suite	Ende der bekannten Züge: Ab jetzt sind Sie dran
+{0}. Le nombre à droite : ses variantes	{0}. Rechts: Zahl der Varianten
+réponse connue	bekannte Antwort
+réponses connues	bekannte Antworten
+Vers d'autres variantes	Zu anderen Varianten
+variante	Variante
+variantes	Varianten
+Aucun coup connu à partir d'ici	Ab hier kein bekannter Zug
+Liste	Liste
+Départ	Start
+En ligne, sans compte. Atteignez l'objectif contre Stockfish	Online, ohne Konto. Erreichen Sie das Ziel gegen Stockfish
+réussi	geschafft
+réussis	geschafft
+Série terminée !	Serie beendet!
+Chargement des exercices...	Übungen werden geladen...
+Objectif	Ziel
+Objectif atteint !	Ziel erreicht!
+Objectif manqué. Réessayez !	Ziel verfehlt. Nochmal!
+Stockfish réfléchit...	Stockfish denkt nach...
+{0}, coup {1} sur {2}	{0}, Zug {1} von {2}
+Exercice suivant	Nächste Übung
+Terminer	Beenden
+Masquer l'aide	Hilfe ausblenden
+Aide	Hilfe
+Création du dossier ChessSkins impossible : {0}	Ordner ChessSkins konnte nicht erstellt werden: {0}
+Création du dossier de réglages impossible : {0}	Einstellungsordner konnte nicht erstellt werden: {0}
+Lecture du dossier ChessSkins impossible : {0}	Ordner ChessSkins nicht lesbar: {0}
+Ce skin n'existe plus.	Dieser Skin existiert nicht mehr.
+Ce skin ne contient aucun fichier utilisable.	Dieser Skin enthält keine nutzbare Datei.
+Choix de skin illisible : skin par défaut.	Skin-Auswahl nicht lesbar: Standard-Skin.
+Le nom du dossier de ce skin est trop long.	Der Ordnername dieses Skins ist zu lang.
+Enregistrement du skin impossible.	Skin konnte nicht gespeichert werden.
+Clair	Hell
+Noyer	Nussbaum
+Océan	Ozean
+Améthyste	Amethyst
+Graphite	Graphit
+Minuit	Mitternacht
+Braise	Glut
+Du thème	Vom Thema
+Marbre	Marmor
+Feutre	Filz
+Acier	Stahl
+Nuit étoilée	Sternennacht
+Tournoi	Turnier
+Glacier	Gletscher
+Corail	Koralle
+Lavande	Lavendel
+Sable	Sand
+Encre	Tinte
+Classique	Klassisch
+Or et acier	Gold und Stahl
+Cristal	Kristall
+Néon	Neon
+Bonbon	Bonbon
+Pixel	Pixel
+Minimal	Minimal
+Jetons	Spielsteine
+Les coups s'afficheront ici	Die Züge erscheinen hier
+Échec et mat, les Blancs gagnent	Schachmatt, Weiß gewinnt
+Échec et mat, les Noirs gagnent	Schachmatt, Schwarz gewinnt
+Pat, partie nulle	Patt, Remis
+Nulle, matériel insuffisant	Remis, ungenügendes Material
+Nulle, règle des 50 coups	Remis, 50-Züge-Regel
+Nulle, triple répétition	Remis, dreifache Wiederholung
+Débutant	Anfänger
+Amateur	Amateur
+Joueur de club	Klubspieler
+Confirmé	Fortgeschritten
+Expert	Experte
+Maître	Meister
+Débutants	Anfänger
+Amateurs	Amateure
+Club	Klub
+Confirmés	Fortgeschrittene
+Experts	Experten
+Maîtres	Meister
+Le petit nouveau	Der Neuling
+Il vient d'apprendre les règles. Il avance ce qui lui plaît et oublie souvent ses pièces.	Er hat gerade erst die Regeln gelernt. Er zieht, was ihm gefällt, und vergisst oft seine Figuren.
+Salut ! Le cheval, il saute, c'est ça ?	Hallo! Das Pferd springt, oder?
+Oh, je peux prendre ça !	Oh, das kann ich nehmen!
+Échec ! C'est bien, non ?	Schach! Das ist gut, oder?
+J'ai gagné ? Pour de vrai ?	Ich habe gewonnen? Echt?
+Bravo ! Tu m'apprends ?	Bravo! Bringst du es mir bei?
+La dame pressée	Die eilige Dame
+Elle sort sa dame dès les premiers coups et la promène partout. Attaquez-la en développant vos pièces.	Sie bringt ihre Dame in den ersten Zügen heraus und führt sie überall spazieren. Greifen Sie sie mit Entwicklungszügen an.
+Ma dame a très envie de sortir.	Meine Dame will unbedingt raus.
+Ma dame adore ça !	Meine Dame liebt das!
+La reine te salue !	Die Königin grüßt dich!
+Tu vois, une dame suffit !	Siehst du, eine Dame reicht!
+Ma dame s'est encore perdue...	Meine Dame hat sich wieder verlaufen...
+Le gourmand	Der Vielfraß
+Il prend tout ce qui se présente, sans se demander pourquoi. Tendez-lui des pièges.	Er nimmt alles, was kommt, ohne nach dem Warum zu fragen. Stellen Sie ihm Fallen.
+J'ai une de ces faims...	Ich habe so einen Hunger...
+Miam ! Un de plus.	Mjam! Noch einer.
+Échec, et je passe à table.	Schach, und ich gehe zu Tisch.
+Je n'en ai laissé aucune miette.	Ich habe keinen Krümel übrig gelassen.
+J'ai eu les yeux plus gros que le ventre.	Meine Augen waren größer als mein Magen.
+La vague de pions	Die Bauernwelle
+Elle lance ses pions à l'assaut et laisse des trous derrière elle. Contre-attaquez au centre.	Sie wirft ihre Bauern nach vorn und lässt Löcher zurück. Kontern Sie im Zentrum.
+En avant, les petits pions !	Vorwärts, kleine Bauern!
+Un pion de moins sur ma route.	Ein Bauer weniger im Weg.
+Les pions poussent ton roi !	Die Bauern schubsen deinen König!
+La vague a tout emporté !	Die Welle hat alles mitgerissen!
+Mes pions étaient un peu seuls.	Meine Bauern waren etwas einsam.
+Le prudent	Der Vorsichtige
+Il se barricade, roque vite et attend vos erreurs. Prenez de l'espace sans vous précipiter.	Er verschanzt sich, rochiert schnell und wartet auf Fehler. Gewinnen Sie Raum, ohne zu hetzen.
+Doucement. J'installe mes défenses.	Langsam. Ich baue meine Abwehr auf.
+Celui-là, je peux le prendre sans risque.	Den kann ich ohne Risiko nehmen.
+Échec. Prudemment.	Schach. Vorsichtig.
+La patience paie toujours.	Geduld zahlt sich immer aus.
+Mon mur avait donc une brèche.	Meine Mauer hatte also ein Loch.
+Le coup du berger	Das Schäfermatt
+Elle rêve de mater en quatre coups. Défendez f7, et son attaque s'éteint.	Sie träumt vom Matt in vier Zügen. Decken Sie f7, und ihr Angriff verpufft.
+Quatre coups, je n'en demande pas plus.	Vier Züge, mehr verlange ich nicht.
+Ton roi se sent seul ?	Fühlt sich dein König einsam?
+Échec ! Ça sent le mat.	Schach! Es riecht nach Matt.
+Le berger a encore frappé !	Der Schäfer schlägt wieder zu!
+Bon, il fallait un cinquième coup.	Na gut, ich brauchte einen fünften Zug.
+Le simplificateur	Der Vereinfacher
+Il échange tout pour arriver en finale. Gardez vos pièces pour compliquer la partie.	Er tauscht alles, um ins Endspiel zu kommen. Behalten Sie Ihre Figuren, um es kompliziert zu machen.
+Et si on simplifiait tout ça ?	Wollen wir das alles vereinfachen?
+Un échange, et on y voit plus clair.	Ein Tausch, und alles wird klarer.
+Échec. On échange ?	Schach. Tauschen wir?
+Une finale simple et propre.	Ein einfaches, sauberes Endspiel.
+Trop de pièces pour moi.	Zu viele Figuren für mich.
+La cavalière	Die Reiterin
+Ses cavaliers sont ses pièces préférées : attention aux fourchettes. Ouvrez la position pour vos fous.	Springer sind ihre Lieblingsfiguren: Vorsicht vor Gabeln. Öffnen Sie die Stellung für Ihre Läufer.
+Mes cavaliers sont sellés.	Meine Springer sind gesattelt.
+Belle prise, au galop !	Schöner Fang, im Galopp!
+Échec ! Regarde bien la fourchette.	Schach! Schau dir die Gabel an.
+Rien n'arrête un bon cavalier.	Einen guten Springer hält nichts auf.
+Désarçonnée...	Aus dem Sattel geworfen...
+Le gambiteur	Der Gambitspieler
+Il offre un pion pour prendre l'initiative. Acceptez, rendez-le au bon moment et restez solide.	Er opfert einen Bauern für die Initiative. Nehmen Sie an, geben Sie ihn rechtzeitig zurück und bleiben Sie solide.
+Un pion ? Je te l'offre.	Ein Bauer? Schenke ich dir.
+Voilà mon pion remboursé.	Da ist mein Bauer zurück.
+Échec ! L'initiative a un prix.	Schach! Initiative hat ihren Preis.
+Un pion bien investi !	Ein gut angelegter Bauer!
+J'ai trop donné.	Ich habe zu viel gegeben.
+La stratège	Die Strategin
+Système de Londres, cases fortes, petits avantages : elle joue lentement mais ne lâche rien.	Londoner System, starke Felder, kleine Vorteile: Sie spielt langsam, lässt aber nie locker.
+Un bon plan vaut mieux qu'une menace.	Ein guter Plan ist besser als eine Drohung.
+Un petit avantage de plus.	Noch ein kleiner Vorteil.
+Échec, pour améliorer ma position.	Schach, um meine Stellung zu verbessern.
+Les petits avantages s'additionnent.	Kleine Vorteile summieren sich.
+Ton plan était meilleur.	Dein Plan war besser.
+L'attaquant	Der Angreifer
+Roques opposés, pions lancés, sacrifices : tout pour atteindre votre roi. Échangez les dames si possible.	Entgegengesetzte Rochaden, Bauernsturm, Opfer: alles, um Ihren König zu erreichen. Tauschen Sie möglichst die Damen.
+Ton roi ferait mieux de courir.	Dein König sollte lieber rennen.
+La brèche s'ouvre !	Die Bresche öffnet sich!
+Échec ! Et ce n'est que le début.	Schach! Und das ist erst der Anfang.
+L'attaque était trop belle.	Der Angriff war zu schön.
+Mon feu s'est éteint.	Mein Feuer ist erloschen.
+La contre-attaque	Die Konterspielerin
+Elle vous laisse le centre, puis le démolit. Ne vous étendez pas trop.	Sie überlässt Ihnen das Zentrum und zerlegt es dann. Überdehnen Sie sich nicht.
+Prends le centre, je t'en prie.	Nimm dir das Zentrum, bitte sehr.
+Ton centre s'effrite.	Dein Zentrum bröckelt.
+Échec, au bon moment.	Schach, genau im richtigen Moment.
+Tu avançais trop vite.	Du bist zu schnell vorgerückt.
+Ton centre a tenu. Respect.	Dein Zentrum hat gehalten. Respekt.
+La muraille	Die Mauer
+Française, Caro-Kann, structures en béton. Il faut un vrai plan pour le faire céder.	Französisch, Caro-Kann, Strukturen aus Beton. Nur ein echter Plan bringt ihn zu Fall.
+Tu peux frapper. Le mur est épais.	Schlag ruhig zu. Die Mauer ist dick.
+Une pierre de plus.	Noch ein Stein.
+Échec. Mur contre mur.	Schach. Mauer gegen Mauer.
+La muraille tient encore.	Die Mauer steht noch.
+Une fissure, enfin. Bien joué.	Ein Riss, endlich. Gut gespielt.
+La reine des finales	Die Endspielkönigin
+Elle échange les dames et gagne avec un pion de plus. Gagnez avant la finale.	Sie tauscht die Damen und gewinnt mit einem Mehrbauern. Gewinnen Sie vor dem Endspiel.
+Rendez-vous en finale.	Wir sehen uns im Endspiel.
+Chaque pion comptera.	Jeder Bauer wird zählen.
+Échec. Ton roi s'éloigne du centre.	Schach. Dein König verlässt das Zentrum.
+Un pion d'avance, c'est tout.	Ein Mehrbauer, das ist alles.
+Finale parfaite de ta part.	Ein perfektes Endspiel von dir.
+Le tacticien	Der Taktiker
+Il calcule vite et loin. Une pièce mal protégée lui suffit pour gagner.	Er rechnet schnell und weit. Eine schlecht gedeckte Figur genügt ihm zum Sieg.
+Une pièce sans défense, et c'est fini.	Eine ungedeckte Figur, und es ist vorbei.
+Je l'avais vu venir.	Das habe ich kommen sehen.
+Échec. La suite est forcée.	Schach. Der Rest ist erzwungen.
+Tout était calculé.	Alles war berechnet.
+Tu as vu plus loin que moi.	Du hast weiter gesehen als ich.
+L'universelle	Die Allrounderin
+À l'aise partout, sans faiblesse évidente. Il faudra la surpasser à chaque phase.	Überall zu Hause, ohne sichtbare Schwäche. Sie müssen sie in jeder Phase überspielen.
+Montre-moi ton meilleur jeu.	Zeig mir dein bestes Schach.
+C'était le coup juste.	Das war der richtige Zug.
+Échec.	Schach.
+Une belle partie, merci.	Eine schöne Partie, danke.
+Remarquable. Tu l'as méritée.	Bemerkenswert. Du hast es verdient.
+Le rouleau compresseur	Die Dampfwalze
+Il gagne les positions égales en jouant sans relâche. Restez actif jusqu'au bout.	Er gewinnt ausgeglichene Stellungen, weil er nie nachlässt. Bleiben Sie bis zum Schluss aktiv.
+On a tout notre temps.	Wir haben alle Zeit der Welt.
+Je prends, et je continue.	Ich nehme und mache weiter.
+Échec. Encore un effort.	Schach. Noch eine Anstrengung.
+À la longue, tout cède.	Auf Dauer gibt alles nach.
+Tu n'as rien lâché. Bravo.	Du hast nie lockergelassen. Bravo.
+La déesse des échecs	Die Göttin des Schachs
+La muse du jeu : Stockfish à pleine puissance. Aucun humain ne l'a encore battue.	Die Muse des Spiels: Stockfish mit voller Kraft. Noch kein Mensch hat sie besiegt.
+Les mortels commencent, je termine.	Die Sterblichen beginnen, ich beende.
+Un tribut acceptable.	Ein annehmbarer Tribut.
+Échec, mortel.	Schach, Sterblicher.
+Tel était ton destin.	Das war dein Schicksal.
+Tu mérites ta place sur l'Olympe.	Du verdienst deinen Platz auf dem Olymp.
+Les bases	Grundlagen
+La valeur des pièces	Der Wert der Figuren
+Facile	Leicht
+Savoir ce que l'on gagne et ce que l'on perd	Wissen, was man gewinnt und was man verliert
+Chaque pièce a une valeur : pion 1, cavalier 3, fou 3, tour 5, dame 9. Le roi n'a pas de prix : le perdre, c'est perdre la partie.	Jede Figur hat einen Wert: Bauer 1, Springer 3, Läufer 3, Turm 5, Dame 9. Der König ist unbezahlbar: Wer ihn verliert, verliert die Partie.
+Votre cavalier attaque deux choses à la fois. Prenez celle qui vaut le plus.	Ihr Springer greift zwei Dinge zugleich an. Schlagen Sie das wertvollere.
+Une tour vaut 5, un pion 1 : le choix est vite fait.	Ein Turm ist 5 wert, ein Bauer 1: Die Wahl ist leicht.
+Une pièce protégée peut coûter cher. Ici le pion d5 est défendu par le pion e6. Trouvez plutôt la pièce que personne ne défend.	Eine gedeckte Figur kann teuer werden. Hier deckt der Bauer e6 den Bauern d5. Finden Sie die Figur, die niemand deckt.
+Prendre en d5 aurait donné une dame pour un pion. Le cavalier, lui, était gratuit.	Das Schlagen auf d5 hätte die Dame für einen Bauern gekostet. Der Springer war dagegen umsonst.
+Avant chaque prise, comptez : qu'est-ce que je prends, qu'est-ce qu'on me reprend ? Donner un cavalier (3) pour une tour (5) est une bonne affaire : on dit qu'on gagne la qualité.	Zählen Sie vor jedem Schlagen: Was nehme ich, was wird mir genommen? Ein Springer (3) für einen Turm (5) ist ein gutes Geschäft: Man gewinnt die Qualität.
+Échec, mat et pat	Schach, Matt und Patt
+Gagner, et ne pas laisser filer la victoire	Gewinnen und den Sieg nicht verschenken
+Un roi attaqué est en échec. Il y a trois réponses : fuir, bloquer, ou prendre la pièce qui attaque. Ici la tour e8 donne échec : le fou peut bloquer en e3.	Ein angegriffener König steht im Schach. Es gibt drei Antworten: fliehen, dazwischenziehen oder die Figur schlagen. Hier gibt der Turm e8 Schach: Der Läufer kann auf e3 dazwischenziehen.
+Le cavalier donne échec. On ne peut jamais bloquer un cavalier, mais on peut le prendre.	Der Springer gibt Schach. Gegen einen Springer kann man nie dazwischenziehen, aber man kann ihn schlagen.
+Prendre la pièce qui donne échec est souvent la meilleure réponse.	Die schachgebende Figur zu schlagen ist oft die beste Antwort.
+Si aucune des trois réponses n'est possible, c'est échec et mat. Trouvez le mat en un coup.	Ist keine der drei Antworten möglich, ist es Schachmatt. Finden Sie das Matt in einem Zug.
+Le roi est enfermé par ses propres pions : mat !	Der König ist von den eigenen Bauern eingesperrt: matt!
+Attention au pat : les Noirs sont au trait, ne sont pas en échec et n'ont aucun coup. La partie est nulle, malgré la dame d'avance !	Vorsicht vor Patt: Schwarz ist am Zug, steht nicht im Schach und hat keinen Zug. Die Partie ist remis, trotz der Mehrdame!
+À vous : matez en un coup, sans faire pat.	Sie sind dran: Setzen Sie in einem Zug matt, ohne Patt.
+Quand le roi adverse n'a presque plus de cases, donnez échec ou laissez-lui un coup.	Hat der gegnerische König kaum noch Felder, geben Sie Schach oder lassen Sie ihm einen Zug.
+Les coups spéciaux	Besondere Züge
+Roque, prise en passant et promotion	Rochade, En passant und Umwandlung
+Le roque met le roi à l'abri et sort la tour, en un seul coup. Le roi avance de deux cases vers la tour. Roquez du petit côté.	Die Rochade sichert den König und bringt den Turm heraus, in einem einzigen Zug. Der König zieht zwei Felder zum Turm. Rochieren Sie kurz.
+Impossible si le roi ou la tour a déjà bougé, si le roi est en échec, ou s'il traverse une case attaquée.	Nicht, wenn König oder Turm schon gezogen hat, bei Schach oder über ein angegriffenes Feld.
+Le pion noir vient d'avancer de deux cases, de d7 à d5, juste à côté du vôtre. Vous pouvez le prendre comme s'il n'avait avancé que d'une case.	Der schwarze Bauer ist gerade zwei Felder gezogen, von d7 nach d5, direkt neben Ihren. Sie dürfen ihn schlagen, als wäre er nur ein Feld gezogen.
+C'est la prise en passant. Elle n'est permise qu'au coup qui suit.	Das ist En passant. Es ist nur im direkt folgenden Zug erlaubt.
+Un pion qui atteint la dernière rangée se transforme. Presque toujours, on choisit la dame.	Ein Bauer, der die letzte Reihe erreicht, wird umgewandelt. Fast immer wählt man die Dame.
+On peut très bien avoir deux dames.	Man kann durchaus zwei Damen haben.
+Presque toujours... Ici, une autre pièce gagne la dame noire. Laquelle ?	Fast immer... Hier gewinnt eine andere Figur die schwarze Dame. Welche?
+Le nouveau cavalier donne échec au roi et attaque la dame en même temps.	Der neue Springer gibt dem König Schach und greift zugleich die Dame an.
+Bien débuter une partie	Eine Partie gut beginnen
+Les trois buts de l'ouverture	Die drei Ziele der Eröffnung
+Premier but : le centre. Depuis e4, d4, e5 et d5, les pièces contrôlent tout l'échiquier. Avancez le pion du roi de deux cases.	Erstes Ziel: das Zentrum. Von e4, d4, e5 und d5 aus beherrschen die Figuren das ganze Brett. Ziehen Sie den Königsbauern zwei Felder vor.
+Le pion prend le centre et ouvre le chemin au fou et à la dame.	Der Bauer nimmt das Zentrum und öffnet Läufer und Dame den Weg.
+Deuxième but : sortir les pièces. Développez un cavalier en attaquant le pion e5.	Zweites Ziel: die Figuren entwickeln. Bringen Sie einen Springer mit Angriff auf den Bauern e5 heraus.
+Un coup qui développe et menace en même temps : l'idéal.	Ein Zug, der entwickelt und zugleich droht: ideal.
+Continuez : placez le fou sur la diagonale qui vise f7, le point faible des Noirs.	Weiter: Stellen Sie den Läufer auf die Diagonale nach f7, den Schwachpunkt von Schwarz.
+Seul le roi noir défend f7.	Nur der schwarze König deckt f7.
+Troisième but : mettre le roi à l'abri en roquant tôt. Et trois pièges à éviter : jouer deux fois la même pièce sans raison, sortir la dame trop tôt, avancer trop de pions.	Drittes Ziel: den König durch frühe Rochade sichern. Und drei Fallen: dieselbe Figur grundlos zweimal ziehen, die Dame zu früh herausbringen, zu viele Bauern ziehen.
+Tactique	Taktik
+La fourchette	Die Gabel
+Une pièce, deux cibles	Eine Figur, zwei Ziele
+Une fourchette attaque deux cibles à la fois : l'adversaire ne peut en sauver qu'une. Le cavalier en est le spécialiste. Trouvez l'échec qui attaque aussi la tour.	Eine Gabel greift zwei Ziele zugleich an: Der Gegner kann nur eines retten. Der Springer ist der Spezialist. Finden Sie das Schach, das auch den Turm angreift.
+Le roi doit bouger, et la tour tombe.	Der König muss ziehen, und der Turm fällt.
+Même un pion peut le faire ! Attaquez les deux cavaliers en un coup.	Sogar ein Bauer kann das! Greifen Sie mit einem Zug beide Springer an.
+Un pion qui gagne une pièce : la fourchette la plus rentable.	Ein Bauer, der eine Figur gewinnt: die lohnendste Gabel.
+La dame attaque dans toutes les directions. Cherchez les pièces sans défense, puis la case qui les vise toutes les deux.	Die Dame greift in alle Richtungen an. Suchen Sie ungedeckte Figuren und dann das Feld, das beide trifft.
+Les pièces non défendues sont les cibles des fourchettes. Comptez-les à chaque coup.	Ungedeckte Figuren sind die Ziele der Gabeln. Zählen Sie sie bei jedem Zug.
+Le clouage	Die Fesselung
+Immobiliser une pièce	Eine Figur lähmen
+Le cavalier c6 est cloué : s'il bougeait, son roi serait en échec. Il ne défend donc plus vraiment, et ne peut pas s'enfuir.	Der Springer c6 ist gefesselt: Zöge er, stünde sein König im Schach. Er deckt also nicht mehr wirklich und kann nicht fliehen.
+Clouez la dame sur son roi. Votre fou sera protégé.	Fesseln Sie die Dame an ihren König. Ihr Läufer wird gedeckt sein.
+La dame ne peut pas quitter la diagonale : elle est perdue.	Die Dame kann die Diagonale nicht verlassen: Sie ist verloren.
+Une pièce clouée ne peut pas fuir : attaquez-la une deuxième fois, de préférence avec un pion.	Eine gefesselte Figur kann nicht fliehen: Greifen Sie sie ein zweites Mal an, am besten mit einem Bauern.
+Clouer, puis attaquer la pièce clouée : la méthode à retenir.	Fesseln, dann die gefesselte Figur angreifen: die Methode zum Merken.
+L'enfilade	Der Spieß
+Moyen	Mittel
+Le clouage à l'envers	Die umgekehrte Fesselung
+Dans une enfilade, la pièce la plus précieuse est devant. Elle doit bouger, et celle de derrière tombe. Donnez échec avec la tour.	Beim Spieß steht die wertvollere Figur vorn. Sie muss weichen, und die dahinter fällt. Geben Sie mit dem Turm Schach.
+Roi et dame sur la même rangée : pensez à l'enfilade.	König und Dame auf derselben Reihe: Denken Sie an den Spieß.
+Même idée en diagonale. Le roi et la tour sont alignés.	Dieselbe Idee auf der Diagonale. König und Turm stehen in einer Linie.
+Regardez toujours les pièces alignées : rangées, colonnes et diagonales.	Achten Sie immer auf Figuren in einer Linie: Reihen, Linien und Diagonalen.
+L'attaque à la découverte	Der Abzugsangriff
+Deux menaces en un seul coup	Zwei Drohungen in einem Zug
+Le cavalier cache la tour e1. S'il part, elle donne échec ! Il peut donc aller où il veut : choisissez la case qui attaque la dame.	Der Springer verdeckt den Turm e1. Zieht er weg, gibt der Turm Schach! Er kann also gehen, wohin er will: Wählen Sie das Feld, das die Dame angreift.
+Le roi doit répondre à l'échec : la dame est perdue.	Der König muss auf das Schach antworten: Die Dame ist verloren.
+Encore plus fort : l'échec double, donné par deux pièces à la fois. Seul le roi peut répondre. Commencez par sacrifier la dame !	Noch stärker: das Doppelschach von zwei Figuren zugleich. Nur der König kann antworten. Opfern Sie zuerst die Dame!
+Une victoire célèbre de Réti contre Tartakover, à Vienne en 1910.	Ein berühmter Sieg von Réti gegen Tartakower, Wien 1910.
+Les mats	Mattbilder
+Le mat du couloir	Das Grundreihenmatt
+Le roi prisonnier de ses pions	Der König als Gefangener seiner Bauern
+Un roi derrière ses trois pions n'a pas de sortie vers le haut. Une tour ou une dame sur la dernière rangée suffit. Ici, la tour a8 défend : forcez le passage.	Ein König hinter seinen drei Bauern hat nach oben keinen Ausgang. Ein Turm oder eine Dame auf der letzten Reihe genügt. Hier verteidigt der Turm a8: Erzwingen Sie den Durchgang.
+La dame dévie la tour, et la dernière rangée s'ouvre.	Die Dame lenkt den Turm ab, und die letzte Reihe öffnet sich.
+À votre tour d'être prudent : la tour noire menace d'arriver en d1. Donnez de l'air à votre roi en avançant le pion h d'une case.	Nun müssen Sie aufpassen: Der schwarze Turm droht nach d1 zu kommen. Geben Sie Ihrem König Luft und ziehen Sie den h-Bauern ein Feld vor.
+Le roi a maintenant une case de fuite en h2. Ce petit coup évite bien des défaites.	Der König hat jetzt das Fluchtfeld h2. Dieser kleine Zug erspart viele Niederlagen.
+Le mat à l'étouffée	Das erstickte Matt
+Le cavalier contre un roi bloqué	Springer gegen eingesperrten König
+Le roi noir est entouré de ses propres pièces. Seul un cavalier peut l'atteindre. Obligez la tour à lui prendre sa dernière case.	Der schwarze König ist von eigenen Figuren umringt. Nur ein Springer erreicht ihn. Zwingen Sie den Turm, ihm das letzte Feld zu nehmen.
+La dame est protégée par le cavalier : le roi ne peut pas la prendre.	Die Dame ist vom Springer gedeckt: Der König kann sie nicht schlagen.
+La manœuvre complète, à connaître par cœur : échec, échec double, sacrifice, mat.	Das ganze Manöver zum Auswendiglernen: Schach, Doppelschach, Opfer, matt.
+On l'appelle aussi le mat de Philidor.	Man nennt es auch Philidors Matt.
+Les deux tours	Die zwei Türme
+Le mat de l'escalier	Das Treppenmatt
+Deux tours matent sans l'aide du roi : l'une barre une rangée, l'autre donne échec sur la suivante, comme on monte un escalier. Faites monter la tour a.	Zwei Türme setzen ohne Hilfe des Königs matt: Einer sperrt eine Reihe, der andere gibt auf der nächsten Schach, wie auf einer Treppe. Ziehen Sie den a-Turm hoch.
+Si le roi s'approche d'une tour, éloignez-la de l'autre côté sur la même rangée.	Kommt der König einem Turm zu nahe, ziehen Sie ihn auf derselben Reihe auf die andere Seite.
+Terminez : la tour h7 tient déjà la septième rangée.	Schließen Sie ab: Der Turm h7 hält schon die siebte Reihe.
+Mat ! Cette technique marche aussi avec une dame et une tour.	Matt! Diese Technik klappt auch mit Dame und Turm.
+Dame et roi contre roi	Dame und König gegen König
+Le mat à savoir faire les yeux fermés	Das Matt, das man im Schlaf können muss
+Placez la dame à un saut de cavalier du roi adverse : elle réduit sa cage sans jamais donner échec. Puis suivez-le quand il recule.	Stellen Sie die Dame einen Springerzug vom gegnerischen König entfernt auf: Sie verkleinert den Käfig, ohne Schach zu geben. Folgen Sie ihm, wenn er zurückweicht.
+Une fois le roi au bord, approchez votre propre roi. Quand ils sont face à face, la dame mate. À vous.	Steht der König am Rand, bringen Sie den eigenen König heran. Stehen sie sich gegenüber, setzt die Dame matt. Sie sind dran.
+Votre roi garde les trois cases de la fuite.	Ihr König bewacht die drei Fluchtfelder.
+Dans le coin, le pat guette : la dame en c7 ferait partie nulle. Trouvez le vrai mat.	In der Ecke lauert das Patt: Dame auf c7 wäre remis. Finden Sie das echte Matt.
+Avant de jouer, vérifiez toujours : si je ne donne pas échec, a-t-il encore un coup ?	Prüfen Sie immer vor dem Zug: Wenn ich kein Schach gebe, hat er dann noch einen Zug?
+Stratégie	Strategie
+Les colonnes ouvertes	Offene Linien
+Donner des routes à vos tours	Geben Sie Ihren Türmen Straßen
+Une colonne sans pion est ouverte : c'est la route des tours. Occupez la colonne d avec la tour f.	Eine Linie ohne Bauern ist offen: die Straße der Türme. Besetzen Sie die d-Linie mit dem f-Turm.
+Le premier arrivé la contrôle. Ensuite, on peut y doubler les tours.	Wer zuerst kommt, beherrscht sie. Danach kann man die Türme dort verdoppeln.
+Le but de la colonne ouverte : entrer dans le camp adverse. Installez la tour sur la septième rangée.	Das Ziel der offenen Linie: ins gegnerische Lager eindringen. Stellen Sie den Turm auf die siebte Reihe.
+En septième, la tour attaque les pions restés sur leur case et enferme le roi.	Auf der siebten Reihe greift der Turm die Bauern auf ihren Startfeldern an und sperrt den König ein.
+Les avant-postes	Vorposten
+Une case à soi chez l'adversaire	Ein eigenes Feld beim Gegner
+Un avant-poste est une case qu'aucun pion adverse ne peut plus attaquer, et qu'un de vos pions soutient. En d5, il n'y a plus de pion noir en c ou en e pour chasser votre pièce.	Ein Vorposten ist ein Feld, das kein gegnerischer Bauer mehr angreifen kann und das ein eigener Bauer stützt. Gegen d5 gibt es auf c und e keinen schwarzen Bauern mehr, der Ihre Figur vertreibt.
+Installez-y votre cavalier.	Setzen Sie Ihren Springer dorthin.
+Un cavalier au centre, soutenu et impossible à chasser, gêne l'adversaire pendant toute la partie.	Ein Springer im Zentrum, gestützt und nicht zu vertreiben, stört den Gegner die ganze Partie.
+La structure de pions	Die Bauernstruktur
+Difficile	Schwer
+Les pions ne reculent jamais	Bauern gehen nie zurück
+Le pion d4 est isolé : aucun pion voisin ne peut le défendre. Les pions g2 et g3 sont doublés : ils se gênent. Ce sont des cibles durables.	Der Bauer d4 ist isoliert: Kein Nachbarbauer kann ihn decken. Die Bauern g2 und g3 sind verdoppelt: Sie behindern sich. Das sind dauerhafte Angriffsziele.
+Le pion d5 est passé : plus aucun pion adverse ne peut l'arrêter. Un pion passé doit avancer, soutenu par ses pièces.	Der Bauer d5 ist ein Freibauer: Kein gegnerischer Bauer kann ihn mehr aufhalten. Ein Freibauer muss vorrücken, gestützt von seinen Figuren.
+Trois pions contre trois, et pourtant les Blancs gagnent en créant un pion passé. Sacrifiez d'abord celui du milieu !	Drei Bauern gegen drei, und doch gewinnt Weiß durch einen Freibauern. Opfern Sie zuerst den mittleren!
+Deux pions donnés, un pion passé que personne ne rattrape : c'est la percée.	Zwei Bauern geopfert, ein Freibauer, den niemand einholt: Das ist der Durchbruch.
+Bon et mauvais fou	Guter und schlechter Läufer
+Des pions qui aident ou qui gênent	Bauern, die helfen oder stören
+Le fou noir et ses pions sont tous sur des cases claires : il est enfermé, c'est un mauvais fou. Vos pions sont sur des cases foncées : votre fou circule librement.	Der schwarze Läufer und seine Bauern stehen alle auf hellen Feldern: Er ist eingesperrt, ein schlechter Läufer. Ihre Bauern stehen auf dunklen Feldern: Ihr Läufer bewegt sich frei.
+La règle : placez vos pions sur la couleur opposée à celle de votre fou. Soutenez e5 en avançant le pion f sur une case foncée.	Die Regel: Stellen Sie Ihre Bauern auf die Gegenfarbe Ihres Läufers. Stützen Sie e5, indem Sie den f-Bauern auf ein dunkles Feld ziehen.
+Le fou d3 garde toutes ses diagonales, et la chaîne de pions tient bon.	Der Läufer d3 behält alle Diagonalen, und die Bauernkette hält.
+Finales	Endspiele
+La règle du carré	Die Quadratregel
+Le roi rattrape-t-il le pion ?	Holt der König den Bauern ein?
+Tracez un carré du pion jusqu'à la dernière rangée. Si le roi adverse peut y entrer à son tour, il rattrape le pion. Ici c'est à vous : courez !	Zeichnen Sie ein Quadrat vom Bauern bis zur letzten Reihe. Kann der gegnerische König es mit seinem Zug betreten, holt er den Bauern ein. Hier sind Sie dran: Laufen Sie!
+Le carré rétrécit à chaque pas du pion : le roi arrive trop tard.	Das Quadrat schrumpft mit jedem Bauernschritt: Der König kommt zu spät.
+Même position, mais ce sont les Noirs qui jouent. Entrez dans le carré avec le roi.	Gleiche Stellung, aber Schwarz ist am Zug. Betreten Sie das Quadrat mit dem König.
+Un seul coup change tout : le pion sera pris.	Ein einziger Zug ändert alles: Der Bauer wird geschlagen.
+L'opposition	Die Opposition
+Le duel des rois	Das Duell der Könige
+Deux rois face à face, séparés d'une case : celui qui doit jouer est obligé de céder le passage. L'autre a l'opposition. Ici, faites perdre un temps aux Noirs avec le pion.	Zwei Könige stehen sich mit einem Feld Abstand gegenüber: Wer ziehen muss, muss weichen. Der andere hat die Opposition. Lassen Sie Schwarz hier mit dem Bauern ein Tempo verlieren.
+C'est maintenant aux Noirs de céder. Votre roi passera devant le pion et le mènera à dame.	Jetzt muss Schwarz weichen. Ihr König geht vor den Bauern und führt ihn zur Dame.
+En défense, l'opposition sauve la partie. Les Noirs jouent : une seule case fait nulle.	In der Verteidigung rettet die Opposition die Partie. Schwarz zieht: Nur ein Feld hält remis.
+Face à face, avec les Blancs au trait : ils ne peuvent plus progresser.	Gegenüber, mit Weiß am Zug: Weiß kommt nicht weiter.
+La position de Lucena	Die Lucena-Stellung
+Gagner la finale de tours	Das Turmendspiel gewinnen
+Votre pion est à une case de la promotion, mais votre roi lui barre la route, et dès qu'il sort la tour noire donne des échecs. La solution s'appelle construire un pont.	Ihr Bauer steht ein Feld vor der Umwandlung, aber Ihr König versperrt ihm den Weg, und sobald er herauskommt, gibt der schwarze Turm Schach. Die Lösung heißt Brückenbau.
+Montez d'abord la tour sur la quatrième rangée. Puis sortez le roi et avancez-le jusqu'à ce que la tour puisse bloquer les échecs.	Ziehen Sie zuerst den Turm auf die vierte Reihe. Dann bringen Sie den König heraus, bis der Turm die Schachs abfangen kann.
+Le pont est construit : plus d'échecs, et le pion devient dame.	Die Brücke steht: keine Schachs mehr, und der Bauer wird zur Dame.
+La défense de Philidor	Die Philidor-Stellung
+Annuler avec une tour et un pion de moins	Remis mit Turm und einem Bauern weniger
+Vous avez les Noirs et un pion de moins. Placez la tour sur votre troisième rangée, la sixième : le roi blanc ne peut plus avancer. Si le pion avance, filez tout en bas pour donner des échecs par derrière.	Sie haben Schwarz und einen Bauern weniger. Stellen Sie den Turm auf Ihre dritte Reihe, die sechste: Der weiße König kommt nicht mehr vor. Rückt der Bauer vor, laufen Sie ganz nach unten und geben Schachs von hinten.
+Le pion en e6 n'abrite plus son roi : les échecs ne s'arrêtent pas, la partie est nulle.	Der Bauer auf e6 schützt seinen König nicht mehr: Die Schachs hören nicht auf, die Partie ist remis.
+Méthode	Methode
+Que veut l'adversaire ?	Was will der Gegner?
+La question à se poser à chaque coup	Die Frage bei jedem Zug
+Avant de jouer votre idée, regardez la sienne. La dame et le fou visent f7 : les Blancs menacent mat ! Vous avez les Noirs, parez la menace.	Schauen Sie vor Ihrer eigenen Idee auf die des Gegners. Dame und Läufer zielen auf f7: Weiß droht matt! Sie haben Schwarz, parieren Sie die Drohung.
+Le mat est paré. Attention : sortir le cavalier en f6 attaquait la dame, mais laissait le mat.	Das Matt ist pariert. Achtung: Springer nach f6 griff die Dame an, ließ aber das Matt zu.
+La dame recule en f3 et menace encore f7 ! Parez en développant une pièce.	Die Dame geht nach f3 zurück und droht wieder auf f7! Parieren Sie mit einem Entwicklungszug.
+Menace parée, pièce sortie. La dame blanche s'est montrée trop tôt.	Drohung pariert, Figur entwickelt. Die weiße Dame kam zu früh.
+Échecs, prises, menaces	Schachs, Schlagzüge, Drohungen
+Trouver les coups forts à tous les coups	Jedes Mal starke Züge finden
+À chaque coup, passez en revue dans cet ordre : les échecs, les prises, puis les menaces. Commencez par les échecs.	Gehen Sie bei jedem Zug der Reihe nach durch: Schachs, Schlagzüge, dann Drohungen. Beginnen Sie mit den Schachs.
+Un seul échec était bon, et c'était mat : il suffisait de regarder.	Nur ein Schach war gut, und es war matt: Man musste nur hinschauen.
+Cette fois le cavalier f6 garde h7, et il attaque votre dame. Pas d'échec utile : examinez les prises.	Diesmal deckt der Springer f6 das Feld h7 und greift Ihre Dame an. Kein nützliches Schach: Prüfen Sie die Schlagzüge.
+Éliminer le défenseur : quand une pièce garde tout, c'est elle qu'il faut prendre.	Den Verteidiger beseitigen: Wenn eine Figur alles deckt, muss man genau sie schlagen.
+Attaquer le roi	Den König angreifen
+Le sacrifice du cadeau grec	Das griechische Geschenk
+Une attaque réussit quand vous avez plus de pièces près du roi que l'adversaire de défenseurs. Ici, le fou d3, le cavalier f3 et la dame visent le roque, et aucun cavalier noir ne garde h7.	Ein Angriff gelingt, wenn Sie nahe am König mehr Figuren haben als der Gegner Verteidiger. Hier zielen Läufer d3, Springer f3 und Dame auf die Rochadestellung, und kein schwarzer Springer deckt h7.
+Lancez l'attaque : le fou ouvre le roque, le cavalier arrive avec échec, puis la dame.	Starten Sie den Angriff: Der Läufer öffnet die Rochade, der Springer kommt mit Schach, dann die Dame.
+Le mat en h7 menace, et le roi noir est presque seul. Vérifiez toujours la suite avant de sacrifier !	Matt auf h7 droht, und der schwarze König ist fast allein. Prüfen Sie immer die Folgen, bevor Sie opfern!
+Savoir échanger	Richtig tauschen
+Quand simplifier la partie	Wann man vereinfacht
+Vous avez un cavalier d'avance. Moins il reste de pièces, plus cet avantage compte. Proposez l'échange des dames, et acceptez-le.	Sie haben einen Springer mehr. Je weniger Figuren bleiben, desto mehr zählt dieser Vorteil. Bieten Sie den Damentausch an und nehmen Sie ihn an.
+Avec du matériel d'avance, échangez les pièces mais gardez les pions : il en faudra un pour faire une dame.	Mit Mehrmaterial tauschen Sie Figuren, aber behalten Sie die Bauern: Einen brauchen Sie für eine neue Dame.
+Et à l'inverse : quand vous êtes en retard, évitez l'échange des pièces et échangez les pions. Sans pions, un fou ou un cavalier seul ne peut pas mater : c'est nulle.	Und umgekehrt: Liegen Sie zurück, tauschen Sie Bauern statt Figuren. Ohne Bauern kann ein einzelner Läufer oder Springer nicht mattsetzen: remis.
+Partie italienne	Italienische Partie
+Le fou en c4 vise f7, le point faible des Noirs. On prépare d4 avec c3 et on met vite le roi à l'abri.	Der Läufer auf c4 zielt auf f7, den Schwachpunkt von Schwarz. Wir bereiten d4 mit c3 vor und bringen den König schnell in Sicherheit.
+Les Noirs prennent leur part du centre et bloquent le pion e4.	Schwarz nimmt sich seinen Teil des Zentrums und blockiert den Bauern e4.
+Le cavalier sort en attaquant le pion e5.	Der Springer kommt heraus und greift den Bauern e5 an.
+Le cavalier défend e5 tout en se développant.	Der Springer deckt e5 und entwickelt sich dabei.
+Le fou vise f7, une case que seul le roi noir défend.	Der Läufer zielt auf f7, ein Feld, das nur der schwarze König deckt.
+Les Noirs font pareil : leur fou regarde f2.	Schwarz macht es genauso: Sein Läufer schaut auf f2.
+Ce petit coup prépare la poussée d4 : un pion pourra reprendre en d4.	Dieser kleine Zug bereitet den Vorstoß d4 vor: Ein Bauer kann dann auf d4 zurückschlagen.
+Le cavalier sort et attaque le pion e4.	Der Springer kommt heraus und greift den Bauern e4 an.
+Le pion défend e4 solidement et ouvre la route du fou c1.	Der Bauer deckt e4 solide und öffnet den Weg für den Läufer c1.
+Les Noirs protègent e5 et libèrent leur fou c8.	Schwarz deckt e5 und befreit den Läufer c8.
+Le roque met le roi à l'abri et fait entrer la tour en jeu.	Die Rochade bringt den König in Sicherheit und den Turm ins Spiel.
+Les Noirs roquent aussi : le développement est presque fini.	Auch Schwarz rochiert: Die Entwicklung ist fast abgeschlossen.
+Placez la tour en e1 et le cavalier b1 en d2, puis en f1 et g3. Poussez d4 quand tout est prêt.	Stellen Sie den Turm nach e1 und den Springer b1 nach d2, dann nach f1 und g3. Spielen Sie d4, wenn alles bereit ist.
+Ne poussez pas d4 tant que e4 est mal défendu : vous perdriez ce pion.	Spielen Sie d4 nicht, solange e4 schlecht gedeckt ist: Sie würden diesen Bauern verlieren.
+Partie espagnole	Spanische Partie
+Le fou met la pression sur c6, le cavalier qui défend e5. Le grand plan est de jouer c3 puis d4.	Der Läufer drückt auf c6, den Springer, der e5 deckt. Der große Plan ist c3 und dann d4.
+Le pion occupe le centre et libère le fou et la dame.	Der Bauer besetzt das Zentrum und befreit Läufer und Dame.
+Les Noirs répondent au centre.	Schwarz antwortet im Zentrum.
+Le cavalier attaque le pion e5.	Der Springer greift den Bauern e5 an.
+Le cavalier défend e5.	Der Springer deckt e5.
+Le fou attaque le défenseur de e5 : c'est toute l'idée de l'espagnole.	Der Läufer greift den Verteidiger von e5 an: Das ist die ganze Idee der Spanischen Partie.
+Les Noirs demandent au fou ce qu'il veut faire.	Schwarz fragt den Läufer, was er vorhat.
+Le fou recule d'une case et garde la pression sur c6.	Der Läufer geht ein Feld zurück und hält den Druck auf c6.
+Le cavalier sort et attaque e4.	Der Springer kommt heraus und greift e4 an.
+On roque sans défendre e4 : s'il est pris, la tour en e1 fera regagner le pion.	Wir rochieren, ohne e4 zu decken: Wird er geschlagen, gewinnt der Turm auf e1 den Bauern zurück.
+Les Noirs ferment la colonne e devant leur roi avant de roquer.	Schwarz schließt die e-Linie vor seinem König und rochiert danach.
+La tour défend e4. Maintenant, prendre en e5 devient une vraie menace.	Der Turm deckt e4. Jetzt wird das Schlagen auf e5 zur echten Drohung.
+Les Noirs chassent le fou et éloignent le danger de c6.	Schwarz vertreibt den Läufer und beseitigt die Gefahr für c6.
+Le fou trouve une belle diagonale, vers f7.	Der Läufer findet eine schöne Diagonale Richtung f7.
+Le pion protège e5 et ouvre la voie au fou c8.	Der Bauer deckt e5 und öffnet den Weg für den Läufer c8.
+On prépare d4, et le fou pourra se cacher en c2 si on l'attaque.	Wir bereiten d4 vor, und der Läufer kann sich bei einem Angriff auf c2 verstecken.
+Les deux rois sont à l'abri : le vrai combat commence.	Beide Könige sind sicher: Der echte Kampf beginnt.
+Jouez h3 pour empêcher le clouage en g4, puis d4. Le cavalier b1 passe par d2 et f1 pour attaquer le roi.	Spielen Sie h3 gegen die Fesselung auf g4, dann d4. Der Springer b1 geht über d2 und f1 zum Königsangriff.
+Juste après a6, prendre en c6 puis en e5 ne gagne pas de pion : la dame noire en d4 le reprend.	Direkt nach a6 gewinnt das Schlagen auf c6 und dann e5 keinen Bauern: Die schwarze Dame auf d4 holt ihn zurück.
+Partie écossaise	Schottische Partie
+On ouvre le centre tout de suite pour gagner de l'espace et donner des lignes aux pièces.	Wir öffnen sofort das Zentrum, um Raum zu gewinnen und den Figuren Linien zu geben.
+Le pion prend le centre.	Der Bauer nimmt das Zentrum.
+Les Noirs l'imitent.	Schwarz macht es nach.
+Le cavalier attaque e5.	Der Springer greift e5 an.
+On ouvre le centre sans attendre : c'est l'écossaise.	Wir öffnen das Zentrum ohne zu warten: Das ist Schottisch.
+Les Noirs échangent, sinon leur pion e5 serait en danger.	Schwarz tauscht, sonst wäre der Bauer e5 in Gefahr.
+Le cavalier reprend et s'installe au milieu.	Der Springer schlägt zurück und setzt sich in die Mitte.
+Les Noirs attaquent le pion e4.	Schwarz greift den Bauern e4 an.
+On échange les cavaliers pour pouvoir avancer le pion ensuite.	Wir tauschen die Springer, um danach den Bauern vorzurücken.
+Le pion b reprend et renforce le centre noir.	Der b-Bauer schlägt zurück und stärkt das schwarze Zentrum.
+Le pion chasse le cavalier et gagne de l'espace.	Der Bauer vertreibt den Springer und gewinnt Raum.
+La dame cloue le pion : s'il prend en f6, le roi blanc est en échec.	Die Dame fesselt den Bauern: Schlägt er auf f6, steht der weiße König im Schach.
+La dame défend e5. Le cavalier noir est vraiment attaqué.	Die Dame deckt e5. Der schwarze Springer ist nun wirklich angegriffen.
+Le cavalier se réfugie au centre.	Der Springer flüchtet ins Zentrum.
+Le pion attaque encore le cavalier et gagne du terrain.	Der Bauer greift den Springer erneut an und gewinnt Boden.
+Développez vite : b3, le fou en b2, puis le cavalier. Votre pion e5 gêne les Noirs, gardez-le défendu.	Entwickeln Sie sich schnell: b3, Läufer nach b2, dann der Springer. Ihr Bauer e5 stört Schwarz, halten Sie ihn gedeckt.
+Si le fou noir vient en a6, le pion c4 est cloué sur votre dame : ne prenez pas en d5, jouez b3.	Kommt der schwarze Läufer nach a6, ist der Bauer c4 an Ihre Dame gefesselt: Schlagen Sie nicht auf d5, spielen Sie b3.
+Gambit du roi	Königsgambit
+On donne un pion pour ouvrir la colonne f et attaquer le roi noir. Spectaculaire, mais risqué.	Wir geben einen Bauern, um die f-Linie zu öffnen und den schwarzen König anzugreifen. Spektakulär, aber riskant.
+Le gambit : on offre un pion pour attirer e5 loin du centre.	Das Gambit: Wir bieten einen Bauern an, um e5 aus dem Zentrum zu locken.
+Les Noirs acceptent le cadeau.	Schwarz nimmt das Geschenk an.
+Le cavalier empêche un échec de la dame en h4 et prépare le roque.	Der Springer verhindert ein Damenschach auf h4 und bereitet die Rochade vor.
+Les Noirs protègent leur pion de plus en f4.	Schwarz deckt seinen Mehrbauern auf f4.
+On casse tout de suite la chaîne de pions noire.	Wir sprengen sofort die schwarze Bauernkette.
+Le pion avance et chasse le cavalier.	Der Bauer rückt vor und vertreibt den Springer.
+Le cavalier s'installe au centre et vise g4 et f7.	Der Springer setzt sich ins Zentrum und zielt auf g4 und f7.
+Jouez d4 pour récupérer f4 avec le fou, puis le fou en c4 : toutes vos pièces visent f7.	Spielen Sie d4, um f4 mit dem Läufer zurückzuholen, dann Läufer nach c4: Alle Ihre Figuren zielen auf f7.
+Votre roi n'a plus son pion f. Développez-vous vite : si l'attaque s'arrête, vous avez un pion de moins.	Ihrem König fehlt der f-Bauer. Entwickeln Sie sich schnell: Stockt der Angriff, haben Sie einen Bauern weniger.
+Partie viennoise	Wiener Partie
+Le cavalier soutient d'abord e4, puis on lance f4 : un gambit du roi plus sûr.	Der Springer deckt erst e4, dann folgt f4: ein sichereres Königsgambit.
+Les Noirs font de même.	Schwarz macht dasselbe.
+Le cavalier défend e4 à l'avance et surveille d5.	Der Springer deckt e4 im Voraus und bewacht d5.
+Les Noirs sortent un cavalier vers e4.	Schwarz bringt einen Springer Richtung e4 heraus.
+On attaque e5 avec le pion f.	Wir greifen e5 mit dem f-Bauern an.
+La meilleure réponse : contre-attaquer au centre.	Die beste Antwort: Gegenangriff im Zentrum.
+On prend en e5, et le cavalier f6 est attaqué.	Wir schlagen auf e5, und der Springer f6 ist angegriffen.
+Le cavalier saute au centre en prenant e4.	Der Springer springt ins Zentrum und schlägt e4.
+Le cavalier empêche l'échec de la dame en h4 et prépare le roque.	Der Springer verhindert das Damenschach auf h4 und bereitet die Rochade vor.
+Poussez d3 pour chasser le cavalier e4, sortez les fous, puis roquez : la colonne f est pour votre tour.	Spielen Sie d3, um den Springer e4 zu vertreiben, entwickeln Sie die Läufer und rochieren Sie: Die f-Linie gehört Ihrem Turm.
+Si les Noirs prennent en f4 au lieu de jouer d5, poussez e5 : leur cavalier doit retourner en g8.	Schlägt Schwarz auf f4 statt d5 zu spielen, ziehen Sie e5: Der Springer muss zurück nach g8.
+Gambit Evans	Evans-Gambit
+On offre le pion b pour attirer le fou. Grâce à lui, c3 et d4 arrivent avec un temps d'avance.	Wir bieten den b-Bauern an, um den Läufer anzulocken. So kommen c3 und d4 mit Tempogewinn.
+Les Noirs répondent.	Schwarz antwortet.
+Le fou vise f7.	Der Läufer zielt auf f7.
+Le fou noir fait de même vers f2.	Der schwarze Läufer zielt ebenso auf f2.
+Surprise : un pion offert pour détourner le fou.	Überraschung: ein Bauernopfer, um den Läufer abzulenken.
+Les Noirs prennent le pion.	Schwarz nimmt den Bauern.
+On attaque le fou, qui doit encore bouger.	Wir greifen den Läufer an, der wieder ziehen muss.
+Le fou recule et garde un œil sur c3.	Der Läufer weicht zurück und behält c3 im Auge.
+On prend tout le centre pendant que les Noirs perdaient du temps.	Wir nehmen das ganze Zentrum, während Schwarz Zeit verloren hat.
+Roquez, puis amenez la dame en b3 contre f7 et le fou en a3 pour gêner le roque noir.	Rochieren Sie, dann Dame nach b3 gegen f7 und Läufer nach a3, um die schwarze Rochade zu stören.
+Vous avez un pion de moins : jouez vite. Si les Noirs finissent leur développement, ils seront mieux.	Sie haben einen Bauern weniger: Spielen Sie schnell. Beendet Schwarz seine Entwicklung, steht es besser.
+Gambit dame refusé	Abgelehntes Damengambit
+On met la pression sur d5 avec le pion c, le cavalier et le fou. Un jeu solide et logique.	Wir üben mit c-Bauer, Springer und Läufer Druck auf d5 aus. Solides, logisches Spiel.
+Le pion prend le centre, déjà défendu par la dame.	Der Bauer nimmt das Zentrum, schon von der Dame gedeckt.
+Les Noirs bloquent le centre.	Schwarz blockiert das Zentrum.
+On attaque d5. Ce pion n'est pas vraiment perdu s'il est pris.	Wir greifen d5 an. Dieser Bauer ist nicht wirklich verloren, wenn er geschlagen wird.
+Les Noirs défendent d5, mais leur fou c8 reste enfermé.	Schwarz deckt d5, aber der Läufer c8 bleibt eingesperrt.
+Le cavalier ajoute un attaquant sur d5.	Der Springer ist ein weiterer Angreifer auf d5.
+Le cavalier ajoute un défenseur à d5.	Der Springer ist ein weiterer Verteidiger von d5.
+Le fou cloue ce défenseur devant la dame.	Der Läufer fesselt diesen Verteidiger vor der Dame.
+Le fou noir supprime le clouage.	Der schwarze Läufer hebt die Fesselung auf.
+On protège c4 et d4 et on ouvre la route du fou f1.	Wir decken c4 und d4 und öffnen den Weg für den Läufer f1.
+Les Noirs mettent leur roi à l'abri.	Schwarz bringt seinen König in Sicherheit.
+Le dernier cavalier sort et surveille e5.	Der letzte Springer kommt heraus und bewacht e5.
+Tour en c1, fou en d3, roque. Ensuite, échangez en d5 et avancez vos pions de l'aile dame, ou poussez e4.	Turm nach c1, Läufer nach d3, Rochade. Dann auf d5 tauschen und die Bauern am Damenflügel vorrücken oder e4 spielen.
+Si le cavalier noir va en d7 au lieu de Fe7, ne prenez pas deux fois en d5 : un échec en b4 vous coûterait une pièce.	Geht der schwarze Springer nach d7 statt der Läufer nach e7, schlagen Sie nicht zweimal auf d5: Ein Schach auf b4 würde Sie eine Figur kosten.
+Gambit dame accepté	Angenommenes Damengambit
+Les Noirs prennent le pion c4, mais on le récupère en sortant le fou. On garde un beau centre.	Schwarz nimmt den Bauern c4, aber wir holen ihn mit dem Läufer zurück. Uns bleibt ein schönes Zentrum.
+Les Noirs l'arrêtent.	Schwarz hält ihn auf.
+On propose le pion c pour éloigner d5 du centre.	Wir bieten den c-Bauern an, um d5 aus dem Zentrum zu locken.
+Les Noirs acceptent et abandonnent un peu le centre.	Schwarz nimmt an und gibt das Zentrum etwas auf.
+Le cavalier empêche les Noirs de pousser e5.	Der Springer verhindert den Vorstoß e5.
+Les Noirs surveillent e4.	Schwarz bewacht e4.
+Le fou f1 attaque maintenant le pion c4.	Der Läufer f1 greift jetzt den Bauern c4 an.
+Les Noirs préparent leur développement et rendent le pion.	Schwarz bereitet die Entwicklung vor und gibt den Bauern zurück.
+Le pion est récupéré, avec un fou bien placé.	Der Bauer ist zurückgewonnen, mit gut stehendem Läufer.
+Les Noirs attaquent d4 pour ne pas vous laisser le centre.	Schwarz greift d4 an, um Ihnen das Zentrum nicht zu überlassen.
+Le roi est en sécurité et la tour va rejoindre le centre.	Der König ist sicher und der Turm kommt bald ins Zentrum.
+Dame en e2, tour en d1, puis poussez e4 pour ouvrir le jeu à vos pièces actives.	Dame nach e2, Turm nach d1, dann e4, um das Spiel für Ihre aktiven Figuren zu öffnen.
+Si les Noirs veulent garder leur pion avec b5, attaquez avec a4 : leur chaîne s'écroule.	Will Schwarz den Bauern mit b5 behalten, greifen Sie mit a4 an: Die Kette bricht zusammen.
+Système de Londres	Londoner System
+Toujours le même schéma, quoi que jouent les Noirs : fou en f4, pions en c3, d4 et e3. Idéal pour débuter.	Immer der gleiche Aufbau, egal was Schwarz spielt: Läufer auf f4, Bauern auf c3, d4 und e3. Ideal für den Anfang.
+Le fou sort tout de suite, avant que e3 ne l'enferme.	Der Läufer kommt sofort heraus, bevor e3 ihn einsperrt.
+Les Noirs se développent.	Schwarz entwickelt sich.
+Le pion soutient d4 et ouvre la route de l'autre fou.	Der Bauer stützt d4 und öffnet den Weg für den anderen Läufer.
+Les Noirs préparent la sortie de leur fou.	Schwarz bereitet die Entwicklung des Läufers vor.
+Le cavalier contrôle e5, votre future case forte.	Der Springer kontrolliert e5, Ihr künftiges starkes Feld.
+Les Noirs proposent d'échanger votre bon fou.	Schwarz bietet den Tausch Ihres guten Läufers an.
+Le fou recule : s'il est pris, le pion h ouvrira une colonne à votre tour.	Der Läufer weicht zurück: Wird er geschlagen, öffnet der h-Bauer Ihrem Turm eine Linie.
+Les Noirs roquent.	Schwarz rochiert.
+Le fou vise h7, devant le roi noir.	Der Läufer zielt auf h7 vor dem schwarzen König.
+Les Noirs attaquent le centre.	Schwarz greift das Zentrum an.
+Le triangle c3-d4-e3 est complet : le centre est solide.	Das Dreieck c3-d4-e3 ist fertig: Das Zentrum ist stabil.
+Cavalier b1 en d2, puis l'autre cavalier en e5 et le pion en f4 : une attaque simple sur le roi.	Springer b1 nach d2, der andere Springer nach e5 und der Bauer nach f4: ein einfacher Königsangriff.
+Le départ du fou laisse b2 sans défense. Si la dame noire vient en b6, répondez dame en b3.	Ohne den Läufer ist b2 ungedeckt. Kommt die schwarze Dame nach b6, antworten Sie mit Dame nach b3.
+Partie catalane	Katalanische Partie
+Le fou en g2 pèse sur toute la grande diagonale, jusqu'à b7 et a8. La pression dure toute la partie.	Der Läufer auf g2 drückt auf die ganze lange Diagonale bis b7 und a8. Der Druck hält die ganze Partie an.
+Les Noirs contrôlent e4 sans avancer de pion.	Schwarz kontrolliert e4, ohne einen Bauern vorzurücken.
+On gagne de l'espace et on surveille d5.	Wir gewinnen Raum und bewachen d5.
+Les Noirs préparent d5 et la sortie du fou.	Schwarz bereitet d5 und die Entwicklung des Läufers vor.
+On prépare le fou en g2 : c'est la marque de la catalane.	Wir bereiten Läufer nach g2 vor: das Markenzeichen der Katalanischen Partie.
+Les Noirs prennent le centre et ferment la diagonale.	Schwarz nimmt das Zentrum und schließt die Diagonale.
+Le fou s'installe sur sa grande diagonale.	Der Läufer setzt sich auf seine lange Diagonale.
+Les Noirs prennent c4, mais rouvrent la diagonale du fou.	Schwarz schlägt c4, öffnet aber wieder die Diagonale des Läufers.
+On se développe d'abord. Le pion c4 sera repris plus tard.	Zuerst die Entwicklung. Der Bauer c4 wird später zurückgeholt.
+Roquez, puis récupérez c4 avec la dame, en a4 ou c2, ou avec le cavalier en e5. Visez ensuite b7.	Rochieren Sie und holen Sie c4 zurück: mit der Dame auf a4 oder c2 oder dem Springer auf e5. Zielen Sie dann auf b7.
+Ne laissez pas les Noirs s'installer avec b5 : attaquez ce pion avec a4 ou le cavalier e5.	Lassen Sie Schwarz nicht mit b5 Fuß fassen: Greifen Sie den Bauern mit a4 oder dem Springer auf e5 an.
+Ouverture anglaise	Englische Eröffnung
+On contrôle le centre depuis le côté, surtout la case d5, avec le pion c, le cavalier et le fou.	Wir kontrollieren das Zentrum von der Seite, vor allem d5, mit c-Bauer, Springer und Läufer.
+Le pion c contrôle d5 sans se montrer au centre.	Der c-Bauer kontrolliert d5, ohne sich im Zentrum zu zeigen.
+Les Noirs occupent le centre.	Schwarz besetzt das Zentrum.
+Le cavalier renforce le contrôle de d5.	Der Springer verstärkt die Kontrolle über d5.
+Les Noirs se développent et regardent aussi d5.	Schwarz entwickelt sich und schaut auch auf d5.
+On prépare le fou en g2, qui visera d5 lui aussi.	Wir bereiten Läufer nach g2 vor, der ebenfalls auf d5 zielt.
+Les Noirs ouvrent le centre.	Schwarz öffnet das Zentrum.
+On échange un pion du côté contre un pion du centre.	Wir tauschen einen Seitenbauern gegen einen Zentrumsbauern.
+Le cavalier reprend au centre.	Der Springer schlägt im Zentrum zurück.
+Le fou attaque le cavalier d5 : les Noirs doivent réagir.	Der Läufer greift den Springer d5 an: Schwarz muss reagieren.
+Roquez, puis jouez d3, la tour en b1 et le pion en b4 : l'attaque se fait à l'aile dame.	Rochieren Sie, dann d3, Turm nach b1 und Bauer nach b4: Der Angriff läuft am Damenflügel.
+Avant de roquer, surveillez la poussée noire e4 : votre cavalier f3 doit garder une bonne case de repli.	Achten Sie vor der Rochade auf den schwarzen Vorstoß e4: Ihr Springer f3 braucht ein gutes Rückzugsfeld.
+Ouverture Réti	Réti-Eröffnung
+On laisse les Noirs prendre le centre, puis on l'attaque de loin avec le pion c et le fou g2.	Wir überlassen Schwarz das Zentrum und greifen es aus der Ferne an, mit dem c-Bauern und dem Läufer g2.
+Le cavalier contrôle e5 et d4 : aucun pion n'est encore engagé.	Der Springer kontrolliert e5 und d4: Noch ist kein Bauer festgelegt.
+Les Noirs prennent le centre.	Schwarz nimmt das Zentrum.
+On attaque aussitôt d5 par le côté.	Wir greifen d5 sofort von der Seite an.
+Les Noirs défendent leur pion.	Schwarz deckt den Bauern.
+On prépare le fou en g2.	Wir bereiten Läufer nach g2 vor.
+Les Noirs développent un cavalier et soutiennent d5.	Schwarz entwickelt einen Springer und stützt d5.
+Le fou vise d5 à travers le cavalier f3.	Der Läufer zielt durch den Springer f3 auf d5.
+Les Noirs préparent le roque.	Schwarz bereitet die Rochade vor.
+Le roi est à l'abri en cinq coups.	Der König ist nach fünf Zügen in Sicherheit.
+Les Noirs roquent aussi.	Auch Schwarz rochiert.
+Jouez b3 et le fou en b2 : vos deux fous croisent leurs regards sur le centre. Puis poussez d4 ou d3.	Spielen Sie b3 und Läufer nach b2: Ihre beiden Läufer kreuzen ihre Blicke über dem Zentrum. Dann d4 oder d3.
+Si les Noirs prennent en c4, ne vous pressez pas : dame en a4 ou cavalier en a3 récupèrent le pion.	Schlägt Schwarz auf c4, keine Eile: Dame nach a4 oder Springer nach a3 holt den Bauern zurück.
+Sicilienne Najdorf	Sizilianisch, Najdorf
+On échange un pion du côté contre un pion du centre, puis a6 prépare e5 ou b5. Très combatif.	Wir tauschen einen Seitenbauern gegen einen Zentrumsbauern, dann bereitet a6 e5 oder b5 vor. Sehr kämpferisch.
+Les Blancs prennent le centre.	Weiß nimmt das Zentrum.
+La sicilienne : on contrôle d4 depuis le côté.	Sizilianisch: Wir kontrollieren d4 von der Seite.
+Les Blancs préparent d4.	Weiß bereitet d4 vor.
+Le pion contrôle e5 et ouvre la route du fou c8.	Der Bauer kontrolliert e5 und öffnet den Weg für den Läufer c8.
+Les Blancs ouvrent le centre.	Weiß öffnet das Zentrum.
+On échange le pion c contre un pion central : une bonne affaire.	Wir tauschen den c-Bauern gegen einen Zentrumsbauern: ein gutes Geschäft.
+Le cavalier reprend, au milieu de l'échiquier.	Der Springer schlägt zurück, mitten auf dem Brett.
+On sort un cavalier en attaquant e4.	Wir bringen einen Springer heraus und greifen e4 an.
+Les Blancs défendent e4.	Weiß deckt e4.
+Le coup de Najdorf : plus aucune pièce blanche ne peut venir en b5.	Der Najdorf-Zug: Keine weiße Figur kommt mehr nach b5.
+Poussez e5 ou e6, puis b5 et le fou en b7. Votre tour en c8 profitera de la colonne c ouverte.	Spielen Sie e5 oder e6, dann b5 und Läufer nach b7. Ihr Turm auf c8 nutzt die offene c-Linie.
+Votre roi reste longtemps au centre : contre le fou en g5 et le pion f4, développez-vous avant d'attaquer.	Ihr König bleibt lange im Zentrum: Gegen Läufer auf g5 und Bauer f4 erst entwickeln, dann angreifen.
+Sicilienne dragon	Sizilianisch, Drachen
+Le fou en g7 domine la grande diagonale. Les rois roquent souvent de côtés opposés : course à l'attaque !	Der Läufer auf g7 beherrscht die lange Diagonale. Oft wird auf verschiedene Seiten rochiert: ein Wettlauf der Angriffe!
+On contrôle d4 depuis le côté.	Wir kontrollieren d4 von der Seite.
+On contrôle e5 et on libère le fou c8.	Wir kontrollieren e5 und befreien den Läufer c8.
+On échange contre un pion central.	Wir tauschen gegen einen Zentrumsbauern.
+Le cavalier reprend.	Der Springer schlägt zurück.
+On attaque e4 en développant.	Wir greifen e4 mit Entwicklung an.
+On prépare le fou en g7 : le dragon apparaît.	Wir bereiten Läufer nach g7 vor: Der Drache erscheint.
+Les Blancs visent h6 et soutiennent d4.	Weiß zielt auf h6 und stützt d4.
+Le fou prend la grande diagonale, vers d4 et b2.	Der Läufer nimmt die lange Diagonale Richtung d4 und b2.
+Les Blancs protègent e4 et interdisent g4 au cavalier.	Weiß deckt e4 und nimmt dem Springer das Feld g4.
+Le roi se met à l'abri derrière son fou.	Der König geht hinter seinem Läufer in Deckung.
+La dame et le fou veulent échanger votre fou en h6.	Dame und Läufer wollen Ihren Läufer auf h6 tauschen.
+Le cavalier attaque d4 : toutes vos pièces sont actives.	Der Springer greift d4 an: Alle Ihre Figuren sind aktiv.
+Fou en d7, tour en c8, cavalier en e5 puis c4 : attaquez sur la colonne c pendant que les Blancs poussent h4.	Läufer nach d7, Turm nach c8, Springer nach e5 und c4: Greifen Sie auf der c-Linie an, während Weiß h4 spielt.
+Ne jouez pas le cavalier en g4 dès que le fou arrive en e3 : un échec en b5 vous ferait perdre du matériel.	Spielen Sie den Springer nicht nach g4, sobald der Läufer auf e3 steht: Ein Schach auf b5 würde Material kosten.
+Défense française	Französische Verteidigung
+On construit une chaîne de pions solide, puis on attaque le centre blanc avec c5 et f6.	Wir bauen eine solide Bauernkette und greifen dann das weiße Zentrum mit c5 und f6 an.
+On prépare d5, bien soutenu.	Wir bereiten d5 gut gestützt vor.
+Les Blancs occupent tout le centre.	Weiß besetzt das ganze Zentrum.
+On attaque e4 tout de suite.	Wir greifen e4 sofort an.
+Le cavalier défend e4.	Der Springer deckt e4.
+Un deuxième attaquant sur e4.	Ein zweiter Angreifer auf e4.
+Le fou cloue votre cavalier devant la dame.	Der Läufer fesselt Ihren Springer vor der Dame.
+Votre fou supprime le clouage.	Ihr Läufer hebt die Fesselung auf.
+Le pion avance et chasse le cavalier. Le centre se ferme.	Der Bauer rückt vor und vertreibt den Springer. Das Zentrum schließt sich.
+Le cavalier recule en d7, d'où il soutiendra c5.	Der Springer geht nach d7 zurück, von wo er c5 unterstützt.
+Les Blancs échangent les fous.	Weiß tauscht die Läufer.
+La dame reprend. Un échange qui vous donne un peu d'air.	Die Dame schlägt zurück. Der Tausch verschafft Ihnen etwas Luft.
+Les Blancs renforcent leur pion e5.	Weiß stärkt den Bauern e5.
+Le roi se met à l'abri avant de frapper au centre.	Der König geht in Deckung, bevor wir im Zentrum zuschlagen.
+Poussez c5 contre d4, amenez le cavalier en c6, puis f6 contre e5 : la chaîne blanche se fissure.	Spielen Sie c5 gegen d4, Springer nach c6, dann f6 gegen e5: Die weiße Kette bekommt Risse.
+Votre fou c8 est enfermé par e6. Pensez à lui trouver une case, par b6 ou d7, sinon il ne jouera jamais.	Ihr Läufer c8 ist durch e6 eingesperrt. Suchen Sie ihm ein Feld über b6 oder d7, sonst spielt er nie mit.
+Défense Caro-Kann	Caro-Kann-Verteidigung
+Aussi solide que la française, mais le fou c8 sort avant d'être enfermé. Très sûr pour débuter.	So solide wie Französisch, aber der Läufer c8 kommt heraus, bevor er eingesperrt wird. Sehr sicher für den Anfang.
+On prépare d5 en le soutenant avec le pion c.	Wir bereiten d5 vor und stützen es mit dem c-Bauern.
+Les Blancs occupent le centre.	Weiß besetzt das Zentrum.
+On attaque e4.	Wir greifen e4 an.
+On échange pour simplifier le centre.	Wir tauschen, um das Zentrum zu vereinfachen.
+Le fou sort en attaquant le cavalier : c'est l'atout de la Caro-Kann.	Der Läufer kommt mit Angriff auf den Springer heraus: der Trumpf von Caro-Kann.
+Le cavalier attaque votre fou.	Der Springer greift Ihren Läufer an.
+Le fou recule et reste actif.	Der Läufer weicht zurück und bleibt aktiv.
+Les Blancs menacent h5, qui enfermerait le fou.	Weiß droht h5, was den Läufer einsperren würde.
+On donne au fou la case de fuite h7.	Wir geben dem Läufer das Fluchtfeld h7.
+Jouez e6, le cavalier b8 en d7, l'autre en f6, puis roquez. Votre position n'a aucune faiblesse.	Spielen Sie e6, Springer b8 nach d7, den anderen nach f6, dann Rochade. Ihre Stellung hat keine Schwächen.
+N'oubliez jamais h6 après h4 : sinon le pion en h5 capture votre fou, qui n'a plus de case.	Vergessen Sie nach h4 nie h6: Sonst schlägt der Bauer auf h5 Ihren Läufer, der kein Feld mehr hat.
+Défense scandinave	Skandinavische Verteidigung
+On conteste e4 dès le premier coup. Peu de théorie à retenir et toujours le même plan.	Wir bekämpfen e4 vom ersten Zug an. Wenig Theorie und immer der gleiche Plan.
+On attaque ce pion immédiatement.	Wir greifen diesen Bauern sofort an.
+Les Blancs prennent.	Weiß schlägt.
+La dame reprend le pion.	Die Dame schlägt den Bauern zurück.
+Le cavalier sort en attaquant la dame.	Der Springer kommt mit Angriff auf die Dame heraus.
+La dame va en a5, où elle est active et en sécurité.	Die Dame geht nach a5, wo sie aktiv und sicher steht.
+On se développe et on contrôle e4 et d5.	Wir entwickeln uns und kontrollieren e4 und d5.
+Les Blancs se développent.	Weiß entwickelt sich.
+Le pion contrôle d5 et ouvre une retraite à la dame, par c7.	Der Bauer kontrolliert d5 und öffnet der Dame einen Rückzug über c7.
+Sortez le fou en f5 ou g4 AVANT de jouer e6, puis le cavalier en d7 et roquez.	Bringen Sie den Läufer nach f5 oder g4, BEVOR Sie e6 spielen, dann Springer nach d7 und Rochade.
+Attention au fou blanc en d2 : si le cavalier c3 bouge ensuite, votre dame est attaquée. Gardez c7 libre.	Vorsicht vor dem weißen Läufer auf d2: Zieht dann der Springer c3, ist Ihre Dame angegriffen. Halten Sie c7 frei.
+Défense russe (Petrov)	Russische Verteidigung (Petrow)
+Au lieu de défendre e5, on attaque e4. La position devient symétrique et très solide.	Statt e5 zu decken, greifen wir e4 an. Die Stellung wird symmetrisch und sehr solide.
+On répond au centre.	Wir antworten im Zentrum.
+Les Blancs attaquent e5.	Weiß greift e5 an.
+On ne défend pas : on attaque e4 en retour.	Wir decken nicht: Wir greifen im Gegenzug e4 an.
+Les Blancs prennent le pion.	Weiß nimmt den Bauern.
+On chasse d'abord le cavalier : l'ordre des coups est essentiel.	Zuerst vertreiben wir den Springer: Die Zugfolge ist entscheidend.
+Le cavalier recule.	Der Springer weicht zurück.
+Maintenant, on reprend le pion sans danger.	Jetzt holen wir den Bauern gefahrlos zurück.
+Le pion soutient votre cavalier au centre.	Der Bauer stützt Ihren Springer im Zentrum.
+Fou en d6, roque, cavalier en c6 : développez-vous simplement et défendez votre cavalier e4.	Läufer nach d6, Rochade, Springer nach c6: Entwickeln Sie sich einfach und decken Sie Ihren Springer e4.
+Ne prenez pas e4 avant d6 ! La dame en e2 attaque le cavalier et, s'il s'en va, le cavalier en c6 gagne votre dame.	Schlagen Sie e4 nicht vor d6! Die Dame auf e2 greift den Springer an, und zieht er weg, gewinnt der Springer auf c6 Ihre Dame.
+Défense des deux cavaliers	Zweispringerspiel
+Contre l'attaque du cavalier en g5, on donne un pion pour sortir ses pièces plus vite.	Gegen den Angriff des Springers auf g5 geben wir einen Bauern für schnellere Entwicklung.
+On défend e5.	Wir decken e5.
+On attaque e4 au lieu de défendre passivement.	Wir greifen e4 an, statt passiv zu verteidigen.
+Le cavalier et le fou attaquent f7 ensemble.	Springer und Läufer greifen gemeinsam f7 an.
+Le seul bon moyen : couper la diagonale du fou.	Das einzig gute Mittel: die Diagonale des Läufers unterbrechen.
+On attaque le fou c4 au lieu de reprendre.	Wir greifen den Läufer c4 an, statt zurückzuschlagen.
+Les Blancs donnent échec pour garder leur pion.	Weiß gibt Schach, um den Bauern zu behalten.
+On pare l'échec en ouvrant le jeu.	Wir parieren das Schach und öffnen das Spiel.
+Les Blancs prennent un deuxième pion.	Weiß nimmt einen zweiten Bauern.
+On reprend en attaquant encore le fou.	Wir schlagen zurück und greifen den Läufer erneut an.
+Chassez le cavalier g5 avec h6, puis le fou en d6 et roquez : votre avance vaut bien un pion.	Vertreiben Sie den Springer g5 mit h6, dann Läufer nach d6 und Rochade: Ihr Vorsprung ist einen Bauern wert.
+Après la prise en d5, ne reprenez pas avec le cavalier : le sacrifice en f7 attire votre roi au centre.	Schlagen Sie auf d5 nicht mit dem Springer zurück: Das Opfer auf f7 zieht Ihren König ins Zentrum.
+Défense est-indienne	Königsindische Verteidigung
+On laisse le centre aux Blancs, on met son roi à l'abri, puis on attaque avec e5 et f5.	Wir überlassen Weiß das Zentrum, sichern den König und greifen dann mit e5 und f5 an.
+On empêche d'abord e4.	Zuerst verhindern wir e4.
+Les Blancs gagnent de l'espace.	Weiß gewinnt Raum.
+On prépare le fou en g7.	Wir bereiten Läufer nach g7 vor.
+Les Blancs préparent e4.	Weiß bereitet e4 vor.
+Le fou vise le centre de loin.	Der Läufer zielt aus der Ferne aufs Zentrum.
+Les Blancs ont maintenant trois pions au centre.	Weiß hat jetzt drei Bauern im Zentrum.
+On empêche e5 et on prépare la riposte.	Wir verhindern e5 und bereiten den Gegenschlag vor.
+Le roi est en sécurité, on peut ouvrir les hostilités.	Der König ist sicher, der Kampf kann beginnen.
+Les Blancs préparent leur roque.	Weiß bereitet die Rochade vor.
+La riposte : on attaque d4.	Der Gegenschlag: Wir greifen d4 an.
+Les Blancs roquent.	Weiß rochiert.
+Le cavalier ajoute de la pression sur d4 : les Blancs doivent se décider.	Der Springer erhöht den Druck auf d4: Weiß muss sich entscheiden.
+Si les Blancs poussent d5, cavalier en e7, l'autre en d7, puis f5 et une attaque directe sur le roi.	Spielt Weiß d5, Springer nach e7, der andere nach d7, dann f5 und direkter Königsangriff.
+Votre attaque doit aller vite : à l'aile dame, les Blancs percent avec c5. Ne jouez pas sans plan.	Ihr Angriff muss schnell sein: Am Damenflügel bricht Weiß mit c5 durch. Spielen Sie nicht ohne Plan.
+Défense nimzo-indienne	Nimzowitsch-Indische Verteidigung
+On cloue le cavalier c3 pour empêcher e4, prêt à échanger le fou contre lui pour abîmer les pions blancs.	Wir fesseln den Springer c3 gegen e4 und sind bereit, ihn gegen den Läufer zu tauschen, um die weißen Bauern zu schwächen.
+On contrôle e4.	Wir kontrollieren e4.
+On ouvre la route du fou.	Wir öffnen den Weg für den Läufer.
+Les Blancs veulent jouer e4.	Weiß will e4 spielen.
+Le fou cloue le cavalier : e4 n'est plus soutenu.	Der Läufer fesselt den Springer: e4 ist nicht mehr gestützt.
+Les Blancs se développent calmement.	Weiß entwickelt sich ruhig.
+Le roi se met à l'abri.	Der König geht in Deckung.
+Le fou vise h7 et prépare le roque blanc.	Der Läufer zielt auf h7 und bereitet die weiße Rochade vor.
+On prend sa part du centre.	Wir nehmen uns unseren Teil des Zentrums.
+Poussez c5 pour attaquer d4, sortez le cavalier en c6, ou b6 et le fou en b7 pour tenir e4.	Spielen Sie c5 gegen d4, Springer nach c6, oder b6 und Läufer nach b7, um e4 zu halten.
+Ne donnez pas votre fou contre le cavalier sans raison : faites-le si cela double les pions en c3.	Geben Sie Ihren Läufer nicht grundlos für den Springer: nur, wenn es die Bauern auf c3 verdoppelt.
+Défense slave	Slawische Verteidigung
+Le pion c6 soutient d5 sans enfermer le fou c8. Solide et facile à comprendre.	Der Bauer c6 stützt d5, ohne den Läufer c8 einzusperren. Solide und leicht zu verstehen.
+On bloque le centre.	Wir blockieren das Zentrum.
+Les Blancs attaquent d5.	Weiß greift d5 an.
+On défend d5, et le fou c8 garde sa diagonale.	Wir decken d5, und der Läufer c8 behält seine Diagonale.
+On défend encore d5.	Wir decken d5 noch einmal.
+Un attaquant de plus sur d5.	Ein weiterer Angreifer auf d5.
+On prend c4 au bon moment : b5 le défendrait.	Wir schlagen c4 im richtigen Moment: b5 würde ihn decken.
+Les Blancs empêchent b5 pour récupérer leur pion.	Weiß verhindert b5, um den Bauern zurückzuholen.
+Le fou sort sur une belle case et contrôle e4.	Der Läufer kommt auf ein schönes Feld und kontrolliert e4.
+Jouez e6, le fou en b4, puis roquez. Vos pièces surveillent la case e4.	Spielen Sie e6, Läufer nach b4, dann Rochade. Ihre Figuren bewachen das Feld e4.
+N'essayez pas de garder le pion c4 à tout prix : rendez-le et finissez votre développement.	Halten Sie den Bauern c4 nicht um jeden Preis: Geben Sie ihn zurück und beenden Sie Ihre Entwicklung.
+Défense Grünfeld	Grünfeld-Verteidigung
+On laisse les Blancs bâtir un grand centre, puis on le bombarde avec le fou g7 et le pion c5.	Wir lassen Weiß ein großes Zentrum bauen und beschießen es dann mit dem Läufer g7 und dem Bauern c5.
+On frappe au centre avant qu'il ne soit trop fort.	Wir schlagen im Zentrum zu, bevor es zu stark wird.
+Les Blancs chassent le cavalier et prennent le centre.	Weiß vertreibt den Springer und nimmt das Zentrum.
+On échange pour ne pas perdre de temps.	Wir tauschen, um keine Zeit zu verlieren.
+Le pion reprend et soutient d4.	Der Bauer schlägt zurück und stützt d4.
+Le fou vise d4 : le centre blanc devient une cible.	Der Läufer zielt auf d4: Das weiße Zentrum wird zur Zielscheibe.
+Poussez c5, cavalier en c6, fou en g4 : tout attaque d4. La tour en d8 finira le travail.	Spielen Sie c5, Springer nach c6, Läufer nach g4: Alles greift d4 an. Der Turm auf d8 erledigt den Rest.
+Si vous n'attaquez pas vite le centre, ses pions avanceront et vous écraseront.	Greifen Sie das Zentrum nicht schnell an, rücken seine Bauern vor und erdrücken Sie.
+Défense hollandaise	Holländische Verteidigung
+Le pion f5 contrôle e4 et annonce une attaque sur le roi blanc. Ambitieux dès le premier coup.	Der Bauer f5 kontrolliert e4 und kündigt einen Angriff auf den weißen König an. Ehrgeizig vom ersten Zug an.
+On contrôle e4 avec le pion f, pour jouer à l'aile roi.	Wir kontrollieren e4 mit dem f-Bauern, um am Königsflügel zu spielen.
+Les Blancs préparent leur fou en g2.	Weiß bereitet Läufer nach g2 vor.
+Le cavalier renforce le contrôle de e4.	Der Springer verstärkt die Kontrolle über e4.
+Le fou prend la grande diagonale.	Der Läufer nimmt die lange Diagonale.
+On prépare notre fou en g7.	Wir bereiten unseren Läufer nach g7 vor.
+Les deux fous se font face de loin.	Die beiden Läufer stehen sich aus der Ferne gegenüber.
+Le roi est à l'abri : place à l'attaque.	Der König ist sicher: Zeit für den Angriff.
+Jouez d6 puis la dame en e8 pour préparer e5. Ensuite, avancez vos pions f et g contre le roi blanc.	Spielen Sie d6, dann Dame nach e8, um e5 vorzubereiten. Danach rücken f- und g-Bauer gegen den weißen König vor.
+f5 affaiblit la diagonale qui mène à g8 : surveillez les échecs de la dame ou du fou sur cette ligne.	f5 schwächt die Diagonale nach g8: Achten Sie auf Schachs von Dame oder Läufer auf dieser Linie.

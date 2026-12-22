@@ -1,0 +1,68 @@
+#pragma once
+
+#include "game_record.hpp"
+
+#include <memory>
+#include <string>
+
+class Screen;
+struct Lesson;
+struct Course;
+struct PracticeStudy;
+class App;
+struct Puzzle;
+
+struct GameSetup {
+    bool bot = true;
+    chess::Color human = chess::Color::White;  // à deux : couleur du joueur 1
+    bool randomSide = false;                   // nouveau tirage à chaque partie
+    std::string opponent;  // clé du bot
+    bool autoRotate = false;
+    bool twoPads = false;   // à deux : chacun sa manette
+    bool training = false;  // bilan en direct, menaces, pré-coups
+    chess::Position start = chess::initialPosition();
+};
+
+// Partie terminée à analyser.
+struct ReviewSetup {
+    struct Player {
+        std::string name, detail, bot;
+    };
+    GameRecord record;
+    Player white, black;
+    std::string outcome;
+    bool flipped = false;
+};
+
+enum class PuzzleSource { Local, ChessComDaily, ChessComRandom, LichessDaily, Lichess };
+
+// 0 blancs, 1 noirs ; tout autre choix est tiré au sort.
+void chooseSide(App& app, GameSetup& setup, int side);
+void randomBot(App& app);  // un autre bot que l'actuel
+std::unique_ptr<Screen> makeHomeScreen();
+std::unique_ptr<Screen> makeBotsScreen();
+std::unique_ptr<Screen> makeHotseatScreen();
+std::unique_ptr<Screen> makeTrainingScreen();
+std::unique_ptr<Screen> makeCoursesScreen();
+std::unique_ptr<Screen> makeStudiesScreen();  // exercices de Lichess
+std::unique_ptr<Screen> makePracticeScreen(const PracticeStudy& study);
+std::unique_ptr<Screen> makeCourseScreen(const Course& course);
+std::unique_ptr<Screen> makeReviewScreen(ReviewSetup setup);
+std::unique_ptr<Screen> makeGameScreen(const GameSetup& setup);
+std::unique_ptr<Screen> makePuzzlesScreen();
+std::unique_ptr<Screen> makePathScreen();
+std::unique_ptr<Screen> makeLevelScreen(int level);  // cinq problèmes du parcours
+// Médaille d'un rang du parcours.
+void medal(App& app, int rank, int x, int y, int radius, bool open);
+std::unique_ptr<Screen> makePuzzleScreen(PuzzleSource source, const std::string& theme);
+std::unique_ptr<Screen> makeLessonScreen(const Lesson& lesson);
+std::unique_ptr<Screen> makeOpeningsScreen();
+// Visite guidée d'une leçon, coup par coup.
+std::unique_ptr<Screen> makeGuideScreen(const Lesson& lesson);
+// Part de la position donnée de la leçon, ou du début sans leçon.
+std::unique_ptr<Screen> makeExplorerScreen(const Lesson* lesson, std::size_t ply = 0);
+std::unique_ptr<Screen> makeChessComScreen();
+std::unique_ptr<Screen> makeLichessScreen();
+std::unique_ptr<Screen> makeOnlineGameScreen();
+std::unique_ptr<Screen> makeSettingsScreen();
+std::unique_ptr<Screen> makeAppearanceScreen();

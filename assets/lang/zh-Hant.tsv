@@ -1,0 +1,1389 @@
+Son indisponible	聲音不可用
+Réseau indisponible	網路不可用
+Clavier indisponible	鍵盤不可用
+Annuler	取消
+Valider	確定
+Son illisible : {0}.	無法讀取聲音：{0}。
+Promouvoir en	升變為
+janvier	1月
+février	2月
+mars	3月
+avril	4月
+mai	5月
+juin	6月
+juillet	7月
+août	8月
+septembre	9月
+octobre	10月
+novembre	11月
+décembre	12月
+Rapide	快棋
+Différé	每日棋
+Problèmes	棋題
+Problème chess.com	chess.com棋題
+Victoire	勝
+Échec et mat	將殺
+Abandon	認輸
+Temps écoulé	超時
+Partie quittée	離開對局
+Défaite	負
+Nulle par accord	協議和棋
+Répétition	重復局面
+Pat	逼和
+Matériel insuffisant	子力不足
+Règle des 50 coups	50回合規則
+Temps / matériel insuffisant	超時／子力不足
+Différé, {0} j/coup	每日棋，每步{0}天
+{0} min	{0}分鐘
+{0} s	{0}秒
+{0} {1}	{0}{1}
+Introuvable sur chess.com	在chess.com上找不到
+Trop de requêtes, réessayez dans une minute	請求過多，請一分鐘後重試
+chess.com a répondu par une erreur {0}	chess.com返回錯誤{0}
+Réponse de chess.com illisible	無法讀取chess.com的回覆
+Ce problème chess.com est illisible	無法讀取這道chess.com棋題
+Image illisible : {0}	無法讀取圖片：{0}
+Le serveur ne répond pas	伺服器沒有響應
+Connexion impossible ({0})	無法連線（{0}）
+{0} j/coup	每步{0}天
+illimité	不限時
+Limite de requêtes Lichess atteinte. Attendez une minute.	已達到Lichess請求上限。請等待一分鐘。
+Connexion Lichess refusée ou expirée. Reconnectez-vous.	Lichess登入被拒絕或已過期。請重新登入。
+Accès refusé : le jeton doit avoir la permission board:play.	存取被拒絕：權杖需要board:play權限。
+Connexion à Lichess impossible : {0}	無法連線Lichess：{0}
+Connexion à Lichess impossible.	無法連線Lichess。
+Lichess a refusé la demande (HTTP {0}).	Lichess拒絕了請求（HTTP {0}）。
+Réseau indisponible.	網路不可用。
+Le jeton Lichess enregistré est invalide.	儲存的Lichess權杖無效。
+Lecture du jeton Lichess impossible.	無法讀取Lichess權杖。
+Connexion à Lichess...	正在連線Lichess...
+Ce jeton Lichess n'est pas valide.	此Lichess權杖無效。
+Vérification du jeton déjà en cours.	正在檢查權杖。
+Vérification du jeton Lichess...	正在檢查Lichess權杖...
+Vérification du jeton annulée.	已取消權杖檢查。
+Déconnecté de Lichess.	已退出Lichess。
+Déconnecté, mais le fichier du jeton n'a pas pu être supprimé.	已退出，但無法刪除權杖檔案。
+Erreur du client réseau Lichess.	Lichess網路客戶端錯誤。
+Pseudo Lichess invalide.	Lichess使用者名稱無效。
+Connectez-vous à Lichess pour chercher une partie.	請登入Lichess以尋找對局。
+Recherche par correspondance publiée sur Lichess ; elle y reste visible.	通訊棋邀請已發佈在Lichess上，並會繼續顯示。
+Recherche d'un adversaire : {0}	正在尋找對手：{0}
+Recherche annulée avant l'envoi.	已在發送前取消搜尋。
+Attente arrêtée, mais Lichess garde la recherche par correspondance active.	已停止等待，但Lichess仍保留通訊棋邀請。
+Recherche annulée.	已取消搜尋。
+Le coup n'a pas pu être envoyé.	無法發送這步棋。
+Connectez-vous d'abord à Lichess.	請先登入Lichess。
+Requête Lichess impossible.	Lichess請求失敗。
+Flux Lichess indisponible.	Lichess資料流不可用。
+Message Lichess illisible.	無法讀取Lichess消息。
+Défi reçu de {0}.	收到{0}的挑戰。
+Ce défi n'est plus disponible.	此挑戰已不可用。
+La partie commence.	對局開始。
+Partie terminée.	對局結束。
+Adversaire déconnecté. La partie continue.	對手已斷線。對局繼續。
+Adversaire reconnecté.	對手已重新連線。
+Jeton Lichess invalide ou expiré.	Lichess權杖無效或已過期。
+Jeton refusé ou permissions insuffisantes.	權杖被拒絕或權限不足。
+Jeton enregistré invalide ou expiré ; reconnectez-vous.	儲存的權杖無效或已過期，請重新登入。
+Le jeton enregistré n'a pas accès au compte.	儲存的權杖無法訪問帳號。
+Réponse de compte Lichess illisible.	無法讀取Lichess帳號資訊。
+Réponse Lichess sans nom d'utilisateur.	Lichess回覆中沒有使用者名稱。
+Connecté : {0}	已登入：{0}
+Défi envoyé.	挑戰已發送。
+Recherche par correspondance créée.	通訊棋邀請已建立。
+Jeton Lichess révoqué.	Lichess權杖已撤銷。
+La recherche s'est terminée sans adversaire.	搜尋結束，沒有找到對手。
+Limite de requêtes Lichess atteinte. Reconnexion dans une minute.	已達到Lichess請求上限。一分鐘後重新連線。
+Connexion interrompue, reconnexion automatique.	連線中斷，正在自動重連。
+Lichess injoignable pour vérifier le jeton : {0}	無法連線Lichess檢查權杖：{0}
+Création du dossier de réglages impossible.	無法建立設定資料夾。
+Enregistrement du jeton impossible.	無法儲存權杖。
+Protection du fichier du jeton impossible.	無法保護權杖檔案。
+rapide 10+0	快棋 10+0
+classique 30+0	慢棋 30+0
+correspondance	通訊棋
+Stockfish niveau {0}	Stockfish {0}級
+Anonyme	匿名
+Position de départ non prise en charge	不支持此起始局面
+Coup Lichess illisible	無法讀取Lichess走法
+Partie Lichess impossible à synchroniser (variante ?)	無法同步Lichess對局（變體？）
+Mise à jour Lichess incomplète	Lichess更新不完整
+Partie nulle	和棋
+Partie annulée	對局已取消
+échec et mat	將殺
+abandon	認輸
+pat	逼和
+temps écoulé	超時
+{0}, {1}	{0}，{1}
+{0} j	{0}天
+Adversaire	對手
+Partie Lichess en cours contre {0}	正在進行的Lichess對局，對手：{0}
+L'adversaire propose la nulle (X pour répondre)	對手提議和棋（按X回應）
+Fichier d'ouvertures introuvable	找不到開局檔案
+Fichier d'ouvertures vide	開局檔案為空
+Défense sicilienne	西西裡防禦
+Gambit dame	后翼棄兵
+Partie du pion dame	后兵開局
+Défense semi-slave	半斯拉夫防禦
+Défense Benoni	別諾尼防禦
+Défense néo-Grünfeld	新格林菲爾德防禦
+Défense ouest-indienne	新印度防禦
+Défense Alekhine	阿廖欣防禦
+Défense indienne	印度防禦
+Partie des quatre cavaliers	四馬開局
+Partie des trois cavaliers	三馬開局
+Ouverture Zukertort	祖克托特開局
+Défense Philidor	菲利多爾防禦
+Défense Nimzowitsch	尼姆佐維奇防禦
+Gambit viennois	維也納棄兵
+Partie du fou	象開局
+Défense moderne	現代防禦
+Partie du pion roi	王兵對局
+Ouverture du pion roi	王兵開局
+Ouverture du cavalier roi	王翼馬開局
+Ouverture Van Geet	範吉特開局
+Défense ptérodactyle	翼龍防禦
+Défense Pirc	皮爾茨防禦
+Ouverture Bird	伯德開局
+Défense Tarrasch	塔拉什防禦
+Ouverture polonaise	波蘭開局
+Défense polonaise	波蘭防禦
+Gambit Blackmar-Diemer	布萊克馬-迪默棄兵
+Défense bogo-indienne	波戈-印度防禦
+Attaque est-indienne	古印度進攻
+Ouverture hongroise	匈牙利開局
+Ouverture Grob	格羅布開局
+Attaque Nimzo-Larsen	尼姆佐-拉爾森進攻
+Partie du centre	中心開局
+Gambit letton	拉脫維亞棄兵
+Ouverture Ponziani	龐齊亞尼開局
+Défense vieille-indienne	舊印度防禦
+Défense du rat	老鼠防禦
+Attaque Trompowsky	特龍波夫斯基進攻
+Gambit Benko	別恩科棄兵
+Gambit Englund	英倫德棄兵
+Attaque Richter-Veresov	裡赫特-維列索夫進攻
+Défense Owen	歐文防禦
+Défense anglaise	英國防禦
+Attaque Torre	托雷進攻
+Défense du lion	獅子防禦
+Gambit danois	丹麥棄兵
+Système Colle	科列體系
+Gambit de l'éléphant	大象棄兵
+Ouverture portugaise	葡萄牙開局
+Système Rapport-Jobava	拉波特-喬巴瓦體系
+Défense Saint-Georges	聖喬治防禦
+Mats élémentaires	基本殺法
+Mats	將殺
+Tableaux de mat 1	殺法圖形1
+Tableaux de mat 2	殺法圖形2
+Tableaux de mat 3	殺法圖形3
+Tableaux de mat 4	殺法圖形4
+Mats difficiles	高難殺法
+La découverte	閃擊
+L'échec double	雙將
+La surcharge	過載
+Coup intermédiaire	中間著
+Les rayons X	X光
+Le zugzwang	楚茨文克
+Tactique avancée	高級戰術
+L'interception	阻斷
+Le cadeau grec	希臘禮物
+La déviation	引離
+L'attraction	引入
+Sous-promotion	低升變
+Le desperado	亡命子
+Le contre-échec	反將
+Saper la défense	破壞防守
+Le dégagement	騰挪
+Les cases clés	關鍵格
+Finales de pions	兵殘局
+Dame contre pion	后對兵
+Tours : les bases	車：基礎
+Finales de tours	車殘局
+Tours : la suite	車：進階
+Tours en pratique	車的實戰
+coup	{0}步
+coups	{0}步
+Faites échec et mat.	將殺對方。
+Faites échec et mat en {0}.	{0}內將殺。
+Menez un pion à promotion sans rien perdre.	讓兵升變，不丟任何子。
+Rétablissez l'égalité en {0}.	{0}內恢復均勢。
+Tenez la nulle pendant {0}.	守和{0}。
+Obtenez un avantage gagnant en {0}.	{0}內取得勝勢。
+Prenez l'avantage en {0}.	{0}內取得優勢。
+Problème Lichess	Lichess棋題
+Introuvable sur Lichess	在Lichess上找不到
+Lichess a répondu par une erreur {0}	Lichess返回錯誤{0}
+Ce problème Lichess est illisible	無法讀取這道Lichess棋題
+Aucun exercice lisible dans cette série	此系列中沒有可讀取的練習
+Bois	木
+Pierre	石
+Bronze	青銅
+Argent	白銀
+Or	黃金
+Platine	鉑金
+Émeraude	翡翠
+Rubis	紅寶石
+Diamant	鑽石
+Légende	傳奇
+{0}, niveau {1}	{0}，第{1}級
+Entraînement adapté	自適應訓練
+Tous les thèmes, à votre niveau	所有主題，適合你的水平
+Mat en 1	一步殺
+Un seul coup suffit	只需一步
+Mat en 2	兩步殺
+Deux coups pour mater	兩步將殺
+Mat en 3	三步殺
+Calculez plus loin	算得更遠
+Fourchette	捉雙
+Attaquer deux cibles à la fois	同時攻擊兩個目標
+Clouage	牽制
+Une pièce ne peut plus bouger	棋子動彈不得
+Enfilade	串擊
+La pièce importante doit s'écarter	重要的棋子必須讓開
+Attaque à la découverte	閃擊
+Démasquer une menace	揭開隱藏的威脅
+Sacrifice	棄子
+Donner pour mieux recevoir	先捨後得
+Déviation	引離
+Éloigner un défenseur	調開保護者
+Pièce en prise	懸子
+Punir une pièce non défendue	懲罰無保護的棋子
+Mat du couloir	底線將殺
+Profiter de la dernière rangée	利用底線
+Promotion	升變
+Pousser le pion jusqu'au bout	把兵推到底
+Finale de pions	兵殘局
+Roi, opposition et tempo	王、對王與先手
+Finale de tours	車殘局
+La finale la plus fréquente	最常見的殘局
+Toutes les finales	所有殘局
+Peu de pièces, beaucoup de précision	棋子少，精度高
+Fichier de problèmes introuvable ou vide	棋題檔案缺失或為空
+un pion	一個兵
+un cavalier	一個馬
+un fou	一個象
+une tour	一個車
+la dame	后
+une pièce	一個子
+Brillants	妙著
+{0} est brillant	{0}是妙著
+Très bons	極佳
+{0} est un très bon coup	{0}是極好的一步
+Meilleurs	最佳
+{0} est le meilleur coup	{0}是最佳著法
+Excellents	優秀
+{0} est excellent	{0}非常出色
+Bons	良好
+{0} est un bon coup	{0}是一步好棋
+Théorie	定式
+{0} est un coup de théorie	{0}是定式著法
+Imprécisions	不精確
+{0} est une imprécision	{0}不夠精確
+Erreurs	失誤
+{0} est une erreur	{0}是失誤
+Coups manqués	錯失良機
+{0} est une occasion manquée	{0}錯失了機會
+Gaffes	大漏著
+{0} est une gaffe	{0}是大漏著
+Forcés	唯一著
+{0} était le seul coup légal	{0}是唯一合法的著法
+Échec et mat !	將殺！
+Coup connu des livres d'ouvertures.	開局書中的已知著法。
+{0}.	{0}。
+Il n'y avait pas d'autre choix.	沒有其他選擇。
+du matériel	子力
+Offre {0}, et la position le justifie.	獻出{0}，局面證明這是對的。
+Le seul coup qui garde tout l'avantage.	唯一能保住全部優勢的著法。
+Le seul coup qui tient vraiment la position.	唯一能真正守住局面的著法。
+Le mat est en vue, en {0}.	將殺在望，還有{0}步。
+Gagne {0}.	贏得{0}。
+Solide, même s'il existait un peu mieux.	穩健，不過還有稍好的著法。
+Rien à redire.	無可挑剔。
+Un mat en {0} était possible.	本可以{0}步將殺。
+Permet un mat en {0}.	讓對方可以{0}步將殺。
+Laisse {0} en prise en {1}.	{1}的{0}白白送給對方。
+On pouvait gagner {0} en {1}.	本可以在{1}贏得{0}。
+L'avantage s'envole.	優勢消失了。
+L'adversaire prend l'avantage.	對手取得優勢。
+La position devient un peu plus difficile.	局面變得稍難一些。
+La position se dégrade nettement.	局面明顯惡化。
+A pour rejouer	按A再來一局
+Position libre	自由局面
+Bilan complet de la partie	完整對局覆盤
+Bilan	覆盤
+Annuler le coup	悔棋
+Retourner	翻轉
+Quitter	退出
+Précédent	上一步
+Suivant	下一步
+Dernier coup	最後一步
+Rejouer	再來一局
+Les deux manettes sont prêtes	兩個控制器已就緒
+Manette déconnectée : reconnectez-la, ou jouez au tactile	控制器已斷線：請重新連線，或使用觸控
+C'est au joueur {0} de jouer	輪到玩家{0}走
+Pré-coup impossible : à vous de jouer	無法預走：輪到你走了
+Bilan en direct	即時點評
+Jouez : chaque coup sera jugé et expliqué ici.	開始走棋：每一步都會在這裡評判和講解。
+Analyse en cours...	分析中...
+Meilleur : {0}. X pour l'annuler.	最佳：{0}。按X悔棋。
+Meilleur : {0}	最佳：{0}
+Pré-coups : {0}  (B annule)	預走：{0}  （B取消）
+Pré-coup : {0}  (B annule)	預走：{0}  （B取消）
+Menace : {0}	威脅：{0}
+Menace : {0}, mat en {1}	威脅：{0}，{1}步將殺
+Pièce attaquée en {0}	{0}的棋子受到攻擊
+aucune menace	沒有威脅
+Coups	著法
+Menaces	威脅
+Conseils	建議
+Pré-coups	預走
+Aides	輔助
+Blancs	白方
+Noirs	黑方
+Joueur 1	玩家1
+Joueur 2	玩家2
+Vous	你
+Précision {0}	準確率{0}
+{0}, précision {1}	{0}，準確率{1}
+Coup {0} sur {1}, partie en pause	第{0}步，共{1}步，對局暫停
+Trait aux Blancs	輪到白方
+Trait aux Noirs	輪到黑方
+À vous de jouer	輪到你了
+{0} réfléchit...	{0}正在思考...
+Échec ! {0}	將軍！{0}
+Partie nulle. On remet ça ?	和棋。再來一局？
+Nouveau bot battu : {0} !	擊敗新機器人：{0}！
+Aucun coup à annuler	沒有可悔的棋
+Quitter la partie ?	退出對局？
+La partie en cours sera perdue.	當前對局將會丟失。
+Continuer à jouer	繼續下棋
+Terminez d'abord le niveau précédent	請先完成上一級
+Parcours	闖關
+{0} étoiles sur {1}	{0}／{1}顆星
+Difficulté {0}	難度{0}
+5 problèmes. Trouvez-en au moins 3 du premier coup pour débloquer la suite, 5 pour trois étoiles.	共5題。首次答對至少3題即可解鎖下一級，5題全對得三顆星。
+Verrouillé : terminez le niveau précédent pour l'ouvrir.	已鎖定：完成上一級即可打開。
+Verrouillé	已鎖定
+Jouer	開始
+Rang précédent	上一段位
+Rang suivant	下一段位
+Retour	返回
+Aucun moment clé après celui-ci	之後沒有關鍵時刻了
+Aucun moment clé avant celui-ci	之前沒有關鍵時刻了
+Choisissez d'abord une erreur	請先選擇一個失誤
+Trouvez mieux que {0}	找出比{0}更好的著法
+Jouez la pièce en bleu	走藍色的棋子
+Oui, c'était le meilleur coup !	沒錯，這就是最佳著法！
+Ce n'est pas le meilleur coup, essayez encore	不是最佳著法，再試一次
+Bilan de la partie	對局覆盤
+Analyse des coups...	正在分析著法...
+Partie à deux	雙人對局
+Précision	準確率
+Ouverture	開局
+Milieu de jeu	中局
+Finale	殘局
+Précision par phase	各階段準確率
+Revoir les coups	回顧著法
+Bien joué	下得好
+Position de départ	起始局面
+Avancez coup par coup, ou sautez d'un moment clé à l'autre avec haut et bas.	一步一步前進，或用上下鍵在關鍵時刻之間跳轉。
+Réessayer	重試
+Continuer	繼續
+Indice	提示
+Abandonner	放棄
+Reculer	後退
+Avancer	前進
+Masquer la flèche	隱藏箭頭
+Meilleur coup	最佳著法
+Entraînement	訓練
+Les aides restent modifiables pendant la partie	對局中可隨時更改輔助
+Vous jouez	你執
+Hasard	隨機
+Les deux	雙方
+Sans adversaire	沒有對手
+Vous déplacez les deux camps, pour essayer une idée ou refaire une partie.	你走雙方的棋，用來試驗想法或重下一盤棋。
+Commencer	開始
+Chaque coup est jugé et expliqué dès qu'il est joué	每走一步立即評判並講解
+Coups possibles	可走的格子
+Les cases où va la pièce que vous touchez	顯示你觸碰的棋子能去的格子
+Vos pièces en danger, et ce que prépare l'adversaire	你受威脅的棋子，以及對手的意圖
+Meilleurs coups	最佳著法
+Les trois meilleurs coups selon Stockfish	Stockfish給出的三個最佳著法
+Préparez vos coups pendant que l'adversaire réfléchit	在對手思考時預先準備著法
+Choisir	選擇
+Bot au hasard	隨機機器人
+Partie lue partiellement	對局只讀取了一部分
+Jouer d'ici	從這裡開始下
+Partie en cours, consultation seule	對局進行中，僅供查看
+Partie nulle ({0})	和棋（{0}）
+Victoire des Blancs ({0})	白方勝（{0}）
+Victoire des Noirs ({0})	黑方勝（{0}）
+Données publiques en lecture seule	公開資料，只讀
+Record {0}	最高{0}
+partie	{0}局
+parties	{0}局
+Parties en cours	進行中的對局
+Parties de {0}	{0}的對局
+variante masquée	已隱藏{0}局變體
+variantes masquées	已隱藏{0}局變體
+Chargement des parties...	正在載入對局...
+Aucune partie ici	這裡沒有對局
+Revoir	查看
+Mois précédent	上個月
+Mois suivant	下個月
+Terminées	已結束
+En cours	進行中
+Autre joueur	其他玩家
+Retrouvez votre compte chess.com	查找你的chess.com帳號
+Impossible d'ouvrir ce profil	無法打開此資料
+Chargement du profil...	正在載入資料...
+Indiquez seulement votre pseudo : classements, parties et bilan complet.	只需輸入使用者名稱：等級分、對局和完整覆盤。
+Chess.com ne laisse aucune application tierce jouer des coups.	Chess.com不允許其他應用程式代為走棋。
+Pour affronter quelqu'un en ligne, passez par Lichess depuis l'accueil.	想線上對戰，請從主頁使用Lichess。
+Saisir mon pseudo	輸入我的使用者名稱
+Changer de pseudo	更換使用者名稱
+À suivre sur chess.com	請在chess.com上繼續
+Pseudo chess.com	chess.com使用者名稱
+Votre pseudo public, sans mot de passe.	你的公開使用者名稱，無需密碼。
+Ce pseudo n'est pas valide	此使用者名稱無效
+Leçons	課程
+{0} sur {1}	{0}／{1}
+leçon terminée	已完成{0}課
+leçons terminées	已完成{0}課
+Exercices de Lichess	Lichess練習
+À retenir	要點
+À vous	輪到你了
+Les Blancs jouent	白方走
+Les Noirs jouent	黑方走
+Bravo !	太棒了！
+Pas tout à fait	還差一點
+Ce n'est pas l'idée de la leçon. Réessayez, ou demandez un indice.	這不是本課的思路。再試一次，或查看提示。
+Très bien. Continuez !	很好，繼續！
+Trouvez le coup sur l'échiquier.	在棋盤上找出這步棋。
+Terminer la leçon	完成課程
+Montrer le coup	顯示著法
+Il reste un exercice à réussir	還有一道練習沒完成
+Leçon terminée. C'était la dernière !	課程完成。這是最後一課！
+Leçon terminée	課程完成
+Leçon suivante : {0}.	下一課：{0}。
+Sommaire	目錄
+{0} positions disponibles hors ligne	{0}個局面可離線使用
+Niveau {0} sur {1}	第{0}級，共{1}級
+Votre niveau	你的等級
+Résolus	已解出
+Réussite	正確率
+Record	最高
+Du jour	每日一題
+Surprise	隨機
+Sans limite	無限
+Ce thème sur Lichess	Lichess上的此主題
+Quitter le niveau ?	離開本級？
+Il faudra recommencer ses cinq problèmes.	需要重新開始這五道題。
+Problème indisponible	棋題不可用
+Chargement...	載入中...
+Entraînement de mémoire	記憶訓練
+Problème {0} sur {1}, difficulté {2}	第{0}題，共{1}題，難度{2}
+Problème Lichess, difficulté {0}	Lichess棋題，難度{0}
+Problème chess.com, non classé	chess.com棋題，不計分
+Vous avez les Blancs	你執白
+Vous avez les Noirs	你執黑
+Niveau {0}	等級{0}
+Récupération du problème sur {0}	正在從{0}獲取棋題
+A pour réessayer	按A重試
+Un instant	請稍候
+Voici la solution	答案在這裡
+Variante maîtrisée !	已掌握此變化！
+Résolu, avec un coup de pouce	在提示下解出
+Bravo, problème résolu !	太棒了，解出來了！
+R pour dérouler les coups	按R逐步查看著法
+A pour recommencer, X pour explorer la suite	按A重新開始，按X探索後續
+A pour voir votre résultat	按A查看結果
+A pour continuer	按A繼續
+Niveau {0}. A pour continuer	等級{0}。按A繼續
+Ce n'est pas le coup de la variante	這不是該變化的著法
+Ce n'est pas le bon coup	這不是正確的著法
+Réessayez, ou X pour un indice	再試一次，或按X查看提示
+Jouez la variante de mémoire	憑記憶走出這個變化
+Trouvez le meilleur coup	找出最佳著法
+Bien vu, continuez	好眼力，繼續
+Coup {0} sur {1}	第{0}步，共{1}步
+Jouez la pièce en bleu, ou X pour voir le coup	走藍色的棋子，或按X查看著法
+Recommencer	重新開始
+Explorer	探索
+Solution	答案
+Et ensuite ? {0}	接下來？{0}
+Le but du coup : {0}	這步棋的目的：{0}
+Aucun problème disponible pour ce thème	此主題沒有可用的棋題
+{0} du premier coup sur 5.	5題中首次答對{0}。
+problème trouvé	{0}題
+problèmes trouvés	{0}題
+Niveau à refaire	需要重做本級
+Il en faut 3 pour passer au suivant.	答對3題才能進入下一級。
+Retour au parcours	返回闖關
+Nouveau rang : {0} !	新段位：{0}！
+Niveau réussi !	過關了！
+Vous gagnez {0}.	你獲得{0}。
+étoile	{0}顆星
+étoiles	{0}顆星
+Niveau suivant	下一級
+Une recherche est déjà en cours	已經在搜尋中
+Défier un joueur	挑戰玩家
+Pseudo Lichess, partie amicale 10+0.	Lichess使用者名稱，友誼賽10+0。
+Défi envoyé à {0}	已向{0}發送挑戰
+Se déconnecter de Lichess ?	退出Lichess？
+Le jeton sera révoqué et effacé de la console.	權杖將被撤銷並從主機中刪除。
+Rester connecté	保持登入
+Se déconnecter	登出
+Défi de {0}	{0}的挑戰
+Cadence : {0}	用時：{0}
+Refuser	拒絕
+Accepter	接受
+Jouer en ligne	線上對戰
+Connecté à Lichess : {0}	已登入Lichess：{0}
+Avec un compte Lichess gratuit	使用免費的Lichess帳號
+Rapide 10+0	快棋 10+0
+Classique 30+0	慢棋 30+0
+Correspondance	通訊棋
+10 minutes chacun	每方10分鐘
+30 minutes chacun	每方30分鐘
+Un jour par coup	每步一天
+Partie amicale 10+0 par pseudo	按使用者名稱邀請友誼賽10+0
+Révoque le jeton enregistré	撤銷儲存的權杖
+Recherche d'un adversaire	正在尋找對手
+X pour annuler	按X取消
+Reprendre	繼續對局
+Défis reçus	收到的挑戰
+L'ordinateur n'intervient jamais dans vos parties en ligne.	電腦絕不會介入你的線上對局。
+Annuler la recherche	取消搜尋
+Rien pour l'instant	暫時沒有
+Connecter votre compte	連線你的帳號
+Sur un téléphone ou un ordinateur, ouvrez	在手機或電腦上打開
+Créez un jeton avec la seule permission	建立只含以下權限的權杖
+Jouer des parties avec l'API board (board:play)	透過board API下棋（board:play）
+Saisissez ce jeton ici	在這裡輸入該權杖
+Il est enregistré en clair sur la carte SD : ne la prêtez pas sans vous déconnecter	權杖以明文儲存在SD卡上：借出前請先登出
+Vérification...	正在檢查...
+Saisir le jeton	輸入權杖
+Saisir	輸入
+Jeton Lichess	Lichess權杖
+Jeton personnel avec la permission board:play.	具有board:play權限的個人權杖。
+Abandonner ?	認輸？
+La partie sera perdue.	這盤棋將判負。
+Connexion à la partie...	正在連線對局...
+Envoi du coup...	正在發送著法...
+Au tour de l'adversaire	輪到對手
+X pour le bilan complet, A pour revenir au menu	按X查看完整覆盤，按A返回菜單
+Nulle proposée par l'adversaire, X pour répondre	對手提議和棋，按X回應
+Nulle proposée avec votre prochain coup	將在你的下一步提議和棋
+Adversaire déconnecté	對手已斷線
+Nulle	和棋
+Accepter la nulle ?	接受和棋？
+Votre adversaire propose de partager le point.	你的對手提議平分這一分。
+La nulle sera proposée avec votre prochain coup	將在你的下一步提議和棋
+Proposition de nulle retirée	已撤回和棋提議
+Elle continue sur Lichess et votre pendule tourne. Vous pourrez la reprendre.	對局仍在Lichess上繼續，你的棋鐘在走。之後可以繼續下。
+Rester	留下
+Quitter SwitChess ?	退出SwitChess？
+Vos réglages et votre progression sont enregistrés.	你的設定和進度已儲存。
+Bilan en direct, menaces	即時點評、威脅提示
+À deux	雙人
+Côte à côte	面對面對戰
+En ligne	線上
+En direct sur Lichess	在Lichess上即時對戰
+Tactique, finales, méthode	戰術、殘局、方法
+Ouvertures	開局
+Apprendre et explorer	學習與探索
+Tactiques à votre niveau	適合你水平的戰術
+Parties et bilan complet	對局與完整覆盤
+Apparence	外觀
+Thèmes et pièces	主題和棋子
+Réglages	設定
+Sons et notation	聲音和記譜
+par lucarchives	作者 lucarchives
+Niveau tactique	戰術等級
+Série	連勝
+Bots battus	擊敗機器人
+VOTRE ADVERSAIRE	你的對手
+Jouer contre {0}	與{0}對局
+Choisir un autre bot	選擇其他機器人
+Bots	機器人
+Choisissez votre adversaire	選擇你的對手
+bot battu	已擊敗{0}個
+bots battus	已擊敗{0}個
+Attaque	進攻
+Défense	防守
+Il faut deux Joy-Con ou deux manettes. Sinon, choisissez Tactile	需要兩個Joy-Con或兩個控制器。否則請選擇觸控
+Au tactile, ou chacun son Joy-Con	使用觸控，或每人一個Joy-Con
+Plateau fixe	棋盤固定
+Rotation automatique	自動旋轉
+Le joueur 1 reste en bas	玩家1始終在下方
+Le plateau se tourne vers le joueur au trait	棋盤轉向輪到走棋的玩家
+Détachez les Joy-Con et tenez-les de côté, un par joueur : le stick déplace le curseur, le bouton de droite valide, celui du bas annule, celui du haut reprend le coup. Deux manettes complètes conviennent aussi, et le tactile reste actif.	取下Joy-Con並橫握，每人一個：搖桿移動游標，右鍵確認，下鍵取消，上鍵悔棋。也可以使用兩個完整控制器，觸控始終可用。
+Posez la console entre vous ou passez-la à chaque coup : touchez une pièce puis sa case, ou faites-la glisser. La manette reste active, commune aux deux joueurs.	把主機放在兩人中間，或每走一步傳給對方：先點棋子再點格子，或直接拖動。控制器仍可使用，由兩位玩家共用。
+Couleur du joueur 1	玩家1的顏色
+Commandes	操作方式
+Tactile	觸控
+2 Joy-Con	2個Joy-Con
+Commencer la partie	開始對局
+Enregistrement des réglages impossible	無法儲存設定
+Combinez librement thème, plateau et pièces	自由搭配主題、棋盤和棋子
+Skin de la carte SD	SD卡造型
+{0} dans switch/ChessSkins	switch/ChessSkins中有{0}
+skin	{0}個造型
+skins	{0}個造型
+Aucun	無
+Thème de l'interface	介面主題
+Plateau	棋盤
+Pièces	棋子
+Appliquer	應用
+Ajoutez un skin dans switch/ChessSkins sur la carte SD	請將造型放入SD卡的switch/ChessSkins
+Skin incomplet : {0}, {1}	造型不完整：{0}，{1}
+fichier absent	缺少{0}個檔案
+fichiers absents	缺少{0}個檔案
+invalide	{0}個無效
+invalides	{0}個無效
+Langue	語言
+Choisissez la langue de l'application	選擇應用程式語言
+Langue de la console	主機語言
+Automatique	自動
+Langue, affichage, sons et notation	語言、顯示、聲音和記譜
+Suit la langue de la console	跟隨主機語言
+Choisie dans l'application	在應用程式中選擇
+Ouvrir	打開
+Thèmes, plateaux et pièces	主題、棋盤和棋子
+Sons	聲音
+Activés	開
+Coupés	關
+Coups, prises, échecs et fin de partie	走棋、吃子、將軍和終局
+Notation des coups	記譜方式
+Locale ({0})	本地（{0}）
+Internationale ({0})	國際（{0}）
+Exemple : {0}	示例：{0}
+Coordonnées sur le plateau	棋盤坐標
+Affichées	顯示
+Masquées	隱藏
+Lettres et chiffres dans les cases	格子裡的字母和數字
+Affichés	顯示
+Masqués	隱藏
+Points sur les cases où la pièce peut aller	在棋子可走的格子上顯示圓點
+SwitChess 2.0, par lucarchives	SwitChess 2.0，作者 lucarchives
+Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	基於DanyBOMB的Chess NX（MIT）。覆盤與大師機器人：Stockfish 11（GPLv3）。棋子：改編自Green Chess（CC BY-SA 3.0）。
+Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	採用GPLv3許可的自由軟體。非官方專案，與Nintendo、Chess.com或Lichess無關。
+Modifier	更改
+Apprendre pas à pas	逐步學習
+S'entraîner de mémoire	憑記憶練習
+Chaque leçon explique tous les coups, le plan et le piège à éviter	每一課都講解所有著法、計劃和要避開的陷阱
+Avec les Blancs	執白
+Avec les Noirs	執黑
+Explorateur libre	自由探索
+Jouez les coups de votre choix : l'application vous dit le nom de l'ouverture et les réponses connues ({0} variantes)	隨意走棋：應用程式會告訴你開局名稱和已知的應著（{0}個變化）
+Explorateur	探索
+Vous jouez les Blancs	你執白
+Vous jouez les Noirs	你執黑
+Introduction	介紹
+L'idée	思路
+Appuyez sur A pour jouer le premier coup. Chaque coup sera expliqué.	按A走第一步。每一步都會講解。
+Votre coup	你的著法
+L'adversaire	對手
+Et ensuite ?	接下來？
+Piège à éviter	要避開的陷阱
+À vous : jouez-la de mémoire	輪到你了：憑記憶走出來
+Coup suivant	下一步
+Explorer d'ici	從這裡探索
+S'entraîner	練習
+Fin des coups connus : à vous d'inventer la suite	已知著法到此為止：接下來由你發揮
+{0}. Le nombre à droite : ses variantes	{0}。右側數字：變化數量
+réponse connue	{0}個已知應著
+réponses connues	{0}個已知應著
+Vers d'autres variantes	通往其他變化
+variante	{0}個變化
+variantes	{0}個變化
+Aucun coup connu à partir d'ici	從這裡沒有已知著法
+Liste	列表
+Départ	起始
+En ligne, sans compte. Atteignez l'objectif contre Stockfish	線上使用，無需帳號。對戰Stockfish達成目標
+réussi	完成{0}題
+réussis	完成{0}題
+Série terminée !	系列完成！
+Chargement des exercices...	正在載入練習...
+Objectif	目標
+Objectif atteint !	目標達成！
+Objectif manqué. Réessayez !	未達成目標。再試一次！
+Stockfish réfléchit...	Stockfish正在思考...
+{0}, coup {1} sur {2}	{0}，第{1}步，共{2}步
+Exercice suivant	下一道練習
+Terminer	完成
+Masquer l'aide	隱藏幫助
+Aide	幫助
+Création du dossier ChessSkins impossible : {0}	無法建立ChessSkins資料夾：{0}
+Création du dossier de réglages impossible : {0}	無法建立設定資料夾：{0}
+Lecture du dossier ChessSkins impossible : {0}	無法讀取ChessSkins資料夾：{0}
+Ce skin n'existe plus.	此造型已不存在。
+Ce skin ne contient aucun fichier utilisable.	此造型沒有可用的檔案。
+Choix de skin illisible : skin par défaut.	無法讀取造型選擇：使用預設造型。
+Le nom du dossier de ce skin est trop long.	此造型的資料夾名稱太長。
+Enregistrement du skin impossible.	無法儲存造型。
+Clair	淺色
+Noyer	胡桃木
+Océan	海洋
+Améthyste	紫水晶
+Graphite	石墨
+Minuit	午夜
+Braise	餘燼
+Du thème	跟隨主題
+Marbre	大理石
+Feutre	毛氈
+Acier	鋼
+Nuit étoilée	星夜
+Tournoi	比賽
+Glacier	冰川
+Corail	珊瑚
+Lavande	薰衣草
+Sable	沙
+Encre	墨
+Classique	經典
+Or et acier	金與鋼
+Cristal	水晶
+Néon	霓虹
+Bonbon	糖果
+Pixel	像素
+Minimal	極簡
+Jetons	圓片
+Les coups s'afficheront ici	著法會顯示在這裡
+Échec et mat, les Blancs gagnent	將殺，白方勝
+Échec et mat, les Noirs gagnent	將殺，黑方勝
+Pat, partie nulle	逼和，和棋
+Nulle, matériel insuffisant	和棋，子力不足
+Nulle, règle des 50 coups	和棋，50回合規則
+Nulle, triple répétition	和棋，三次重復
+Débutant	初學者
+Amateur	業餘
+Joueur de club	俱樂部棋手
+Confirmé	高級
+Expert	專家
+Maître	大師
+Débutants	新手
+Amateurs	業餘
+Club	俱樂部
+Confirmés	高級
+Experts	專家
+Maîtres	大師
+Le petit nouveau	初來乍到
+Il vient d'apprendre les règles. Il avance ce qui lui plaît et oublie souvent ses pièces.	他剛學會規則，想怎麼走就怎麼走，還常常忘記自己的棋子。
+Salut ! Le cheval, il saute, c'est ça ?	你好！小馬是會跳的，對吧？
+Oh, je peux prendre ça !	哦，這個我能吃！
+Échec ! C'est bien, non ?	將軍！這是好棋吧？
+J'ai gagné ? Pour de vrai ?	我贏了？真的嗎？
+Bravo ! Tu m'apprends ?	真厲害！你能教我嗎？
+La dame pressée	急性子的后
+Elle sort sa dame dès les premiers coups et la promène partout. Attaquez-la en développant vos pièces.	她一開局就把后拿出來到處逛。邊出子邊攻擊它吧。
+Ma dame a très envie de sortir.	我的后好想出門呀。
+Ma dame adore ça !	我的后太喜歡了！
+La reine te salue !	后向你問好！
+Tu vois, une dame suffit !	看吧，一個后就夠了！
+Ma dame s'est encore perdue...	我的后又迷路了……
+Le gourmand	貪吃鬼
+Il prend tout ce qui se présente, sans se demander pourquoi. Tendez-lui des pièges.	見到什麼就吃什麼，從不問為什麼。給他設個陷阱吧。
+J'ai une de ces faims...	我好餓啊……
+Miam ! Un de plus.	真香！再來一個。
+Échec, et je passe à table.	將軍，開飯啦。
+Je n'en ai laissé aucune miette.	我一點渣都沒剩。
+J'ai eu les yeux plus gros que le ventre.	我眼大肚子小啊。
+La vague de pions	兵之浪潮
+Elle lance ses pions à l'assaut et laisse des trous derrière elle. Contre-attaquez au centre.	她把兵往前猛衝，身後留下漏洞。在中心反擊吧。
+En avant, les petits pions !	前進吧，小兵們！
+Un pion de moins sur ma route.	擋路的兵又少一個。
+Les pions poussent ton roi !	小兵們逼近你的王啦！
+La vague a tout emporté !	浪潮捲走了一切！
+Mes pions étaient un peu seuls.	我的小兵有點孤單。
+Le prudent	謹慎者
+Il se barricade, roque vite et attend vos erreurs. Prenez de l'espace sans vous précipiter.	他築起堡壘，早早易位，等你犯錯。慢慢爭取空間，不要著急。
+Doucement. J'installe mes défenses.	別急，我先布好防守。
+Celui-là, je peux le prendre sans risque.	這個我可以放心吃。
+Échec. Prudemment.	將軍。小心為上。
+La patience paie toujours.	耐心總有回報。
+Mon mur avait donc une brèche.	原來我的牆有條縫。
+Le coup du berger	四步殺
+Elle rêve de mater en quatre coups. Défendez f7, et son attaque s'éteint.	她夢想四步將殺。守住f7，她的攻勢就會熄滅。
+Quatre coups, je n'en demande pas plus.	四步，我只要四步。
+Ton roi se sent seul ?	你的王孤單嗎？
+Échec ! Ça sent le mat.	將軍！我聞到將殺的味道了。
+Le berger a encore frappé !	四步殺再次得手！
+Bon, il fallait un cinquième coup.	好吧，我需要第五步。
+Le simplificateur	簡化者
+Il échange tout pour arriver en finale. Gardez vos pièces pour compliquer la partie.	他什麼都換，只想進入殘局。保留你的棋子，讓局面複雜起來。
+Et si on simplifiait tout ça ?	我們把局面簡化一下？
+Un échange, et on y voit plus clair.	換一個，思路更清楚。
+Échec. On échange ?	將軍。換不換？
+Une finale simple et propre.	簡單又乾淨的殘局。
+Trop de pièces pour moi.	棋子太多，我應付不來。
+La cavalière	女騎手
+Ses cavaliers sont ses pièces préférées : attention aux fourchettes. Ouvrez la position pour vos fous.	馬是她最愛的棋子：小心捉雙。為你的象打開局面吧。
+Mes cavaliers sont sellés.	我的馬已經備好鞍。
+Belle prise, au galop !	策馬而來，收穫不錯！
+Échec ! Regarde bien la fourchette.	將軍！看清楚這個捉雙。
+Rien n'arrête un bon cavalier.	好馬無人能擋。
+Désarçonnée...	我被掀下馬了……
+Le gambiteur	棄兵者
+Il offre un pion pour prendre l'initiative. Acceptez, rendez-le au bon moment et restez solide.	他棄兵爭取主動。收下它，適時歸還，保持穩固。
+Un pion ? Je te l'offre.	要兵嗎？我請客。
+Voilà mon pion remboursé.	好了，兵還給我了。
+Échec ! L'initiative a un prix.	將軍！主動權是有代價的。
+Un pion bien investi !	這個兵投資得真值！
+J'ai trop donné.	我送得太多了。
+La stratège	戰略家
+Système de Londres, cases fortes, petits avantages : elle joue lentement mais ne lâche rien.	倫敦體系、強格、小優勢：她走得慢，但從不鬆手。
+Un bon plan vaut mieux qu'une menace.	好計劃勝過一次威脅。
+Un petit avantage de plus.	又多一點小優勢。
+Échec, pour améliorer ma position.	將軍，改善我的局面。
+Les petits avantages s'additionnent.	小優勢會越積越多。
+Ton plan était meilleur.	你的計劃更好。
+L'attaquant	進攻者
+Roques opposés, pions lancés, sacrifices : tout pour atteindre votre roi. Échangez les dames si possible.	異向易位、兵的衝鋒、棄子：一切都為了攻到你的王。能換后就換后。
+Ton roi ferait mieux de courir.	你的王最好快跑。
+La brèche s'ouvre !	缺口打開了！
+Échec ! Et ce n'est que le début.	將軍！這才剛開始。
+L'attaque était trop belle.	這攻勢太漂亮了。
+Mon feu s'est éteint.	我的火熄滅了。
+La contre-attaque	反擊者
+Elle vous laisse le centre, puis le démolit. Ne vous étendez pas trop.	她把中心讓給你，然後摧毀它。不要推進過頭。
+Prends le centre, je t'en prie.	中心給你，請便。
+Ton centre s'effrite.	你的中心在瓦解。
+Échec, au bon moment.	將軍，時機正好。
+Tu avançais trop vite.	你推進得太快了。
+Ton centre a tenu. Respect.	你的中心守住了。佩服。
+La muraille	高牆
+Française, Caro-Kann, structures en béton. Il faut un vrai plan pour le faire céder.	法蘭西、卡羅-卡恩、混凝土般的結構。要有真正的計劃才能攻破他。
+Tu peux frapper. Le mur est épais.	儘管來攻，牆很厚。
+Une pierre de plus.	再添一塊石頭。
+Échec. Mur contre mur.	將軍。以牆對牆。
+La muraille tient encore.	牆依然屹立。
+Une fissure, enfin. Bien joué.	終於有條裂縫。下得好。
+La reine des finales	殘局女王
+Elle échange les dames et gagne avec un pion de plus. Gagnez avant la finale.	她換掉后，靠多一個兵取勝。在殘局之前贏下來吧。
+Rendez-vous en finale.	殘局再見。
+Chaque pion comptera.	每個兵都很重要。
+Échec. Ton roi s'éloigne du centre.	將軍。你的王離開中心了。
+Un pion d'avance, c'est tout.	多一個兵，僅此而已。
+Finale parfaite de ta part.	你的殘局完美無缺。
+Le tacticien	戰術家
+Il calcule vite et loin. Une pièce mal protégée lui suffit pour gagner.	他算得又快又遠。只要有一個棋子保護不足，他就能取勝。
+Une pièce sans défense, et c'est fini.	一個孤子就足以結束。
+Je l'avais vu venir.	我早就看到了。
+Échec. La suite est forcée.	將軍。後面都是強制的。
+Tout était calculé.	一切都在計算之中。
+Tu as vu plus loin que moi.	你看得比我更遠。
+L'universelle	全能選手
+À l'aise partout, sans faiblesse évidente. Il faudra la surpasser à chaque phase.	哪裡都得心應手，沒有明顯弱點。你得在每個階段都勝過她。
+Montre-moi ton meilleur jeu.	讓我看看你最好的棋。
+C'était le coup juste.	這是正確的一步。
+Échec.	將軍。
+Une belle partie, merci.	很精彩的對局，謝謝。
+Remarquable. Tu l'as méritée.	了不起。你贏得實至名歸。
+Le rouleau compresseur	壓路機
+Il gagne les positions égales en jouant sans relâche. Restez actif jusqu'au bout.	他從不松勁，均勢也能贏下來。直到最後都要保持主動。
+On a tout notre temps.	我們有的是時間。
+Je prends, et je continue.	吃掉，繼續前進。
+Échec. Encore un effort.	將軍。再加把勁。
+À la longue, tout cède.	時間一長，什麼都會崩潰。
+Tu n'as rien lâché. Bravo.	你一點都沒松懈。佩服。
+La déesse des échecs	國際象棋女神
+La muse du jeu : Stockfish à pleine puissance. Aucun humain ne l'a encore battue.	棋之繆斯：火力全開的Stockfish。至今沒有人類戰勝過她。
+Les mortels commencent, je termine.	凡人開局，由我終結。
+Un tribut acceptable.	這份供品還算可以。
+Échec, mortel.	將軍，凡人。
+Tel était ton destin.	這就是你的命運。
+Tu mérites ta place sur l'Olympe.	你配得上奧林匹斯的席位。
+Les bases	基礎
+La valeur des pièces	棋子的價值
+Facile	簡單
+Savoir ce que l'on gagne et ce que l'on perd	知道得到什麼、失去什麼
+Chaque pièce a une valeur : pion 1, cavalier 3, fou 3, tour 5, dame 9. Le roi n'a pas de prix : le perdre, c'est perdre la partie.	每個棋子都有價值：兵1，馬3，象3，車5，后9。王是無價的：失去它就輸了。
+Votre cavalier attaque deux choses à la fois. Prenez celle qui vaut le plus.	你的馬同時攻擊兩個目標。吃價值更高的那個。
+Une tour vaut 5, un pion 1 : le choix est vite fait.	車值5，兵值1：很容易選擇。
+Une pièce protégée peut coûter cher. Ici le pion d5 est défendu par le pion e6. Trouvez plutôt la pièce que personne ne défend.	受保護的棋子吃起來可能代價很大。這裡d5兵有e6兵保護。找出沒有人保護的棋子。
+Prendre en d5 aurait donné une dame pour un pion. Le cavalier, lui, était gratuit.	吃d5會用一個后換一個兵。而那個馬是白送的。
+Avant chaque prise, comptez : qu'est-ce que je prends, qu'est-ce qu'on me reprend ? Donner un cavalier (3) pour une tour (5) est une bonne affaire : on dit qu'on gagne la qualité.	每次吃子前先算一算：我吃什麼，對方吃回什麼？用馬（3）換車（5）很划算：這叫得半子。
+Échec, mat et pat	將軍、將殺與逼和
+Gagner, et ne pas laisser filer la victoire	取勝，並且不讓勝利溜走
+Un roi attaqué est en échec. Il y a trois réponses : fuir, bloquer, ou prendre la pièce qui attaque. Ici la tour e8 donne échec : le fou peut bloquer en e3.	王受到攻擊就是被將軍。有三種應對：逃開、墊子、吃掉攻擊者。這裡e8車將軍：象可以墊到e3。
+Le cavalier donne échec. On ne peut jamais bloquer un cavalier, mais on peut le prendre.	馬在將軍。對付馬永遠不能墊子，但可以吃掉它。
+Prendre la pièce qui donne échec est souvent la meilleure réponse.	吃掉將軍的棋子往往是最好的應對。
+Si aucune des trois réponses n'est possible, c'est échec et mat. Trouvez le mat en un coup.	如果三種應對都不行，就是將殺。找出一步殺。
+Le roi est enfermé par ses propres pions : mat !	王被自己的兵困住了：將殺！
+Attention au pat : les Noirs sont au trait, ne sont pas en échec et n'ont aucun coup. La partie est nulle, malgré la dame d'avance !	小心逼和：輪到黑方走，沒有被將軍，卻無棋可走。儘管多一個后，這盤棋也是和棋！
+À vous : matez en un coup, sans faire pat.	輪到你了：一步將殺，不要逼和。
+Quand le roi adverse n'a presque plus de cases, donnez échec ou laissez-lui un coup.	當對方的王幾乎沒有格子可走時，要麼將軍，要麼給它留一步棋。
+Les coups spéciaux	特殊走法
+Roque, prise en passant et promotion	易位、吃過路兵與升變
+Le roque met le roi à l'abri et sort la tour, en un seul coup. Le roi avance de deux cases vers la tour. Roquez du petit côté.	易位用一步棋讓王安全，並放出車。王朝車的方向走兩格。請進行短易位。
+Impossible si le roi ou la tour a déjà bougé, si le roi est en échec, ou s'il traverse une case attaquée.	如果王或車已經走過、王正被將軍，或要經過受攻擊的格子，就不能易位。
+Le pion noir vient d'avancer de deux cases, de d7 à d5, juste à côté du vôtre. Vous pouvez le prendre comme s'il n'avait avancé que d'une case.	黑兵剛從d7走兩格到d5，正好在你的兵旁邊。你可以當作它只走了一格來吃掉它。
+C'est la prise en passant. Elle n'est permise qu'au coup qui suit.	這就是吃過路兵。只能在緊接著的下一步進行。
+Un pion qui atteint la dernière rangée se transforme. Presque toujours, on choisit la dame.	兵到達底線就會升變。幾乎總是選擇后。
+On peut très bien avoir deux dames.	同時擁有兩個后完全沒問題。
+Presque toujours... Ici, une autre pièce gagne la dame noire. Laquelle ?	幾乎總是……但這裡另一種棋子能贏得黑后。是哪一種？
+Le nouveau cavalier donne échec au roi et attaque la dame en même temps.	新的馬在將軍的同時攻擊后。
+Bien débuter une partie	下好開局
+Les trois buts de l'ouverture	開局的三個目標
+Premier but : le centre. Depuis e4, d4, e5 et d5, les pièces contrôlent tout l'échiquier. Avancez le pion du roi de deux cases.	第一個目標：中心。從e4、d4、e5和d5，棋子能控制整個棋盤。把王前兵推進兩格。
+Le pion prend le centre et ouvre le chemin au fou et à la dame.	兵佔據中心，並為象和后開路。
+Deuxième but : sortir les pièces. Développez un cavalier en attaquant le pion e5.	第二個目標：出子。出馬並攻擊e5兵。
+Un coup qui développe et menace en même temps : l'idéal.	既出子又有威脅：理想的一步。
+Continuez : placez le fou sur la diagonale qui vise f7, le point faible des Noirs.	繼續：把象放在瞄準f7的斜線上，那是黑方的弱點。
+Seul le roi noir défend f7.	只有黑王保護f7。
+Troisième but : mettre le roi à l'abri en roquant tôt. Et trois pièges à éviter : jouer deux fois la même pièce sans raison, sortir la dame trop tôt, avancer trop de pions.	第三個目標：盡早易位，讓王安全。還要避免三個陷阱：無故兩次走同一個棋子、過早出后、推進太多兵。
+Tactique	戰術
+La fourchette	捉雙
+Une pièce, deux cibles	一子攻兩個目標
+Une fourchette attaque deux cibles à la fois : l'adversaire ne peut en sauver qu'une. Le cavalier en est le spécialiste. Trouvez l'échec qui attaque aussi la tour.	捉雙同時攻擊兩個目標：對方只能救一個。馬是這方面的專家。找出同時攻擊車的將軍。
+Le roi doit bouger, et la tour tombe.	王必須走開，車就丟了。
+Même un pion peut le faire ! Attaquez les deux cavaliers en un coup.	連兵也能做到！一步同時攻擊兩個馬。
+Un pion qui gagne une pièce : la fourchette la plus rentable.	用兵贏得一個子：最划算的捉雙。
+La dame attaque dans toutes les directions. Cherchez les pièces sans défense, puis la case qui les vise toutes les deux.	后可以向各個方向攻擊。先找沒有保護的棋子，再找能同時瞄準兩者的格子。
+Les pièces non défendues sont les cibles des fourchettes. Comptez-les à chaque coup.	沒有保護的棋子就是捉雙的目標。每一步都數一數。
+Le clouage	牽制
+Immobiliser une pièce	讓棋子動彈不得
+Le cavalier c6 est cloué : s'il bougeait, son roi serait en échec. Il ne défend donc plus vraiment, et ne peut pas s'enfuir.	c6馬被牽制了：它一動，自己的王就會被將軍。所以它不再真正起保護作用，也無法逃走。
+Clouez la dame sur son roi. Votre fou sera protégé.	把后牽制在它的王前面。你的象會受到保護。
+La dame ne peut pas quitter la diagonale : elle est perdue.	后不能離開斜線：它丟定了。
+Une pièce clouée ne peut pas fuir : attaquez-la une deuxième fois, de préférence avec un pion.	被牽制的棋子逃不掉：再攻擊它一次，最好用兵。
+Clouer, puis attaquer la pièce clouée : la méthode à retenir.	先牽制，再攻擊被牽制的棋子：要記住的方法。
+L'enfilade	串擊
+Moyen	中等
+Le clouage à l'envers	反向的牽制
+Dans une enfilade, la pièce la plus précieuse est devant. Elle doit bouger, et celle de derrière tombe. Donnez échec avec la tour.	串擊中，更有價值的棋子在前面。它必須讓開，後面的就丟了。用車將軍。
+Roi et dame sur la même rangée : pensez à l'enfilade.	王和后在同一橫線：想想串擊。
+Même idée en diagonale. Le roi et la tour sont alignés.	斜線上也是同樣的思路。王和車在一條線上。
+Regardez toujours les pièces alignées : rangées, colonnes et diagonales.	時刻留意排成一線的棋子：橫線、直線和斜線。
+L'attaque à la découverte	閃擊
+Deux menaces en un seul coup	一步棋兩個威脅
+Le cavalier cache la tour e1. S'il part, elle donne échec ! Il peut donc aller où il veut : choisissez la case qui attaque la dame.	馬擋住了e1車。它一離開，車就將軍！所以馬可以去任何地方：選擇能攻擊后的格子。
+Le roi doit répondre à l'échec : la dame est perdue.	王必須應對將軍：后丟了。
+Encore plus fort : l'échec double, donné par deux pièces à la fois. Seul le roi peut répondre. Commencez par sacrifier la dame !	更厲害的是雙將，兩個棋子同時將軍。只有王能應對。先棄后吧！
+Une victoire célèbre de Réti contre Tartakover, à Vienne en 1910.	1910年維也納，列蒂戰勝塔塔科維爾的名局。
+Les mats	將殺
+Le mat du couloir	底線將殺
+Le roi prisonnier de ses pions	被自己的兵困住的王
+Un roi derrière ses trois pions n'a pas de sortie vers le haut. Une tour ou une dame sur la dernière rangée suffit. Ici, la tour a8 défend : forcez le passage.	躲在三個兵後面的王沒有向上的出路。底線上有一個車或后就夠了。這裡a8車在防守：強行打開通路。
+La dame dévie la tour, et la dernière rangée s'ouvre.	后引開車，底線就打開了。
+À votre tour d'être prudent : la tour noire menace d'arriver en d1. Donnez de l'air à votre roi en avançant le pion h d'une case.	輪到你小心了：黑車威脅走到d1。把h兵推進一格，給王透透氣。
+Le roi a maintenant une case de fuite en h2. Ce petit coup évite bien des défaites.	王現在有了h2這個逃生格。這步小棋能避免很多失敗。
+Le mat à l'étouffée	悶殺
+Le cavalier contre un roi bloqué	馬對付被困的王
+Le roi noir est entouré de ses propres pièces. Seul un cavalier peut l'atteindre. Obligez la tour à lui prendre sa dernière case.	黑王被自己的棋子包圍。只有馬能夠到它。迫使車佔去它最後一個格子。
+La dame est protégée par le cavalier : le roi ne peut pas la prendre.	后有馬保護：王不能吃它。
+La manœuvre complète, à connaître par cœur : échec, échec double, sacrifice, mat.	要熟記的完整手段：將軍、雙將、棄子、將殺。
+On l'appelle aussi le mat de Philidor.	也叫菲利多爾殺法。
+Les deux tours	雙車
+Le mat de l'escalier	階梯殺法
+Deux tours matent sans l'aide du roi : l'une barre une rangée, l'autre donne échec sur la suivante, comme on monte un escalier. Faites monter la tour a.	兩個車不需要王幫忙就能將殺：一個切斷一條橫線，另一個在下一條橫線將軍，像爬梯子一樣。把a線的車往上走。
+Si le roi s'approche d'une tour, éloignez-la de l'autre côté sur la même rangée.	如果王靠近某個車，就把它沿同一橫線移到另一邊。
+Terminez : la tour h7 tient déjà la septième rangée.	收尾：h7車已經控制第七橫線。
+Mat ! Cette technique marche aussi avec une dame et une tour.	將殺！后加車也可以用這個方法。
+Dame et roi contre roi	后和王對王
+Le mat à savoir faire les yeux fermés	閉著眼也要會的殺法
+Placez la dame à un saut de cavalier du roi adverse : elle réduit sa cage sans jamais donner échec. Puis suivez-le quand il recule.	把后放在離對方王一個馬步的位置：不用將軍就能縮小它的牢籠。然後隨著它後退而跟進。
+Une fois le roi au bord, approchez votre propre roi. Quand ils sont face à face, la dame mate. À vous.	王到了邊線，就把自己的王靠近。兩王面對面時，后即可將殺。輪到你了。
+Votre roi garde les trois cases de la fuite.	你的王看住三個逃生格。
+Dans le coin, le pat guette : la dame en c7 ferait partie nulle. Trouvez le vrai mat.	在角落裡要小心逼和：后到c7會是和棋。找出真正的將殺。
+Avant de jouer, vérifiez toujours : si je ne donne pas échec, a-t-il encore un coup ?	走棋前一定要檢查：如果我不將軍，對方還有棋可走嗎？
+Stratégie	戰略
+Les colonnes ouvertes	開放線
+Donner des routes à vos tours	給你的車開路
+Une colonne sans pion est ouverte : c'est la route des tours. Occupez la colonne d avec la tour f.	沒有兵的直線就是開放線：車的大道。用f線的車佔據d線。
+Le premier arrivé la contrôle. Ensuite, on peut y doubler les tours.	先到的一方控制它。之後還可以把兩個車疊在上面。
+Le but de la colonne ouverte : entrer dans le camp adverse. Installez la tour sur la septième rangée.	開放線的目的：攻入對方陣地。把車放到第七橫線。
+En septième, la tour attaque les pions restés sur leur case et enferme le roi.	在第七橫線，車攻擊仍在原位的兵，並困住王。
+Les avant-postes	前哨
+Une case à soi chez l'adversaire	在對方陣地裡擁有自己的格子
+Un avant-poste est une case qu'aucun pion adverse ne peut plus attaquer, et qu'un de vos pions soutient. En d5, il n'y a plus de pion noir en c ou en e pour chasser votre pièce.	前哨是對方的兵再也無法攻擊、又有自己的兵支持的格子。c線和e線上沒有黑兵能趕走你在d5的棋子。
+Installez-y votre cavalier.	把你的馬放在那裡。
+Un cavalier au centre, soutenu et impossible à chasser, gêne l'adversaire pendant toute la partie.	有支持又趕不走的中心馬，會讓對方整盤棋都難受。
+La structure de pions	兵形
+Difficile	困難
+Les pions ne reculent jamais	兵從不後退
+Le pion d4 est isolé : aucun pion voisin ne peut le défendre. Les pions g2 et g3 sont doublés : ils se gênent. Ce sont des cibles durables.	d4兵是孤兵：沒有相鄰的兵能保護它。g2和g3是疊兵：它們互相妨礙。這些都是長久的目標。
+Le pion d5 est passé : plus aucun pion adverse ne peut l'arrêter. Un pion passé doit avancer, soutenu par ses pièces.	d5兵是通路兵：沒有對方的兵能阻擋它。通路兵必須在棋子支持下推進。
+Trois pions contre trois, et pourtant les Blancs gagnent en créant un pion passé. Sacrifiez d'abord celui du milieu !	三兵對三兵，白方仍能製造通路兵獲勝。先棄中間那個！
+Deux pions donnés, un pion passé que personne ne rattrape : c'est la percée.	棄兩個兵，換來一個無人追得上的通路兵：這就是突破。
+Bon et mauvais fou	好象與壞象
+Des pions qui aident ou qui gênent	幫忙的兵與礙事的兵
+Le fou noir et ses pions sont tous sur des cases claires : il est enfermé, c'est un mauvais fou. Vos pions sont sur des cases foncées : votre fou circule librement.	黑象和它的兵都在白格上：它被關住了，是壞象。你的兵在黑格上：你的象行動自由。
+La règle : placez vos pions sur la couleur opposée à celle de votre fou. Soutenez e5 en avançant le pion f sur une case foncée.	規則：把兵放在與你的象不同顏色的格子上。把f兵推進到黑格來支持e5。
+Le fou d3 garde toutes ses diagonales, et la chaîne de pions tient bon.	d3象保住了所有斜線，兵鏈也很牢固。
+Finales	殘局
+La règle du carré	正方形法則
+Le roi rattrape-t-il le pion ?	王能追上兵嗎？
+Tracez un carré du pion jusqu'à la dernière rangée. Si le roi adverse peut y entrer à son tour, il rattrape le pion. Ici c'est à vous : courez !	從兵到底線畫一個正方形。如果輪到對方走時王能踏入其中，就能追上兵。這裡輪到你走：快跑！
+Le carré rétrécit à chaque pas du pion : le roi arrive trop tard.	兵每走一步，正方形就縮小：王來不及了。
+Même position, mais ce sont les Noirs qui jouent. Entrez dans le carré avec le roi.	同樣的局面，但輪到黑方走。讓王進入正方形。
+Un seul coup change tout : le pion sera pris.	一步之差改變一切：兵會被吃掉。
+L'opposition	對王
+Le duel des rois	兩王的對決
+Deux rois face à face, séparés d'une case : celui qui doit jouer est obligé de céder le passage. L'autre a l'opposition. Ici, faites perdre un temps aux Noirs avec le pion.	兩王面對面，相隔一格：該走的一方必須讓路。另一方取得對王。這裡用兵讓黑方失去一先。
+C'est maintenant aux Noirs de céder. Votre roi passera devant le pion et le mènera à dame.	現在輪到黑方讓路。你的王將走到兵前面，帶它升變。
+En défense, l'opposition sauve la partie. Les Noirs jouent : une seule case fait nulle.	防守時，對王能救棋。黑方走：只有一個格子能守和。
+Face à face, avec les Blancs au trait : ils ne peuvent plus progresser.	兩王相對，輪到白方走：白方再也無法前進。
+La position de Lucena	盧塞納局面
+Gagner la finale de tours	贏下車殘局
+Votre pion est à une case de la promotion, mais votre roi lui barre la route, et dès qu'il sort la tour noire donne des échecs. La solution s'appelle construire un pont.	你的兵離升變只差一格，但自己的王擋了路，一出來黑車就不斷將軍。解法叫做搭橋。
+Montez d'abord la tour sur la quatrième rangée. Puis sortez le roi et avancez-le jusqu'à ce que la tour puisse bloquer les échecs.	先把車走到第四橫線。然後把王走出來，直到車能擋住將軍。
+Le pont est construit : plus d'échecs, et le pion devient dame.	橋搭好了：不再有將軍，兵升變為后。
+La défense de Philidor	菲利多爾防禦
+Annuler avec une tour et un pion de moins	少一兵的車殘局求和
+Vous avez les Noirs et un pion de moins. Placez la tour sur votre troisième rangée, la sixième : le roi blanc ne peut plus avancer. Si le pion avance, filez tout en bas pour donner des échecs par derrière.	你執黑，少一個兵。把車放在你的第三橫線，也就是第六橫線：白王無法前進。如果兵推進，就跑到最底下從背後將軍。
+Le pion en e6 n'abrite plus son roi : les échecs ne s'arrêtent pas, la partie est nulle.	e6的兵不再遮護它的王：將軍不斷，和棋。
+Méthode	方法
+Que veut l'adversaire ?	對方想做什麼？
+La question à se poser à chaque coup	每一步都要問的問題
+Avant de jouer votre idée, regardez la sienne. La dame et le fou visent f7 : les Blancs menacent mat ! Vous avez les Noirs, parez la menace.	走自己的計劃之前，先看對方的。后和象瞄準f7：白方威脅將殺！你執黑，化解威脅。
+Le mat est paré. Attention : sortir le cavalier en f6 attaquait la dame, mais laissait le mat.	將殺被化解了。注意：馬到f6雖然攻擊后，卻讓對方將殺。
+La dame recule en f3 et menace encore f7 ! Parez en développant une pièce.	後退到f3，再次威脅f7！用出子的棋來化解。
+Menace parée, pièce sortie. La dame blanche s'est montrée trop tôt.	威脅化解了，棋子也出動了。白后出得太早。
+Échecs, prises, menaces	將軍、吃子、威脅
+Trouver les coups forts à tous les coups	每次都找到強著
+À chaque coup, passez en revue dans cet ordre : les échecs, les prises, puis les menaces. Commencez par les échecs.	每一步都按順序檢查：將軍、吃子、威脅。先從將軍開始。
+Un seul échec était bon, et c'était mat : il suffisait de regarder.	只有一個將軍是好棋，而且就是將殺：只要看一眼就行。
+Cette fois le cavalier f6 garde h7, et il attaque votre dame. Pas d'échec utile : examinez les prises.	這次f6馬保護h7並攻擊你的后。沒有有用的將軍：看看吃子。
+Éliminer le défenseur : quand une pièce garde tout, c'est elle qu'il faut prendre.	消除保護者：一個棋子保護一切時，就該吃掉它。
+Attaquer le roi	攻王
+Le sacrifice du cadeau grec	希臘禮物棄子
+Une attaque réussit quand vous avez plus de pièces près du roi que l'adversaire de défenseurs. Ici, le fou d3, le cavalier f3 et la dame visent le roque, et aucun cavalier noir ne garde h7.	王附近你的棋子多於對方的防守者時，進攻就會成功。這裡d3象、f3馬和后都瞄準易位後的王，沒有黑馬保護h7。
+Lancez l'attaque : le fou ouvre le roque, le cavalier arrive avec échec, puis la dame.	發動進攻：象打開王城，馬將軍跟上，然後是后。
+Le mat en h7 menace, et le roi noir est presque seul. Vérifiez toujours la suite avant de sacrifier !	威脅在h7將殺，黑王幾乎孤立無援。棄子前一定要算清後續！
+Savoir échanger	懂得兌換
+Quand simplifier la partie	何時簡化局面
+Vous avez un cavalier d'avance. Moins il reste de pièces, plus cet avantage compte. Proposez l'échange des dames, et acceptez-le.	你多一個馬。棋子越少，這個優勢越重要。提出兌后，並接受它。
+Avec du matériel d'avance, échangez les pièces mais gardez les pions : il en faudra un pour faire une dame.	子力佔優時，兌換棋子但保留兵：你需要一個兵來升后。
+Et à l'inverse : quand vous êtes en retard, évitez l'échange des pièces et échangez les pions. Sans pions, un fou ou un cavalier seul ne peut pas mater : c'est nulle.	反過來，落後時要避免兌子，多兌兵。沒有兵，單獨一個象或馬無法將殺：就是和棋。
+Partie italienne	意大利開局
+Le fou en c4 vise f7, le point faible des Noirs. On prépare d4 avec c3 et on met vite le roi à l'abri.	c4的象瞄準黑方的弱點f7。我們用c3準備d4，並盡快讓王進入安全位置。
+Les Noirs prennent leur part du centre et bloquent le pion e4.	黑方也佔據一部分中心，並擋住e4兵。
+Le cavalier sort en attaquant le pion e5.	馬躍出，攻擊e5兵。
+Le cavalier défend e5 tout en se développant.	馬在出子的同時保護e5。
+Le fou vise f7, une case que seul le roi noir défend.	象瞄準f7，這個格子只有黑王保護。
+Les Noirs font pareil : leur fou regarde f2.	黑方如法炮製：這個象盯著f2。
+Ce petit coup prépare la poussée d4 : un pion pourra reprendre en d4.	這步小棋準備推進d4：到時可以用兵在d4吃回。
+Le cavalier sort et attaque le pion e4.	馬躍出，攻擊e4兵。
+Le pion défend e4 solidement et ouvre la route du fou c1.	兵牢牢保護e4，並為c1象開路。
+Les Noirs protègent e5 et libèrent leur fou c8.	黑方保護e5，並放出c8象。
+Le roque met le roi à l'abri et fait entrer la tour en jeu.	王車易位讓王安全，也讓車投入戰鬥。
+Les Noirs roquent aussi : le développement est presque fini.	黑方也易位：出子幾乎完成。
+Placez la tour en e1 et le cavalier b1 en d2, puis en f1 et g3. Poussez d4 quand tout est prêt.	把車放到e1，b1馬走到d2，再到f1和g3。一切就緒後推進d4。
+Ne poussez pas d4 tant que e4 est mal défendu : vous perdriez ce pion.	e4保護不足時不要推進d4：你會丟掉那個兵。
+Partie espagnole	西班牙開局
+Le fou met la pression sur c6, le cavalier qui défend e5. Le grand plan est de jouer c3 puis d4.	象給保護e5的c6馬施壓。大計劃是c3接著d4。
+Le pion occupe le centre et libère le fou et la dame.	兵佔據中心，放出象和后。
+Les Noirs répondent au centre.	黑方在中心回應。
+Le cavalier attaque le pion e5.	馬攻擊e5兵。
+Le cavalier défend e5.	馬保護e5。
+Le fou attaque le défenseur de e5 : c'est toute l'idée de l'espagnole.	象攻擊e5的保護者：這就是西班牙開局的全部構思。
+Les Noirs demandent au fou ce qu'il veut faire.	黑方問象打算怎麼辦。
+Le fou recule d'une case et garde la pression sur c6.	象退一格，繼續對c6施壓。
+Le cavalier sort et attaque e4.	馬躍出，攻擊e4。
+On roque sans défendre e4 : s'il est pris, la tour en e1 fera regagner le pion.	我們不保護e4就易位：如果被吃，e1的車能奪回這個兵。
+Les Noirs ferment la colonne e devant leur roi avant de roquer.	黑方先封閉王前的e線，再進行易位。
+La tour défend e4. Maintenant, prendre en e5 devient une vraie menace.	車保護e4。現在吃e5成了真正的威脅。
+Les Noirs chassent le fou et éloignent le danger de c6.	黑方趕走象，解除對c6的危險。
+Le fou trouve une belle diagonale, vers f7.	象找到一條指向f7的好斜線。
+Le pion protège e5 et ouvre la voie au fou c8.	兵保護e5，並為c8象開路。
+On prépare d4, et le fou pourra se cacher en c2 si on l'attaque.	我們準備d4，象受到攻擊時可以躲到c2。
+Les deux rois sont à l'abri : le vrai combat commence.	雙方的王都安全了：真正的戰鬥開始。
+Jouez h3 pour empêcher le clouage en g4, puis d4. Le cavalier b1 passe par d2 et f1 pour attaquer le roi.	走h3防止g4的牽制，然後d4。b1馬經d2和f1去攻王。
+Juste après a6, prendre en c6 puis en e5 ne gagne pas de pion : la dame noire en d4 le reprend.	a6之後立刻吃c6再吃e5並不能贏兵：黑后走到d4就能奪回。
+Partie écossaise	蘇格蘭開局
+On ouvre le centre tout de suite pour gagner de l'espace et donner des lignes aux pièces.	我們立刻打開中心，爭取空間並給棋子開線。
+Le pion prend le centre.	兵佔據中心。
+Les Noirs l'imitent.	黑方照樣走。
+Le cavalier attaque e5.	馬攻擊e5。
+On ouvre le centre sans attendre : c'est l'écossaise.	毫不等待就打開中心：這就是蘇格蘭開局。
+Les Noirs échangent, sinon leur pion e5 serait en danger.	黑方兌換，否則e5兵會有危險。
+Le cavalier reprend et s'installe au milieu.	馬吃回，佔據中心。
+Les Noirs attaquent le pion e4.	黑方攻擊e4兵。
+On échange les cavaliers pour pouvoir avancer le pion ensuite.	我們兌換馬，以便接下來推進兵。
+Le pion b reprend et renforce le centre noir.	b兵吃回，加強黑方中心。
+Le pion chasse le cavalier et gagne de l'espace.	兵趕走馬，爭得空間。
+La dame cloue le pion : s'il prend en f6, le roi blanc est en échec.	后牽制住兵：如果它吃f6，白王就會被將軍。
+La dame défend e5. Le cavalier noir est vraiment attaqué.	后保護e5。黑馬真的受到攻擊了。
+Le cavalier se réfugie au centre.	馬躲到中心。
+Le pion attaque encore le cavalier et gagne du terrain.	兵再次攻擊馬，搶佔地盤。
+Développez vite : b3, le fou en b2, puis le cavalier. Votre pion e5 gêne les Noirs, gardez-le défendu.	快速出子：b3，象到b2，再出馬。你的e5兵讓黑方難受，要保護好它。
+Si le fou noir vient en a6, le pion c4 est cloué sur votre dame : ne prenez pas en d5, jouez b3.	如果黑象走到a6，c4兵就被牽制在你的后前面：不要吃d5，走b3。
+Gambit du roi	王翼棄兵
+On donne un pion pour ouvrir la colonne f et attaquer le roi noir. Spectaculaire, mais risqué.	我們棄一個兵打開f線，攻擊黑王。場面壯觀但有風險。
+Le gambit : on offre un pion pour attirer e5 loin du centre.	棄兵：我們送出一個兵，把e5引離中心。
+Les Noirs acceptent le cadeau.	黑方收下禮物。
+Le cavalier empêche un échec de la dame en h4 et prépare le roque.	馬防止后在h4將軍，並準備易位。
+Les Noirs protègent leur pion de plus en f4.	黑方保護f4的多餘兵。
+On casse tout de suite la chaîne de pions noire.	我們立即擊破黑方的兵鏈。
+Le pion avance et chasse le cavalier.	兵推進，趕走馬。
+Le cavalier s'installe au centre et vise g4 et f7.	馬佔據中心，瞄準g4和f7。
+Jouez d4 pour récupérer f4 avec le fou, puis le fou en c4 : toutes vos pièces visent f7.	走d4用象奪回f4，再把象走到c4：你所有的棋子都瞄準f7。
+Votre roi n'a plus son pion f. Développez-vous vite : si l'attaque s'arrête, vous avez un pion de moins.	你的王前沒有f兵了。快速出子：攻勢一停，你就少一個兵。
+Partie viennoise	維也納開局
+Le cavalier soutient d'abord e4, puis on lance f4 : un gambit du roi plus sûr.	馬先支持e4，然後走f4：更穩妥的王翼棄兵。
+Les Noirs font de même.	黑方也一樣。
+Le cavalier défend e4 à l'avance et surveille d5.	馬提前保護e4，並盯住d5。
+Les Noirs sortent un cavalier vers e4.	黑方朝e4出馬。
+On attaque e5 avec le pion f.	我們用f兵攻擊e5。
+La meilleure réponse : contre-attaquer au centre.	最好的回應：在中心反擊。
+On prend en e5, et le cavalier f6 est attaqué.	我們吃e5，f6馬受到攻擊。
+Le cavalier saute au centre en prenant e4.	馬跳入中心吃掉e4。
+Le cavalier empêche l'échec de la dame en h4 et prépare le roque.	馬防止后在h4將軍，並準備易位。
+Poussez d3 pour chasser le cavalier e4, sortez les fous, puis roquez : la colonne f est pour votre tour.	走d3趕走e4馬，出象，然後易位：f線留給你的車。
+Si les Noirs prennent en f4 au lieu de jouer d5, poussez e5 : leur cavalier doit retourner en g8.	如果黑方不走d5而吃f4，就推進e5：馬只能退回g8。
+Gambit Evans	伊文斯棄兵
+On offre le pion b pour attirer le fou. Grâce à lui, c3 et d4 arrivent avec un temps d'avance.	我們獻出b兵引誘象，從而先手走出c3和d4。
+Les Noirs répondent.	黑方回應。
+Le fou vise f7.	象瞄準f7。
+Le fou noir fait de même vers f2.	黑象同樣指向f2。
+Surprise : un pion offert pour détourner le fou.	出其不意：獻出一個兵來引開象。
+Les Noirs prennent le pion.	黑方吃掉兵。
+On attaque le fou, qui doit encore bouger.	我們攻擊象，它又得走動。
+Le fou recule et garde un œil sur c3.	象後退，盯住c3。
+On prend tout le centre pendant que les Noirs perdaient du temps.	趁黑方浪費時間，我們佔領整個中心。
+Roquez, puis amenez la dame en b3 contre f7 et le fou en a3 pour gêner le roque noir.	易位，然後后到b3瞄準f7，象到a3阻礙黑方易位。
+Vous avez un pion de moins : jouez vite. Si les Noirs finissent leur développement, ils seront mieux.	你少一個兵：動作要快。黑方一旦完成出子，白方就會落後。
+Gambit dame refusé	后翼棄兵拒吃
+On met la pression sur d5 avec le pion c, le cavalier et le fou. Un jeu solide et logique.	我們用c兵、馬和象對d5施壓。扎實而有條理的下法。
+Le pion prend le centre, déjà défendu par la dame.	兵佔據中心，后已經在保護它。
+Les Noirs bloquent le centre.	黑方封住中心。
+On attaque d5. Ce pion n'est pas vraiment perdu s'il est pris.	我們攻擊d5。這個兵被吃也不算真的丟掉。
+Les Noirs défendent d5, mais leur fou c8 reste enfermé.	黑方保護d5，但c8象仍被關住。
+Le cavalier ajoute un attaquant sur d5.	馬增加對d5的攻擊。
+Le cavalier ajoute un défenseur à d5.	馬增加對d5的保護。
+Le fou cloue ce défenseur devant la dame.	象把這個保護者牽制在后前面。
+Le fou noir supprime le clouage.	黑象解除牽制。
+On protège c4 et d4 et on ouvre la route du fou f1.	我們保護c4和d4，並為f1象開路。
+Les Noirs mettent leur roi à l'abri.	黑方讓王進入安全位置。
+Le dernier cavalier sort et surveille e5.	最後一個馬躍出，盯住e5。
+Tour en c1, fou en d3, roque. Ensuite, échangez en d5 et avancez vos pions de l'aile dame, ou poussez e4.	車到c1，象到d3，易位。然後在d5兌換並推進后翼兵，或者走e4。
+Si le cavalier noir va en d7 au lieu de Fe7, ne prenez pas deux fois en d5 : un échec en b4 vous coûterait une pièce.	如果黑馬走到d7而不是象到e7，不要在d5連吃兩次：b4的將軍會讓你丟子。
+Gambit dame accepté	后翼棄兵接受
+Les Noirs prennent le pion c4, mais on le récupère en sortant le fou. On garde un beau centre.	黑方吃掉c4兵，但我們在出象的同時奪回。我們保住良好的中心。
+Les Noirs l'arrêtent.	黑方擋住它。
+On propose le pion c pour éloigner d5 du centre.	我們獻出c兵，把d5引離中心。
+Les Noirs acceptent et abandonnent un peu le centre.	黑方接受，讓出部分中心。
+Le cavalier empêche les Noirs de pousser e5.	馬阻止黑方推進e5。
+Les Noirs surveillent e4.	黑方盯住e4。
+Le fou f1 attaque maintenant le pion c4.	f1象現在攻擊c4兵。
+Les Noirs préparent leur développement et rendent le pion.	黑方準備出子，並歸還兵。
+Le pion est récupéré, avec un fou bien placé.	兵奪回來了，象的位置也很好。
+Les Noirs attaquent d4 pour ne pas vous laisser le centre.	黑方攻擊d4，不讓你獨佔中心。
+Le roi est en sécurité et la tour va rejoindre le centre.	王安全了，車將投入中心。
+Dame en e2, tour en d1, puis poussez e4 pour ouvrir le jeu à vos pièces actives.	后到e2，車到d1，然後推進e4，為你活躍的棋子打開局面。
+Si les Noirs veulent garder leur pion avec b5, attaquez avec a4 : leur chaîne s'écroule.	如果黑方想用b5守住兵，就用a4攻擊：兵鏈會瓦解。
+Système de Londres	倫敦體系
+Toujours le même schéma, quoi que jouent les Noirs : fou en f4, pions en c3, d4 et e3. Idéal pour débuter.	不管黑方怎麼走，佈局都一樣：象在f4，兵在c3、d4和e3。非常適合入門。
+Le fou sort tout de suite, avant que e3 ne l'enferme.	象立刻出動，趕在e3把它關住之前。
+Les Noirs se développent.	黑方出子。
+Le pion soutient d4 et ouvre la route de l'autre fou.	兵支持d4，並為另一個象開路。
+Les Noirs préparent la sortie de leur fou.	黑方準備出象。
+Le cavalier contrôle e5, votre future case forte.	馬控制e5，你未來的強格。
+Les Noirs proposent d'échanger votre bon fou.	黑方想兌換你的好象。
+Le fou recule : s'il est pris, le pion h ouvrira une colonne à votre tour.	象後退：如果被吃，h兵會為你的車打開一條線。
+Les Noirs roquent.	黑方易位。
+Le fou vise h7, devant le roi noir.	象瞄準黑王前面的h7。
+Les Noirs attaquent le centre.	黑方攻擊中心。
+Le triangle c3-d4-e3 est complet : le centre est solide.	c3-d4-e3三角形完成：中心很穩固。
+Cavalier b1 en d2, puis l'autre cavalier en e5 et le pion en f4 : une attaque simple sur le roi.	b1馬到d2，另一個馬到e5，兵到f4：簡單的攻王計劃。
+Le départ du fou laisse b2 sans défense. Si la dame noire vient en b6, répondez dame en b3.	沒有了象，b2無人保護。如果黑后走到b6，就用你的后到b3回應。
+Partie catalane	卡塔龍開局
+Le fou en g2 pèse sur toute la grande diagonale, jusqu'à b7 et a8. La pression dure toute la partie.	g2的象控制整條大斜線，直到b7和a8。壓力會持續整盤棋。
+Les Noirs contrôlent e4 sans avancer de pion.	黑方不動兵就控制e4。
+On gagne de l'espace et on surveille d5.	我們爭得空間並盯住d5。
+Les Noirs préparent d5 et la sortie du fou.	黑方準備d5和出象。
+On prépare le fou en g2 : c'est la marque de la catalane.	我們準備象到g2：卡塔龍的標誌。
+Les Noirs prennent le centre et ferment la diagonale.	黑方佔據中心，封閉斜線。
+Le fou s'installe sur sa grande diagonale.	象佔據它的大斜線。
+Les Noirs prennent c4, mais rouvrent la diagonale du fou.	黑方吃c4，卻重新打開了象的斜線。
+On se développe d'abord. Le pion c4 sera repris plus tard.	我們先出子。c4兵以後再奪回。
+Roquez, puis récupérez c4 avec la dame, en a4 ou c2, ou avec le cavalier en e5. Visez ensuite b7.	易位，然後用后在a4或c2，或用e5的馬奪回c4。接著瞄準b7。
+Ne laissez pas les Noirs s'installer avec b5 : attaquez ce pion avec a4 ou le cavalier e5.	不要讓黑方用b5站穩：用a4或e5的馬攻擊那個兵。
+Ouverture anglaise	英國式開局
+On contrôle le centre depuis le côté, surtout la case d5, avec le pion c, le cavalier et le fou.	我們用c兵、馬和象從側面控制中心，尤其是d5。
+Le pion c contrôle d5 sans se montrer au centre.	c兵不進入中心就控制d5。
+Les Noirs occupent le centre.	黑方佔據中心。
+Le cavalier renforce le contrôle de d5.	馬加強對d5的控制。
+Les Noirs se développent et regardent aussi d5.	黑方出子，同樣盯著d5。
+On prépare le fou en g2, qui visera d5 lui aussi.	我們準備象到g2，它也將瞄準d5。
+Les Noirs ouvrent le centre.	黑方打開中心。
+On échange un pion du côté contre un pion du centre.	我們用邊兵換中心兵。
+Le cavalier reprend au centre.	馬在中心吃回。
+Le fou attaque le cavalier d5 : les Noirs doivent réagir.	象攻擊d5馬：黑方必須應對。
+Roquez, puis jouez d3, la tour en b1 et le pion en b4 : l'attaque se fait à l'aile dame.	易位，然後走d3，車到b1，兵到b4：進攻在后翼。
+Avant de roquer, surveillez la poussée noire e4 : votre cavalier f3 doit garder une bonne case de repli.	易位前小心黑方推進e4：你的f3馬要留好退路。
+Ouverture Réti	列蒂開局
+On laisse les Noirs prendre le centre, puis on l'attaque de loin avec le pion c et le fou g2.	我們把中心讓給黑方，再用c兵和g2象從遠處攻擊。
+Le cavalier contrôle e5 et d4 : aucun pion n'est encore engagé.	馬控制e5和d4：兵形還沒有定下來。
+Les Noirs prennent le centre.	黑方佔據中心。
+On attaque aussitôt d5 par le côté.	我們立刻從側面攻擊d5。
+Les Noirs défendent leur pion.	黑方保護兵。
+On prépare le fou en g2.	我們準備象到g2。
+Les Noirs développent un cavalier et soutiennent d5.	黑方出馬支持d5。
+Le fou vise d5 à travers le cavalier f3.	象隔著f3馬瞄準d5。
+Les Noirs préparent le roque.	黑方準備易位。
+Le roi est à l'abri en cinq coups.	五步棋王就安全了。
+Les Noirs roquent aussi.	黑方也易位。
+Jouez b3 et le fou en b2 : vos deux fous croisent leurs regards sur le centre. Puis poussez d4 ou d3.	走b3，象到b2：你的兩個象在中心交叉火力。然後推進d4或d3。
+Si les Noirs prennent en c4, ne vous pressez pas : dame en a4 ou cavalier en a3 récupèrent le pion.	如果黑方吃c4，不用急：后到a4或馬到a3就能奪回兵。
+Sicilienne Najdorf	西西裡納道爾夫變例
+On échange un pion du côté contre un pion du centre, puis a6 prépare e5 ou b5. Très combatif.	我們用邊兵換中心兵，然後a6準備e5或b5。非常激烈。
+Les Blancs prennent le centre.	白方佔據中心。
+La sicilienne : on contrôle d4 depuis le côté.	西西裡防禦：我們從側面控制d4。
+Les Blancs préparent d4.	白方準備d4。
+Le pion contrôle e5 et ouvre la route du fou c8.	兵控制e5，並為c8象開路。
+Les Blancs ouvrent le centre.	白方打開中心。
+On échange le pion c contre un pion central : une bonne affaire.	我們用c兵換中心兵：很划算。
+Le cavalier reprend, au milieu de l'échiquier.	馬吃回，來到棋盤中央。
+On sort un cavalier en attaquant e4.	我們出馬並攻擊e4。
+Les Blancs défendent e4.	白方保護e4。
+Le coup de Najdorf : plus aucune pièce blanche ne peut venir en b5.	納道爾夫之著：白方棋子再也不能到b5。
+Poussez e5 ou e6, puis b5 et le fou en b7. Votre tour en c8 profitera de la colonne c ouverte.	推進e5或e6，然後b5，象到b7。你在c8的車將利用開放的c線。
+Votre roi reste longtemps au centre : contre le fou en g5 et le pion f4, développez-vous avant d'attaquer.	你的王會長時間留在中心：面對g5象和f4兵，先出子再進攻。
+Sicilienne dragon	西西裡龍式變例
+Le fou en g7 domine la grande diagonale. Les rois roquent souvent de côtés opposés : course à l'attaque !	g7的象統治大斜線。雙方常常異向易位：一場進攻競賽！
+On contrôle d4 depuis le côté.	我們從側面控制d4。
+On contrôle e5 et on libère le fou c8.	我們控制e5並放出c8象。
+On échange contre un pion central.	我們換掉一個中心兵。
+Le cavalier reprend.	馬吃回。
+On attaque e4 en développant.	我們出子的同時攻擊e4。
+On prépare le fou en g7 : le dragon apparaît.	我們準備象到g7：龍出現了。
+Les Blancs visent h6 et soutiennent d4.	白方瞄準h6並支持d4。
+Le fou prend la grande diagonale, vers d4 et b2.	象佔據指向d4和b2的大斜線。
+Les Blancs protègent e4 et interdisent g4 au cavalier.	白方保護e4，不讓馬到g4。
+Le roi se met à l'abri derrière son fou.	王躲在自己的象後面。
+La dame et le fou veulent échanger votre fou en h6.	后和象想在h6兌換你的象。
+Le cavalier attaque d4 : toutes vos pièces sont actives.	馬攻擊d4：你所有的棋子都活躍了。
+Fou en d7, tour en c8, cavalier en e5 puis c4 : attaquez sur la colonne c pendant que les Blancs poussent h4.	象到d7，車到c8，馬經e5到c4：白方推進h4時，你在c線進攻。
+Ne jouez pas le cavalier en g4 dès que le fou arrive en e3 : un échec en b5 vous ferait perdre du matériel.	象剛到e3時不要把馬走到g4：b5的將軍會讓你丟子。
+Défense française	法蘭西防禦
+On construit une chaîne de pions solide, puis on attaque le centre blanc avec c5 et f6.	我們建立堅固的兵鏈，再用c5和f6攻擊白方中心。
+On prépare d5, bien soutenu.	我們在充分支持下準備d5。
+Les Blancs occupent tout le centre.	白方佔領整個中心。
+On attaque e4 tout de suite.	我們立刻攻擊e4。
+Le cavalier défend e4.	馬保護e4。
+Un deuxième attaquant sur e4.	對e4的第二個攻擊者。
+Le fou cloue votre cavalier devant la dame.	象把你的馬牽制在后前面。
+Votre fou supprime le clouage.	你的象解除牽制。
+Le pion avance et chasse le cavalier. Le centre se ferme.	兵推進，趕走馬。中心封閉。
+Le cavalier recule en d7, d'où il soutiendra c5.	馬退到d7，從那裡支持c5。
+Les Blancs échangent les fous.	白方兌換象。
+La dame reprend. Un échange qui vous donne un peu d'air.	后吃回。這次兌換讓你松一口氣。
+Les Blancs renforcent leur pion e5.	白方加強e5兵。
+Le roi se met à l'abri avant de frapper au centre.	在中心出擊之前，先讓王躲好。
+Poussez c5 contre d4, amenez le cavalier en c6, puis f6 contre e5 : la chaîne blanche se fissure.	推進c5衝擊d4，馬到c6，再用f6衝擊e5：白方兵鏈會裂開。
+Votre fou c8 est enfermé par e6. Pensez à lui trouver une case, par b6 ou d7, sinon il ne jouera jamais.	你的c8象被e6關住了。記得經b6或d7給它找個位置，否則它永遠派不上用場。
+Défense Caro-Kann	卡羅-卡恩防禦
+Aussi solide que la française, mais le fou c8 sort avant d'être enfermé. Très sûr pour débuter.	和法蘭西一樣穩固，但c8象在被關住之前就出動。非常適合入門。
+On prépare d5 en le soutenant avec le pion c.	我們用c兵支持，準備d5。
+Les Blancs occupent le centre.	白方佔據中心。
+On attaque e4.	我們攻擊e4。
+On échange pour simplifier le centre.	我們兌換以簡化中心。
+Le fou sort en attaquant le cavalier : c'est l'atout de la Caro-Kann.	象出動並攻擊馬：卡羅-卡恩的一大優點。
+Le cavalier attaque votre fou.	馬攻擊你的象。
+Le fou recule et reste actif.	象後退，仍然活躍。
+Les Blancs menacent h5, qui enfermerait le fou.	白方威脅走h5困住象。
+On donne au fou la case de fuite h7.	我們給象留出h7這個退路。
+Jouez e6, le cavalier b8 en d7, l'autre en f6, puis roquez. Votre position n'a aucune faiblesse.	走e6，b8馬到d7，另一個馬到f6，然後易位。你的局面沒有弱點。
+N'oubliez jamais h6 après h4 : sinon le pion en h5 capture votre fou, qui n'a plus de case.	h4之後千萬別忘了h6：否則兵到h5就會吃掉無路可走的象。
+Défense scandinave	斯堪的納維亞防禦
+On conteste e4 dès le premier coup. Peu de théorie à retenir et toujours le même plan.	第一步就挑戰e4。要記的理論很少，計劃總是一樣。
+On attaque ce pion immédiatement.	我們立刻攻擊這個兵。
+Les Blancs prennent.	白方吃兵。
+La dame reprend le pion.	后吃回兵。
+Le cavalier sort en attaquant la dame.	馬躍出並攻擊后。
+La dame va en a5, où elle est active et en sécurité.	后走到a5，既活躍又安全。
+On se développe et on contrôle e4 et d5.	我們出子並控制e4和d5。
+Les Blancs se développent.	白方出子。
+Le pion contrôle d5 et ouvre une retraite à la dame, par c7.	兵控制d5，並為后打開經c7的退路。
+Sortez le fou en f5 ou g4 AVANT de jouer e6, puis le cavalier en d7 et roquez.	在走e6之前先把象出到f5或g4，然後馬到d7並易位。
+Attention au fou blanc en d2 : si le cavalier c3 bouge ensuite, votre dame est attaquée. Gardez c7 libre.	小心d2的白象：c3馬一旦走開，你的后就受到攻擊。保持c7暢通。
+Défense russe (Petrov)	俄羅斯防禦（彼得羅夫）
+Au lieu de défendre e5, on attaque e4. La position devient symétrique et très solide.	我們不保護e5，而是攻擊e4。局面變得對稱而且非常穩固。
+On répond au centre.	我們在中心回應。
+Les Blancs attaquent e5.	白方攻擊e5。
+On ne défend pas : on attaque e4 en retour.	我們不防守，而是反過來攻擊e4。
+Les Blancs prennent le pion.	白方吃掉兵。
+On chasse d'abord le cavalier : l'ordre des coups est essentiel.	先趕走馬：行棋次序至關重要。
+Le cavalier recule.	馬後退。
+Maintenant, on reprend le pion sans danger.	現在可以安全地奪回兵。
+Le pion soutient votre cavalier au centre.	兵支持你在中心的馬。
+Fou en d6, roque, cavalier en c6 : développez-vous simplement et défendez votre cavalier e4.	象到d6，易位，馬到c6：簡單出子，保護好你的e4馬。
+Ne prenez pas e4 avant d6 ! La dame en e2 attaque le cavalier et, s'il s'en va, le cavalier en c6 gagne votre dame.	不要在d6之前吃e4！白后到e2攻擊馬，如果它離開，白馬到c6就會贏得你的后。
+Défense des deux cavaliers	雙馬防禦
+Contre l'attaque du cavalier en g5, on donne un pion pour sortir ses pièces plus vite.	面對馬到g5的進攻，我們棄一個兵來更快出子。
+On défend e5.	我們保護e5。
+On attaque e4 au lieu de défendre passivement.	我們攻擊e4，而不是被動防守。
+Le cavalier et le fou attaquent f7 ensemble.	馬和象一起攻擊f7。
+Le seul bon moyen : couper la diagonale du fou.	唯一的好辦法：切斷象的斜線。
+On attaque le fou c4 au lieu de reprendre.	我們不吃回，而是攻擊c4象。
+Les Blancs donnent échec pour garder leur pion.	白方將軍以保住兵。
+On pare l'échec en ouvrant le jeu.	我們在化解將軍的同時打開局面。
+Les Blancs prennent un deuxième pion.	白方吃掉第二個兵。
+On reprend en attaquant encore le fou.	我們吃回，並再次攻擊象。
+Chassez le cavalier g5 avec h6, puis le fou en d6 et roquez : votre avance vaut bien un pion.	用h6趕走g5馬，然後象到d6並易位：你的出子優勢完全抵得上一個兵。
+Après la prise en d5, ne reprenez pas avec le cavalier : le sacrifice en f7 attire votre roi au centre.	對方吃d5之後，不要用馬吃回：f7的棄子會把你的王拖到中心。
+Défense est-indienne	古印度防禦
+On laisse le centre aux Blancs, on met son roi à l'abri, puis on attaque avec e5 et f5.	我們把中心讓給白方，讓王安全，然後用e5和f5進攻。
+On empêche d'abord e4.	我們暫時阻止e4。
+Les Blancs gagnent de l'espace.	白方爭得空間。
+On prépare le fou en g7.	我們準備象到g7。
+Les Blancs préparent e4.	白方準備e4。
+Le fou vise le centre de loin.	象從遠處瞄準中心。
+Les Blancs ont maintenant trois pions au centre.	白方現在中心有三個兵。
+On empêche e5 et on prépare la riposte.	我們阻止e5並準備反擊。
+Le roi est en sécurité, on peut ouvrir les hostilités.	王安全了，戰鬥可以開始。
+Les Blancs préparent leur roque.	白方準備易位。
+La riposte : on attaque d4.	反擊：我們衝擊d4。
+Les Blancs roquent.	白方易位。
+Le cavalier ajoute de la pression sur d4 : les Blancs doivent se décider.	馬增加對d4的壓力：白方必須做決定。
+Si les Blancs poussent d5, cavalier en e7, l'autre en d7, puis f5 et une attaque directe sur le roi.	如果白方推進d5，馬到e7，另一個馬到d7，然後f5直接攻王。
+Votre attaque doit aller vite : à l'aile dame, les Blancs percent avec c5. Ne jouez pas sans plan.	你的進攻必須快：在后翼，白方會用c5突破。不要沒有計劃地走棋。
+Défense nimzo-indienne	尼姆佐-印度防禦
+On cloue le cavalier c3 pour empêcher e4, prêt à échanger le fou contre lui pour abîmer les pions blancs.	我們牽制c3馬以阻止e4，並準備用象換掉它，破壞白方兵形。
+On contrôle e4.	我們控制e4。
+On ouvre la route du fou.	我們為象開路。
+Les Blancs veulent jouer e4.	白方想走e4。
+Le fou cloue le cavalier : e4 n'est plus soutenu.	象牽制馬：e4失去了支持。
+Les Blancs se développent calmement.	白方從容出子。
+Le roi se met à l'abri.	王躲到安全處。
+Le fou vise h7 et prépare le roque blanc.	象瞄準h7，白方準備易位。
+On prend sa part du centre.	我們佔據中心的一部分。
+Poussez c5 pour attaquer d4, sortez le cavalier en c6, ou b6 et le fou en b7 pour tenir e4.	推進c5攻擊d4，馬到c6，或者走b6、象到b7來控制e4。
+Ne donnez pas votre fou contre le cavalier sans raison : faites-le si cela double les pions en c3.	不要無緣無故用象換馬：如果能讓c3形成疊兵，就可以換。
+Défense slave	斯拉夫防禦
+Le pion c6 soutient d5 sans enfermer le fou c8. Solide et facile à comprendre.	c6兵支持d5，又不關住c8象。穩固而且容易理解。
+On bloque le centre.	我們封住中心。
+Les Blancs attaquent d5.	白方攻擊d5。
+On défend d5, et le fou c8 garde sa diagonale.	我們保護d5，c8象保留它的斜線。
+On défend encore d5.	我們再次保護d5。
+Un attaquant de plus sur d5.	又多一個攻擊d5的棋子。
+On prend c4 au bon moment : b5 le défendrait.	我們在恰當時機吃c4：b5可以保護它。
+Les Blancs empêchent b5 pour récupérer leur pion.	白方阻止b5，以便奪回兵。
+Le fou sort sur une belle case et contrôle e4.	象出到好位置並控制e4。
+Jouez e6, le fou en b4, puis roquez. Vos pièces surveillent la case e4.	走e6，象到b4，然後易位。你的棋子盯住e4格。
+N'essayez pas de garder le pion c4 à tout prix : rendez-le et finissez votre développement.	不要不惜代價保住c4兵：還給對方，完成出子。
+Défense Grünfeld	格林菲爾德防禦
+On laisse les Blancs bâtir un grand centre, puis on le bombarde avec le fou g7 et le pion c5.	我們讓白方建立龐大的中心，再用g7象和c5兵轟擊它。
+On frappe au centre avant qu'il ne soit trop fort.	趁中心還沒太強，我們先出擊。
+Les Blancs chassent le cavalier et prennent le centre.	白方趕走馬，佔據中心。
+On échange pour ne pas perdre de temps.	我們兌換，避免浪費時間。
+Le pion reprend et soutient d4.	兵吃回並支持d4。
+Le fou vise d4 : le centre blanc devient une cible.	象瞄準d4：白方中心成了靶子。
+Poussez c5, cavalier en c6, fou en g4 : tout attaque d4. La tour en d8 finira le travail.	推進c5，馬到c6，象到g4：全力攻擊d4。車到d8收尾。
+Si vous n'attaquez pas vite le centre, ses pions avanceront et vous écraseront.	如果不盡快攻擊中心，對方的兵就會推進並壓垮你。
+Défense hollandaise	荷蘭防禦
+Le pion f5 contrôle e4 et annonce une attaque sur le roi blanc. Ambitieux dès le premier coup.	f5兵控制e4，預示著對白王的進攻。從第一步就雄心勃勃。
+On contrôle e4 avec le pion f, pour jouer à l'aile roi.	我們用f兵控制e4，在王翼作戰。
+Les Blancs préparent leur fou en g2.	白方準備象到g2。
+Le cavalier renforce le contrôle de e4.	馬加強對e4的控制。
+Le fou prend la grande diagonale.	象佔據大斜線。
+On prépare notre fou en g7.	我們準備自己的象到g7。
+Les deux fous se font face de loin.	兩個象遙遙相對。
+Le roi est à l'abri : place à l'attaque.	王安全了：該進攻了。
+Jouez d6 puis la dame en e8 pour préparer e5. Ensuite, avancez vos pions f et g contre le roi blanc.	走d6，再把后走到e8準備e5。然後推進f兵和g兵衝擊白王。
+f5 affaiblit la diagonale qui mène à g8 : surveillez les échecs de la dame ou du fou sur cette ligne.	f5削弱了通向g8的斜線：小心后或象沿這條線將軍。

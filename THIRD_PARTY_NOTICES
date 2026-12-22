@@ -1,0 +1,33 @@
+SwitChess reprend et modifie du code de Chess NX v2 (DanyBOMB), licence MIT :
+règles, client Lichess, lecture JSON, skins et audio.
+https://github.com/DanyBOMB/Chess-NX
+
+Stockfish 11 (third_party/stockfish), par les auteurs cités dans AUTHORS, GPLv3 (Copying.txt).
+Modifié le 2026-12-22 pour SwitChess ; les changements sont commentés « SwitChess » dans le code.
+https://github.com/official-stockfish/Stockfish/tree/sf_11
+
+Pièces d'échecs (assets/images/pieces) :
+Green Chess, d'après des images de Wikipédia, CC BY-SA 3.0. Le jeu « classique » n'est pas
+modifié ; les neuf autres en sont dérivés par tools/make_art.py et restent sous CC BY-SA 3.0.
+https://greenchess.net/info.php?item=downloads
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Police Barlow (assets/fonts) : SIL Open Font License 1.1, voir assets/fonts/OFL.txt.
+Police Outfit (assets/fonts) : SIL Open Font License 1.1, voir assets/fonts/OFL-Outfit.txt.
+https://github.com/Outfitio/Outfit-Fonts
+
+Problèmes (assets/data/puzzles.txt) : extrait de la base Lichess, CC0.
+https://database.lichess.org/#puzzles
+
+Exercices « Lichess Practice » : non inclus, lus en ligne sur lichess.org ; ils
+appartiennent à leurs auteurs. https://lichess.org/practice
+
+Ouvertures (assets/data/openings.tsv) : lichess-org/chess-openings, CC0.
+https://github.com/lichess-org/chess-openings
+
+Logo, icône, portraits, plateaux et pastilles : dessinés par tools/make_art.py pour SwitChess.
+
+Sons (assets/audio) : synthétisés par tools/make_sounds.py. Le logo, l'icône et les sons
+de Chess NX ne sont pas repris, car leur licence n'est pas précisée.
+
+Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.

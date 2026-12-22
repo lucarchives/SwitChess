@@ -1,0 +1,1389 @@
+Son indisponible	Звук недоступен
+Réseau indisponible	Сеть недоступна
+Clavier indisponible	Клавиатура недоступна
+Annuler	Отмена
+Valider	ОК
+Son illisible : {0}.	Звук не читается: {0}.
+Promouvoir en	Превратить в
+janvier	январь
+février	февраль
+mars	март
+avril	апрель
+mai	май
+juin	июнь
+juillet	июль
+août	август
+septembre	сентябрь
+octobre	октябрь
+novembre	ноябрь
+décembre	декабрь
+Rapide	Рапид
+Différé	Заочная
+Problèmes	Задачи
+Problème chess.com	Задача chess.com
+Victoire	Победа
+Échec et mat	Мат
+Abandon	Сдача
+Temps écoulé	Время истекло
+Partie quittée	Партия покинута
+Défaite	Поражение
+Nulle par accord	Ничья по соглашению
+Répétition	Повторение
+Pat	Пат
+Matériel insuffisant	Недостаток материала
+Règle des 50 coups	Правило 50 ходов
+Temps / matériel insuffisant	Время / недостаток материала
+Différé, {0} j/coup	Заочная, {0} дн./ход
+{0} min	{0} мин
+{0} s	{0} с
+{0} {1}	{0} {1}
+Introuvable sur chess.com	Не найдено на chess.com
+Trop de requêtes, réessayez dans une minute	Слишком много запросов, попробуйте через минуту
+chess.com a répondu par une erreur {0}	chess.com вернул ошибку {0}
+Réponse de chess.com illisible	Ответ chess.com не читается
+Ce problème chess.com est illisible	Эта задача chess.com не читается
+Image illisible : {0}	Изображение не читается: {0}
+Le serveur ne répond pas	Сервер не отвечает
+Connexion impossible ({0})	Нет соединения ({0})
+{0} j/coup	{0} дн./ход
+illimité	без лимита
+Limite de requêtes Lichess atteinte. Attendez une minute.	Достигнут лимит запросов Lichess. Подождите минуту.
+Connexion Lichess refusée ou expirée. Reconnectez-vous.	Вход в Lichess отклонён или истёк. Войдите снова.
+Accès refusé : le jeton doit avoir la permission board:play.	Доступ запрещён: токену нужно разрешение board:play.
+Connexion à Lichess impossible : {0}	Не удалось подключиться к Lichess: {0}
+Connexion à Lichess impossible.	Не удалось подключиться к Lichess.
+Lichess a refusé la demande (HTTP {0}).	Lichess отклонил запрос (HTTP {0}).
+Réseau indisponible.	Сеть недоступна.
+Le jeton Lichess enregistré est invalide.	Сохранённый токен Lichess недействителен.
+Lecture du jeton Lichess impossible.	Не удалось прочитать токен Lichess.
+Connexion à Lichess...	Подключение к Lichess...
+Ce jeton Lichess n'est pas valide.	Этот токен Lichess недействителен.
+Vérification du jeton déjà en cours.	Токен уже проверяется.
+Vérification du jeton Lichess...	Проверка токена Lichess...
+Vérification du jeton annulée.	Проверка токена отменена.
+Déconnecté de Lichess.	Вы вышли из Lichess.
+Déconnecté, mais le fichier du jeton n'a pas pu être supprimé.	Вы вышли, но файл токена не удалось удалить.
+Erreur du client réseau Lichess.	Ошибка сетевого клиента Lichess.
+Pseudo Lichess invalide.	Неверное имя Lichess.
+Connectez-vous à Lichess pour chercher une partie.	Войдите в Lichess, чтобы найти партию.
+Recherche par correspondance publiée sur Lichess ; elle y reste visible.	Заочный поиск опубликован на Lichess и остаётся там виден.
+Recherche d'un adversaire : {0}	Поиск соперника: {0}
+Recherche annulée avant l'envoi.	Поиск отменён до отправки.
+Attente arrêtée, mais Lichess garde la recherche par correspondance active.	Ожидание остановлено, но Lichess сохраняет заочный поиск.
+Recherche annulée.	Поиск отменён.
+Le coup n'a pas pu être envoyé.	Не удалось отправить ход.
+Connectez-vous d'abord à Lichess.	Сначала войдите в Lichess.
+Requête Lichess impossible.	Запрос к Lichess не удался.
+Flux Lichess indisponible.	Поток Lichess недоступен.
+Message Lichess illisible.	Сообщение Lichess не читается.
+Défi reçu de {0}.	Получен вызов: {0}.
+Ce défi n'est plus disponible.	Этот вызов больше недоступен.
+La partie commence.	Партия начинается.
+Partie terminée.	Партия окончена.
+Adversaire déconnecté. La partie continue.	Соперник отключился. Партия продолжается.
+Adversaire reconnecté.	Соперник вернулся.
+Jeton Lichess invalide ou expiré.	Токен Lichess недействителен или истёк.
+Jeton refusé ou permissions insuffisantes.	Токен отклонён или не хватает разрешений.
+Jeton enregistré invalide ou expiré ; reconnectez-vous.	Сохранённый токен недействителен или истёк; войдите снова.
+Le jeton enregistré n'a pas accès au compte.	У сохранённого токена нет доступа к аккаунту.
+Réponse de compte Lichess illisible.	Ответ об аккаунте Lichess не читается.
+Réponse Lichess sans nom d'utilisateur.	Ответ Lichess без имени пользователя.
+Connecté : {0}	Вход выполнен: {0}
+Défi envoyé.	Вызов отправлен.
+Recherche par correspondance créée.	Заочный поиск создан.
+Jeton Lichess révoqué.	Токен Lichess отозван.
+La recherche s'est terminée sans adversaire.	Поиск завершён, соперник не найден.
+Limite de requêtes Lichess atteinte. Reconnexion dans une minute.	Достигнут лимит запросов Lichess. Переподключение через минуту.
+Connexion interrompue, reconnexion automatique.	Связь прервана, переподключаемся.
+Lichess injoignable pour vérifier le jeton : {0}	Lichess недоступен для проверки токена: {0}
+Création du dossier de réglages impossible.	Не удалось создать папку настроек.
+Enregistrement du jeton impossible.	Не удалось сохранить токен.
+Protection du fichier du jeton impossible.	Не удалось защитить файл токена.
+rapide 10+0	рапид 10+0
+classique 30+0	классика 30+0
+correspondance	заочная
+Stockfish niveau {0}	Stockfish, уровень {0}
+Anonyme	Аноним
+Position de départ non prise en charge	Начальная позиция не поддерживается
+Coup Lichess illisible	Ход Lichess не читается
+Partie Lichess impossible à synchroniser (variante ?)	Не удалось синхронизировать партию Lichess (вариант?)
+Mise à jour Lichess incomplète	Неполное обновление Lichess
+Partie nulle	Ничья
+Partie annulée	Партия отменена
+échec et mat	мат
+abandon	сдача
+pat	пат
+temps écoulé	время истекло
+{0}, {1}	{0}, {1}
+{0} j	{0} дн.
+Adversaire	Соперник
+Partie Lichess en cours contre {0}	Идёт партия Lichess, соперник: {0}
+L'adversaire propose la nulle (X pour répondre)	Соперник предлагает ничью (X — ответить)
+Fichier d'ouvertures introuvable	Файл дебютов не найден
+Fichier d'ouvertures vide	Файл дебютов пуст
+Défense sicilienne	Сицилианская защита
+Gambit dame	Ферзевый гамбит
+Partie du pion dame	Дебют ферзевой пешки
+Défense semi-slave	Полуславянская защита
+Défense Benoni	Защита Бенони
+Défense néo-Grünfeld	Неогрюнфельд
+Défense ouest-indienne	Новоиндийская защита
+Défense Alekhine	Защита Алехина
+Défense indienne	Индийская защита
+Partie des quatre cavaliers	Дебют четырёх коней
+Partie des trois cavaliers	Дебют трёх коней
+Ouverture Zukertort	Дебют Цукерторта
+Défense Philidor	Защита Филидора
+Défense Nimzowitsch	Дебют Нимцовича
+Gambit viennois	Венский гамбит
+Partie du fou	Дебют слона
+Défense moderne	Современная защита
+Partie du pion roi	Дебют королевской пешки
+Ouverture du pion roi	Начало королевской пешки
+Ouverture du cavalier roi	Дебют королевского коня
+Ouverture Van Geet	Дебют Ван Гета
+Défense ptérodactyle	Защита «Птеродактиль»
+Défense Pirc	Защита Пирца
+Ouverture Bird	Дебют Бёрда
+Défense Tarrasch	Защита Тарраша
+Ouverture polonaise	Польское начало
+Défense polonaise	Польская защита
+Gambit Blackmar-Diemer	Гамбит Блэкмара — Димера
+Défense bogo-indienne	Защита Боголюбова
+Attaque est-indienne	Староиндийская атака
+Ouverture hongroise	Венгерское начало
+Ouverture Grob	Атака Гроба
+Attaque Nimzo-Larsen	Атака Нимцовича — Ларсена
+Partie du centre	Центральный дебют
+Gambit letton	Латышский гамбит
+Ouverture Ponziani	Дебют Понциани
+Défense vieille-indienne	Старая индийская защита
+Défense du rat	Защита «Крыса»
+Attaque Trompowsky	Атака Тромповского
+Gambit Benko	Волжский гамбит
+Gambit Englund	Гамбит Энглунда
+Attaque Richter-Veresov	Атака Рихтера — Вересова
+Défense Owen	Защита Оуэна
+Défense anglaise	Английская защита
+Attaque Torre	Атака Торре
+Défense du lion	Защита «Лев»
+Gambit danois	Северный гамбит
+Système Colle	Система Колле
+Gambit de l'éléphant	Гамбит слона
+Ouverture portugaise	Португальское начало
+Système Rapport-Jobava	Система Раппорта — Джобавы
+Défense Saint-Georges	Защита Святого Георгия
+Mats élémentaires	Элементарные маты
+Mats	Маты
+Tableaux de mat 1	Матовые картины 1
+Tableaux de mat 2	Матовые картины 2
+Tableaux de mat 3	Матовые картины 3
+Tableaux de mat 4	Матовые картины 4
+Mats difficiles	Трудные маты
+La découverte	Вскрытое нападение
+L'échec double	Двойной шах
+La surcharge	Перегрузка
+Coup intermédiaire	Промежуточный ход
+Les rayons X	Рентген
+Le zugzwang	Цугцванг
+Tactique avancée	Сложная тактика
+L'interception	Перекрытие
+Le cadeau grec	Греческий дар
+La déviation	Отвлечение
+L'attraction	Завлечение
+Sous-promotion	Слабое превращение
+Le desperado	Десперадо
+Le contre-échec	Контршах
+Saper la défense	Подрыв защиты
+Le dégagement	Освобождение линии
+Les cases clés	Ключевые поля
+Finales de pions	Пешечные окончания
+Dame contre pion	Ферзь против пешки
+Tours : les bases	Ладьи: основы
+Finales de tours	Ладейные окончания
+Tours : la suite	Ладьи: продолжение
+Tours en pratique	Ладьи на практике
+coup	ход
+coups	хода|ходов
+Faites échec et mat.	Поставьте мат.
+Faites échec et mat en {0}.	Поставьте мат: {0}.
+Menez un pion à promotion sans rien perdre.	Проведите пешку, ничего не потеряв.
+Rétablissez l'égalité en {0}.	Уравняйте игру: {0}.
+Tenez la nulle pendant {0}.	Удержите ничью: {0}.
+Obtenez un avantage gagnant en {0}.	Добейтесь выигранной позиции: {0}.
+Prenez l'avantage en {0}.	Получите преимущество: {0}.
+Problème Lichess	Задача Lichess
+Introuvable sur Lichess	Не найдено на Lichess
+Lichess a répondu par une erreur {0}	Lichess вернул ошибку {0}
+Ce problème Lichess est illisible	Эта задача Lichess не читается
+Aucun exercice lisible dans cette série	В этой серии нет читаемых упражнений
+Bois	Дерево
+Pierre	Камень
+Bronze	Бронза
+Argent	Серебро
+Or	Золото
+Platine	Платина
+Émeraude	Изумруд
+Rubis	Рубин
+Diamant	Алмаз
+Légende	Легенда
+{0}, niveau {1}	{0}, уровень {1}
+Entraînement adapté	Личная тренировка
+Tous les thèmes, à votre niveau	Все темы, на вашем уровне
+Mat en 1	Мат в 1 ход
+Un seul coup suffit	Достаточно одного хода
+Mat en 2	Мат в 2 хода
+Deux coups pour mater	Два хода до мата
+Mat en 3	Мат в 3 хода
+Calculez plus loin	Считайте дальше
+Fourchette	Вилка
+Attaquer deux cibles à la fois	Напасть сразу на две цели
+Clouage	Связка
+Une pièce ne peut plus bouger	Фигура не может ходить
+Enfilade	Сквозной удар
+La pièce importante doit s'écarter	Важная фигура должна уйти
+Attaque à la découverte	Вскрытое нападение
+Démasquer une menace	Открыть угрозу
+Sacrifice	Жертва
+Donner pour mieux recevoir	Отдать, чтобы получить больше
+Déviation	Отвлечение
+Éloigner un défenseur	Увести защитника
+Pièce en prise	Фигура под боем
+Punir une pièce non défendue	Наказать незащищённую фигуру
+Mat du couloir	Мат на последней горизонтали
+Profiter de la dernière rangée	Использовать последнюю горизонталь
+Promotion	Превращение
+Pousser le pion jusqu'au bout	Довести пешку до конца
+Finale de pions	Пешечный эндшпиль
+Roi, opposition et tempo	Король, оппозиция и темп
+Finale de tours	Ладейный эндшпиль
+La finale la plus fréquente	Самый частый эндшпиль
+Toutes les finales	Все эндшпили
+Peu de pièces, beaucoup de précision	Мало фигур, много точности
+Fichier de problèmes introuvable ou vide	Файл задач отсутствует или пуст
+un pion	пешку
+un cavalier	коня
+un fou	слона
+une tour	ладью
+la dame	ферзя
+une pièce	фигуру
+Brillants	Блестящие
+{0} est brillant	{0} — блестящий ход
+Très bons	Отличные
+{0} est un très bon coup	{0} — очень сильный ход
+Meilleurs	Лучшие
+{0} est le meilleur coup	{0} — лучший ход
+Excellents	Сильные
+{0} est excellent	{0} — отличный ход
+Bons	Хорошие
+{0} est un bon coup	{0} — хороший ход
+Théorie	Теория
+{0} est un coup de théorie	{0} — теоретический ход
+Imprécisions	Неточности
+{0} est une imprécision	{0} — неточность
+Erreurs	Ошибки
+{0} est une erreur	{0} — ошибка
+Coups manqués	Упущения
+{0} est une occasion manquée	{0} — упущенный шанс
+Gaffes	Зевки
+{0} est une gaffe	{0} — зевок
+Forcés	Вынужденные
+{0} était le seul coup légal	{0} — единственный возможный ход
+Échec et mat !	Мат!
+Coup connu des livres d'ouvertures.	Известный ход из дебютных книг.
+{0}.	{0}.
+Il n'y avait pas d'autre choix.	Другого выбора не было.
+du matériel	материал
+Offre {0}, et la position le justifie.	Отдаёт {0}, и позиция это оправдывает.
+Le seul coup qui garde tout l'avantage.	Единственный ход, сохраняющий всё преимущество.
+Le seul coup qui tient vraiment la position.	Единственный ход, который держит позицию.
+Le mat est en vue, en {0}.	Мат уже виден, ходов: {0}.
+Gagne {0}.	Выигрывает {0}.
+Solide, même s'il existait un peu mieux.	Надёжно, хотя было чуть лучше.
+Rien à redire.	Не к чему придраться.
+Un mat en {0} était possible.	Был возможен мат, ходов: {0}.
+Permet un mat en {0}.	Допускает мат, ходов: {0}.
+Laisse {0} en prise en {1}.	Оставляет {0} под боем на {1}.
+On pouvait gagner {0} en {1}.	Можно было выиграть {0} на {1}.
+L'avantage s'envole.	Преимущество улетучилось.
+L'adversaire prend l'avantage.	Преимущество переходит к сопернику.
+La position devient un peu plus difficile.	Позиция становится чуть труднее.
+La position se dégrade nettement.	Позиция заметно ухудшается.
+A pour rejouer	A — сыграть ещё
+Position libre	Свободная позиция
+Bilan complet de la partie	Полный разбор партии
+Bilan	Разбор
+Annuler le coup	Вернуть ход
+Retourner	Повернуть
+Quitter	Выйти
+Précédent	Назад
+Suivant	Вперёд
+Dernier coup	Последний ход
+Rejouer	Ещё раз
+Les deux manettes sont prêtes	Оба контроллера готовы
+Manette déconnectée : reconnectez-la, ou jouez au tactile	Контроллер отключён: подключите его или играйте касанием
+C'est au joueur {0} de jouer	Ходит игрок {0}
+Pré-coup impossible : à vous de jouer	Предход невозможен: сейчас ваш ход
+Bilan en direct	Живой разбор
+Jouez : chaque coup sera jugé et expliqué ici.	Играйте: здесь будет оценка и объяснение каждого хода.
+Analyse en cours...	Анализ...
+Meilleur : {0}. X pour l'annuler.	Лучше: {0}. X — вернуть ход.
+Meilleur : {0}	Лучше: {0}
+Pré-coups : {0}  (B annule)	Предходы: {0}  (B — отмена)
+Pré-coup : {0}  (B annule)	Предход: {0}  (B — отмена)
+Menace : {0}	Угроза: {0}
+Menace : {0}, mat en {1}	Угроза: {0}, ходов до мата: {1}
+Pièce attaquée en {0}	Фигура под ударом на {0}
+aucune menace	угроз нет
+Coups	Ходы
+Menaces	Угрозы
+Conseils	Советы
+Pré-coups	Предходы
+Aides	Подсказки
+Blancs	Белые
+Noirs	Чёрные
+Joueur 1	Игрок 1
+Joueur 2	Игрок 2
+Vous	Вы
+Précision {0}	Точность {0}
+{0}, précision {1}	{0}, точность {1}
+Coup {0} sur {1}, partie en pause	Ход {0} из {1}, партия на паузе
+Trait aux Blancs	Ход белых
+Trait aux Noirs	Ход чёрных
+À vous de jouer	Ваш ход
+{0} réfléchit...	{0} думает...
+Échec ! {0}	Шах! {0}
+Partie nulle. On remet ça ?	Ничья. Ещё партию?
+Nouveau bot battu : {0} !	Новый бот побеждён: {0}!
+Aucun coup à annuler	Нет хода для возврата
+Quitter la partie ?	Выйти из партии?
+La partie en cours sera perdue.	Текущая партия будет потеряна.
+Continuer à jouer	Продолжить игру
+Terminez d'abord le niveau précédent	Сначала пройдите предыдущий уровень
+Parcours	Путь
+{0} étoiles sur {1}	Звёзды: {0} из {1}
+Difficulté {0}	Сложность {0}
+5 problèmes. Trouvez-en au moins 3 du premier coup pour débloquer la suite, 5 pour trois étoiles.	5 задач. Решите хотя бы 3 с первой попытки, чтобы пройти дальше, и 5 — для трёх звёзд.
+Verrouillé : terminez le niveau précédent pour l'ouvrir.	Закрыто: пройдите предыдущий уровень.
+Verrouillé	Закрыто
+Jouer	Играть
+Rang précédent	Предыдущий ранг
+Rang suivant	Следующий ранг
+Retour	Назад
+Aucun moment clé après celui-ci	Дальше ключевых моментов нет
+Aucun moment clé avant celui-ci	Раньше ключевых моментов нет
+Choisissez d'abord une erreur	Сначала выберите ошибку
+Trouvez mieux que {0}	Найдите лучше, чем {0}
+Jouez la pièce en bleu	Ходите синей фигурой
+Oui, c'était le meilleur coup !	Да, это был лучший ход!
+Ce n'est pas le meilleur coup, essayez encore	Это не лучший ход, попробуйте ещё
+Bilan de la partie	Разбор партии
+Analyse des coups...	Анализ ходов...
+Partie à deux	Партия на двоих
+Précision	Точность
+Ouverture	Дебют
+Milieu de jeu	Миттельшпиль
+Finale	Эндшпиль
+Précision par phase	Точность по стадиям
+Revoir les coups	Просмотреть ходы
+Bien joué	Хорошая игра
+Position de départ	Начальная позиция
+Avancez coup par coup, ou sautez d'un moment clé à l'autre avec haut et bas.	Листайте по ходу или прыгайте между ключевыми моментами кнопками вверх и вниз.
+Réessayer	Ещё раз
+Continuer	Продолжить
+Indice	Подсказка
+Abandonner	Сдаться
+Reculer	Назад
+Avancer	Вперёд
+Masquer la flèche	Скрыть стрелку
+Meilleur coup	Лучший ход
+Entraînement	Тренировка
+Les aides restent modifiables pendant la partie	Подсказки можно менять во время партии
+Vous jouez	Вы играете
+Hasard	Случайно
+Les deux	Оба
+Sans adversaire	Без соперника
+Vous déplacez les deux camps, pour essayer une idée ou refaire une partie.	Вы ходите за обе стороны: проверьте идею или повторите партию.
+Commencer	Начать
+Chaque coup est jugé et expliqué dès qu'il est joué	Каждый ход сразу оценивается и объясняется
+Coups possibles	Возможные ходы
+Les cases où va la pièce que vous touchez	Поля, куда может пойти выбранная фигура
+Vos pièces en danger, et ce que prépare l'adversaire	Ваши фигуры в опасности и планы соперника
+Meilleurs coups	Лучшие ходы
+Les trois meilleurs coups selon Stockfish	Три лучших хода по мнению Stockfish
+Préparez vos coups pendant que l'adversaire réfléchit	Готовьте ходы, пока соперник думает
+Choisir	Выбрать
+Bot au hasard	Случайный бот
+Partie lue partiellement	Партия прочитана частично
+Jouer d'ici	Играть отсюда
+Partie en cours, consultation seule	Партия идёт, только просмотр
+Partie nulle ({0})	Ничья ({0})
+Victoire des Blancs ({0})	Победа белых ({0})
+Victoire des Noirs ({0})	Победа чёрных ({0})
+Données publiques en lecture seule	Открытые данные, только чтение
+Record {0}	Рекорд {0}
+partie	партия
+parties	партии|партий
+Parties en cours	Текущие партии
+Parties de {0}	Партии: {0}
+variante masquée	вариант скрыт
+variantes masquées	варианта скрыто|вариантов скрыто
+Chargement des parties...	Загрузка партий...
+Aucune partie ici	Здесь нет партий
+Revoir	Смотреть
+Mois précédent	Предыдущий месяц
+Mois suivant	Следующий месяц
+Terminées	Завершённые
+En cours	Текущие
+Autre joueur	Другой игрок
+Retrouvez votre compte chess.com	Найдите свой аккаунт chess.com
+Impossible d'ouvrir ce profil	Не удалось открыть этот профиль
+Chargement du profil...	Загрузка профиля...
+Indiquez seulement votre pseudo : classements, parties et bilan complet.	Нужно только имя: рейтинги, партии и полный разбор.
+Chess.com ne laisse aucune application tierce jouer des coups.	Chess.com не разрешает сторонним приложениям делать ходы.
+Pour affronter quelqu'un en ligne, passez par Lichess depuis l'accueil.	Чтобы сыграть онлайн, откройте Lichess на главном экране.
+Saisir mon pseudo	Ввести имя
+Changer de pseudo	Сменить имя
+À suivre sur chess.com	Продолжение на chess.com
+Pseudo chess.com	Имя на chess.com
+Votre pseudo public, sans mot de passe.	Ваше открытое имя, без пароля.
+Ce pseudo n'est pas valide	Неверное имя
+Leçons	Уроки
+{0} sur {1}	{0} из {1}
+leçon terminée	урок пройден
+leçons terminées	урока пройдено|уроков пройдено
+Exercices de Lichess	Упражнения Lichess
+À retenir	Запомните
+À vous	Ваш ход
+Les Blancs jouent	Ходят белые
+Les Noirs jouent	Ходят чёрные
+Bravo !	Браво!
+Pas tout à fait	Не совсем
+Ce n'est pas l'idée de la leçon. Réessayez, ou demandez un indice.	Идея урока другая. Попробуйте ещё или попросите подсказку.
+Très bien. Continuez !	Отлично. Продолжайте!
+Trouvez le coup sur l'échiquier.	Найдите ход на доске.
+Terminer la leçon	Закончить урок
+Montrer le coup	Показать ход
+Il reste un exercice à réussir	Осталось одно упражнение
+Leçon terminée. C'était la dernière !	Урок пройден. Это был последний!
+Leçon terminée	Урок пройден
+Leçon suivante : {0}.	Следующий урок: {0}.
+Sommaire	Содержание
+{0} positions disponibles hors ligne	Позиций без интернета: {0}
+Niveau {0} sur {1}	Уровень {0} из {1}
+Votre niveau	Ваш уровень
+Résolus	Решено
+Réussite	Успех
+Record	Рекорд
+Du jour	Задача дня
+Surprise	Сюрприз
+Sans limite	Без ограничений
+Ce thème sur Lichess	Эта тема на Lichess
+Quitter le niveau ?	Выйти с уровня?
+Il faudra recommencer ses cinq problèmes.	Пять задач придётся начать заново.
+Problème indisponible	Задача недоступна
+Chargement...	Загрузка...
+Entraînement de mémoire	Тренировка памяти
+Problème {0} sur {1}, difficulté {2}	Задача {0} из {1}, сложность {2}
+Problème Lichess, difficulté {0}	Задача Lichess, сложность {0}
+Problème chess.com, non classé	Задача chess.com, без рейтинга
+Vous avez les Blancs	Вы играете белыми
+Vous avez les Noirs	Вы играете чёрными
+Niveau {0}	Уровень {0}
+Récupération du problème sur {0}	Загрузка задачи с {0}
+A pour réessayer	A — попробовать снова
+Un instant	Минутку
+Voici la solution	Вот решение
+Variante maîtrisée !	Вариант освоен!
+Résolu, avec un coup de pouce	Решено с небольшой помощью
+Bravo, problème résolu !	Браво, задача решена!
+R pour dérouler les coups	R — просмотреть ходы
+A pour recommencer, X pour explorer la suite	A — заново, X — изучить дальше
+A pour voir votre résultat	A — посмотреть результат
+A pour continuer	A — продолжить
+Niveau {0}. A pour continuer	Уровень {0}. A — продолжить
+Ce n'est pas le coup de la variante	Это не ход варианта
+Ce n'est pas le bon coup	Это неверный ход
+Réessayez, ou X pour un indice	Попробуйте ещё, X — подсказка
+Jouez la variante de mémoire	Сыграйте вариант по памяти
+Trouvez le meilleur coup	Найдите лучший ход
+Bien vu, continuez	Верно, продолжайте
+Coup {0} sur {1}	Ход {0} из {1}
+Jouez la pièce en bleu, ou X pour voir le coup	Ходите синей фигурой, X — показать ход
+Recommencer	Заново
+Explorer	Изучить
+Solution	Решение
+Et ensuite ? {0}	Что дальше? {0}
+Le but du coup : {0}	Цель хода: {0}
+Aucun problème disponible pour ce thème	Нет задач на эту тему
+{0} du premier coup sur 5.	С первой попытки: {0} (всего 5).
+problème trouvé	задача решена
+problèmes trouvés	задачи решены|задач решено
+Niveau à refaire	Уровень не пройден
+Il en faut 3 pour passer au suivant.	Нужно 3, чтобы пройти дальше.
+Retour au parcours	Вернуться к пути
+Nouveau rang : {0} !	Новый ранг: {0}!
+Niveau réussi !	Уровень пройден!
+Vous gagnez {0}.	Вы получаете: {0}.
+étoile	звезда
+étoiles	звезды|звёзд
+Niveau suivant	Следующий уровень
+Une recherche est déjà en cours	Поиск уже идёт
+Défier un joueur	Вызвать игрока
+Pseudo Lichess, partie amicale 10+0.	Имя на Lichess, товарищеская 10+0.
+Défi envoyé à {0}	Вызов отправлен: {0}
+Se déconnecter de Lichess ?	Выйти из Lichess?
+Le jeton sera révoqué et effacé de la console.	Токен будет отозван и удалён с консоли.
+Rester connecté	Остаться
+Se déconnecter	Выйти
+Défi de {0}	Вызов: {0}
+Cadence : {0}	Контроль: {0}
+Refuser	Отклонить
+Accepter	Принять
+Jouer en ligne	Играть онлайн
+Connecté à Lichess : {0}	Вход в Lichess выполнен: {0}
+Avec un compte Lichess gratuit	С бесплатным аккаунтом Lichess
+Rapide 10+0	Рапид 10+0
+Classique 30+0	Классика 30+0
+Correspondance	Заочная игра
+10 minutes chacun	По 10 минут каждому
+30 minutes chacun	По 30 минут каждому
+Un jour par coup	Один день на ход
+Partie amicale 10+0 par pseudo	Товарищеская 10+0 по имени
+Révoque le jeton enregistré	Отзывает сохранённый токен
+Recherche d'un adversaire	Поиск соперника
+X pour annuler	X — отмена
+Reprendre	Продолжить
+Défis reçus	Полученные вызовы
+L'ordinateur n'intervient jamais dans vos parties en ligne.	Компьютер никогда не вмешивается в ваши онлайн-партии.
+Annuler la recherche	Отменить поиск
+Rien pour l'instant	Пока ничего
+Connecter votre compte	Подключите аккаунт
+Sur un téléphone ou un ordinateur, ouvrez	На телефоне или компьютере откройте
+Créez un jeton avec la seule permission	Создайте токен только с разрешением
+Jouer des parties avec l'API board (board:play)	Играть партии через board API (board:play)
+Saisissez ce jeton ici	Введите этот токен здесь
+Il est enregistré en clair sur la carte SD : ne la prêtez pas sans vous déconnecter	Он хранится на SD-карте без шифрования: выйдите, прежде чем её одалживать
+Vérification...	Проверка...
+Saisir le jeton	Ввести токен
+Saisir	Ввести
+Jeton Lichess	Токен Lichess
+Jeton personnel avec la permission board:play.	Личный токен с разрешением board:play.
+Abandonner ?	Сдаться?
+La partie sera perdue.	Партия будет проиграна.
+Connexion à la partie...	Подключение к партии...
+Envoi du coup...	Отправка хода...
+Au tour de l'adversaire	Ход соперника
+X pour le bilan complet, A pour revenir au menu	X — полный разбор, A — вернуться в меню
+Nulle proposée par l'adversaire, X pour répondre	Соперник предлагает ничью, X — ответить
+Nulle proposée avec votre prochain coup	Ничья предложена вместе со следующим ходом
+Adversaire déconnecté	Соперник отключился
+Nulle	Ничья
+Accepter la nulle ?	Согласиться на ничью?
+Votre adversaire propose de partager le point.	Соперник предлагает поделить очко.
+La nulle sera proposée avec votre prochain coup	Ничья будет предложена со следующим ходом
+Proposition de nulle retirée	Предложение ничьей снято
+Elle continue sur Lichess et votre pendule tourne. Vous pourrez la reprendre.	Она продолжается на Lichess, и ваши часы идут. Вы сможете к ней вернуться.
+Rester	Остаться
+Quitter SwitChess ?	Выйти из SwitChess?
+Vos réglages et votre progression sont enregistrés.	Настройки и прогресс сохранены.
+Bilan en direct, menaces	Живой разбор, угрозы
+À deux	Вдвоём
+Côte à côte	Бок о бок
+En ligne	Онлайн
+En direct sur Lichess	В реальном времени на Lichess
+Tactique, finales, méthode	Тактика, эндшпиль, метод
+Ouvertures	Дебюты
+Apprendre et explorer	Учиться и исследовать
+Tactiques à votre niveau	Тактика вашего уровня
+Parties et bilan complet	Партии и полный разбор
+Apparence	Оформление
+Thèmes et pièces	Темы и фигуры
+Réglages	Настройки
+Sons et notation	Звук и нотация
+par lucarchives	автор lucarchives
+Niveau tactique	Уровень тактики
+Série	Серия
+Bots battus	Побеждено ботов
+VOTRE ADVERSAIRE	ВАШ СОПЕРНИК
+Jouer contre {0}	Играть: {0}
+Choisir un autre bot	Выбрать другого бота
+Bots	Боты
+Choisissez votre adversaire	Выберите соперника
+bot battu	бот побеждён
+bots battus	бота побеждено|ботов побеждено
+Attaque	Атака
+Défense	Защита
+Il faut deux Joy-Con ou deux manettes. Sinon, choisissez Tactile	Нужны два Joy-Con или два контроллера. Иначе выберите касание
+Au tactile, ou chacun son Joy-Con	Касанием или по Joy-Con каждому
+Plateau fixe	Доска неподвижна
+Rotation automatique	Автоповорот
+Le joueur 1 reste en bas	Игрок 1 всегда внизу
+Le plateau se tourne vers le joueur au trait	Доска поворачивается к тому, чей ход
+Détachez les Joy-Con et tenez-les de côté, un par joueur : le stick déplace le curseur, le bouton de droite valide, celui du bas annule, celui du haut reprend le coup. Deux manettes complètes conviennent aussi, et le tactile reste actif.	Отсоедините Joy-Con и держите их боком, по одному на игрока: стик двигает курсор, правая кнопка подтверждает, нижняя отменяет, верхняя возвращает ход. Подойдут и два полных контроллера, касание тоже работает.
+Posez la console entre vous ou passez-la à chaque coup : touchez une pièce puis sa case, ou faites-la glisser. La manette reste active, commune aux deux joueurs.	Положите консоль между собой или передавайте её после каждого хода: коснитесь фигуры, затем поля, или перетащите её. Контроллер работает для обоих игроков.
+Couleur du joueur 1	Цвет игрока 1
+Commandes	Управление
+Tactile	Касание
+2 Joy-Con	2 Joy-Con
+Commencer la partie	Начать партию
+Enregistrement des réglages impossible	Не удалось сохранить настройки
+Combinez librement thème, plateau et pièces	Свободно сочетайте тему, доску и фигуры
+Skin de la carte SD	Скин с SD-карты
+{0} dans switch/ChessSkins	{0} в switch/ChessSkins
+skin	скин
+skins	скина|скинов
+Aucun	Нет
+Thème de l'interface	Тема интерфейса
+Plateau	Доска
+Pièces	Фигуры
+Appliquer	Применить
+Ajoutez un skin dans switch/ChessSkins sur la carte SD	Добавьте скин в switch/ChessSkins на SD-карте
+Skin incomplet : {0}, {1}	Неполный скин: {0}, {1}
+fichier absent	файла нет
+fichiers absents	файлов нет|файлов нет
+invalide	неверен
+invalides	неверны|неверны
+Langue	Язык
+Choisissez la langue de l'application	Выберите язык приложения
+Langue de la console	Язык консоли
+Automatique	Автоматически
+Langue, affichage, sons et notation	Язык, экран, звук и нотация
+Suit la langue de la console	Как в настройках консоли
+Choisie dans l'application	Выбран в приложении
+Ouvrir	Открыть
+Thèmes, plateaux et pièces	Темы, доски и фигуры
+Sons	Звук
+Activés	Включён
+Coupés	Выключен
+Coups, prises, échecs et fin de partie	Ходы, взятия, шахи и конец партии
+Notation des coups	Нотация ходов
+Locale ({0})	Местная ({0})
+Internationale ({0})	Международная ({0})
+Exemple : {0}	Пример: {0}
+Coordonnées sur le plateau	Координаты на доске
+Affichées	Показаны
+Masquées	Скрыты
+Lettres et chiffres dans les cases	Буквы и цифры на полях
+Affichés	Показаны
+Masqués	Скрыты
+Points sur les cases où la pièce peut aller	Точки на полях, куда может пойти фигура
+SwitChess 2.0, par lucarchives	SwitChess 2.0, автор lucarchives
+Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	На основе Chess NX от DanyBOMB (MIT). Разбор и боты-мастера: Stockfish 11 (GPLv3). Фигуры: по мотивам Green Chess (CC BY-SA 3.0).
+Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Свободная программа по лицензии GPLv3. Неофициальный проект, не связан с Nintendo, Chess.com и Lichess.
+Modifier	Изменить
+Apprendre pas à pas	Учить шаг за шагом
+S'entraîner de mémoire	Повторять по памяти
+Chaque leçon explique tous les coups, le plan et le piège à éviter	Каждый урок объясняет все ходы, план и ловушку, которой стоит избегать
+Avec les Blancs	За белых
+Avec les Noirs	За чёрных
+Explorateur libre	Свободный обзор
+Jouez les coups de votre choix : l'application vous dit le nom de l'ouverture et les réponses connues ({0} variantes)	Делайте любые ходы: приложение назовёт дебют и известные ответы (вариантов: {0})
+Explorateur	Обзор
+Vous jouez les Blancs	Вы играете белыми
+Vous jouez les Noirs	Вы играете чёрными
+Introduction	Введение
+L'idée	Идея
+Appuyez sur A pour jouer le premier coup. Chaque coup sera expliqué.	Нажмите A, чтобы сделать первый ход. Каждый ход будет объяснён.
+Votre coup	Ваш ход
+L'adversaire	Соперник
+Et ensuite ?	Что дальше?
+Piège à éviter	Ловушка
+À vous : jouez-la de mémoire	Теперь вы: сыграйте по памяти
+Coup suivant	Следующий ход
+Explorer d'ici	Изучить отсюда
+S'entraîner	Повторить
+Fin des coups connus : à vous d'inventer la suite	Известные ходы кончились: дальше решаете вы
+{0}. Le nombre à droite : ses variantes	{0}. Число справа — количество вариантов
+réponse connue	известный ответ
+réponses connues	известных ответа|известных ответов
+Vers d'autres variantes	К другим вариантам
+variante	вариант
+variantes	варианта|вариантов
+Aucun coup connu à partir d'ici	Отсюда нет известных ходов
+Liste	Список
+Départ	Начало
+En ligne, sans compte. Atteignez l'objectif contre Stockfish	Онлайн, без аккаунта. Достигните цели против Stockfish
+réussi	решено
+réussis	решено|решено
+Série terminée !	Серия пройдена!
+Chargement des exercices...	Загрузка упражнений...
+Objectif	Цель
+Objectif atteint !	Цель достигнута!
+Objectif manqué. Réessayez !	Цель не достигнута. Ещё раз!
+Stockfish réfléchit...	Stockfish думает...
+{0}, coup {1} sur {2}	{0}, ход {1} из {2}
+Exercice suivant	Следующее упражнение
+Terminer	Закончить
+Masquer l'aide	Скрыть помощь
+Aide	Помощь
+Création du dossier ChessSkins impossible : {0}	Не удалось создать папку ChessSkins: {0}
+Création du dossier de réglages impossible : {0}	Не удалось создать папку настроек: {0}
+Lecture du dossier ChessSkins impossible : {0}	Не удалось прочитать папку ChessSkins: {0}
+Ce skin n'existe plus.	Этого скина больше нет.
+Ce skin ne contient aucun fichier utilisable.	В этом скине нет подходящих файлов.
+Choix de skin illisible : skin par défaut.	Выбор скина не читается: взят скин по умолчанию.
+Le nom du dossier de ce skin est trop long.	Слишком длинное имя папки этого скина.
+Enregistrement du skin impossible.	Не удалось сохранить скин.
+Clair	Светлая
+Noyer	Орех
+Océan	Океан
+Améthyste	Аметист
+Graphite	Графит
+Minuit	Полночь
+Braise	Жар
+Du thème	Из темы
+Marbre	Мрамор
+Feutre	Сукно
+Acier	Сталь
+Nuit étoilée	Звёздная ночь
+Tournoi	Турнир
+Glacier	Ледник
+Corail	Коралл
+Lavande	Лаванда
+Sable	Песок
+Encre	Чернила
+Classique	Классика
+Or et acier	Золото и сталь
+Cristal	Хрусталь
+Néon	Неон
+Bonbon	Конфета
+Pixel	Пиксель
+Minimal	Минимализм
+Jetons	Жетоны
+Les coups s'afficheront ici	Здесь появятся ходы
+Échec et mat, les Blancs gagnent	Мат, белые победили
+Échec et mat, les Noirs gagnent	Мат, чёрные победили
+Pat, partie nulle	Пат, ничья
+Nulle, matériel insuffisant	Ничья, недостаток материала
+Nulle, règle des 50 coups	Ничья, правило 50 ходов
+Nulle, triple répétition	Ничья, троекратное повторение
+Débutant	Новичок
+Amateur	Любитель
+Joueur de club	Клубный игрок
+Confirmé	Опытный
+Expert	Эксперт
+Maître	Мастер
+Débutants	Новички
+Amateurs	Любители
+Club	Клуб
+Confirmés	Опытные
+Experts	Эксперты
+Maîtres	Мастера
+Le petit nouveau	Новичок
+Il vient d'apprendre les règles. Il avance ce qui lui plaît et oublie souvent ses pièces.	Он только что выучил правила. Ходит как нравится и часто забывает о своих фигурах.
+Salut ! Le cheval, il saute, c'est ça ?	Привет! Лошадка прыгает, да?
+Oh, je peux prendre ça !	О, это я могу взять!
+Échec ! C'est bien, non ?	Шах! Это ведь хорошо?
+J'ai gagné ? Pour de vrai ?	Я выиграл? Правда?
+Bravo ! Tu m'apprends ?	Молодец! Научишь меня?
+La dame pressée	Торопливый ферзь
+Elle sort sa dame dès les premiers coups et la promène partout. Attaquez-la en développant vos pièces.	Она выводит ферзя с первых ходов и гуляет им повсюду. Нападайте на него, развивая фигуры.
+Ma dame a très envie de sortir.	Мой ферзь так хочет погулять.
+Ma dame adore ça !	Мой ферзь это обожает!
+La reine te salue !	Ферзь передаёт привет!
+Tu vois, une dame suffit !	Видишь, хватило одного ферзя!
+Ma dame s'est encore perdue...	Мой ферзь опять потерялся...
+Le gourmand	Обжора
+Il prend tout ce qui se présente, sans se demander pourquoi. Tendez-lui des pièges.	Он берёт всё подряд, не спрашивая зачем. Расставляйте ему ловушки.
+J'ai une de ces faims...	Я так голоден...
+Miam ! Un de plus.	Ням! Ещё одна.
+Échec, et je passe à table.	Шах, и пора за стол.
+Je n'en ai laissé aucune miette.	Не оставил ни крошки.
+J'ai eu les yeux plus gros que le ventre.	Не по зубам мне этот кусок.
+La vague de pions	Пешечная волна
+Elle lance ses pions à l'assaut et laisse des trous derrière elle. Contre-attaquez au centre.	Она бросает пешки вперёд и оставляет дыры позади. Контратакуйте в центре.
+En avant, les petits pions !	Вперёд, маленькие пешки!
+Un pion de moins sur ma route.	На моём пути одной пешкой меньше.
+Les pions poussent ton roi !	Пешки толкают твоего короля!
+La vague a tout emporté !	Волна всё смела!
+Mes pions étaient un peu seuls.	Моим пешкам было одиноко.
+Le prudent	Осторожный
+Il se barricade, roque vite et attend vos erreurs. Prenez de l'espace sans vous précipiter.	Он окапывается, быстро рокирует и ждёт ваших ошибок. Захватывайте пространство без спешки.
+Doucement. J'installe mes défenses.	Спокойно. Я строю оборону.
+Celui-là, je peux le prendre sans risque.	Это можно взять без риска.
+Échec. Prudemment.	Шах. Осторожно.
+La patience paie toujours.	Терпение всегда окупается.
+Mon mur avait donc une brèche.	Значит, в моей стене была брешь.
+Le coup du berger	Детский мат
+Elle rêve de mater en quatre coups. Défendez f7, et son attaque s'éteint.	Она мечтает дать мат в четыре хода. Защитите f7, и её атака угаснет.
+Quatre coups, je n'en demande pas plus.	Четыре хода, больше не прошу.
+Ton roi se sent seul ?	Твоему королю не одиноко?
+Échec ! Ça sent le mat.	Шах! Пахнет матом.
+Le berger a encore frappé !	Детский мат снова в деле!
+Bon, il fallait un cinquième coup.	Ладно, мне нужен был пятый ход.
+Le simplificateur	Упроститель
+Il échange tout pour arriver en finale. Gardez vos pièces pour compliquer la partie.	Он меняет всё подряд, чтобы попасть в эндшпиль. Берегите фигуры, чтобы усложнить ему жизнь.
+Et si on simplifiait tout ça ?	Может, всё упростим?
+Un échange, et on y voit plus clair.	Один размен — и всё яснее.
+Échec. On échange ?	Шах. Меняемся?
+Une finale simple et propre.	Простой и чистый эндшпиль.
+Trop de pièces pour moi.	Слишком много фигур для меня.
+La cavalière	Наездница
+Ses cavaliers sont ses pièces préférées : attention aux fourchettes. Ouvrez la position pour vos fous.	Кони — её любимые фигуры: берегитесь вилок. Вскрывайте позицию для своих слонов.
+Mes cavaliers sont sellés.	Мои кони осёдланы.
+Belle prise, au galop !	Отличная добыча, на скаку!
+Échec ! Regarde bien la fourchette.	Шах! Приглядись к вилке.
+Rien n'arrête un bon cavalier.	Хорошего коня не остановить.
+Désarçonnée...	Выбита из седла...
+Le gambiteur	Гамбитёр
+Il offre un pion pour prendre l'initiative. Acceptez, rendez-le au bon moment et restez solide.	Он жертвует пешку ради инициативы. Берите, верните её вовремя и играйте надёжно.
+Un pion ? Je te l'offre.	Пешку? Угощаю.
+Voilà mon pion remboursé.	Вот и вернул пешку.
+Échec ! L'initiative a un prix.	Шах! Инициатива имеет цену.
+Un pion bien investi !	Пешка вложена удачно!
+J'ai trop donné.	Я отдал слишком много.
+La stratège	Стратег
+Système de Londres, cases fortes, petits avantages : elle joue lentement mais ne lâche rien.	Лондонская система, сильные поля, маленькие преимущества: она играет медленно, но не отпускает.
+Un bon plan vaut mieux qu'une menace.	Хороший план лучше угрозы.
+Un petit avantage de plus.	Ещё один маленький плюс.
+Échec, pour améliorer ma position.	Шах, чтобы улучшить позицию.
+Les petits avantages s'additionnent.	Маленькие плюсы складываются.
+Ton plan était meilleur.	Твой план был лучше.
+L'attaquant	Атакующий
+Roques opposés, pions lancés, sacrifices : tout pour atteindre votre roi. Échangez les dames si possible.	Разносторонние рокировки, пешечный штурм, жертвы: всё ради вашего короля. Меняйте ферзей, если можете.
+Ton roi ferait mieux de courir.	Твоему королю лучше бежать.
+La brèche s'ouvre !	Брешь открывается!
+Échec ! Et ce n'est que le début.	Шах! И это только начало.
+L'attaque était trop belle.	Атака была слишком красива.
+Mon feu s'est éteint.	Мой огонь погас.
+La contre-attaque	Мастер контратаки
+Elle vous laisse le centre, puis le démolit. Ne vous étendez pas trop.	Она отдаёт вам центр, а потом рушит его. Не заходите слишком далеко.
+Prends le centre, je t'en prie.	Бери центр, прошу.
+Ton centre s'effrite.	Твой центр рассыпается.
+Échec, au bon moment.	Шах, точно в срок.
+Tu avançais trop vite.	Ты слишком быстро шёл вперёд.
+Ton centre a tenu. Respect.	Твой центр устоял. Уважаю.
+La muraille	Стена
+Française, Caro-Kann, structures en béton. Il faut un vrai plan pour le faire céder.	Французская, Каро-Канн, бетонные структуры. Чтобы его сломить, нужен настоящий план.
+Tu peux frapper. Le mur est épais.	Бей, не стесняйся. Стена толстая.
+Une pierre de plus.	Ещё один камень.
+Échec. Mur contre mur.	Шах. Стена против стены.
+La muraille tient encore.	Стена всё ещё стоит.
+Une fissure, enfin. Bien joué.	Наконец-то трещина. Хорошая игра.
+La reine des finales	Королева эндшпиля
+Elle échange les dames et gagne avec un pion de plus. Gagnez avant la finale.	Она меняет ферзей и выигрывает с лишней пешкой. Побеждайте до эндшпиля.
+Rendez-vous en finale.	Встретимся в эндшпиле.
+Chaque pion comptera.	Каждая пешка будет важна.
+Échec. Ton roi s'éloigne du centre.	Шах. Твой король уходит из центра.
+Un pion d'avance, c'est tout.	Одна лишняя пешка, вот и всё.
+Finale parfaite de ta part.	Безупречный эндшпиль с твоей стороны.
+Le tacticien	Тактик
+Il calcule vite et loin. Une pièce mal protégée lui suffit pour gagner.	Он считает быстро и далеко. Для победы ему хватит одной плохо защищённой фигуры.
+Une pièce sans défense, et c'est fini.	Одна фигура без защиты — и всё.
+Je l'avais vu venir.	Я это предвидел.
+Échec. La suite est forcée.	Шах. Дальше всё форсировано.
+Tout était calculé.	Всё было рассчитано.
+Tu as vu plus loin que moi.	Твой расчёт был глубже моего.
+L'universelle	Универсал
+À l'aise partout, sans faiblesse évidente. Il faudra la surpasser à chaque phase.	Уверенно играет везде, без видимых слабостей. Придётся переиграть её в каждой стадии.
+Montre-moi ton meilleur jeu.	Покажи свою лучшую игру.
+C'était le coup juste.	Это был верный ход.
+Échec.	Шах.
+Une belle partie, merci.	Прекрасная партия, спасибо.
+Remarquable. Tu l'as méritée.	Замечательно. Победа заслужена.
+Le rouleau compresseur	Каток
+Il gagne les positions égales en jouant sans relâche. Restez actif jusqu'au bout.	Он выигрывает равные позиции, потому что не ослабляет хватку. Будьте активны до конца.
+On a tout notre temps.	Нам некуда спешить.
+Je prends, et je continue.	Беру и иду дальше.
+Échec. Encore un effort.	Шах. Ещё одно усилие.
+À la longue, tout cède.	Рано или поздно всё поддаётся.
+Tu n'as rien lâché. Bravo.	Ты не сдаёшься до конца. Браво.
+La déesse des échecs	Богиня шахмат
+La muse du jeu : Stockfish à pleine puissance. Aucun humain ne l'a encore battue.	Муза игры: Stockfish в полную силу. Ни один человек её ещё не победил.
+Les mortels commencent, je termine.	Смертные начинают, я заканчиваю.
+Un tribut acceptable.	Приемлемая дань.
+Échec, mortel.	Шах, смертный.
+Tel était ton destin.	Такова твоя судьба.
+Tu mérites ta place sur l'Olympe.	Ты заслуживаешь место на Олимпе.
+Les bases	Основы
+La valeur des pièces	Ценность фигур
+Facile	Легко
+Savoir ce que l'on gagne et ce que l'on perd	Знать, что получаешь и что теряешь
+Chaque pièce a une valeur : pion 1, cavalier 3, fou 3, tour 5, dame 9. Le roi n'a pas de prix : le perdre, c'est perdre la partie.	У каждой фигуры своя ценность: пешка 1, конь 3, слон 3, ладья 5, ферзь 9. Король бесценен: потерять его — значит проиграть партию.
+Votre cavalier attaque deux choses à la fois. Prenez celle qui vaut le plus.	Ваш конь нападает сразу на две цели. Возьмите ту, что ценнее.
+Une tour vaut 5, un pion 1 : le choix est vite fait.	Ладья стоит 5, пешка 1: выбор прост.
+Une pièce protégée peut coûter cher. Ici le pion d5 est défendu par le pion e6. Trouvez plutôt la pièce que personne ne défend.	Взятие защищённой фигуры может дорого стоить. Здесь пешку d5 защищает пешка e6. Найдите фигуру, которую никто не защищает.
+Prendre en d5 aurait donné une dame pour un pion. Le cavalier, lui, était gratuit.	Взятие на d5 стоило бы ферзя за пешку. А конь был бесплатным.
+Avant chaque prise, comptez : qu'est-ce que je prends, qu'est-ce qu'on me reprend ? Donner un cavalier (3) pour une tour (5) est une bonne affaire : on dit qu'on gagne la qualité.	Перед каждым взятием считайте: что беру я, что заберут у меня? Отдать коня (3) за ладью (5) выгодно: это называется выиграть качество.
+Échec, mat et pat	Шах, мат и пат
+Gagner, et ne pas laisser filer la victoire	Победить и не упустить победу
+Un roi attaqué est en échec. Il y a trois réponses : fuir, bloquer, ou prendre la pièce qui attaque. Ici la tour e8 donne échec : le fou peut bloquer en e3.	Король под ударом — это шах. Ответов три: уйти, закрыться или взять нападающего. Здесь шах даёт ладья e8: слон может закрыться на e3.
+Le cavalier donne échec. On ne peut jamais bloquer un cavalier, mais on peut le prendre.	Конь даёт шах. От коня нельзя закрыться, но его можно взять.
+Prendre la pièce qui donne échec est souvent la meilleure réponse.	Взять фигуру, которая даёт шах, — часто лучший ответ.
+Si aucune des trois réponses n'est possible, c'est échec et mat. Trouvez le mat en un coup.	Если ни один из трёх ответов невозможен, это мат. Найдите мат в один ход.
+Le roi est enfermé par ses propres pions : mat !	Король заперт собственными пешками: мат!
+Attention au pat : les Noirs sont au trait, ne sont pas en échec et n'ont aucun coup. La partie est nulle, malgré la dame d'avance !	Берегитесь пата: ход чёрных, шаха нет, но ходить нечем. Партия — ничья, несмотря на лишнего ферзя!
+À vous : matez en un coup, sans faire pat.	Ваш ход: поставьте мат в один ход, без пата.
+Quand le roi adverse n'a presque plus de cases, donnez échec ou laissez-lui un coup.	Когда у короля соперника почти нет полей, давайте шах или оставляйте ему ход.
+Les coups spéciaux	Особые ходы
+Roque, prise en passant et promotion	Рокировка, взятие на проходе и превращение
+Le roque met le roi à l'abri et sort la tour, en un seul coup. Le roi avance de deux cases vers la tour. Roquez du petit côté.	Рокировка одним ходом прячет короля и выводит ладью. Король идёт на два поля к ладье. Сделайте короткую рокировку.
+Impossible si le roi ou la tour a déjà bougé, si le roi est en échec, ou s'il traverse une case attaquée.	Нельзя, если король или ладья уже ходили, если король под шахом или проходит через атакованное поле.
+Le pion noir vient d'avancer de deux cases, de d7 à d5, juste à côté du vôtre. Vous pouvez le prendre comme s'il n'avait avancé que d'une case.	Чёрная пешка только что пошла на два поля, с d7 на d5, и встала рядом с вашей. Её можно взять, как будто она пошла на одно поле.
+C'est la prise en passant. Elle n'est permise qu'au coup qui suit.	Это взятие на проходе. Оно возможно только сразу, следующим ходом.
+Un pion qui atteint la dernière rangée se transforme. Presque toujours, on choisit la dame.	Пешка, дошедшая до последней горизонтали, превращается. Почти всегда выбирают ферзя.
+On peut très bien avoir deux dames.	Два ферзя сразу — вполне по правилам.
+Presque toujours... Ici, une autre pièce gagne la dame noire. Laquelle ?	Почти всегда... Здесь другая фигура выигрывает чёрного ферзя. Какая?
+Le nouveau cavalier donne échec au roi et attaque la dame en même temps.	Новый конь даёт шах королю и одновременно нападает на ферзя.
+Bien débuter une partie	Как хорошо начать партию
+Les trois buts de l'ouverture	Три цели дебюта
+Premier but : le centre. Depuis e4, d4, e5 et d5, les pièces contrôlent tout l'échiquier. Avancez le pion du roi de deux cases.	Первая цель — центр. С e4, d4, e5 и d5 фигуры контролируют всю доску. Двиньте королевскую пешку на два поля.
+Le pion prend le centre et ouvre le chemin au fou et à la dame.	Пешка занимает центр и открывает дорогу слону и ферзю.
+Deuxième but : sortir les pièces. Développez un cavalier en attaquant le pion e5.	Вторая цель — вывести фигуры. Развейте коня с нападением на пешку e5.
+Un coup qui développe et menace en même temps : l'idéal.	Ход, который и развивает, и угрожает, — идеален.
+Continuez : placez le fou sur la diagonale qui vise f7, le point faible des Noirs.	Продолжайте: поставьте слона на диагональ к f7, слабому месту чёрных.
+Seul le roi noir défend f7.	Поле f7 защищает только чёрный король.
+Troisième but : mettre le roi à l'abri en roquant tôt. Et trois pièges à éviter : jouer deux fois la même pièce sans raison, sortir la dame trop tôt, avancer trop de pions.	Третья цель — спрятать короля ранней рокировкой. И три ловушки: ходить дважды одной фигурой без причины, рано выводить ферзя, двигать слишком много пешек.
+Tactique	Тактика
+La fourchette	Вилка
+Une pièce, deux cibles	Одна фигура, две цели
+Une fourchette attaque deux cibles à la fois : l'adversaire ne peut en sauver qu'une. Le cavalier en est le spécialiste. Trouvez l'échec qui attaque aussi la tour.	Вилка атакует две цели сразу: соперник спасёт только одну. Главный специалист — конь. Найдите шах с нападением на ладью.
+Le roi doit bouger, et la tour tombe.	Король должен уйти, и ладья падает.
+Même un pion peut le faire ! Attaquez les deux cavaliers en un coup.	Даже пешка так умеет! Нападите на двух коней одним ходом.
+Un pion qui gagne une pièce : la fourchette la plus rentable.	Пешка выигрывает фигуру — самая выгодная вилка.
+La dame attaque dans toutes les directions. Cherchez les pièces sans défense, puis la case qui les vise toutes les deux.	Ферзь атакует во все стороны. Ищите незащищённые фигуры, затем поле, откуда видны обе.
+Les pièces non défendues sont les cibles des fourchettes. Comptez-les à chaque coup.	Незащищённые фигуры — мишени для вилок. Считайте их на каждом ходу.
+Le clouage	Связка
+Immobiliser une pièce	Обездвижить фигуру
+Le cavalier c6 est cloué : s'il bougeait, son roi serait en échec. Il ne défend donc plus vraiment, et ne peut pas s'enfuir.	Конь c6 связан: если он уйдёт, его король окажется под шахом. Значит, он уже не защищает по-настоящему и не может убежать.
+Clouez la dame sur son roi. Votre fou sera protégé.	Свяжите ферзя с его королём. Ваш слон будет защищён.
+La dame ne peut pas quitter la diagonale : elle est perdue.	Ферзь не может уйти с диагонали: он потерян.
+Une pièce clouée ne peut pas fuir : attaquez-la une deuxième fois, de préférence avec un pion.	Связанная фигура не убежит: нападите на неё второй раз, лучше всего пешкой.
+Clouer, puis attaquer la pièce clouée : la méthode à retenir.	Связать, затем напасть на связанную фигуру — запомните этот приём.
+L'enfilade	Сквозной удар
+Moyen	Средне
+Le clouage à l'envers	Связка наоборот
+Dans une enfilade, la pièce la plus précieuse est devant. Elle doit bouger, et celle de derrière tombe. Donnez échec avec la tour.	При сквозном ударе более ценная фигура стоит впереди. Она должна уйти, и падает та, что сзади. Дайте шах ладьёй.
+Roi et dame sur la même rangée : pensez à l'enfilade.	Король и ферзь на одной горизонтали: подумайте о сквозном ударе.
+Même idée en diagonale. Le roi et la tour sont alignés.	Та же идея по диагонали. Король и ладья на одной линии.
+Regardez toujours les pièces alignées : rangées, colonnes et diagonales.	Всегда замечайте фигуры на одной линии: горизонтали, вертикали и диагонали.
+L'attaque à la découverte	Вскрытое нападение
+Deux menaces en un seul coup	Две угрозы одним ходом
+Le cavalier cache la tour e1. S'il part, elle donne échec ! Il peut donc aller où il veut : choisissez la case qui attaque la dame.	Конь закрывает ладью e1. Если он уйдёт, ладья даст шах! Поэтому он может идти куда угодно: выберите поле, откуда он нападёт на ферзя.
+Le roi doit répondre à l'échec : la dame est perdue.	Король должен ответить на шах: ферзь потерян.
+Encore plus fort : l'échec double, donné par deux pièces à la fois. Seul le roi peut répondre. Commencez par sacrifier la dame !	Ещё сильнее двойной шах — от двух фигур сразу. Ответить может только король. Начните с жертвы ферзя!
+Une victoire célèbre de Réti contre Tartakover, à Vienne en 1910.	Знаменитая победа Рети над Тартаковером, Вена, 1910 год.
+Les mats	Маты
+Le mat du couloir	Мат на последней горизонтали
+Le roi prisonnier de ses pions	Король в плену у своих пешек
+Un roi derrière ses trois pions n'a pas de sortie vers le haut. Une tour ou une dame sur la dernière rangée suffit. Ici, la tour a8 défend : forcez le passage.	Король за тремя пешками не может выйти вверх. Хватит ладьи или ферзя на последней горизонтали. Здесь защищает ладья a8: прорвитесь силой.
+La dame dévie la tour, et la dernière rangée s'ouvre.	Ферзь отвлекает ладью, и последняя горизонталь открыта.
+À votre tour d'être prudent : la tour noire menace d'arriver en d1. Donnez de l'air à votre roi en avançant le pion h d'une case.	Теперь осторожность нужна вам: чёрная ладья грозит прийти на d1. Дайте королю форточку, двинув пешку h на одно поле.
+Le roi a maintenant une case de fuite en h2. Ce petit coup évite bien des défaites.	Теперь у короля есть поле для бегства h2. Этот ход спасает от многих поражений.
+Le mat à l'étouffée	Спёртый мат
+Le cavalier contre un roi bloqué	Конь против запертого короля
+Le roi noir est entouré de ses propres pièces. Seul un cavalier peut l'atteindre. Obligez la tour à lui prendre sa dernière case.	Чёрный король окружён своими фигурами. Достать его может только конь. Заставьте ладью отнять у него последнее поле.
+La dame est protégée par le cavalier : le roi ne peut pas la prendre.	Ферзя защищает конь: король не может его взять.
+La manœuvre complète, à connaître par cœur : échec, échec double, sacrifice, mat.	Весь манёвр, который стоит знать наизусть: шах, двойной шах, жертва, мат.
+On l'appelle aussi le mat de Philidor.	Его называют также матом Филидора.
+Les deux tours	Две ладьи
+Le mat de l'escalier	Мат лесенкой
+Deux tours matent sans l'aide du roi : l'une barre une rangée, l'autre donne échec sur la suivante, comme on monte un escalier. Faites monter la tour a.	Две ладьи ставят мат без помощи короля: одна отрезает горизонталь, другая даёт шах на следующей, как по лесенке. Поднимите ладью a.
+Si le roi s'approche d'une tour, éloignez-la de l'autre côté sur la même rangée.	Если король приближается к ладье, переведите её на другую сторону по той же горизонтали.
+Terminez : la tour h7 tient déjà la septième rangée.	Завершайте: ладья h7 уже держит седьмую горизонталь.
+Mat ! Cette technique marche aussi avec une dame et une tour.	Мат! Этот приём работает и с ферзём и ладьёй.
+Dame et roi contre roi	Ферзь и король против короля
+Le mat à savoir faire les yeux fermés	Мат, который нужно ставить с закрытыми глазами
+Placez la dame à un saut de cavalier du roi adverse : elle réduit sa cage sans jamais donner échec. Puis suivez-le quand il recule.	Поставьте ферзя на расстояние хода коня от короля соперника: он сужает клетку, не давая шаха. Затем следуйте за отступающим королём.
+Une fois le roi au bord, approchez votre propre roi. Quand ils sont face à face, la dame mate. À vous.	Когда король на краю, подведите своего. Когда они лицом к лицу, ферзь ставит мат. Ваш ход.
+Votre roi garde les trois cases de la fuite.	Ваш король стережёт три поля для бегства.
+Dans le coin, le pat guette : la dame en c7 ferait partie nulle. Trouvez le vrai mat.	В углу подстерегает пат: ферзь на c7 — ничья. Найдите настоящий мат.
+Avant de jouer, vérifiez toujours : si je ne donne pas échec, a-t-il encore un coup ?	Перед ходом всегда проверяйте: если я не даю шаха, есть ли у него ход?
+Stratégie	Стратегия
+Les colonnes ouvertes	Открытые линии
+Donner des routes à vos tours	Дайте дорогу своим ладьям
+Une colonne sans pion est ouverte : c'est la route des tours. Occupez la colonne d avec la tour f.	Вертикаль без пешек открыта — это дорога для ладей. Займите линию d ладьёй f.
+Le premier arrivé la contrôle. Ensuite, on peut y doubler les tours.	Кто пришёл первым, тот её контролирует. Потом на ней можно сдвоить ладьи.
+Le but de la colonne ouverte : entrer dans le camp adverse. Installez la tour sur la septième rangée.	Цель открытой линии — вторжение в лагерь соперника. Поставьте ладью на седьмую горизонталь.
+En septième, la tour attaque les pions restés sur leur case et enferme le roi.	На седьмой ладья нападает на пешки, стоящие дома, и запирает короля.
+Les avant-postes	Форпосты
+Une case à soi chez l'adversaire	Своё поле в чужом лагере
+Un avant-poste est une case qu'aucun pion adverse ne peut plus attaquer, et qu'un de vos pions soutient. En d5, il n'y a plus de pion noir en c ou en e pour chasser votre pièce.	Форпост — поле, на которое уже не может напасть пешка соперника и которое поддерживает ваша пешка. Чтобы прогнать фигуру с d5, у чёрных нет пешек ни на c, ни на e.
+Installez-y votre cavalier.	Поставьте туда коня.
+Un cavalier au centre, soutenu et impossible à chasser, gêne l'adversaire pendant toute la partie.	Конь в центре, с поддержкой, которого не прогнать, мешает сопернику всю партию.
+La structure de pions	Пешечная структура
+Difficile	Трудно
+Les pions ne reculent jamais	Пешки назад не ходят
+Le pion d4 est isolé : aucun pion voisin ne peut le défendre. Les pions g2 et g3 sont doublés : ils se gênent. Ce sont des cibles durables.	Пешка d4 изолирована: ни одна соседняя пешка не может её защитить. Пешки g2 и g3 сдвоены: они мешают друг другу. Это постоянные мишени.
+Le pion d5 est passé : plus aucun pion adverse ne peut l'arrêter. Un pion passé doit avancer, soutenu par ses pièces.	Пешка d5 проходная: ни одна пешка соперника её уже не остановит. Проходная должна идти вперёд при поддержке фигур.
+Trois pions contre trois, et pourtant les Blancs gagnent en créant un pion passé. Sacrifiez d'abord celui du milieu !	Три пешки против трёх, и всё же белые выигрывают, создав проходную. Сначала пожертвуйте среднюю!
+Deux pions donnés, un pion passé que personne ne rattrape : c'est la percée.	Две пешки отданы, проходную никто не догонит: это прорыв.
+Bon et mauvais fou	Хороший и плохой слон
+Des pions qui aident ou qui gênent	Пешки помогают или мешают
+Le fou noir et ses pions sont tous sur des cases claires : il est enfermé, c'est un mauvais fou. Vos pions sont sur des cases foncées : votre fou circule librement.	Чёрный слон и его пешки стоят на светлых полях: он заперт, это плохой слон. Ваши пешки на тёмных полях: ваш слон гуляет свободно.
+La règle : placez vos pions sur la couleur opposée à celle de votre fou. Soutenez e5 en avançant le pion f sur une case foncée.	Правило: ставьте пешки на поля другого цвета, чем у вашего слона. Поддержите e5, двинув пешку f на тёмное поле.
+Le fou d3 garde toutes ses diagonales, et la chaîne de pions tient bon.	Слон d3 сохраняет все диагонали, а пешечная цепь прочна.
+Finales	Эндшпиль
+La règle du carré	Правило квадрата
+Le roi rattrape-t-il le pion ?	Догонит ли король пешку?
+Tracez un carré du pion jusqu'à la dernière rangée. Si le roi adverse peut y entrer à son tour, il rattrape le pion. Ici c'est à vous : courez !	Начертите квадрат от пешки до последней горизонтали. Если король соперника своим ходом может в него войти, он догонит пешку. Здесь ход ваш: бегите!
+Le carré rétrécit à chaque pas du pion : le roi arrive trop tard.	Квадрат сжимается с каждым шагом пешки: король опаздывает.
+Même position, mais ce sont les Noirs qui jouent. Entrez dans le carré avec le roi.	Та же позиция, но ход чёрных. Войдите в квадрат королём.
+Un seul coup change tout : le pion sera pris.	Один ход меняет всё: пешку заберут.
+L'opposition	Оппозиция
+Le duel des rois	Дуэль королей
+Deux rois face à face, séparés d'une case : celui qui doit jouer est obligé de céder le passage. L'autre a l'opposition. Ici, faites perdre un temps aux Noirs avec le pion.	Два короля стоят друг против друга через одно поле: кто должен ходить, тот уступает. У другого — оппозиция. Здесь заставьте чёрных потерять темп ходом пешки.
+C'est maintenant aux Noirs de céder. Votre roi passera devant le pion et le mènera à dame.	Теперь уступать чёрным. Ваш король пройдёт впереди пешки и проведёт её в ферзи.
+En défense, l'opposition sauve la partie. Les Noirs jouent : une seule case fait nulle.	В защите оппозиция спасает партию. Ход чёрных: ничью даёт только одно поле.
+Face à face, avec les Blancs au trait : ils ne peuvent plus progresser.	Лицом к лицу, ход белых: они больше не могут продвинуться.
+La position de Lucena	Позиция Лусены
+Gagner la finale de tours	Выиграть ладейный эндшпиль
+Votre pion est à une case de la promotion, mais votre roi lui barre la route, et dès qu'il sort la tour noire donne des échecs. La solution s'appelle construire un pont.	Ваша пешка в шаге от превращения, но ей мешает ваш король, а стоит ему выйти, чёрная ладья даёт шахи. Решение называется построить мост.
+Montez d'abord la tour sur la quatrième rangée. Puis sortez le roi et avancez-le jusqu'à ce que la tour puisse bloquer les échecs.	Сначала поднимите ладью на четвёртую горизонталь. Затем выводите короля, пока ладья не сможет закрыть от шахов.
+Le pont est construit : plus d'échecs, et le pion devient dame.	Мост построен: шахов больше нет, и пешка станет ферзём.
+La défense de Philidor	Защита Филидора
+Annuler avec une tour et un pion de moins	Ничья в ладейном эндшпиле без пешки
+Vous avez les Noirs et un pion de moins. Placez la tour sur votre troisième rangée, la sixième : le roi blanc ne peut plus avancer. Si le pion avance, filez tout en bas pour donner des échecs par derrière.	Вы играете чёрными, у вас на пешку меньше. Поставьте ладью на свою третью горизонталь, то есть шестую: белый король дальше не пройдёт. Если пешка двинется, бегите вниз и давайте шахи сзади.
+Le pion en e6 n'abrite plus son roi : les échecs ne s'arrêtent pas, la partie est nulle.	Пешка на e6 больше не укрывает короля: шахи не кончаются, партия — ничья.
+Méthode	Метод
+Que veut l'adversaire ?	Чего хочет соперник?
+La question à se poser à chaque coup	Вопрос на каждом ходу
+Avant de jouer votre idée, regardez la sienne. La dame et le fou visent f7 : les Blancs menacent mat ! Vous avez les Noirs, parez la menace.	Прежде чем играть свою идею, посмотрите на чужую. Ферзь и слон смотрят на f7: белые грозят матом! Вы играете чёрными, отразите угрозу.
+Le mat est paré. Attention : sortir le cavalier en f6 attaquait la dame, mais laissait le mat.	Мат отражён. Внимание: конь на f6 нападал на ферзя, но допускал мат.
+La dame recule en f3 et menace encore f7 ! Parez en développant une pièce.	Ферзь отходит на f3 и снова грозит на f7! Отразите угрозу, развивая фигуру.
+Menace parée, pièce sortie. La dame blanche s'est montrée trop tôt.	Угроза отражена, фигура развита. Белый ферзь вышел слишком рано.
+Échecs, prises, menaces	Шахи, взятия, угрозы
+Trouver les coups forts à tous les coups	Находить сильные ходы каждый раз
+À chaque coup, passez en revue dans cet ordre : les échecs, les prises, puis les menaces. Commencez par les échecs.	На каждом ходу проверяйте по порядку: шахи, взятия, затем угрозы. Начните с шахов.
+Un seul échec était bon, et c'était mat : il suffisait de regarder.	Хорош был только один шах, и это мат: надо было просто посмотреть.
+Cette fois le cavalier f6 garde h7, et il attaque votre dame. Pas d'échec utile : examinez les prises.	Теперь конь f6 защищает h7 и нападает на вашего ферзя. Полезных шахов нет: смотрите взятия.
+Éliminer le défenseur : quand une pièce garde tout, c'est elle qu'il faut prendre.	Устранение защитника: если одна фигура защищает всё, её и надо взять.
+Attaquer le roi	Атака на короля
+Le sacrifice du cadeau grec	Жертва «греческий дар»
+Une attaque réussit quand vous avez plus de pièces près du roi que l'adversaire de défenseurs. Ici, le fou d3, le cavalier f3 et la dame visent le roque, et aucun cavalier noir ne garde h7.	Атака удаётся, когда у вас рядом с королём больше фигур, чем защитников у соперника. Здесь слон d3, конь f3 и ферзь нацелены на рокировку, и ни один чёрный конь не защищает h7.
+Lancez l'attaque : le fou ouvre le roque, le cavalier arrive avec échec, puis la dame.	Начинайте атаку: слон вскрывает рокировку, конь приходит с шахом, затем ферзь.
+Le mat en h7 menace, et le roi noir est presque seul. Vérifiez toujours la suite avant de sacrifier !	Грозит мат на h7, а чёрный король почти один. Всегда проверяйте продолжение, прежде чем жертвовать!
+Savoir échanger	Умение меняться
+Quand simplifier la partie	Когда упрощать игру
+Vous avez un cavalier d'avance. Moins il reste de pièces, plus cet avantage compte. Proposez l'échange des dames, et acceptez-le.	У вас лишний конь. Чем меньше фигур остаётся, тем важнее этот перевес. Предложите размен ферзей и согласитесь на него.
+Avec du matériel d'avance, échangez les pièces mais gardez les pions : il en faudra un pour faire une dame.	С лишним материалом меняйте фигуры, но берегите пешки: одна понадобится, чтобы стать ферзём.
+Et à l'inverse : quand vous êtes en retard, évitez l'échange des pièces et échangez les pions. Sans pions, un fou ou un cavalier seul ne peut pas mater : c'est nulle.	И наоборот: если вы отстаёте, избегайте размена фигур и меняйте пешки. Без пешек один слон или конь мат не поставит: ничья.
+Partie italienne	Итальянская партия
+Le fou en c4 vise f7, le point faible des Noirs. On prépare d4 avec c3 et on met vite le roi à l'abri.	Слон на c4 смотрит на f7 — слабое место чёрных. Готовим d4 ходом c3 и быстро уводим короля в безопасность.
+Les Noirs prennent leur part du centre et bloquent le pion e4.	Чёрные занимают свою часть центра и блокируют пешку e4.
+Le cavalier sort en attaquant le pion e5.	Конь выходит и нападает на пешку e5.
+Le cavalier défend e5 tout en se développant.	Конь защищает e5 и развивается.
+Le fou vise f7, une case que seul le roi noir défend.	Слон смотрит на f7 — поле, которое защищает только чёрный король.
+Les Noirs font pareil : leur fou regarde f2.	Чёрные делают то же самое: их слон смотрит на f2.
+Ce petit coup prépare la poussée d4 : un pion pourra reprendre en d4.	Этот маленький ход готовит d4: пешка сможет взять на d4 в ответ.
+Le cavalier sort et attaque le pion e4.	Конь выходит и нападает на пешку e4.
+Le pion défend e4 solidement et ouvre la route du fou c1.	Пешка надёжно защищает e4 и открывает дорогу слону c1.
+Les Noirs protègent e5 et libèrent leur fou c8.	Чёрные защищают e5 и освобождают слона c8.
+Le roque met le roi à l'abri et fait entrer la tour en jeu.	Рокировка прячет короля и вводит ладью в игру.
+Les Noirs roquent aussi : le développement est presque fini.	Чёрные тоже рокируют: развитие почти закончено.
+Placez la tour en e1 et le cavalier b1 en d2, puis en f1 et g3. Poussez d4 quand tout est prêt.	Поставьте ладью на e1, коня с b1 переведите на d2, затем на f1 и g3. Играйте d4, когда всё готово.
+Ne poussez pas d4 tant que e4 est mal défendu : vous perdriez ce pion.	Не играйте d4, пока e4 плохо защищена: вы потеряете эту пешку.
+Partie espagnole	Испанская партия
+Le fou met la pression sur c6, le cavalier qui défend e5. Le grand plan est de jouer c3 puis d4.	Слон давит на c6 — на коня, который защищает e5. Главный план — c3, затем d4.
+Le pion occupe le centre et libère le fou et la dame.	Пешка занимает центр и освобождает слона и ферзя.
+Les Noirs répondent au centre.	Чёрные отвечают в центре.
+Le cavalier attaque le pion e5.	Конь нападает на пешку e5.
+Le cavalier défend e5.	Конь защищает e5.
+Le fou attaque le défenseur de e5 : c'est toute l'idée de l'espagnole.	Слон нападает на защитника e5: в этом вся идея испанской партии.
+Les Noirs demandent au fou ce qu'il veut faire.	Чёрные спрашивают слона, что он намерен делать.
+Le fou recule d'une case et garde la pression sur c6.	Слон отходит на одно поле и сохраняет давление на c6.
+Le cavalier sort et attaque e4.	Конь выходит и нападает на e4.
+On roque sans défendre e4 : s'il est pris, la tour en e1 fera regagner le pion.	Рокируем, не защищая e4: если её возьмут, ладья с e1 отыграет пешку.
+Les Noirs ferment la colonne e devant leur roi avant de roquer.	Чёрные закрывают линию e перед королём, чтобы затем рокировать.
+La tour défend e4. Maintenant, prendre en e5 devient une vraie menace.	Ладья защищает e4. Теперь взятие на e5 становится настоящей угрозой.
+Les Noirs chassent le fou et éloignent le danger de c6.	Чёрные прогоняют слона и снимают опасность с c6.
+Le fou trouve une belle diagonale, vers f7.	Слон находит отличную диагональ к f7.
+Le pion protège e5 et ouvre la voie au fou c8.	Пешка защищает e5 и открывает дорогу слону c8.
+On prépare d4, et le fou pourra se cacher en c2 si on l'attaque.	Готовим d4, а слон при нападении сможет укрыться на c2.
+Les deux rois sont à l'abri : le vrai combat commence.	Оба короля в безопасности: начинается настоящая борьба.
+Jouez h3 pour empêcher le clouage en g4, puis d4. Le cavalier b1 passe par d2 et f1 pour attaquer le roi.	Сыграйте h3 против связки на g4, затем d4. Конь с b1 идёт через d2 и f1 атаковать короля.
+Juste après a6, prendre en c6 puis en e5 ne gagne pas de pion : la dame noire en d4 le reprend.	Сразу после a6 взятие на c6 и затем на e5 не выигрывает пешку: чёрный ферзь с d4 её вернёт.
+Partie écossaise	Шотландская партия
+On ouvre le centre tout de suite pour gagner de l'espace et donner des lignes aux pièces.	Сразу вскрываем центр, чтобы выиграть пространство и дать фигурам линии.
+Le pion prend le centre.	Пешка занимает центр.
+Les Noirs l'imitent.	Чёрные повторяют ход.
+Le cavalier attaque e5.	Конь нападает на e5.
+On ouvre le centre sans attendre : c'est l'écossaise.	Вскрываем центр без промедления: это шотландская партия.
+Les Noirs échangent, sinon leur pion e5 serait en danger.	Чёрные меняются, иначе пешка e5 была бы в опасности.
+Le cavalier reprend et s'installe au milieu.	Конь бьёт в ответ и встаёт в центре.
+Les Noirs attaquent le pion e4.	Чёрные нападают на пешку e4.
+On échange les cavaliers pour pouvoir avancer le pion ensuite.	Меняем коней, чтобы затем двинуть пешку.
+Le pion b reprend et renforce le centre noir.	Пешка b бьёт в ответ и укрепляет чёрный центр.
+Le pion chasse le cavalier et gagne de l'espace.	Пешка прогоняет коня и захватывает пространство.
+La dame cloue le pion : s'il prend en f6, le roi blanc est en échec.	Ферзь связывает пешку: если она возьмёт на f6, белый король окажется под шахом.
+La dame défend e5. Le cavalier noir est vraiment attaqué.	Ферзь защищает e5. Чёрный конь действительно под ударом.
+Le cavalier se réfugie au centre.	Конь укрывается в центре.
+Le pion attaque encore le cavalier et gagne du terrain.	Пешка снова нападает на коня и захватывает пространство.
+Développez vite : b3, le fou en b2, puis le cavalier. Votre pion e5 gêne les Noirs, gardez-le défendu.	Развивайтесь быстро: b3, слон на b2, затем конь. Ваша пешка e5 мешает чёрным, держите её под защитой.
+Si le fou noir vient en a6, le pion c4 est cloué sur votre dame : ne prenez pas en d5, jouez b3.	Если чёрный слон встанет на a6, пешка c4 связана с вашим ферзём: не берите на d5, играйте b3.
+Gambit du roi	Королевский гамбит
+On donne un pion pour ouvrir la colonne f et attaquer le roi noir. Spectaculaire, mais risqué.	Отдаём пешку, чтобы вскрыть линию f и атаковать чёрного короля. Зрелищно, но рискованно.
+Le gambit : on offre un pion pour attirer e5 loin du centre.	Гамбит: предлагаем пешку, чтобы увести e5 из центра.
+Les Noirs acceptent le cadeau.	Чёрные принимают подарок.
+Le cavalier empêche un échec de la dame en h4 et prépare le roque.	Конь не даёт ферзю шаховать с h4 и готовит рокировку.
+Les Noirs protègent leur pion de plus en f4.	Чёрные защищают лишнюю пешку f4.
+On casse tout de suite la chaîne de pions noire.	Сразу подрываем цепь чёрных пешек.
+Le pion avance et chasse le cavalier.	Пешка идёт вперёд и прогоняет коня.
+Le cavalier s'installe au centre et vise g4 et f7.	Конь встаёт в центре и смотрит на g4 и f7.
+Jouez d4 pour récupérer f4 avec le fou, puis le fou en c4 : toutes vos pièces visent f7.	Сыграйте d4, чтобы отыграть f4 слоном, затем слон на c4: все ваши фигуры смотрят на f7.
+Votre roi n'a plus son pion f. Développez-vous vite : si l'attaque s'arrête, vous avez un pion de moins.	У вашего короля больше нет пешки f. Развивайтесь быстро: если атака заглохнет, у вас на пешку меньше.
+Partie viennoise	Венская партия
+Le cavalier soutient d'abord e4, puis on lance f4 : un gambit du roi plus sûr.	Сначала конь поддерживает e4, затем следует f4: более надёжный королевский гамбит.
+Les Noirs font de même.	Чёрные делают то же самое.
+Le cavalier défend e4 à l'avance et surveille d5.	Конь заранее защищает e4 и следит за d5.
+Les Noirs sortent un cavalier vers e4.	Чёрные выводят коня в сторону e4.
+On attaque e5 avec le pion f.	Нападаем на e5 пешкой f.
+La meilleure réponse : contre-attaquer au centre.	Лучший ответ — контрудар в центре.
+On prend en e5, et le cavalier f6 est attaqué.	Берём на e5, и конь f6 под ударом.
+Le cavalier saute au centre en prenant e4.	Конь прыгает в центр и берёт e4.
+Le cavalier empêche l'échec de la dame en h4 et prépare le roque.	Конь не даёт ферзю шаховать с h4 и готовит рокировку.
+Poussez d3 pour chasser le cavalier e4, sortez les fous, puis roquez : la colonne f est pour votre tour.	Сыграйте d3, чтобы прогнать коня с e4, выведите слонов и рокируйте: линия f — для вашей ладьи.
+Si les Noirs prennent en f4 au lieu de jouer d5, poussez e5 : leur cavalier doit retourner en g8.	Если чёрные возьмут на f4 вместо d5, играйте e5: коню придётся вернуться на g8.
+Gambit Evans	Гамбит Эванса
+On offre le pion b pour attirer le fou. Grâce à lui, c3 et d4 arrivent avec un temps d'avance.	Предлагаем пешку b, чтобы заманить слона. Так мы получаем c3 и d4 с выигрышем темпа.
+Les Noirs répondent.	Чёрные отвечают.
+Le fou vise f7.	Слон смотрит на f7.
+Le fou noir fait de même vers f2.	Чёрный слон так же смотрит на f2.
+Surprise : un pion offert pour détourner le fou.	Сюрприз: пешка предложена, чтобы отвлечь слона.
+Les Noirs prennent le pion.	Чёрные берут пешку.
+On attaque le fou, qui doit encore bouger.	Нападаем на слона, ему снова приходится ходить.
+Le fou recule et garde un œil sur c3.	Слон отступает и присматривает за c3.
+On prend tout le centre pendant que les Noirs perdaient du temps.	Занимаем весь центр, пока чёрные теряли время.
+Roquez, puis amenez la dame en b3 contre f7 et le fou en a3 pour gêner le roque noir.	Рокируйте, затем ферзь на b3 против f7 и слон на a3, чтобы мешать рокировке чёрных.
+Vous avez un pion de moins : jouez vite. Si les Noirs finissent leur développement, ils seront mieux.	У вас на пешку меньше: играйте быстро. Если чёрные закончат развитие, белым придётся хуже.
+Gambit dame refusé	Отказанный ферзевый гамбит
+On met la pression sur d5 avec le pion c, le cavalier et le fou. Un jeu solide et logique.	Давим на d5 пешкой c, конём и слоном. Прочная и логичная игра.
+Le pion prend le centre, déjà défendu par la dame.	Пешка занимает центр, её уже защищает ферзь.
+Les Noirs bloquent le centre.	Чёрные блокируют центр.
+On attaque d5. Ce pion n'est pas vraiment perdu s'il est pris.	Нападаем на d5. Если эту пешку возьмут, она не будет по-настоящему потеряна.
+Les Noirs défendent d5, mais leur fou c8 reste enfermé.	Чёрные защищают d5, но слон c8 остаётся взаперти.
+Le cavalier ajoute un attaquant sur d5.	Конь — ещё один нападающий на d5.
+Le cavalier ajoute un défenseur à d5.	Конь — ещё один защитник d5.
+Le fou cloue ce défenseur devant la dame.	Слон связывает этого защитника с ферзём.
+Le fou noir supprime le clouage.	Чёрный слон снимает связку.
+On protège c4 et d4 et on ouvre la route du fou f1.	Защищаем c4 и d4 и открываем дорогу слону f1.
+Les Noirs mettent leur roi à l'abri.	Чёрные прячут короля.
+Le dernier cavalier sort et surveille e5.	Последний конь выходит и следит за e5.
+Tour en c1, fou en d3, roque. Ensuite, échangez en d5 et avancez vos pions de l'aile dame, ou poussez e4.	Ладья на c1, слон на d3, рокировка. Затем разменяйте на d5 и двигайте пешки ферзевого фланга или играйте e4.
+Si le cavalier noir va en d7 au lieu de Fe7, ne prenez pas deux fois en d5 : un échec en b4 vous coûterait une pièce.	Если чёрный конь пойдёт на d7 вместо слона на e7, не берите дважды на d5: шах с b4 будет стоить вам фигуры.
+Gambit dame accepté	Принятый ферзевый гамбит
+Les Noirs prennent le pion c4, mais on le récupère en sortant le fou. On garde un beau centre.	Чёрные берут пешку c4, но мы отыгрываем её, развивая слона. У нас остаётся хороший центр.
+Les Noirs l'arrêtent.	Чёрные её останавливают.
+On propose le pion c pour éloigner d5 du centre.	Предлагаем пешку c, чтобы увести d5 из центра.
+Les Noirs acceptent et abandonnent un peu le centre.	Чёрные принимают и уступают часть центра.
+Le cavalier empêche les Noirs de pousser e5.	Конь не даёт чёрным сыграть e5.
+Les Noirs surveillent e4.	Чёрные следят за e4.
+Le fou f1 attaque maintenant le pion c4.	Теперь слон f1 нападает на пешку c4.
+Les Noirs préparent leur développement et rendent le pion.	Чёрные готовят развитие и возвращают пешку.
+Le pion est récupéré, avec un fou bien placé.	Пешка отыграна, а слон отлично стоит.
+Les Noirs attaquent d4 pour ne pas vous laisser le centre.	Чёрные нападают на d4, чтобы не отдавать вам центр.
+Le roi est en sécurité et la tour va rejoindre le centre.	Король в безопасности, а ладья скоро придёт в центр.
+Dame en e2, tour en d1, puis poussez e4 pour ouvrir le jeu à vos pièces actives.	Ферзь на e2, ладья на d1, затем e4, чтобы вскрыть игру для ваших активных фигур.
+Si les Noirs veulent garder leur pion avec b5, attaquez avec a4 : leur chaîne s'écroule.	Если чёрные пытаются удержать пешку ходом b5, атакуйте a4: цепь рушится.
+Système de Londres	Лондонская система
+Toujours le même schéma, quoi que jouent les Noirs : fou en f4, pions en c3, d4 et e3. Idéal pour débuter.	Всегда одна и та же расстановка: слон на f4, пешки на c3, d4 и e3. Идеально для начала.
+Le fou sort tout de suite, avant que e3 ne l'enferme.	Слон выходит сразу, пока e3 его не заперла.
+Les Noirs se développent.	Чёрные развиваются.
+Le pion soutient d4 et ouvre la route de l'autre fou.	Пешка поддерживает d4 и открывает дорогу другому слону.
+Les Noirs préparent la sortie de leur fou.	Чёрные готовят выход слона.
+Le cavalier contrôle e5, votre future case forte.	Конь контролирует e5 — ваше будущее сильное поле.
+Les Noirs proposent d'échanger votre bon fou.	Чёрные предлагают разменять вашего хорошего слона.
+Le fou recule : s'il est pris, le pion h ouvrira une colonne à votre tour.	Слон отступает: если его возьмут, пешка h откроет линию для вашей ладьи.
+Les Noirs roquent.	Чёрные рокируют.
+Le fou vise h7, devant le roi noir.	Слон смотрит на h7, прямо перед чёрным королём.
+Les Noirs attaquent le centre.	Чёрные атакуют центр.
+Le triangle c3-d4-e3 est complet : le centre est solide.	Треугольник c3-d4-e3 готов: центр прочен.
+Cavalier b1 en d2, puis l'autre cavalier en e5 et le pion en f4 : une attaque simple sur le roi.	Конь b1 на d2, затем другой конь на e5 и пешка на f4: простая атака на короля.
+Le départ du fou laisse b2 sans défense. Si la dame noire vient en b6, répondez dame en b3.	Без слона пешка b2 не защищена. Если чёрный ферзь выйдет на b6, отвечайте своим ферзём на b3.
+Partie catalane	Каталонское начало
+Le fou en g2 pèse sur toute la grande diagonale, jusqu'à b7 et a8. La pression dure toute la partie.	Слон на g2 давит по всей длинной диагонали, до b7 и a8. Давление длится всю партию.
+Les Noirs contrôlent e4 sans avancer de pion.	Чёрные контролируют e4, не двигая пешек.
+On gagne de l'espace et on surveille d5.	Захватываем пространство и следим за d5.
+Les Noirs préparent d5 et la sortie du fou.	Чёрные готовят d5 и выход слона.
+On prépare le fou en g2 : c'est la marque de la catalane.	Готовим слона на g2 — фирменный знак каталонского начала.
+Les Noirs prennent le centre et ferment la diagonale.	Чёрные занимают центр и закрывают диагональ.
+Le fou s'installe sur sa grande diagonale.	Слон встаёт на свою длинную диагональ.
+Les Noirs prennent c4, mais rouvrent la diagonale du fou.	Чёрные берут c4, но снова открывают диагональ слона.
+On se développe d'abord. Le pion c4 sera repris plus tard.	Сначала развиваемся. Пешку c4 отыграем позже.
+Roquez, puis récupérez c4 avec la dame, en a4 ou c2, ou avec le cavalier en e5. Visez ensuite b7.	Рокируйте и отыграйте c4 ферзём с a4 или c2 либо конём с e5. Затем цельтесь в b7.
+Ne laissez pas les Noirs s'installer avec b5 : attaquez ce pion avec a4 ou le cavalier e5.	Не дайте чёрным закрепиться ходом b5: атакуйте эту пешку ходом a4 или конём с e5.
+Ouverture anglaise	Английское начало
+On contrôle le centre depuis le côté, surtout la case d5, avec le pion c, le cavalier et le fou.	Контролируем центр сбоку, прежде всего d5, пешкой c, конём и слоном.
+Le pion c contrôle d5 sans se montrer au centre.	Пешка c контролирует d5, не показываясь в центре.
+Les Noirs occupent le centre.	Чёрные занимают центр.
+Le cavalier renforce le contrôle de d5.	Конь усиливает контроль над d5.
+Les Noirs se développent et regardent aussi d5.	Чёрные развиваются и тоже смотрят на d5.
+On prépare le fou en g2, qui visera d5 lui aussi.	Готовим слона на g2, он тоже нацелится на d5.
+Les Noirs ouvrent le centre.	Чёрные вскрывают центр.
+On échange un pion du côté contre un pion du centre.	Меняем боковую пешку на центральную.
+Le cavalier reprend au centre.	Конь бьёт в ответ в центре.
+Le fou attaque le cavalier d5 : les Noirs doivent réagir.	Слон нападает на коня d5: чёрным нужно реагировать.
+Roquez, puis jouez d3, la tour en b1 et le pion en b4 : l'attaque se fait à l'aile dame.	Рокируйте, затем d3, ладья на b1 и пешка на b4: атака идёт на ферзевом фланге.
+Avant de roquer, surveillez la poussée noire e4 : votre cavalier f3 doit garder une bonne case de repli.	Перед рокировкой берегитесь хода чёрных e4: вашему коню f3 нужно хорошее поле для отхода.
+Ouverture Réti	Дебют Рети
+On laisse les Noirs prendre le centre, puis on l'attaque de loin avec le pion c et le fou g2.	Отдаём центр чёрным, а затем атакуем его издалека пешкой c и слоном g2.
+Le cavalier contrôle e5 et d4 : aucun pion n'est encore engagé.	Конь контролирует e5 и d4: пешки пока не определились.
+Les Noirs prennent le centre.	Чёрные занимают центр.
+On attaque aussitôt d5 par le côté.	Сразу атакуем d5 сбоку.
+Les Noirs défendent leur pion.	Чёрные защищают пешку.
+On prépare le fou en g2.	Готовим слона на g2.
+Les Noirs développent un cavalier et soutiennent d5.	Чёрные развивают коня и поддерживают d5.
+Le fou vise d5 à travers le cavalier f3.	Слон целится в d5 сквозь коня f3.
+Les Noirs préparent le roque.	Чёрные готовят рокировку.
+Le roi est à l'abri en cinq coups.	Король в безопасности уже за пять ходов.
+Les Noirs roquent aussi.	Чёрные тоже рокируют.
+Jouez b3 et le fou en b2 : vos deux fous croisent leurs regards sur le centre. Puis poussez d4 ou d3.	Сыграйте b3 и слон на b2: взгляды двух ваших слонов скрещиваются в центре. Затем d4 или d3.
+Si les Noirs prennent en c4, ne vous pressez pas : dame en a4 ou cavalier en a3 récupèrent le pion.	Если чёрные возьмут на c4, не спешите: ферзь на a4 или конь на a3 отыграет пешку.
+Sicilienne Najdorf	Сицилианская, вариант Найдорфа
+On échange un pion du côté contre un pion du centre, puis a6 prépare e5 ou b5. Très combatif.	Меняем боковую пешку на центральную, затем a6 готовит e5 или b5. Очень боевой вариант.
+Les Blancs prennent le centre.	Белые занимают центр.
+La sicilienne : on contrôle d4 depuis le côté.	Сицилианская защита: контролируем d4 сбоку.
+Les Blancs préparent d4.	Белые готовят d4.
+Le pion contrôle e5 et ouvre la route du fou c8.	Пешка контролирует e5 и открывает дорогу слону c8.
+Les Blancs ouvrent le centre.	Белые вскрывают центр.
+On échange le pion c contre un pion central : une bonne affaire.	Меняем пешку c на центральную: выгодная сделка.
+Le cavalier reprend, au milieu de l'échiquier.	Конь бьёт в ответ и встаёт посреди доски.
+On sort un cavalier en attaquant e4.	Выводим коня с нападением на e4.
+Les Blancs défendent e4.	Белые защищают e4.
+Le coup de Najdorf : plus aucune pièce blanche ne peut venir en b5.	Ход Найдорфа: ни одна белая фигура больше не попадёт на b5.
+Poussez e5 ou e6, puis b5 et le fou en b7. Votre tour en c8 profitera de la colonne c ouverte.	Играйте e5 или e6, затем b5 и слон на b7. Ваша ладья на c8 получит открытую линию c.
+Votre roi reste longtemps au centre : contre le fou en g5 et le pion f4, développez-vous avant d'attaquer.	Ваш король надолго остаётся в центре: против слона g5 и пешки f4 сначала развивайтесь, потом атакуйте.
+Sicilienne dragon	Сицилианская, вариант дракона
+Le fou en g7 domine la grande diagonale. Les rois roquent souvent de côtés opposés : course à l'attaque !	Слон на g7 царит на длинной диагонали. Рокировки часто разносторонние: кто атакует быстрее!
+On contrôle d4 depuis le côté.	Контролируем d4 сбоку.
+On contrôle e5 et on libère le fou c8.	Контролируем e5 и освобождаем слона c8.
+On échange contre un pion central.	Меняемся на центральную пешку.
+Le cavalier reprend.	Конь бьёт в ответ.
+On attaque e4 en développant.	Нападаем на e4 с развитием.
+On prépare le fou en g7 : le dragon apparaît.	Готовим слона на g7: появляется дракон.
+Les Blancs visent h6 et soutiennent d4.	Белые смотрят на h6 и поддерживают d4.
+Le fou prend la grande diagonale, vers d4 et b2.	Слон занимает длинную диагональ, к d4 и b2.
+Les Blancs protègent e4 et interdisent g4 au cavalier.	Белые защищают e4 и отнимают у коня g4.
+Le roi se met à l'abri derrière son fou.	Король прячется за своим слоном.
+La dame et le fou veulent échanger votre fou en h6.	Ферзь и слон хотят разменять вашего слона на h6.
+Le cavalier attaque d4 : toutes vos pièces sont actives.	Конь нападает на d4: все ваши фигуры активны.
+Fou en d7, tour en c8, cavalier en e5 puis c4 : attaquez sur la colonne c pendant que les Blancs poussent h4.	Слон на d7, ладья на c8, конь на e5 и затем c4: атакуйте по линии c, пока белые играют h4.
+Ne jouez pas le cavalier en g4 dès que le fou arrive en e3 : un échec en b5 vous ferait perdre du matériel.	Не играйте конём на g4 сразу после слона на e3: шах с b5 будет стоить материала.
+Défense française	Французская защита
+On construit une chaîne de pions solide, puis on attaque le centre blanc avec c5 et f6.	Строим прочную пешечную цепь, затем атакуем белый центр ходами c5 и f6.
+On prépare d5, bien soutenu.	Готовим d5 с надёжной поддержкой.
+Les Blancs occupent tout le centre.	Белые занимают весь центр.
+On attaque e4 tout de suite.	Сразу нападаем на e4.
+Le cavalier défend e4.	Конь защищает e4.
+Un deuxième attaquant sur e4.	Второй нападающий на e4.
+Le fou cloue votre cavalier devant la dame.	Слон связывает вашего коня с ферзём.
+Votre fou supprime le clouage.	Ваш слон снимает связку.
+Le pion avance et chasse le cavalier. Le centre se ferme.	Пешка идёт вперёд и прогоняет коня. Центр закрывается.
+Le cavalier recule en d7, d'où il soutiendra c5.	Конь отступает на d7, откуда поддержит c5.
+Les Blancs échangent les fous.	Белые меняют слонов.
+La dame reprend. Un échange qui vous donne un peu d'air.	Ферзь бьёт в ответ. Размен даёт вам немного воздуха.
+Les Blancs renforcent leur pion e5.	Белые укрепляют пешку e5.
+Le roi se met à l'abri avant de frapper au centre.	Король прячется, прежде чем мы ударим в центре.
+Poussez c5 contre d4, amenez le cavalier en c6, puis f6 contre e5 : la chaîne blanche se fissure.	Играйте c5 против d4, конь на c6, затем f6 против e5: цепь белых трещит.
+Votre fou c8 est enfermé par e6. Pensez à lui trouver une case, par b6 ou d7, sinon il ne jouera jamais.	Ваш слон c8 заперт пешкой e6. Найдите ему поле через b6 или d7, иначе он так и не сыграет.
+Défense Caro-Kann	Защита Каро-Канн
+Aussi solide que la française, mais le fou c8 sort avant d'être enfermé. Très sûr pour débuter.	Прочна, как французская, но слон c8 выходит раньше, чем его запрут. Очень надёжно для начала.
+On prépare d5 en le soutenant avec le pion c.	Готовим d5 с поддержкой пешки c.
+Les Blancs occupent le centre.	Белые занимают центр.
+On attaque e4.	Нападаем на e4.
+On échange pour simplifier le centre.	Меняемся, чтобы упростить центр.
+Le fou sort en attaquant le cavalier : c'est l'atout de la Caro-Kann.	Слон выходит с нападением на коня: главный козырь защиты Каро-Канн.
+Le cavalier attaque votre fou.	Конь нападает на вашего слона.
+Le fou recule et reste actif.	Слон отступает и остаётся активным.
+Les Blancs menacent h5, qui enfermerait le fou.	Белые угрожают h5 и поимкой слона.
+On donne au fou la case de fuite h7.	Даём слону поле для бегства h7.
+Jouez e6, le cavalier b8 en d7, l'autre en f6, puis roquez. Votre position n'a aucune faiblesse.	Играйте e6, конь b8 на d7, другой на f6, затем рокировка. В вашей позиции нет слабостей.
+N'oubliez jamais h6 après h4 : sinon le pion en h5 capture votre fou, qui n'a plus de case.	Никогда не забывайте h6 после h4: иначе пешка с h5 заберёт слона, которому некуда уйти.
+Défense scandinave	Скандинавская защита
+On conteste e4 dès le premier coup. Peu de théorie à retenir et toujours le même plan.	Оспариваем e4 с первого хода. Мало теории и всегда один и тот же план.
+On attaque ce pion immédiatement.	Сразу нападаем на эту пешку.
+Les Blancs prennent.	Белые берут.
+La dame reprend le pion.	Ферзь отыгрывает пешку.
+Le cavalier sort en attaquant la dame.	Конь выходит с нападением на ферзя.
+La dame va en a5, où elle est active et en sécurité.	Ферзь идёт на a5, где он активен и в безопасности.
+On se développe et on contrôle e4 et d5.	Развиваемся и контролируем e4 и d5.
+Les Blancs se développent.	Белые развиваются.
+Le pion contrôle d5 et ouvre une retraite à la dame, par c7.	Пешка контролирует d5 и открывает ферзю отход через c7.
+Sortez le fou en f5 ou g4 AVANT de jouer e6, puis le cavalier en d7 et roquez.	Выведите слона на f5 или g4 ДО хода e6, затем конь на d7 и рокировка.
+Attention au fou blanc en d2 : si le cavalier c3 bouge ensuite, votre dame est attaquée. Gardez c7 libre.	Берегитесь белого слона на d2: если затем конь c3 уйдёт, ваш ферзь под ударом. Держите c7 свободным.
+Défense russe (Petrov)	Русская партия (защита Петрова)
+Au lieu de défendre e5, on attaque e4. La position devient symétrique et très solide.	Вместо защиты e5 нападаем на e4. Позиция становится симметричной и очень прочной.
+On répond au centre.	Отвечаем в центре.
+Les Blancs attaquent e5.	Белые нападают на e5.
+On ne défend pas : on attaque e4 en retour.	Не защищаемся, а в ответ нападаем на e4.
+Les Blancs prennent le pion.	Белые берут пешку.
+On chasse d'abord le cavalier : l'ordre des coups est essentiel.	Сначала прогоняем коня: порядок ходов очень важен.
+Le cavalier recule.	Конь отступает.
+Maintenant, on reprend le pion sans danger.	Теперь спокойно отыгрываем пешку.
+Le pion soutient votre cavalier au centre.	Пешка поддерживает вашего коня в центре.
+Fou en d6, roque, cavalier en c6 : développez-vous simplement et défendez votre cavalier e4.	Слон на d6, рокировка, конь на c6: развивайтесь просто и защищайте коня e4.
+Ne prenez pas e4 avant d6 ! La dame en e2 attaque le cavalier et, s'il s'en va, le cavalier en c6 gagne votre dame.	Не берите e4 раньше d6! Ферзь с e2 нападёт на коня, а если он уйдёт, конь на c6 выиграет вашего ферзя.
+Défense des deux cavaliers	Защита двух коней
+Contre l'attaque du cavalier en g5, on donne un pion pour sortir ses pièces plus vite.	Против выпада коня на g5 отдаём пешку, чтобы быстрее вывести фигуры.
+On défend e5.	Защищаем e5.
+On attaque e4 au lieu de défendre passivement.	Нападаем на e4 вместо пассивной защиты.
+Le cavalier et le fou attaquent f7 ensemble.	Конь и слон вместе атакуют f7.
+Le seul bon moyen : couper la diagonale du fou.	Единственное хорошее средство — перекрыть диагональ слона.
+On attaque le fou c4 au lieu de reprendre.	Нападаем на слона c4 вместо взятия.
+Les Blancs donnent échec pour garder leur pion.	Белые дают шах, чтобы удержать пешку.
+On pare l'échec en ouvrant le jeu.	Отражаем шах и вскрываем игру.
+Les Blancs prennent un deuxième pion.	Белые берут вторую пешку.
+On reprend en attaquant encore le fou.	Берём в ответ и снова нападаем на слона.
+Chassez le cavalier g5 avec h6, puis le fou en d6 et roquez : votre avance vaut bien un pion.	Прогоните коня g5 ходом h6, затем слон на d6 и рокировка: ваш перевес в развитии стоит пешки.
+Après la prise en d5, ne reprenez pas avec le cavalier : le sacrifice en f7 attire votre roi au centre.	После взятия на d5 не берите конём: жертва на f7 вытащит вашего короля в центр.
+Défense est-indienne	Староиндийская защита
+On laisse le centre aux Blancs, on met son roi à l'abri, puis on attaque avec e5 et f5.	Отдаём центр белым, прячем короля, затем атакуем ходами e5 и f5.
+On empêche d'abord e4.	Пока не даём сыграть e4.
+Les Blancs gagnent de l'espace.	Белые захватывают пространство.
+On prépare le fou en g7.	Готовим слона на g7.
+Les Blancs préparent e4.	Белые готовят e4.
+Le fou vise le centre de loin.	Слон целится в центр издалека.
+Les Blancs ont maintenant trois pions au centre.	Теперь у белых три пешки в центре.
+On empêche e5 et on prépare la riposte.	Не даём сыграть e5 и готовим контратаку.
+Le roi est en sécurité, on peut ouvrir les hostilités.	Король в безопасности, можно начинать бой.
+Les Blancs préparent leur roque.	Белые готовят рокировку.
+La riposte : on attaque d4.	Контратака: бьём по d4.
+Les Blancs roquent.	Белые рокируют.
+Le cavalier ajoute de la pression sur d4 : les Blancs doivent se décider.	Конь усиливает давление на d4: белым пора решать.
+Si les Blancs poussent d5, cavalier en e7, l'autre en d7, puis f5 et une attaque directe sur le roi.	Если белые сыграют d5, конь на e7, другой на d7, затем f5 и прямая атака на короля.
+Votre attaque doit aller vite : à l'aile dame, les Blancs percent avec c5. Ne jouez pas sans plan.	Атакуйте быстро: на ферзевом фланге белые прорываются ходом c5. Не играйте без плана.
+Défense nimzo-indienne	Защита Нимцовича
+On cloue le cavalier c3 pour empêcher e4, prêt à échanger le fou contre lui pour abîmer les pions blancs.	Связываем коня c3, чтобы не допустить e4, и готовы отдать за него слона, испортив белым пешки.
+On contrôle e4.	Контролируем e4.
+On ouvre la route du fou.	Открываем дорогу слону.
+Les Blancs veulent jouer e4.	Белые хотят сыграть e4.
+Le fou cloue le cavalier : e4 n'est plus soutenu.	Слон связывает коня: у e4 больше нет поддержки.
+Les Blancs se développent calmement.	Белые спокойно развиваются.
+Le roi se met à l'abri.	Король прячется.
+Le fou vise h7 et prépare le roque blanc.	Слон смотрит на h7 и готовит рокировку белых.
+On prend sa part du centre.	Занимаем свою часть центра.
+Poussez c5 pour attaquer d4, sortez le cavalier en c6, ou b6 et le fou en b7 pour tenir e4.	Играйте c5 против d4, конь на c6 или b6 и слон на b7, чтобы держать e4.
+Ne donnez pas votre fou contre le cavalier sans raison : faites-le si cela double les pions en c3.	Не отдавайте слона за коня без причины: делайте это, если сдваиваются пешки на c3.
+Défense slave	Славянская защита
+Le pion c6 soutient d5 sans enfermer le fou c8. Solide et facile à comprendre.	Пешка c6 поддерживает d5, не запирая слона c8. Прочно и легко понять.
+On bloque le centre.	Блокируем центр.
+Les Blancs attaquent d5.	Белые нападают на d5.
+On défend d5, et le fou c8 garde sa diagonale.	Защищаем d5, а слон c8 сохраняет свою диагональ.
+On défend encore d5.	Ещё раз защищаем d5.
+Un attaquant de plus sur d5.	Ещё один нападающий на d5.
+On prend c4 au bon moment : b5 le défendrait.	Берём c4 в нужный момент: её защитит b5.
+Les Blancs empêchent b5 pour récupérer leur pion.	Белые не допускают b5, чтобы отыграть пешку.
+Le fou sort sur une belle case et contrôle e4.	Слон выходит на отличное поле и контролирует e4.
+Jouez e6, le fou en b4, puis roquez. Vos pièces surveillent la case e4.	Играйте e6, слон на b4, затем рокировка. Ваши фигуры следят за полем e4.
+N'essayez pas de garder le pion c4 à tout prix : rendez-le et finissez votre développement.	Не держитесь за пешку c4 любой ценой: верните её и закончите развитие.
+Défense Grünfeld	Защита Грюнфельда
+On laisse les Blancs bâtir un grand centre, puis on le bombarde avec le fou g7 et le pion c5.	Даём белым построить большой центр, затем обстреливаем его слоном g7 и пешкой c5.
+On frappe au centre avant qu'il ne soit trop fort.	Бьём в центре, пока он не стал слишком сильным.
+Les Blancs chassent le cavalier et prennent le centre.	Белые прогоняют коня и занимают центр.
+On échange pour ne pas perdre de temps.	Меняемся, чтобы не терять времени.
+Le pion reprend et soutient d4.	Пешка бьёт в ответ и поддерживает d4.
+Le fou vise d4 : le centre blanc devient une cible.	Слон целится в d4: белый центр становится мишенью.
+Poussez c5, cavalier en c6, fou en g4 : tout attaque d4. La tour en d8 finira le travail.	Играйте c5, конь на c6, слон на g4: все атакуют d4. Ладья на d8 довершит дело.
+Si vous n'attaquez pas vite le centre, ses pions avanceront et vous écraseront.	Если не атаковать центр быстро, его пешки пойдут вперёд и раздавят вас.
+Défense hollandaise	Голландская защита
+Le pion f5 contrôle e4 et annonce une attaque sur le roi blanc. Ambitieux dès le premier coup.	Пешка f5 контролирует e4 и обещает атаку на белого короля. Амбициозно с первого хода.
+On contrôle e4 avec le pion f, pour jouer à l'aile roi.	Контролируем e4 пешкой f, чтобы играть на королевском фланге.
+Les Blancs préparent leur fou en g2.	Белые готовят слона на g2.
+Le cavalier renforce le contrôle de e4.	Конь усиливает контроль над e4.
+Le fou prend la grande diagonale.	Слон занимает длинную диагональ.
+On prépare notre fou en g7.	Готовим нашего слона на g7.
+Les deux fous se font face de loin.	Два слона смотрят друг на друга издалека.
+Le roi est à l'abri : place à l'attaque.	Король в безопасности: пора атаковать.
+Jouez d6 puis la dame en e8 pour préparer e5. Ensuite, avancez vos pions f et g contre le roi blanc.	Играйте d6, затем ферзь на e8, готовя e5. Потом двигайте пешки f и g на белого короля.
+f5 affaiblit la diagonale qui mène à g8 : surveillez les échecs de la dame ou du fou sur cette ligne.	f5 ослабляет диагональ к полю g8: берегитесь шахов ферзём или слоном по этой линии.

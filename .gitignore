@@ -1,0 +1,5 @@
+# Produits par build.sh : à publier dans les Releases, pas dans le dépôt.
+/dist/
+/build*/
+.DS_Store
+__pycache__/

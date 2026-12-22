@@ -1,0 +1,1389 @@
+Son indisponible	소리를 사용할 수 없음
+Réseau indisponible	네트워크를 사용할 수 없음
+Clavier indisponible	키보드를 사용할 수 없음
+Annuler	취소
+Valider	확인
+Son illisible : {0}.	소리를 읽을 수 없음: {0}.
+Promouvoir en	승진할 기물
+janvier	1월
+février	2월
+mars	3월
+avril	4월
+mai	5월
+juin	6월
+juillet	7월
+août	8월
+septembre	9월
+octobre	10월
+novembre	11월
+décembre	12월
+Rapide	래피드
+Différé	데일리
+Problèmes	퍼즐
+Problème chess.com	chess.com 퍼즐
+Victoire	승리
+Échec et mat	체크메이트
+Abandon	기권
+Temps écoulé	시간 초과
+Partie quittée	경기 이탈
+Défaite	패배
+Nulle par accord	합의 무승부
+Répétition	반복
+Pat	스테일메이트
+Matériel insuffisant	기물 부족
+Règle des 50 coups	50수 규칙
+Temps / matériel insuffisant	시간 초과 / 기물 부족
+Différé, {0} j/coup	데일리, 수당 {0}일
+{0} min	{0}분
+{0} s	{0}초
+{0} {1}	{0} {1}
+Introuvable sur chess.com	chess.com에서 찾을 수 없음
+Trop de requêtes, réessayez dans une minute	요청이 너무 많습니다. 1분 후 다시 시도하세요
+chess.com a répondu par une erreur {0}	chess.com이 오류 {0}을(를) 반환했습니다
+Réponse de chess.com illisible	chess.com의 응답을 읽을 수 없음
+Ce problème chess.com est illisible	이 chess.com 퍼즐을 읽을 수 없음
+Image illisible : {0}	이미지를 읽을 수 없음: {0}
+Le serveur ne répond pas	서버가 응답하지 않습니다
+Connexion impossible ({0})	연결할 수 없음 ({0})
+{0} j/coup	수당 {0}일
+illimité	무제한
+Limite de requêtes Lichess atteinte. Attendez une minute.	Lichess 요청 한도에 도달했습니다. 1분 기다리세요.
+Connexion Lichess refusée ou expirée. Reconnectez-vous.	Lichess 로그인이 거부되었거나 만료되었습니다. 다시 로그인하세요.
+Accès refusé : le jeton doit avoir la permission board:play.	접근 거부: 토큰에 board:play 권한이 필요합니다.
+Connexion à Lichess impossible : {0}	Lichess에 연결할 수 없음: {0}
+Connexion à Lichess impossible.	Lichess에 연결할 수 없습니다.
+Lichess a refusé la demande (HTTP {0}).	Lichess가 요청을 거부했습니다 (HTTP {0}).
+Réseau indisponible.	네트워크를 사용할 수 없습니다.
+Le jeton Lichess enregistré est invalide.	저장된 Lichess 토큰이 잘못되었습니다.
+Lecture du jeton Lichess impossible.	Lichess 토큰을 읽을 수 없습니다.
+Connexion à Lichess...	Lichess에 연결 중...
+Ce jeton Lichess n'est pas valide.	이 Lichess 토큰은 유효하지 않습니다.
+Vérification du jeton déjà en cours.	이미 토큰을 확인하는 중입니다.
+Vérification du jeton Lichess...	Lichess 토큰 확인 중...
+Vérification du jeton annulée.	토큰 확인을 취소했습니다.
+Déconnecté de Lichess.	Lichess에서 로그아웃했습니다.
+Déconnecté, mais le fichier du jeton n'a pas pu être supprimé.	로그아웃했지만 토큰 파일을 삭제하지 못했습니다.
+Erreur du client réseau Lichess.	Lichess 네트워크 클라이언트 오류.
+Pseudo Lichess invalide.	Lichess 사용자 이름이 잘못되었습니다.
+Connectez-vous à Lichess pour chercher une partie.	경기를 찾으려면 Lichess에 로그인하세요.
+Recherche par correspondance publiée sur Lichess ; elle y reste visible.	통신 경기 찾기를 Lichess에 게시했습니다. 그곳에 계속 표시됩니다.
+Recherche d'un adversaire : {0}	상대 찾는 중: {0}
+Recherche annulée avant l'envoi.	보내기 전에 찾기를 취소했습니다.
+Attente arrêtée, mais Lichess garde la recherche par correspondance active.	대기를 멈췄지만 Lichess의 통신 경기 찾기는 유지됩니다.
+Recherche annulée.	찾기를 취소했습니다.
+Le coup n'a pas pu être envoyé.	수를 보내지 못했습니다.
+Connectez-vous d'abord à Lichess.	먼저 Lichess에 로그인하세요.
+Requête Lichess impossible.	Lichess 요청에 실패했습니다.
+Flux Lichess indisponible.	Lichess 스트림을 사용할 수 없습니다.
+Message Lichess illisible.	Lichess 메시지를 읽을 수 없습니다.
+Défi reçu de {0}.	{0} 님의 도전을 받았습니다.
+Ce défi n'est plus disponible.	이 도전은 더 이상 유효하지 않습니다.
+La partie commence.	경기가 시작됩니다.
+Partie terminée.	경기가 끝났습니다.
+Adversaire déconnecté. La partie continue.	상대가 연결을 끊었습니다. 경기는 계속됩니다.
+Adversaire reconnecté.	상대가 다시 연결했습니다.
+Jeton Lichess invalide ou expiré.	Lichess 토큰이 잘못되었거나 만료되었습니다.
+Jeton refusé ou permissions insuffisantes.	토큰이 거부되었거나 권한이 부족합니다.
+Jeton enregistré invalide ou expiré ; reconnectez-vous.	저장된 토큰이 잘못되었거나 만료되었습니다. 다시 로그인하세요.
+Le jeton enregistré n'a pas accès au compte.	저장된 토큰으로 계정에 접근할 수 없습니다.
+Réponse de compte Lichess illisible.	Lichess 계정 응답을 읽을 수 없습니다.
+Réponse Lichess sans nom d'utilisateur.	Lichess 응답에 사용자 이름이 없습니다.
+Connecté : {0}	로그인됨: {0}
+Défi envoyé.	도전을 보냈습니다.
+Recherche par correspondance créée.	통신 경기 찾기를 만들었습니다.
+Jeton Lichess révoqué.	Lichess 토큰을 취소했습니다.
+La recherche s'est terminée sans adversaire.	상대를 찾지 못하고 끝났습니다.
+Limite de requêtes Lichess atteinte. Reconnexion dans une minute.	Lichess 요청 한도에 도달했습니다. 1분 후 다시 연결합니다.
+Connexion interrompue, reconnexion automatique.	연결이 끊겨 자동으로 다시 연결합니다.
+Lichess injoignable pour vérifier le jeton : {0}	토큰을 확인할 Lichess에 연결할 수 없음: {0}
+Création du dossier de réglages impossible.	설정 폴더를 만들 수 없습니다.
+Enregistrement du jeton impossible.	토큰을 저장할 수 없습니다.
+Protection du fichier du jeton impossible.	토큰 파일을 보호할 수 없습니다.
+rapide 10+0	래피드 10+0
+classique 30+0	클래식 30+0
+correspondance	통신 경기
+Stockfish niveau {0}	Stockfish 레벨 {0}
+Anonyme	익명
+Position de départ non prise en charge	지원하지 않는 시작 포지션
+Coup Lichess illisible	Lichess 수를 읽을 수 없음
+Partie Lichess impossible à synchroniser (variante ?)	Lichess 경기를 동기화할 수 없음 (변형 규칙?)
+Mise à jour Lichess incomplète	Lichess 업데이트가 불완전함
+Partie nulle	무승부
+Partie annulée	경기 취소됨
+échec et mat	체크메이트
+abandon	기권
+pat	스테일메이트
+temps écoulé	시간 초과
+{0}, {1}	{0}, {1}
+{0} j	{0}일
+Adversaire	상대
+Partie Lichess en cours contre {0}	{0} 님과의 Lichess 경기 진행 중
+L'adversaire propose la nulle (X pour répondre)	상대가 무승부를 제안합니다 (X로 답하기)
+Fichier d'ouvertures introuvable	오프닝 파일을 찾을 수 없음
+Fichier d'ouvertures vide	오프닝 파일이 비어 있음
+Défense sicilienne	시실리안 디펜스
+Gambit dame	퀸스 갬빗
+Partie du pion dame	퀸스 폰 게임
+Défense semi-slave	세미슬라브 디펜스
+Défense Benoni	베노니 디펜스
+Défense néo-Grünfeld	네오그륀펠트 디펜스
+Défense ouest-indienne	퀸스 인디언 디펜스
+Défense Alekhine	알레힌 디펜스
+Défense indienne	인디언 디펜스
+Partie des quatre cavaliers	포 나이츠 게임
+Partie des trois cavaliers	스리 나이츠 게임
+Ouverture Zukertort	주커토르트 오프닝
+Défense Philidor	필리도르 디펜스
+Défense Nimzowitsch	님조비치 디펜스
+Gambit viennois	비엔나 갬빗
+Partie du fou	비숍스 오프닝
+Défense moderne	모던 디펜스
+Partie du pion roi	킹스 폰 게임
+Ouverture du pion roi	킹스 폰 오프닝
+Ouverture du cavalier roi	킹스 나이트 오프닝
+Ouverture Van Geet	판 헤이트 오프닝
+Défense ptérodactyle	프테로닥틸 디펜스
+Défense Pirc	피르츠 디펜스
+Ouverture Bird	버드 오프닝
+Défense Tarrasch	타라시 디펜스
+Ouverture polonaise	폴리시 오프닝
+Défense polonaise	폴리시 디펜스
+Gambit Blackmar-Diemer	블랙마르디머 갬빗
+Défense bogo-indienne	보고인디언 디펜스
+Attaque est-indienne	킹스 인디언 어택
+Ouverture hongroise	헝가리안 오프닝
+Ouverture Grob	그로브 오프닝
+Attaque Nimzo-Larsen	님조라르센 어택
+Partie du centre	센터 게임
+Gambit letton	라트비안 갬빗
+Ouverture Ponziani	폰치아니 오프닝
+Défense vieille-indienne	올드 인디언 디펜스
+Défense du rat	랫 디펜스
+Attaque Trompowsky	트롬포프스키 어택
+Gambit Benko	벤코 갬빗
+Gambit Englund	잉글룬드 갬빗
+Attaque Richter-Veresov	리히터베레소프 어택
+Défense Owen	오언 디펜스
+Défense anglaise	잉글리시 디펜스
+Attaque Torre	토레 어택
+Défense du lion	라이언 디펜스
+Gambit danois	데니시 갬빗
+Système Colle	콜레 시스템
+Gambit de l'éléphant	엘리펀트 갬빗
+Ouverture portugaise	포르투기즈 오프닝
+Système Rapport-Jobava	라포트조바바 시스템
+Défense Saint-Georges	세인트 조지 디펜스
+Mats élémentaires	기본 메이트
+Mats	메이트
+Tableaux de mat 1	메이트 패턴 1
+Tableaux de mat 2	메이트 패턴 2
+Tableaux de mat 3	메이트 패턴 3
+Tableaux de mat 4	메이트 패턴 4
+Mats difficiles	어려운 메이트
+La découverte	디스커버드 어택
+L'échec double	더블 체크
+La surcharge	과부하
+Coup intermédiaire	중간 수
+Les rayons X	엑스레이
+Le zugzwang	추크츠방
+Tactique avancée	고급 전술
+L'interception	차단
+Le cadeau grec	그리스의 선물
+La déviation	유인 이탈
+L'attraction	끌어들이기
+Sous-promotion	언더프로모션
+Le desperado	데스페라도
+Le contre-échec	역체크
+Saper la défense	수비 허물기
+Le dégagement	길 비우기
+Les cases clés	핵심 칸
+Finales de pions	폰 엔드게임
+Dame contre pion	퀸 대 폰
+Tours : les bases	룩: 기초
+Finales de tours	룩 엔드게임
+Tours : la suite	룩: 다음 단계
+Tours en pratique	룩 실전
+coup	{0}수
+coups	{0}수
+Faites échec et mat.	체크메이트하세요.
+Faites échec et mat en {0}.	{0} 안에 체크메이트하세요.
+Menez un pion à promotion sans rien perdre.	아무것도 잃지 않고 폰을 승진시키세요.
+Rétablissez l'égalité en {0}.	{0} 안에 균형을 되찾으세요.
+Tenez la nulle pendant {0}.	{0} 동안 무승부를 지키세요.
+Obtenez un avantage gagnant en {0}.	{0} 안에 이기는 우위를 얻으세요.
+Prenez l'avantage en {0}.	{0} 안에 우위를 잡으세요.
+Problème Lichess	Lichess 퍼즐
+Introuvable sur Lichess	Lichess에서 찾을 수 없음
+Lichess a répondu par une erreur {0}	Lichess가 오류 {0}을(를) 반환했습니다
+Ce problème Lichess est illisible	이 Lichess 퍼즐을 읽을 수 없음
+Aucun exercice lisible dans cette série	이 시리즈에 읽을 수 있는 연습이 없음
+Bois	나무
+Pierre	돌
+Bronze	브론즈
+Argent	실버
+Or	골드
+Platine	플래티넘
+Émeraude	에메랄드
+Rubis	루비
+Diamant	다이아몬드
+Légende	전설
+{0}, niveau {1}	{0}, 레벨 {1}
+Entraînement adapté	맞춤 훈련
+Tous les thèmes, à votre niveau	모든 주제, 당신의 수준으로
+Mat en 1	한 수 메이트
+Un seul coup suffit	한 수면 충분합니다
+Mat en 2	두 수 메이트
+Deux coups pour mater	두 수 만에 메이트
+Mat en 3	세 수 메이트
+Calculez plus loin	더 멀리 계산하세요
+Fourchette	포크
+Attaquer deux cibles à la fois	두 목표를 동시에 공격
+Clouage	핀
+Une pièce ne peut plus bouger	기물이 움직일 수 없음
+Enfilade	스큐어
+La pièce importante doit s'écarter	중요한 기물이 비켜야 함
+Attaque à la découverte	디스커버드 어택
+Démasquer une menace	숨은 위협 드러내기
+Sacrifice	희생
+Donner pour mieux recevoir	주고 더 많이 받기
+Déviation	유인 이탈
+Éloigner un défenseur	수비수 떼어 내기
+Pièce en prise	공짜 기물
+Punir une pièce non défendue	지켜지지 않은 기물 응징
+Mat du couloir	백랭크 메이트
+Profiter de la dernière rangée	마지막 랭크 활용하기
+Promotion	승진
+Pousser le pion jusqu'au bout	폰을 끝까지 밀기
+Finale de pions	폰 엔드게임
+Roi, opposition et tempo	킹, 오포지션, 템포
+Finale de tours	룩 엔드게임
+La finale la plus fréquente	가장 흔한 엔드게임
+Toutes les finales	모든 엔드게임
+Peu de pièces, beaucoup de précision	적은 기물, 높은 정확도
+Fichier de problèmes introuvable ou vide	퍼즐 파일이 없거나 비어 있음
+un pion	폰
+un cavalier	나이트
+un fou	비숍
+une tour	룩
+la dame	퀸
+une pièce	기물
+Brillants	탁월한 수
+{0} est brillant	{0}: 탁월한 수
+Très bons	아주 좋은 수
+{0} est un très bon coup	{0}: 아주 좋은 수
+Meilleurs	최선의 수
+{0} est le meilleur coup	{0}: 최선의 수
+Excellents	훌륭한 수
+{0} est excellent	{0}: 훌륭한 수
+Bons	좋은 수
+{0} est un bon coup	{0}: 좋은 수
+Théorie	이론
+{0} est un coup de théorie	{0}: 이론에 있는 수
+Imprécisions	부정확
+{0} est une imprécision	{0}: 부정확한 수
+Erreurs	실수
+{0} est une erreur	{0}: 실수
+Coups manqués	놓친 기회
+{0} est une occasion manquée	{0}: 놓친 기회
+Gaffes	블런더
+{0} est une gaffe	{0}: 블런더
+Forcés	외길 수
+{0} était le seul coup légal	{0}: 유일하게 가능한 수
+Échec et mat !	체크메이트!
+Coup connu des livres d'ouvertures.	오프닝 책에 있는 수입니다.
+{0}.	{0}.
+Il n'y avait pas d'autre choix.	다른 선택이 없었습니다.
+du matériel	기물
+Offre {0}, et la position le justifie.	내주는 기물: {0}. 포지션이 이를 뒷받침합니다.
+Le seul coup qui garde tout l'avantage.	우위를 모두 지키는 유일한 수입니다.
+Le seul coup qui tient vraiment la position.	포지션을 제대로 지키는 유일한 수입니다.
+Le mat est en vue, en {0}.	메이트가 보입니다. {0}수 남았습니다.
+Gagne {0}.	얻는 기물: {0}.
+Solide, même s'il existait un peu mieux.	견고하지만 조금 더 나은 수가 있었습니다.
+Rien à redire.	흠잡을 데 없습니다.
+Un mat en {0} était possible.	{0}수 메이트가 가능했습니다.
+Permet un mat en {0}.	{0}수 메이트를 허용합니다.
+Laisse {0} en prise en {1}.	{1}의 {0} 잡힐 위험.
+On pouvait gagner {0} en {1}.	{1}에서 얻을 수 있었던 기물: {0}.
+L'avantage s'envole.	우위가 사라집니다.
+L'adversaire prend l'avantage.	상대가 우위를 잡습니다.
+La position devient un peu plus difficile.	포지션이 조금 어려워집니다.
+La position se dégrade nettement.	포지션이 뚜렷이 나빠집니다.
+A pour rejouer	A로 다시 두기
+Position libre	자유 포지션
+Bilan complet de la partie	경기 전체 분석
+Bilan	분석
+Annuler le coup	무르기
+Retourner	돌리기
+Quitter	나가기
+Précédent	이전
+Suivant	다음
+Dernier coup	마지막 수
+Rejouer	다시 하기
+Les deux manettes sont prêtes	두 컨트롤러가 준비되었습니다
+Manette déconnectée : reconnectez-la, ou jouez au tactile	컨트롤러 연결 끊김: 다시 연결하거나 터치로 두세요
+C'est au joueur {0} de jouer	플레이어 {0} 차례입니다
+Pré-coup impossible : à vous de jouer	예약 수 불가: 당신 차례입니다
+Bilan en direct	실시간 분석
+Jouez : chaque coup sera jugé et expliqué ici.	두어 보세요. 모든 수를 여기서 평가하고 설명합니다.
+Analyse en cours...	분석 중...
+Meilleur : {0}. X pour l'annuler.	최선: {0}. X로 무르기.
+Meilleur : {0}	최선: {0}
+Pré-coups : {0}  (B annule)	예약 수: {0}  (B 취소)
+Pré-coup : {0}  (B annule)	예약 수: {0}  (B 취소)
+Menace : {0}	위협: {0}
+Menace : {0}, mat en {1}	위협: {0}, {1}수 메이트
+Pièce attaquée en {0}	{0}의 기물이 공격받는 중
+aucune menace	위협 없음
+Coups	수
+Menaces	위협
+Conseils	조언
+Pré-coups	예약 수
+Aides	도움
+Blancs	백
+Noirs	흑
+Joueur 1	플레이어 1
+Joueur 2	플레이어 2
+Vous	당신
+Précision {0}	정확도 {0}
+{0}, précision {1}	{0}, 정확도 {1}
+Coup {0} sur {1}, partie en pause	{1}수 중 {0}수, 경기 멈춤
+Trait aux Blancs	백 차례
+Trait aux Noirs	흑 차례
+À vous de jouer	당신 차례
+{0} réfléchit...	{0} 생각 중...
+Échec ! {0}	체크! {0}
+Partie nulle. On remet ça ?	무승부. 한 판 더 할까요?
+Nouveau bot battu : {0} !	새 봇을 이겼습니다: {0}!
+Aucun coup à annuler	무를 수가 없습니다
+Quitter la partie ?	경기를 나갈까요?
+La partie en cours sera perdue.	진행 중인 경기를 잃게 됩니다.
+Continuer à jouer	계속 두기
+Terminez d'abord le niveau précédent	먼저 이전 레벨을 끝내세요
+Parcours	코스
+{0} étoiles sur {1}	별 {0}/{1}
+Difficulté {0}	난이도 {0}
+5 problèmes. Trouvez-en au moins 3 du premier coup pour débloquer la suite, 5 pour trois étoiles.	퍼즐 5개. 첫 시도에 3개 이상 풀면 다음이 열리고, 5개면 별 세 개입니다.
+Verrouillé : terminez le niveau précédent pour l'ouvrir.	잠김: 이전 레벨을 끝내면 열립니다.
+Verrouillé	잠김
+Jouer	시작
+Rang précédent	이전 등급
+Rang suivant	다음 등급
+Retour	뒤로
+Aucun moment clé après celui-ci	이후에는 중요한 순간이 없습니다
+Aucun moment clé avant celui-ci	이전에는 중요한 순간이 없습니다
+Choisissez d'abord une erreur	먼저 실수를 고르세요
+Trouvez mieux que {0}	{0}보다 나은 수를 찾으세요
+Jouez la pièce en bleu	파란 기물을 움직이세요
+Oui, c'était le meilleur coup !	네, 그것이 최선의 수였습니다!
+Ce n'est pas le meilleur coup, essayez encore	최선의 수가 아닙니다. 다시 해 보세요
+Bilan de la partie	경기 분석
+Analyse des coups...	수 분석 중...
+Partie à deux	2인 경기
+Précision	정확도
+Ouverture	오프닝
+Milieu de jeu	미들게임
+Finale	엔드게임
+Précision par phase	단계별 정확도
+Revoir les coups	수 돌아보기
+Bien joué	잘 뒀습니다
+Position de départ	시작 포지션
+Avancez coup par coup, ou sautez d'un moment clé à l'autre avec haut et bas.	한 수씩 넘기거나, 위아래로 중요한 순간 사이를 이동하세요.
+Réessayer	다시 시도
+Continuer	계속
+Indice	힌트
+Abandonner	포기
+Reculer	뒤로
+Avancer	앞으로
+Masquer la flèche	화살표 숨기기
+Meilleur coup	최선의 수
+Entraînement	훈련
+Les aides restent modifiables pendant la partie	도움은 경기 중에도 바꿀 수 있습니다
+Vous jouez	당신의 색
+Hasard	무작위
+Les deux	둘 다
+Sans adversaire	상대 없음
+Vous déplacez les deux camps, pour essayer une idée ou refaire une partie.	양쪽을 모두 움직여 생각을 시험하거나 경기를 다시 둬 보세요.
+Commencer	시작
+Chaque coup est jugé et expliqué dès qu'il est joué	두는 즉시 모든 수를 평가하고 설명합니다
+Coups possibles	가능한 수
+Les cases où va la pièce que vous touchez	만진 기물이 갈 수 있는 칸
+Vos pièces en danger, et ce que prépare l'adversaire	위험한 내 기물과 상대의 계획
+Meilleurs coups	최선의 수들
+Les trois meilleurs coups selon Stockfish	Stockfish가 고른 최선의 수 세 개
+Préparez vos coups pendant que l'adversaire réfléchit	상대가 생각하는 동안 수를 준비
+Choisir	선택
+Bot au hasard	무작위 봇
+Partie lue partiellement	경기를 일부만 읽었습니다
+Jouer d'ici	여기서부터 두기
+Partie en cours, consultation seule	진행 중인 경기, 보기 전용
+Partie nulle ({0})	무승부 ({0})
+Victoire des Blancs ({0})	백 승리 ({0})
+Victoire des Noirs ({0})	흑 승리 ({0})
+Données publiques en lecture seule	공개 데이터, 읽기 전용
+Record {0}	최고 {0}
+partie	{0}경기
+parties	{0}경기
+Parties en cours	진행 중인 경기
+Parties de {0}	{0}의 경기
+variante masquée	변형 경기 {0}개 숨김
+variantes masquées	변형 경기 {0}개 숨김
+Chargement des parties...	경기 불러오는 중...
+Aucune partie ici	경기가 없습니다
+Revoir	보기
+Mois précédent	이전 달
+Mois suivant	다음 달
+Terminées	종료됨
+En cours	진행 중
+Autre joueur	다른 플레이어
+Retrouvez votre compte chess.com	chess.com 계정 찾기
+Impossible d'ouvrir ce profil	이 프로필을 열 수 없음
+Chargement du profil...	프로필 불러오는 중...
+Indiquez seulement votre pseudo : classements, parties et bilan complet.	사용자 이름만 입력하세요. 레이팅, 경기, 전체 분석을 봅니다.
+Chess.com ne laisse aucune application tierce jouer des coups.	Chess.com은 다른 앱에서 수를 두는 것을 허용하지 않습니다.
+Pour affronter quelqu'un en ligne, passez par Lichess depuis l'accueil.	온라인으로 겨루려면 홈에서 Lichess를 이용하세요.
+Saisir mon pseudo	이름 입력
+Changer de pseudo	이름 변경
+À suivre sur chess.com	chess.com에서 이어 보기
+Pseudo chess.com	chess.com 사용자 이름
+Votre pseudo public, sans mot de passe.	공개된 사용자 이름입니다. 비밀번호는 필요 없습니다.
+Ce pseudo n'est pas valide	이 사용자 이름은 유효하지 않습니다
+Leçons	레슨
+{0} sur {1}	{0}/{1}
+leçon terminée	레슨 {0}개 완료
+leçons terminées	레슨 {0}개 완료
+Exercices de Lichess	Lichess 연습
+À retenir	기억하기
+À vous	당신 차례
+Les Blancs jouent	백이 둡니다
+Les Noirs jouent	흑이 둡니다
+Bravo !	훌륭합니다!
+Pas tout à fait	아쉽네요
+Ce n'est pas l'idée de la leçon. Réessayez, ou demandez un indice.	이 레슨의 의도와 다릅니다. 다시 해 보거나 힌트를 보세요.
+Très bien. Continuez !	아주 좋아요. 계속하세요!
+Trouvez le coup sur l'échiquier.	판에서 수를 찾으세요.
+Terminer la leçon	레슨 끝내기
+Montrer le coup	수 보기
+Il reste un exercice à réussir	풀어야 할 연습이 하나 남았습니다
+Leçon terminée. C'était la dernière !	레슨 완료. 마지막 레슨이었습니다!
+Leçon terminée	레슨 완료
+Leçon suivante : {0}.	다음 레슨: {0}.
+Sommaire	목차
+{0} positions disponibles hors ligne	오프라인 포지션 {0}개
+Niveau {0} sur {1}	레벨 {0}/{1}
+Votre niveau	당신의 수준
+Résolus	푼 문제
+Réussite	정답률
+Record	최고
+Du jour	오늘의 퍼즐
+Surprise	깜짝 퍼즐
+Sans limite	무제한
+Ce thème sur Lichess	Lichess에서 이 주제
+Quitter le niveau ?	레벨을 나갈까요?
+Il faudra recommencer ses cinq problèmes.	퍼즐 다섯 개를 처음부터 다시 풀어야 합니다.
+Problème indisponible	퍼즐을 사용할 수 없음
+Chargement...	불러오는 중...
+Entraînement de mémoire	기억 훈련
+Problème {0} sur {1}, difficulté {2}	퍼즐 {0}/{1}, 난이도 {2}
+Problème Lichess, difficulté {0}	Lichess 퍼즐, 난이도 {0}
+Problème chess.com, non classé	chess.com 퍼즐, 점수 미반영
+Vous avez les Blancs	당신은 백입니다
+Vous avez les Noirs	당신은 흑입니다
+Niveau {0}	수준 {0}
+Récupération du problème sur {0}	{0}에서 퍼즐을 가져오는 중
+A pour réessayer	A로 다시 시도
+Un instant	잠시만요
+Voici la solution	정답입니다
+Variante maîtrisée !	변화를 익혔습니다!
+Résolu, avec un coup de pouce	도움을 받아 풀었습니다
+Bravo, problème résolu !	훌륭합니다, 풀었습니다!
+R pour dérouler les coups	R로 수순 보기
+A pour recommencer, X pour explorer la suite	A로 다시 시작, X로 이어서 탐색
+A pour voir votre résultat	A로 결과 보기
+A pour continuer	A로 계속
+Niveau {0}. A pour continuer	수준 {0}. A로 계속
+Ce n'est pas le coup de la variante	이 변화의 수가 아닙니다
+Ce n'est pas le bon coup	올바른 수가 아닙니다
+Réessayez, ou X pour un indice	다시 해 보거나 X로 힌트 보기
+Jouez la variante de mémoire	변화를 기억해서 두세요
+Trouvez le meilleur coup	최선의 수를 찾으세요
+Bien vu, continuez	잘 봤어요, 계속하세요
+Coup {0} sur {1}	{1}수 중 {0}수
+Jouez la pièce en bleu, ou X pour voir le coup	파란 기물을 움직이거나 X로 수 보기
+Recommencer	다시 시작
+Explorer	탐색
+Solution	정답
+Et ensuite ? {0}	다음은? {0}
+Le but du coup : {0}	이 수의 목적: {0}
+Aucun problème disponible pour ce thème	이 주제의 퍼즐이 없습니다
+{0} du premier coup sur 5.	5개 중 첫 시도 {0}.
+problème trouvé	{0}개 정답
+problèmes trouvés	{0}개 정답
+Niveau à refaire	레벨 다시 하기
+Il en faut 3 pour passer au suivant.	넘어가려면 3개가 필요합니다.
+Retour au parcours	코스로 돌아가기
+Nouveau rang : {0} !	새 등급: {0}!
+Niveau réussi !	레벨 통과!
+Vous gagnez {0}.	{0} 획득.
+étoile	별 {0}개
+étoiles	별 {0}개
+Niveau suivant	다음 레벨
+Une recherche est déjà en cours	이미 찾는 중입니다
+Défier un joueur	플레이어에게 도전
+Pseudo Lichess, partie amicale 10+0.	Lichess 사용자 이름, 친선 10+0.
+Défi envoyé à {0}	{0} 님에게 도전을 보냈습니다
+Se déconnecter de Lichess ?	Lichess에서 로그아웃할까요?
+Le jeton sera révoqué et effacé de la console.	토큰이 취소되고 본체에서 삭제됩니다.
+Rester connecté	로그인 유지
+Se déconnecter	로그아웃
+Défi de {0}	{0} 님의 도전
+Cadence : {0}	제한 시간: {0}
+Refuser	거절
+Accepter	수락
+Jouer en ligne	온라인 대국
+Connecté à Lichess : {0}	Lichess 로그인: {0}
+Avec un compte Lichess gratuit	무료 Lichess 계정으로
+Rapide 10+0	래피드 10+0
+Classique 30+0	클래식 30+0
+Correspondance	통신 경기
+10 minutes chacun	각자 10분
+30 minutes chacun	각자 30분
+Un jour par coup	수당 하루
+Partie amicale 10+0 par pseudo	이름으로 친선 10+0 신청
+Révoque le jeton enregistré	저장된 토큰을 취소합니다
+Recherche d'un adversaire	상대 찾는 중
+X pour annuler	X로 취소
+Reprendre	이어 하기
+Défis reçus	받은 도전
+L'ordinateur n'intervient jamais dans vos parties en ligne.	컴퓨터는 온라인 경기에 절대 개입하지 않습니다.
+Annuler la recherche	찾기 취소
+Rien pour l'instant	아직 없습니다
+Connecter votre compte	계정 연결
+Sur un téléphone ou un ordinateur, ouvrez	휴대폰이나 컴퓨터에서 여세요
+Créez un jeton avec la seule permission	이 권한만 있는 토큰을 만드세요
+Jouer des parties avec l'API board (board:play)	board API로 경기하기 (board:play)
+Saisissez ce jeton ici	여기에 토큰을 입력하세요
+Il est enregistré en clair sur la carte SD : ne la prêtez pas sans vous déconnecter	SD 카드에 암호화 없이 저장됩니다. 빌려주기 전에 로그아웃하세요
+Vérification...	확인 중...
+Saisir le jeton	토큰 입력
+Saisir	입력
+Jeton Lichess	Lichess 토큰
+Jeton personnel avec la permission board:play.	board:play 권한이 있는 개인 토큰.
+Abandonner ?	기권할까요?
+La partie sera perdue.	경기에서 지게 됩니다.
+Connexion à la partie...	경기에 연결 중...
+Envoi du coup...	수 보내는 중...
+Au tour de l'adversaire	상대 차례
+X pour le bilan complet, A pour revenir au menu	X로 전체 분석, A로 메뉴로
+Nulle proposée par l'adversaire, X pour répondre	상대가 무승부 제안, X로 답하기
+Nulle proposée avec votre prochain coup	다음 수와 함께 무승부를 제안합니다
+Adversaire déconnecté	상대 연결 끊김
+Nulle	무승부
+Accepter la nulle ?	무승부를 받아들일까요?
+Votre adversaire propose de partager le point.	상대가 무승부를 제안합니다.
+La nulle sera proposée avec votre prochain coup	다음 수와 함께 무승부를 제안합니다
+Proposition de nulle retirée	무승부 제안을 거두었습니다
+Elle continue sur Lichess et votre pendule tourne. Vous pourrez la reprendre.	경기는 Lichess에서 계속되고 시계도 갑니다. 나중에 이어 할 수 있습니다.
+Rester	남기
+Quitter SwitChess ?	SwitChess를 종료할까요?
+Vos réglages et votre progression sont enregistrés.	설정과 진행 상황이 저장되어 있습니다.
+Bilan en direct, menaces	실시간 분석, 위협
+À deux	둘이서
+Côte à côte	나란히 앉아
+En ligne	온라인
+En direct sur Lichess	Lichess에서 실시간
+Tactique, finales, méthode	전술, 엔드게임, 방법
+Ouvertures	오프닝
+Apprendre et explorer	배우고 탐색하기
+Tactiques à votre niveau	수준에 맞는 전술
+Parties et bilan complet	경기와 전체 분석
+Apparence	화면 꾸미기
+Thèmes et pièces	테마와 기물
+Réglages	설정
+Sons et notation	소리와 기보
+par lucarchives	제작 lucarchives
+Niveau tactique	전술 수준
+Série	연속 정답
+Bots battus	이긴 봇
+VOTRE ADVERSAIRE	당신의 상대
+Jouer contre {0}	{0} 상대로 두기
+Choisir un autre bot	다른 봇 고르기
+Bots	봇
+Choisissez votre adversaire	상대를 고르세요
+bot battu	봇 {0}개 격파
+bots battus	봇 {0}개 격파
+Attaque	공격
+Défense	수비
+Il faut deux Joy-Con ou deux manettes. Sinon, choisissez Tactile	Joy-Con 두 개나 컨트롤러 두 개가 필요합니다. 없으면 터치를 고르세요
+Au tactile, ou chacun son Joy-Con	터치로, 또는 각자 Joy-Con 하나
+Plateau fixe	판 고정
+Rotation automatique	자동 회전
+Le joueur 1 reste en bas	플레이어 1이 항상 아래
+Le plateau se tourne vers le joueur au trait	둘 차례인 플레이어 쪽으로 판이 돕니다
+Détachez les Joy-Con et tenez-les de côté, un par joueur : le stick déplace le curseur, le bouton de droite valide, celui du bas annule, celui du haut reprend le coup. Deux manettes complètes conviennent aussi, et le tactile reste actif.	Joy-Con을 분리해 가로로 하나씩 잡으세요. 스틱으로 커서 이동, 오른쪽 버튼으로 확인, 아래 버튼으로 취소, 위 버튼으로 무르기. 컨트롤러 두 개도 되고 터치도 계속 쓸 수 있습니다.
+Posez la console entre vous ou passez-la à chaque coup : touchez une pièce puis sa case, ou faites-la glisser. La manette reste active, commune aux deux joueurs.	본체를 두 사람 사이에 놓거나 한 수마다 건네세요. 기물을 누르고 칸을 누르거나 끌어 옮기세요. 컨트롤러도 두 사람이 함께 쓸 수 있습니다.
+Couleur du joueur 1	플레이어 1의 색
+Commandes	조작
+Tactile	터치
+2 Joy-Con	Joy-Con 2개
+Commencer la partie	경기 시작
+Enregistrement des réglages impossible	설정을 저장할 수 없음
+Combinez librement thème, plateau et pièces	테마, 판, 기물을 자유롭게 조합하세요
+Skin de la carte SD	SD 카드 스킨
+{0} dans switch/ChessSkins	switch/ChessSkins에 {0}
+skin	스킨 {0}개
+skins	스킨 {0}개
+Aucun	없음
+Thème de l'interface	화면 테마
+Plateau	판
+Pièces	기물
+Appliquer	적용
+Ajoutez un skin dans switch/ChessSkins sur la carte SD	SD 카드의 switch/ChessSkins에 스킨을 넣으세요
+Skin incomplet : {0}, {1}	불완전한 스킨: {0}, {1}
+fichier absent	없는 파일 {0}개
+fichiers absents	없는 파일 {0}개
+invalide	잘못된 파일 {0}개
+invalides	잘못된 파일 {0}개
+Langue	언어
+Choisissez la langue de l'application	앱의 언어를 고르세요
+Langue de la console	본체 언어
+Automatique	자동
+Langue, affichage, sons et notation	언어, 화면, 소리, 기보
+Suit la langue de la console	본체 언어를 따름
+Choisie dans l'application	앱에서 선택함
+Ouvrir	열기
+Thèmes, plateaux et pièces	테마, 판, 기물
+Sons	소리
+Activés	켬
+Coupés	끔
+Coups, prises, échecs et fin de partie	수, 잡기, 체크, 경기 종료
+Notation des coups	기보 표기
+Locale ({0})	현지식 ({0})
+Internationale ({0})	국제식 ({0})
+Exemple : {0}	예: {0}
+Coordonnées sur le plateau	판 좌표
+Affichées	표시
+Masquées	숨김
+Lettres et chiffres dans les cases	칸 안의 글자와 숫자
+Affichés	표시
+Masqués	숨김
+Points sur les cases où la pièce peut aller	기물이 갈 수 있는 칸에 점 표시
+SwitChess 2.0, par lucarchives	SwitChess 2.0, 제작 lucarchives
+Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	DanyBOMB의 Chess NX(MIT) 기반. 분석과 마스터 봇: Stockfish 11(GPLv3). 기물: Green Chess(CC BY-SA 3.0) 바탕.
+Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	GPLv3 라이선스의 자유 소프트웨어. Nintendo, Chess.com, Lichess와 무관한 비공식 프로젝트입니다.
+Modifier	변경
+Apprendre pas à pas	차근차근 배우기
+S'entraîner de mémoire	기억해서 연습하기
+Chaque leçon explique tous les coups, le plan et le piège à éviter	레슨마다 모든 수와 계획, 피할 함정을 설명합니다
+Avec les Blancs	백으로
+Avec les Noirs	흑으로
+Explorateur libre	자유 탐색
+Jouez les coups de votre choix : l'application vous dit le nom de l'ouverture et les réponses connues ({0} variantes)	원하는 수를 두면 오프닝 이름과 알려진 응수를 알려 줍니다 (변화 {0}개)
+Explorateur	탐색
+Vous jouez les Blancs	백으로 둡니다
+Vous jouez les Noirs	흑으로 둡니다
+Introduction	소개
+L'idée	핵심
+Appuyez sur A pour jouer le premier coup. Chaque coup sera expliqué.	A를 눌러 첫 수를 두세요. 모든 수를 설명합니다.
+Votre coup	당신의 수
+L'adversaire	상대
+Et ensuite ?	다음은?
+Piège à éviter	피할 함정
+À vous : jouez-la de mémoire	당신 차례: 기억해서 두세요
+Coup suivant	다음 수
+Explorer d'ici	여기서 탐색
+S'entraîner	연습하기
+Fin des coups connus : à vous d'inventer la suite	알려진 수는 여기까지입니다. 이제 직접 만들어 가세요
+{0}. Le nombre à droite : ses variantes	{0}. 오른쪽 숫자: 변화의 수
+réponse connue	알려진 응수 {0}개
+réponses connues	알려진 응수 {0}개
+Vers d'autres variantes	다른 변화로
+variante	변화 {0}개
+variantes	변화 {0}개
+Aucun coup connu à partir d'ici	여기서부터 알려진 수가 없음
+Liste	목록
+Départ	처음
+En ligne, sans compte. Atteignez l'objectif contre Stockfish	온라인, 계정 불필요. Stockfish를 상대로 목표를 이루세요
+réussi	{0}개 성공
+réussis	{0}개 성공
+Série terminée !	시리즈 완료!
+Chargement des exercices...	연습 불러오는 중...
+Objectif	목표
+Objectif atteint !	목표 달성!
+Objectif manqué. Réessayez !	목표 실패. 다시 해 보세요!
+Stockfish réfléchit...	Stockfish 생각 중...
+{0}, coup {1} sur {2}	{0}, {2}수 중 {1}수
+Exercice suivant	다음 연습
+Terminer	끝내기
+Masquer l'aide	도움말 숨기기
+Aide	도움말
+Création du dossier ChessSkins impossible : {0}	ChessSkins 폴더를 만들 수 없음: {0}
+Création du dossier de réglages impossible : {0}	설정 폴더를 만들 수 없음: {0}
+Lecture du dossier ChessSkins impossible : {0}	ChessSkins 폴더를 읽을 수 없음: {0}
+Ce skin n'existe plus.	이 스킨은 더 이상 없습니다.
+Ce skin ne contient aucun fichier utilisable.	이 스킨에 쓸 수 있는 파일이 없습니다.
+Choix de skin illisible : skin par défaut.	스킨 선택을 읽을 수 없어 기본 스킨을 씁니다.
+Le nom du dossier de ce skin est trop long.	이 스킨의 폴더 이름이 너무 깁니다.
+Enregistrement du skin impossible.	스킨을 저장할 수 없습니다.
+Clair	밝은 테마
+Noyer	호두나무
+Océan	바다
+Améthyste	자수정
+Graphite	흑연
+Minuit	한밤
+Braise	불씨
+Du thème	테마 색
+Marbre	대리석
+Feutre	펠트
+Acier	강철
+Nuit étoilée	별밤
+Tournoi	토너먼트
+Glacier	빙하
+Corail	산호
+Lavande	라벤더
+Sable	모래
+Encre	잉크
+Classique	클래식
+Or et acier	금과 강철
+Cristal	크리스털
+Néon	네온
+Bonbon	사탕
+Pixel	픽셀
+Minimal	미니멀
+Jetons	토큰
+Les coups s'afficheront ici	수가 여기에 표시됩니다
+Échec et mat, les Blancs gagnent	체크메이트, 백 승리
+Échec et mat, les Noirs gagnent	체크메이트, 흑 승리
+Pat, partie nulle	스테일메이트, 무승부
+Nulle, matériel insuffisant	무승부, 기물 부족
+Nulle, règle des 50 coups	무승부, 50수 규칙
+Nulle, triple répétition	무승부, 3회 반복
+Débutant	초보자
+Amateur	아마추어
+Joueur de club	클럽 선수
+Confirmé	상급자
+Expert	전문가
+Maître	마스터
+Débutants	초보자
+Amateurs	아마추어
+Club	클럽
+Confirmés	상급자
+Experts	전문가
+Maîtres	마스터
+Le petit nouveau	신참
+Il vient d'apprendre les règles. Il avance ce qui lui plaît et oublie souvent ses pièces.	이제 막 규칙을 배웠습니다. 마음대로 두고 자기 기물을 자주 잊습니다.
+Salut ! Le cheval, il saute, c'est ça ?	안녕! 말은 뛰는 거 맞지?
+Oh, je peux prendre ça !	오, 이거 잡을 수 있네!
+Échec ! C'est bien, non ?	체크! 좋은 거 맞지?
+J'ai gagné ? Pour de vrai ?	내가 이겼어? 정말?
+Bravo ! Tu m'apprends ?	잘했어! 나도 가르쳐 줄래?
+La dame pressée	성급한 퀸
+Elle sort sa dame dès les premiers coups et la promène partout. Attaquez-la en développant vos pièces.	첫 수부터 퀸을 꺼내 여기저기 돌아다닙니다. 기물을 전개하며 공격하세요.
+Ma dame a très envie de sortir.	내 퀸이 나가고 싶어 해.
+Ma dame adore ça !	내 퀸이 정말 좋아해!
+La reine te salue !	퀸이 인사를 전해!
+Tu vois, une dame suffit !	봐, 퀸 하나면 충분해!
+Ma dame s'est encore perdue...	내 퀸이 또 길을 잃었어...
+Le gourmand	먹보
+Il prend tout ce qui se présente, sans se demander pourquoi. Tendez-lui des pièges.	이유도 묻지 않고 보이는 대로 잡습니다. 함정을 놓아 보세요.
+J'ai une de ces faims...	배고파 죽겠네...
+Miam ! Un de plus.	냠냠! 하나 더.
+Échec, et je passe à table.	체크, 이제 식사 시간.
+Je n'en ai laissé aucune miette.	부스러기 하나 안 남겼지.
+J'ai eu les yeux plus gros que le ventre.	욕심이 너무 컸나 봐.
+La vague de pions	폰의 물결
+Elle lance ses pions à l'assaut et laisse des trous derrière elle. Contre-attaquez au centre.	폰을 앞으로 내던지고 뒤에 구멍을 남깁니다. 중앙에서 반격하세요.
+En avant, les petits pions !	앞으로, 꼬마 폰들!
+Un pion de moins sur ma route.	길을 막는 폰이 하나 줄었네.
+Les pions poussent ton roi !	폰들이 네 킹을 밀어붙인다!
+La vague a tout emporté !	물결이 다 휩쓸어 버렸어!
+Mes pions étaient un peu seuls.	내 폰들이 좀 외로웠나 봐.
+Le prudent	신중파
+Il se barricade, roque vite et attend vos erreurs. Prenez de l'espace sans vous précipiter.	방어벽을 쌓고 빨리 캐슬링한 뒤 실수를 기다립니다. 서두르지 말고 공간을 얻으세요.
+Doucement. J'installe mes défenses.	천천히. 수비부터 갖추지.
+Celui-là, je peux le prendre sans risque.	이건 안전하게 잡을 수 있군.
+Échec. Prudemment.	체크. 조심스럽게.
+La patience paie toujours.	인내는 늘 보답받지.
+Mon mur avait donc une brèche.	내 벽에 틈이 있었군.
+Le coup du berger	스칼라스 메이트
+Elle rêve de mater en quatre coups. Défendez f7, et son attaque s'éteint.	네 수 만에 메이트를 꿈꿉니다. f7을 지키면 공격이 사그라듭니다.
+Quatre coups, je n'en demande pas plus.	네 수면 돼, 그게 다야.
+Ton roi se sent seul ?	네 킹, 외롭지 않아?
+Échec ! Ça sent le mat.	체크! 메이트 냄새가 나.
+Le berger a encore frappé !	네 수 메이트, 또 성공!
+Bon, il fallait un cinquième coup.	좋아, 다섯 번째 수가 필요했네.
+Le simplificateur	단순화의 달인
+Il échange tout pour arriver en finale. Gardez vos pièces pour compliquer la partie.	엔드게임에 가려고 모든 것을 교환합니다. 기물을 남겨 복잡하게 만드세요.
+Et si on simplifiait tout ça ?	좀 단순하게 해 볼까?
+Un échange, et on y voit plus clair.	하나 바꾸니 더 잘 보이네.
+Échec. On échange ?	체크. 교환할까?
+Une finale simple et propre.	간단하고 깔끔한 엔드게임.
+Trop de pièces pour moi.	나한텐 기물이 너무 많았어.
+La cavalière	여기사
+Ses cavaliers sont ses pièces préférées : attention aux fourchettes. Ouvrez la position pour vos fous.	나이트를 가장 좋아합니다. 포크를 조심하세요. 비숍을 위해 판을 여세요.
+Mes cavaliers sont sellés.	내 나이트는 준비됐어.
+Belle prise, au galop !	달리면서 멋지게 잡았지!
+Échec ! Regarde bien la fourchette.	체크! 포크를 잘 봐.
+Rien n'arrête un bon cavalier.	좋은 나이트는 아무도 못 막아.
+Désarçonnée...	말에서 떨어졌네...
+Le gambiteur	갬빗 전문가
+Il offre un pion pour prendre l'initiative. Acceptez, rendez-le au bon moment et restez solide.	주도권을 위해 폰을 내줍니다. 받고, 알맞은 때에 돌려주고, 견고하게 두세요.
+Un pion ? Je te l'offre.	폰 하나? 내가 살게.
+Voilà mon pion remboursé.	자, 폰을 돌려받았어.
+Échec ! L'initiative a un prix.	체크! 주도권에는 값이 있지.
+Un pion bien investi !	폰 투자 대성공!
+J'ai trop donné.	너무 많이 줬군.
+La stratège	전략가
+Système de Londres, cases fortes, petits avantages : elle joue lentement mais ne lâche rien.	런던 시스템, 강한 칸, 작은 우위. 천천히 두지만 절대 놓지 않습니다.
+Un bon plan vaut mieux qu'une menace.	좋은 계획이 위협보다 낫지.
+Un petit avantage de plus.	작은 우위 하나 더.
+Échec, pour améliorer ma position.	체크, 내 포지션을 다듬으려고.
+Les petits avantages s'additionnent.	작은 우위가 쌓이는 법이야.
+Ton plan était meilleur.	네 계획이 더 좋았어.
+L'attaquant	공격수
+Roques opposés, pions lancés, sacrifices : tout pour atteindre votre roi. Échangez les dames si possible.	반대쪽 캐슬링, 폰 돌격, 희생. 킹에 닿으려고 무엇이든 합니다. 가능하면 퀸을 교환하세요.
+Ton roi ferait mieux de courir.	네 킹은 도망가는 게 좋을걸.
+La brèche s'ouvre !	돌파구가 열린다!
+Échec ! Et ce n'est que le début.	체크! 이제 시작이야.
+L'attaque était trop belle.	너무 멋진 공격이었어.
+Mon feu s'est éteint.	내 불꽃이 꺼졌군.
+La contre-attaque	역습의 명수
+Elle vous laisse le centre, puis le démolit. Ne vous étendez pas trop.	중앙을 내준 뒤 무너뜨립니다. 너무 나가지 마세요.
+Prends le centre, je t'en prie.	중앙은 가져가, 부탁이야.
+Ton centre s'effrite.	네 중앙이 무너지고 있어.
+Échec, au bon moment.	체크, 딱 알맞은 때에.
+Tu avançais trop vite.	너무 빨리 나왔어.
+Ton centre a tenu. Respect.	중앙을 지켜 냈구나. 존경해.
+La muraille	장벽
+Française, Caro-Kann, structures en béton. Il faut un vrai plan pour le faire céder.	프렌치, 카로칸, 콘크리트 같은 구조. 무너뜨리려면 진짜 계획이 필요합니다.
+Tu peux frapper. Le mur est épais.	얼마든지 쳐 봐. 벽은 두꺼워.
+Une pierre de plus.	돌 하나 더.
+Échec. Mur contre mur.	체크. 벽 대 벽이다.
+La muraille tient encore.	벽은 아직 서 있다.
+Une fissure, enfin. Bien joué.	드디어 금이 갔군. 잘 뒀어.
+La reine des finales	엔드게임의 여왕
+Elle échange les dames et gagne avec un pion de plus. Gagnez avant la finale.	퀸을 교환하고 폰 하나 차이로 이깁니다. 엔드게임 전에 이기세요.
+Rendez-vous en finale.	엔드게임에서 만나.
+Chaque pion comptera.	폰 하나하나가 중요해질 거야.
+Échec. Ton roi s'éloigne du centre.	체크. 킹이 중앙을 떠나네.
+Un pion d'avance, c'est tout.	폰 하나 차이, 그게 다야.
+Finale parfaite de ta part.	완벽한 엔드게임이었어.
+Le tacticien	전술가
+Il calcule vite et loin. Une pièce mal protégée lui suffit pour gagner.	빠르고 멀리 계산합니다. 수비가 약한 기물 하나면 충분합니다.
+Une pièce sans défense, et c'est fini.	기물 하나만 비면 끝이지.
+Je l'avais vu venir.	예상했던 수야.
+Échec. La suite est forcée.	체크. 나머지는 외길이지.
+Tout était calculé.	모두 계산되어 있었어.
+Tu as vu plus loin que moi.	나보다 더 멀리 봤군.
+L'universelle	올라운더
+À l'aise partout, sans faiblesse évidente. Il faudra la surpasser à chaque phase.	어디서나 능숙하고 눈에 띄는 약점이 없습니다. 모든 단계에서 앞서야 합니다.
+Montre-moi ton meilleur jeu.	당신의 최고의 체스를 보여 줘요.
+C'était le coup juste.	올바른 수였어요.
+Échec.	체크.
+Une belle partie, merci.	멋진 경기였어요, 고마워요.
+Remarquable. Tu l'as méritée.	훌륭해요. 이길 자격이 있어요.
+Le rouleau compresseur	불도저
+Il gagne les positions égales en jouant sans relâche. Restez actif jusqu'au bout.	절대 늦추지 않아 대등한 포지션도 이깁니다. 끝까지 활발하게 두세요.
+On a tout notre temps.	시간은 얼마든지 있어.
+Je prends, et je continue.	잡고, 계속 간다.
+Échec. Encore un effort.	체크. 조금만 더.
+À la longue, tout cède.	결국엔 다 무너지게 돼 있어.
+Tu n'as rien lâché. Bravo.	끝까지 놓지 않았군. 훌륭해.
+La déesse des échecs	체스의 여신
+La muse du jeu : Stockfish à pleine puissance. Aucun humain ne l'a encore battue.	이 게임의 뮤즈, 전력의 Stockfish입니다. 아직 어떤 인간도 이기지 못했습니다.
+Les mortels commencent, je termine.	인간이 시작하고, 내가 끝내지.
+Un tribut acceptable.	받아 줄 만한 공물이군.
+Échec, mortel.	체크, 인간이여.
+Tel était ton destin.	그것이 네 운명이었다.
+Tu mérites ta place sur l'Olympe.	올림포스에 오를 자격이 있구나.
+Les bases	기초
+La valeur des pièces	기물의 가치
+Facile	쉬움
+Savoir ce que l'on gagne et ce que l'on perd	무엇을 얻고 잃는지 알기
+Chaque pièce a une valeur : pion 1, cavalier 3, fou 3, tour 5, dame 9. Le roi n'a pas de prix : le perdre, c'est perdre la partie.	기물마다 가치가 있습니다. 폰 1, 나이트 3, 비숍 3, 룩 5, 퀸 9. 킹은 값을 매길 수 없습니다. 잃으면 경기에서 집니다.
+Votre cavalier attaque deux choses à la fois. Prenez celle qui vaut le plus.	나이트가 두 가지를 동시에 공격합니다. 더 가치 있는 것을 잡으세요.
+Une tour vaut 5, un pion 1 : le choix est vite fait.	룩은 5, 폰은 1. 쉬운 선택입니다.
+Une pièce protégée peut coûter cher. Ici le pion d5 est défendu par le pion e6. Trouvez plutôt la pièce que personne ne défend.	보호받는 기물은 비싸게 먹힐 수 있습니다. 여기서 d5 폰은 e6 폰이 지킵니다. 아무도 지키지 않는 기물을 찾으세요.
+Prendre en d5 aurait donné une dame pour un pion. Le cavalier, lui, était gratuit.	d5를 잡았다면 폰 하나에 퀸을 잃었을 것입니다. 나이트는 공짜였습니다.
+Avant chaque prise, comptez : qu'est-ce que je prends, qu'est-ce qu'on me reprend ? Donner un cavalier (3) pour une tour (5) est une bonne affaire : on dit qu'on gagne la qualité.	잡기 전에 세어 보세요. 무엇을 잡고, 무엇을 되잡히나요? 나이트(3)로 룩(5)을 얻으면 이득입니다. 이것을 교환 이득이라고 합니다.
+Échec, mat et pat	체크, 체크메이트, 스테일메이트
+Gagner, et ne pas laisser filer la victoire	이기고, 승리를 놓치지 않기
+Un roi attaqué est en échec. Il y a trois réponses : fuir, bloquer, ou prendre la pièce qui attaque. Ici la tour e8 donne échec : le fou peut bloquer en e3.	공격받는 킹은 체크 상태입니다. 답은 셋입니다. 피하기, 막기, 잡기. 여기서는 e8 룩이 체크하며, 비숍이 e3에서 막을 수 있습니다.
+Le cavalier donne échec. On ne peut jamais bloquer un cavalier, mais on peut le prendre.	나이트가 체크합니다. 나이트는 결코 막을 수 없지만 잡을 수는 있습니다.
+Prendre la pièce qui donne échec est souvent la meilleure réponse.	체크하는 기물을 잡는 것이 흔히 가장 좋은 답입니다.
+Si aucune des trois réponses n'est possible, c'est échec et mat. Trouvez le mat en un coup.	세 가지 답이 모두 불가능하면 체크메이트입니다. 한 수 메이트를 찾으세요.
+Le roi est enfermé par ses propres pions : mat !	킹이 자기 폰에 갇혔습니다. 메이트!
+Attention au pat : les Noirs sont au trait, ne sont pas en échec et n'ont aucun coup. La partie est nulle, malgré la dame d'avance !	스테일메이트를 조심하세요. 흑 차례인데 체크가 아니고 둘 수도 없습니다. 퀸이 하나 더 있어도 무승부입니다!
+À vous : matez en un coup, sans faire pat.	당신 차례입니다. 스테일메이트 없이 한 수에 메이트하세요.
+Quand le roi adverse n'a presque plus de cases, donnez échec ou laissez-lui un coup.	상대 킹의 칸이 거의 없을 때는 체크하거나 둘 수를 남겨 주세요.
+Les coups spéciaux	특별한 수
+Roque, prise en passant et promotion	캐슬링, 앙파상, 승진
+Le roque met le roi à l'abri et sort la tour, en un seul coup. Le roi avance de deux cases vers la tour. Roquez du petit côté.	캐슬링은 한 수로 킹을 안전하게 하고 룩을 꺼냅니다. 킹이 룩 쪽으로 두 칸 갑니다. 킹 쪽으로 캐슬링하세요.
+Impossible si le roi ou la tour a déjà bougé, si le roi est en échec, ou s'il traverse une case attaquée.	킹이나 룩이 이미 움직였거나, 킹이 체크 상태이거나, 공격받는 칸을 지나면 할 수 없습니다.
+Le pion noir vient d'avancer de deux cases, de d7 à d5, juste à côté du vôtre. Vous pouvez le prendre comme s'il n'avait avancé que d'une case.	흑 폰이 방금 d7에서 d5로 두 칸 전진해 당신의 폰 바로 옆에 왔습니다. 한 칸만 간 것처럼 잡을 수 있습니다.
+C'est la prise en passant. Elle n'est permise qu'au coup qui suit.	이것이 앙파상입니다. 바로 다음 수에만 가능합니다.
+Un pion qui atteint la dernière rangée se transforme. Presque toujours, on choisit la dame.	마지막 랭크에 닿은 폰은 다른 기물로 변합니다. 거의 항상 퀸을 고릅니다.
+On peut très bien avoir deux dames.	퀸이 두 개여도 전혀 문제없습니다.
+Presque toujours... Ici, une autre pièce gagne la dame noire. Laquelle ?	거의 항상... 하지만 여기서는 다른 기물이 흑 퀸을 얻습니다. 무엇일까요?
+Le nouveau cavalier donne échec au roi et attaque la dame en même temps.	새 나이트가 킹을 체크하면서 동시에 퀸을 공격합니다.
+Bien débuter une partie	경기를 잘 시작하기
+Les trois buts de l'ouverture	오프닝의 세 가지 목표
+Premier but : le centre. Depuis e4, d4, e5 et d5, les pièces contrôlent tout l'échiquier. Avancez le pion du roi de deux cases.	첫 번째 목표는 중앙입니다. e4, d4, e5, d5에서는 기물이 판 전체를 통제합니다. 킹 앞 폰을 두 칸 전진시키세요.
+Le pion prend le centre et ouvre le chemin au fou et à la dame.	폰이 중앙을 차지하고 비숍과 퀸의 길을 엽니다.
+Deuxième but : sortir les pièces. Développez un cavalier en attaquant le pion e5.	두 번째 목표는 기물을 내는 것입니다. e5 폰을 공격하며 나이트를 전개하세요.
+Un coup qui développe et menace en même temps : l'idéal.	전개와 위협을 동시에 하는 수. 이상적입니다.
+Continuez : placez le fou sur la diagonale qui vise f7, le point faible des Noirs.	계속해서 흑의 약점 f7을 노리는 대각선에 비숍을 두세요.
+Seul le roi noir défend f7.	f7은 흑 킹만 지킵니다.
+Troisième but : mettre le roi à l'abri en roquant tôt. Et trois pièges à éviter : jouer deux fois la même pièce sans raison, sortir la dame trop tôt, avancer trop de pions.	세 번째 목표는 일찍 캐슬링해 킹을 안전하게 하는 것입니다. 피해야 할 세 가지: 이유 없이 같은 기물 두 번 움직이기, 퀸을 너무 일찍 내기, 폰을 너무 많이 밀기.
+Tactique	전술
+La fourchette	포크
+Une pièce, deux cibles	기물 하나로 두 목표
+Une fourchette attaque deux cibles à la fois : l'adversaire ne peut en sauver qu'une. Le cavalier en est le spécialiste. Trouvez l'échec qui attaque aussi la tour.	포크는 두 목표를 동시에 공격합니다. 상대는 하나만 구할 수 있습니다. 나이트의 특기입니다. 룩도 함께 공격하는 체크를 찾으세요.
+Le roi doit bouger, et la tour tombe.	킹은 움직여야 하고, 룩을 얻습니다.
+Même un pion peut le faire ! Attaquez les deux cavaliers en un coup.	폰도 할 수 있습니다! 한 수로 두 나이트를 공격하세요.
+Un pion qui gagne une pièce : la fourchette la plus rentable.	기물을 얻는 폰. 가장 이득이 큰 포크입니다.
+La dame attaque dans toutes les directions. Cherchez les pièces sans défense, puis la case qui les vise toutes les deux.	퀸은 모든 방향으로 공격합니다. 지켜지지 않은 기물을 찾고, 둘 다 노리는 칸을 찾으세요.
+Les pièces non défendues sont les cibles des fourchettes. Comptez-les à chaque coup.	지켜지지 않은 기물이 포크의 표적입니다. 매 수마다 세어 보세요.
+Le clouage	핀
+Immobiliser une pièce	기물을 묶어 두기
+Le cavalier c6 est cloué : s'il bougeait, son roi serait en échec. Il ne défend donc plus vraiment, et ne peut pas s'enfuir.	c6 나이트는 핀되었습니다. 움직이면 자기 킹이 체크를 받습니다. 그래서 제대로 지키지도 못하고 달아날 수도 없습니다.
+Clouez la dame sur son roi. Votre fou sera protégé.	퀸을 킹 앞에서 핀하세요. 당신의 비숍은 보호받습니다.
+La dame ne peut pas quitter la diagonale : elle est perdue.	퀸은 대각선을 떠날 수 없습니다. 잃을 수밖에 없습니다.
+Une pièce clouée ne peut pas fuir : attaquez-la une deuxième fois, de préférence avec un pion.	핀된 기물은 달아날 수 없습니다. 되도록 폰으로 한 번 더 공격하세요.
+Clouer, puis attaquer la pièce clouée : la méthode à retenir.	핀한 다음 핀된 기물을 공격하기. 기억해 둘 방법입니다.
+L'enfilade	스큐어
+Moyen	보통
+Le clouage à l'envers	거꾸로 된 핀
+Dans une enfilade, la pièce la plus précieuse est devant. Elle doit bouger, et celle de derrière tombe. Donnez échec avec la tour.	스큐어에서는 더 가치 있는 기물이 앞에 있습니다. 비켜야 하고, 뒤의 기물을 잃습니다. 룩으로 체크하세요.
+Roi et dame sur la même rangée : pensez à l'enfilade.	킹과 퀸이 같은 랭크에 있으면 스큐어를 떠올리세요.
+Même idée en diagonale. Le roi et la tour sont alignés.	대각선에서도 같은 발상입니다. 킹과 룩이 일직선에 있습니다.
+Regardez toujours les pièces alignées : rangées, colonnes et diagonales.	일직선에 놓인 기물을 늘 살피세요. 랭크, 파일, 대각선입니다.
+L'attaque à la découverte	디스커버드 어택
+Deux menaces en un seul coup	한 수에 두 가지 위협
+Le cavalier cache la tour e1. S'il part, elle donne échec ! Il peut donc aller où il veut : choisissez la case qui attaque la dame.	나이트가 e1 룩을 가리고 있습니다. 나이트가 떠나면 룩이 체크합니다! 어디든 갈 수 있으니 퀸을 공격하는 칸을 고르세요.
+Le roi doit répondre à l'échec : la dame est perdue.	킹은 체크에 응해야 합니다. 퀸을 잃습니다.
+Encore plus fort : l'échec double, donné par deux pièces à la fois. Seul le roi peut répondre. Commencez par sacrifier la dame !	더 강한 것은 두 기물이 동시에 하는 더블 체크입니다. 킹만 응할 수 있습니다. 먼저 퀸을 희생하세요!
+Une victoire célèbre de Réti contre Tartakover, à Vienne en 1910.	1910년 빈에서 레티가 타르타코버를 이긴 유명한 경기입니다.
+Les mats	메이트
+Le mat du couloir	백랭크 메이트
+Le roi prisonnier de ses pions	자기 폰에 갇힌 킹
+Un roi derrière ses trois pions n'a pas de sortie vers le haut. Une tour ou une dame sur la dernière rangée suffit. Ici, la tour a8 défend : forcez le passage.	세 폰 뒤의 킹은 위로 나갈 길이 없습니다. 마지막 랭크에 룩이나 퀸이면 충분합니다. 여기서는 a8 룩이 지킵니다. 억지로 뚫으세요.
+La dame dévie la tour, et la dernière rangée s'ouvre.	퀸이 룩을 끌어내고 마지막 랭크가 열립니다.
+À votre tour d'être prudent : la tour noire menace d'arriver en d1. Donnez de l'air à votre roi en avançant le pion h d'une case.	이번엔 당신이 조심할 차례입니다. 흑 룩이 d1을 노립니다. h폰을 한 칸 밀어 킹의 숨구멍을 만드세요.
+Le roi a maintenant une case de fuite en h2. Ce petit coup évite bien des défaites.	이제 킹에게 h2라는 탈출 칸이 있습니다. 이 작은 수가 많은 패배를 막아 줍니다.
+Le mat à l'étouffée	스머더드 메이트
+Le cavalier contre un roi bloqué	막힌 킹과 나이트
+Le roi noir est entouré de ses propres pièces. Seul un cavalier peut l'atteindre. Obligez la tour à lui prendre sa dernière case.	흑 킹이 자기 기물에 둘러싸여 있습니다. 나이트만 닿을 수 있습니다. 룩이 마지막 칸을 빼앗게 만드세요.
+La dame est protégée par le cavalier : le roi ne peut pas la prendre.	퀸은 나이트가 지킵니다. 킹은 잡을 수 없습니다.
+La manœuvre complète, à connaître par cœur : échec, échec double, sacrifice, mat.	외워 둘 전체 수순: 체크, 더블 체크, 희생, 메이트.
+On l'appelle aussi le mat de Philidor.	필리도르의 메이트라고도 합니다.
+Les deux tours	두 룩
+Le mat de l'escalier	사다리 메이트
+Deux tours matent sans l'aide du roi : l'une barre une rangée, l'autre donne échec sur la suivante, comme on monte un escalier. Faites monter la tour a.	두 룩은 킹의 도움 없이 메이트합니다. 하나가 랭크를 막고 다른 하나가 다음 랭크에서 체크합니다. 사다리를 오르듯이요. a파일 룩을 올리세요.
+Si le roi s'approche d'une tour, éloignez-la de l'autre côté sur la même rangée.	킹이 룩에 다가오면 같은 랭크의 반대쪽으로 옮기세요.
+Terminez : la tour h7 tient déjà la septième rangée.	마무리하세요. h7 룩이 이미 7랭크를 잡고 있습니다.
+Mat ! Cette technique marche aussi avec une dame et une tour.	메이트! 이 방법은 퀸과 룩으로도 통합니다.
+Dame et roi contre roi	퀸과 킹 대 킹
+Le mat à savoir faire les yeux fermés	눈 감고도 할 수 있어야 할 메이트
+Placez la dame à un saut de cavalier du roi adverse : elle réduit sa cage sans jamais donner échec. Puis suivez-le quand il recule.	상대 킹에서 나이트 한 걸음 떨어진 곳에 퀸을 두세요. 체크 없이도 우리가 좁아집니다. 물러나는 킹을 따라가세요.
+Une fois le roi au bord, approchez votre propre roi. Quand ils sont face à face, la dame mate. À vous.	킹이 가장자리에 있으면 당신의 킹을 다가가게 하세요. 마주 보면 퀸이 메이트합니다. 당신 차례입니다.
+Votre roi garde les trois cases de la fuite.	당신의 킹이 세 탈출 칸을 지킵니다.
+Dans le coin, le pat guette : la dame en c7 ferait partie nulle. Trouvez le vrai mat.	구석에는 스테일메이트가 도사립니다. c7의 퀸은 무승부입니다. 진짜 메이트를 찾으세요.
+Avant de jouer, vérifiez toujours : si je ne donne pas échec, a-t-il encore un coup ?	두기 전에 늘 확인하세요. 체크하지 않으면 상대가 둘 수가 있나요?
+Stratégie	전략
+Les colonnes ouvertes	열린 파일
+Donner des routes à vos tours	룩에게 길을 주기
+Une colonne sans pion est ouverte : c'est la route des tours. Occupez la colonne d avec la tour f.	폰이 없는 파일은 열린 파일, 룩의 큰길입니다. f파일 룩으로 d파일을 차지하세요.
+Le premier arrivé la contrôle. Ensuite, on peut y doubler les tours.	먼저 온 쪽이 지배합니다. 그다음 룩을 겹칠 수 있습니다.
+Le but de la colonne ouverte : entrer dans le camp adverse. Installez la tour sur la septième rangée.	열린 파일의 목적은 적진 침투입니다. 룩을 7랭크에 두세요.
+En septième, la tour attaque les pions restés sur leur case et enferme le roi.	7랭크의 룩은 제자리에 있는 폰들을 공격하고 킹을 가둡니다.
+Les avant-postes	전초 기지
+Une case à soi chez l'adversaire	적진 속 나만의 칸
+Un avant-poste est une case qu'aucun pion adverse ne peut plus attaquer, et qu'un de vos pions soutient. En d5, il n'y a plus de pion noir en c ou en e pour chasser votre pièce.	전초 기지는 상대 폰이 더는 공격할 수 없고 내 폰이 받치는 칸입니다. c와 e에 흑 폰이 없어 d5의 기물을 쫓아낼 수 없습니다.
+Installez-y votre cavalier.	그곳에 나이트를 두세요.
+Un cavalier au centre, soutenu et impossible à chasser, gêne l'adversaire pendant toute la partie.	받쳐지고 쫓아낼 수 없는 중앙의 나이트는 경기 내내 상대를 괴롭힙니다.
+La structure de pions	폰 구조
+Difficile	어려움
+Les pions ne reculent jamais	폰은 뒤로 가지 않는다
+Le pion d4 est isolé : aucun pion voisin ne peut le défendre. Les pions g2 et g3 sont doublés : ils se gênent. Ce sont des cibles durables.	d4 폰은 고립되었습니다. 지켜 줄 이웃 폰이 없습니다. g2와 g3 폰은 겹쳐 서로 방해합니다. 오래가는 표적입니다.
+Le pion d5 est passé : plus aucun pion adverse ne peut l'arrêter. Un pion passé doit avancer, soutenu par ses pièces.	d5 폰은 통과한 폰입니다. 막을 상대 폰이 없습니다. 통과한 폰은 기물의 지원을 받아 전진해야 합니다.
+Trois pions contre trois, et pourtant les Blancs gagnent en créant un pion passé. Sacrifiez d'abord celui du milieu !	폰 셋 대 셋이지만 백은 통과한 폰을 만들어 이깁니다. 먼저 가운데 폰을 희생하세요!
+Deux pions donnés, un pion passé que personne ne rattrape : c'est la percée.	폰 두 개를 주고 아무도 못 따라올 통과한 폰을 얻습니다. 이것이 돌파입니다.
+Bon et mauvais fou	좋은 비숍과 나쁜 비숍
+Des pions qui aident ou qui gênent	돕는 폰과 방해하는 폰
+Le fou noir et ses pions sont tous sur des cases claires : il est enfermé, c'est un mauvais fou. Vos pions sont sur des cases foncées : votre fou circule librement.	흑 비숍과 폰들은 모두 밝은 칸에 있습니다. 갇힌 나쁜 비숍입니다. 당신의 폰은 어두운 칸에 있어 비숍이 자유롭습니다.
+La règle : placez vos pions sur la couleur opposée à celle de votre fou. Soutenez e5 en avançant le pion f sur une case foncée.	규칙: 폰을 비숍과 다른 색 칸에 두세요. f폰을 어두운 칸으로 밀어 e5를 받치세요.
+Le fou d3 garde toutes ses diagonales, et la chaîne de pions tient bon.	d3 비숍은 모든 대각선을 유지하고 폰 사슬도 튼튼합니다.
+Finales	엔드게임
+La règle du carré	정사각형 규칙
+Le roi rattrape-t-il le pion ?	킹이 폰을 따라잡을까?
+Tracez un carré du pion jusqu'à la dernière rangée. Si le roi adverse peut y entrer à son tour, il rattrape le pion. Ici c'est à vous : courez !	폰에서 마지막 랭크까지 정사각형을 그리세요. 상대 킹이 자기 차례에 그 안에 들어가면 폰을 따라잡습니다. 여기선 당신 차례입니다. 달리세요!
+Le carré rétrécit à chaque pas du pion : le roi arrive trop tard.	폰이 나아갈 때마다 정사각형이 줄어듭니다. 킹은 너무 늦습니다.
+Même position, mais ce sont les Noirs qui jouent. Entrez dans le carré avec le roi.	같은 포지션이지만 흑 차례입니다. 킹으로 정사각형 안에 들어가세요.
+Un seul coup change tout : le pion sera pris.	한 수가 모든 것을 바꿉니다. 폰은 잡힐 것입니다.
+L'opposition	오포지션
+Le duel des rois	킹들의 대결
+Deux rois face à face, séparés d'une case : celui qui doit jouer est obligé de céder le passage. L'autre a l'opposition. Ici, faites perdre un temps aux Noirs avec le pion.	한 칸을 사이에 두고 마주 본 두 킹. 둘 차례인 쪽이 비켜야 합니다. 다른 쪽이 오포지션을 가집니다. 폰으로 흑이 한 템포 잃게 하세요.
+C'est maintenant aux Noirs de céder. Votre roi passera devant le pion et le mènera à dame.	이제 흑이 비켜야 합니다. 킹이 폰 앞으로 나아가 승진으로 이끕니다.
+En défense, l'opposition sauve la partie. Les Noirs jouent : une seule case fait nulle.	수비에서는 오포지션이 경기를 구합니다. 흑 차례. 무승부가 되는 칸은 하나뿐입니다.
+Face à face, avec les Blancs au trait : ils ne peuvent plus progresser.	마주 보고 백 차례입니다. 백은 더 나아갈 수 없습니다.
+La position de Lucena	루세나 포지션
+Gagner la finale de tours	룩 엔드게임 이기기
+Votre pion est à une case de la promotion, mais votre roi lui barre la route, et dès qu'il sort la tour noire donne des échecs. La solution s'appelle construire un pont.	폰이 승진까지 한 칸 남았지만 킹이 길을 막고, 킹이 나오면 흑 룩이 체크합니다. 해법은 다리 놓기라고 합니다.
+Montez d'abord la tour sur la quatrième rangée. Puis sortez le roi et avancez-le jusqu'à ce que la tour puisse bloquer les échecs.	먼저 룩을 4랭크로 올리세요. 그다음 룩이 체크를 막을 수 있을 때까지 킹을 내보내세요.
+Le pont est construit : plus d'échecs, et le pion devient dame.	다리가 놓였습니다. 더는 체크가 없고 폰은 퀸이 됩니다.
+La défense de Philidor	필리도르 수비
+Annuler avec une tour et un pion de moins	폰이 하나 모자란 룩 엔드게임 비기기
+Vous avez les Noirs et un pion de moins. Placez la tour sur votre troisième rangée, la sixième : le roi blanc ne peut plus avancer. Si le pion avance, filez tout en bas pour donner des échecs par derrière.	당신은 흑이고 폰이 하나 모자랍니다. 룩을 자기 쪽 세 번째, 즉 6랭크에 두면 백 킹이 나아갈 수 없습니다. 폰이 전진하면 맨 아래로 달려가 뒤에서 체크하세요.
+Le pion en e6 n'abrite plus son roi : les échecs ne s'arrêtent pas, la partie est nulle.	e6의 폰은 더는 킹을 가려 주지 못합니다. 체크가 계속되고 무승부입니다.
+Méthode	방법
+Que veut l'adversaire ?	상대는 무엇을 원할까?
+La question à se poser à chaque coup	매 수마다 던질 질문
+Avant de jouer votre idée, regardez la sienne. La dame et le fou visent f7 : les Blancs menacent mat ! Vous avez les Noirs, parez la menace.	내 생각을 두기 전에 상대의 생각을 보세요. 퀸과 비숍이 f7을 노립니다. 백이 메이트를 위협합니다! 당신은 흑입니다. 위협을 막으세요.
+Le mat est paré. Attention : sortir le cavalier en f6 attaquait la dame, mais laissait le mat.	메이트를 막았습니다. 주의: f6의 나이트는 퀸을 공격하지만 메이트를 허용합니다.
+La dame recule en f3 et menace encore f7 ! Parez en développant une pièce.	퀸이 f3로 물러나 다시 f7을 위협합니다! 기물을 전개하며 막으세요.
+Menace parée, pièce sortie. La dame blanche s'est montrée trop tôt.	위협을 막고 기물도 전개했습니다. 백 퀸이 너무 일찍 나왔습니다.
+Échecs, prises, menaces	체크, 잡기, 위협
+Trouver les coups forts à tous les coups	매번 강한 수 찾기
+À chaque coup, passez en revue dans cet ordre : les échecs, les prises, puis les menaces. Commencez par les échecs.	매 수마다 순서대로 살피세요. 체크, 잡기, 그다음 위협. 체크부터 시작하세요.
+Un seul échec était bon, et c'était mat : il suffisait de regarder.	좋은 체크는 하나뿐이었고, 그것이 메이트였습니다. 보기만 하면 됐습니다.
+Cette fois le cavalier f6 garde h7, et il attaque votre dame. Pas d'échec utile : examinez les prises.	이번에는 f6 나이트가 h7을 지키고 퀸을 공격합니다. 쓸 만한 체크가 없으니 잡는 수를 보세요.
+Éliminer le défenseur : quand une pièce garde tout, c'est elle qu'il faut prendre.	수비수 제거: 한 기물이 모든 것을 지키면 바로 그것을 잡아야 합니다.
+Attaquer le roi	킹 공격하기
+Le sacrifice du cadeau grec	그리스의 선물 희생
+Une attaque réussit quand vous avez plus de pièces près du roi que l'adversaire de défenseurs. Ici, le fou d3, le cavalier f3 et la dame visent le roque, et aucun cavalier noir ne garde h7.	킹 근처에 상대 수비수보다 내 기물이 많으면 공격이 성공합니다. 여기서는 d3 비숍, f3 나이트, 퀸이 캐슬링한 킹을 노리고, h7을 지키는 흑 나이트가 없습니다.
+Lancez l'attaque : le fou ouvre le roque, le cavalier arrive avec échec, puis la dame.	공격을 시작하세요. 비숍이 진영을 열고, 나이트가 체크하며 오고, 그다음 퀸입니다.
+Le mat en h7 menace, et le roi noir est presque seul. Vérifiez toujours la suite avant de sacrifier !	h7의 메이트가 위협이고 흑 킹은 거의 혼자입니다. 희생하기 전에 늘 뒷수를 확인하세요!
+Savoir échanger	교환할 줄 알기
+Quand simplifier la partie	언제 단순하게 할까
+Vous avez un cavalier d'avance. Moins il reste de pièces, plus cet avantage compte. Proposez l'échange des dames, et acceptez-le.	나이트가 하나 더 있습니다. 기물이 적을수록 이 우위는 커집니다. 퀸 교환을 제안하고 받아들이세요.
+Avec du matériel d'avance, échangez les pièces mais gardez les pions : il en faudra un pour faire une dame.	기물이 앞설 때는 기물을 교환하되 폰은 남기세요. 퀸을 만들려면 하나가 필요합니다.
+Et à l'inverse : quand vous êtes en retard, évitez l'échange des pièces et échangez les pions. Sans pions, un fou ou un cavalier seul ne peut pas mater : c'est nulle.	반대로 뒤질 때는 기물 교환을 피하고 폰을 교환하세요. 폰이 없으면 비숍이나 나이트 하나로는 메이트할 수 없어 무승부입니다.
+Partie italienne	이탈리안 게임
+Le fou en c4 vise f7, le point faible des Noirs. On prépare d4 avec c3 et on met vite le roi à l'abri.	c4의 비숍이 흑의 약점 f7을 노립니다. c3로 d4를 준비하고 킹을 빨리 안전하게 만듭니다.
+Les Noirs prennent leur part du centre et bloquent le pion e4.	흑도 중앙의 몫을 차지하고 e4 폰을 막습니다.
+Le cavalier sort en attaquant le pion e5.	나이트가 나와 e5 폰을 공격합니다.
+Le cavalier défend e5 tout en se développant.	나이트가 전개하면서 e5를 지킵니다.
+Le fou vise f7, une case que seul le roi noir défend.	비숍이 f7을 노립니다. 이 칸은 흑 킹만 지키고 있습니다.
+Les Noirs font pareil : leur fou regarde f2.	흑도 똑같이 합니다. 이 비숍은 f2를 바라봅니다.
+Ce petit coup prépare la poussée d4 : un pion pourra reprendre en d4.	이 작은 수는 d4 전진을 준비합니다. d4에서 폰으로 되잡을 수 있게 됩니다.
+Le cavalier sort et attaque le pion e4.	나이트가 나와 e4 폰을 공격합니다.
+Le pion défend e4 solidement et ouvre la route du fou c1.	폰이 e4를 든든히 지키고 c1 비숍의 길을 엽니다.
+Les Noirs protègent e5 et libèrent leur fou c8.	흑은 e5를 지키고 c8 비숍을 풀어 줍니다.
+Le roque met le roi à l'abri et fait entrer la tour en jeu.	캐슬링으로 킹은 안전해지고 룩은 활동을 시작합니다.
+Les Noirs roquent aussi : le développement est presque fini.	흑도 캐슬링합니다. 전개가 거의 끝났습니다.
+Placez la tour en e1 et le cavalier b1 en d2, puis en f1 et g3. Poussez d4 quand tout est prêt.	룩을 e1로, b1 나이트를 d2로, 이어서 f1과 g3로 옮기세요. 준비가 끝나면 d4를 미세요.
+Ne poussez pas d4 tant que e4 est mal défendu : vous perdriez ce pion.	e4의 수비가 약할 때는 d4를 밀지 마세요. 그 폰을 잃게 됩니다.
+Partie espagnole	루이 로페즈
+Le fou met la pression sur c6, le cavalier qui défend e5. Le grand plan est de jouer c3 puis d4.	비숍이 e5를 지키는 c6 나이트를 압박합니다. 큰 계획은 c3에 이은 d4입니다.
+Le pion occupe le centre et libère le fou et la dame.	폰이 중앙을 차지하고 비숍과 퀸의 길을 엽니다.
+Les Noirs répondent au centre.	흑이 중앙에서 응수합니다.
+Le cavalier attaque le pion e5.	나이트가 e5 폰을 공격합니다.
+Le cavalier défend e5.	나이트가 e5를 지킵니다.
+Le fou attaque le défenseur de e5 : c'est toute l'idée de l'espagnole.	비숍이 e5의 수비수를 공격합니다. 이것이 루이 로페즈의 핵심입니다.
+Les Noirs demandent au fou ce qu'il veut faire.	흑이 비숍에게 어떻게 할지 묻습니다.
+Le fou recule d'une case et garde la pression sur c6.	비숍은 한 칸 물러나 c6에 대한 압박을 유지합니다.
+Le cavalier sort et attaque e4.	나이트가 나와 e4를 공격합니다.
+On roque sans défendre e4 : s'il est pris, la tour en e1 fera regagner le pion.	e4를 지키지 않고 캐슬링합니다. 잡히더라도 e1의 룩이 폰을 되찾습니다.
+Les Noirs ferment la colonne e devant leur roi avant de roquer.	흑은 캐슬링 전에 킹 앞의 e파일을 닫습니다.
+La tour défend e4. Maintenant, prendre en e5 devient une vraie menace.	룩이 e4를 지킵니다. 이제 e5를 잡는 것이 진짜 위협이 됩니다.
+Les Noirs chassent le fou et éloignent le danger de c6.	흑이 비숍을 쫓아내고 c6의 위험을 없앱니다.
+Le fou trouve une belle diagonale, vers f7.	비숍이 f7을 향한 좋은 대각선을 찾습니다.
+Le pion protège e5 et ouvre la voie au fou c8.	폰이 e5를 지키고 c8 비숍의 길을 엽니다.
+On prépare d4, et le fou pourra se cacher en c2 si on l'attaque.	d4를 준비합니다. 비숍은 공격받으면 c2로 숨을 수 있습니다.
+Les deux rois sont à l'abri : le vrai combat commence.	두 킹 모두 안전합니다. 진짜 싸움이 시작됩니다.
+Jouez h3 pour empêcher le clouage en g4, puis d4. Le cavalier b1 passe par d2 et f1 pour attaquer le roi.	h3로 g4의 핀을 막고 d4를 두세요. b1 나이트는 d2와 f1을 거쳐 킹을 공격합니다.
+Juste après a6, prendre en c6 puis en e5 ne gagne pas de pion : la dame noire en d4 le reprend.	a6 직후에 c6을 잡고 e5를 잡아도 폰을 얻지 못합니다. 흑 퀸이 d4에서 되찾습니다.
+Partie écossaise	스카치 게임
+On ouvre le centre tout de suite pour gagner de l'espace et donner des lignes aux pièces.	곧바로 중앙을 열어 공간을 얻고 기물에게 길을 줍니다.
+Le pion prend le centre.	폰이 중앙을 차지합니다.
+Les Noirs l'imitent.	흑이 같은 수를 둡니다.
+Le cavalier attaque e5.	나이트가 e5를 공격합니다.
+On ouvre le centre sans attendre : c'est l'écossaise.	기다리지 않고 중앙을 엽니다. 이것이 스카치입니다.
+Les Noirs échangent, sinon leur pion e5 serait en danger.	흑은 교환합니다. 그러지 않으면 e5 폰이 위험합니다.
+Le cavalier reprend et s'installe au milieu.	나이트가 되잡고 중앙에 자리 잡습니다.
+Les Noirs attaquent le pion e4.	흑이 e4 폰을 공격합니다.
+On échange les cavaliers pour pouvoir avancer le pion ensuite.	다음에 폰을 전진시키려고 나이트를 교환합니다.
+Le pion b reprend et renforce le centre noir.	b폰이 되잡아 흑의 중앙을 강화합니다.
+Le pion chasse le cavalier et gagne de l'espace.	폰이 나이트를 쫓고 공간을 얻습니다.
+La dame cloue le pion : s'il prend en f6, le roi blanc est en échec.	퀸이 폰을 핀합니다. f6을 잡으면 백 킹이 체크를 받습니다.
+La dame défend e5. Le cavalier noir est vraiment attaqué.	퀸이 e5를 지킵니다. 이제 흑 나이트가 정말로 공격받습니다.
+Le cavalier se réfugie au centre.	나이트가 중앙으로 피합니다.
+Le pion attaque encore le cavalier et gagne du terrain.	폰이 다시 나이트를 공격하며 영역을 넓힙니다.
+Développez vite : b3, le fou en b2, puis le cavalier. Votre pion e5 gêne les Noirs, gardez-le défendu.	빨리 전개하세요. b3, 비숍을 b2로, 그다음 나이트입니다. e5 폰은 흑을 괴롭히니 잘 지키세요.
+Si le fou noir vient en a6, le pion c4 est cloué sur votre dame : ne prenez pas en d5, jouez b3.	흑 비숍이 a6으로 오면 c4 폰은 당신의 퀸 앞에서 핀됩니다. d5를 잡지 말고 b3를 두세요.
+Gambit du roi	킹스 갬빗
+On donne un pion pour ouvrir la colonne f et attaquer le roi noir. Spectaculaire, mais risqué.	f파일을 열어 흑 킹을 공격하려고 폰을 내줍니다. 화려하지만 위험합니다.
+Le gambit : on offre un pion pour attirer e5 loin du centre.	갬빗입니다. e5를 중앙에서 끌어내려고 폰을 제안합니다.
+Les Noirs acceptent le cadeau.	흑이 선물을 받습니다.
+Le cavalier empêche un échec de la dame en h4 et prépare le roque.	나이트가 h4의 퀸 체크를 막고 캐슬링을 준비합니다.
+Les Noirs protègent leur pion de plus en f4.	흑이 f4의 여분 폰을 지킵니다.
+On casse tout de suite la chaîne de pions noire.	곧바로 흑의 폰 사슬을 깹니다.
+Le pion avance et chasse le cavalier.	폰이 전진해 나이트를 쫓습니다.
+Le cavalier s'installe au centre et vise g4 et f7.	나이트가 중앙에 자리 잡고 g4와 f7을 노립니다.
+Jouez d4 pour récupérer f4 avec le fou, puis le fou en c4 : toutes vos pièces visent f7.	d4로 비숍이 f4를 되찾게 하고, 비숍을 c4로 두세요. 모든 기물이 f7을 노립니다.
+Votre roi n'a plus son pion f. Développez-vous vite : si l'attaque s'arrête, vous avez un pion de moins.	당신의 킹 앞에는 f폰이 없습니다. 빨리 전개하세요. 공격이 멈추면 폰이 하나 모자랍니다.
+Partie viennoise	비엔나 게임
+Le cavalier soutient d'abord e4, puis on lance f4 : un gambit du roi plus sûr.	나이트가 먼저 e4를 받치고 f4를 둡니다. 더 안전한 킹스 갬빗입니다.
+Les Noirs font de même.	흑도 똑같이 합니다.
+Le cavalier défend e4 à l'avance et surveille d5.	나이트가 미리 e4를 지키고 d5를 감시합니다.
+Les Noirs sortent un cavalier vers e4.	흑이 e4를 향해 나이트를 냅니다.
+On attaque e5 avec le pion f.	f폰으로 e5를 공격합니다.
+La meilleure réponse : contre-attaquer au centre.	가장 좋은 대답은 중앙에서의 반격입니다.
+On prend en e5, et le cavalier f6 est attaqué.	e5를 잡으면 f6 나이트가 공격받습니다.
+Le cavalier saute au centre en prenant e4.	나이트가 중앙으로 뛰어들어 e4를 잡습니다.
+Le cavalier empêche l'échec de la dame en h4 et prépare le roque.	나이트가 h4의 퀸 체크를 막고 캐슬링을 준비합니다.
+Poussez d3 pour chasser le cavalier e4, sortez les fous, puis roquez : la colonne f est pour votre tour.	d3로 e4 나이트를 쫓고 비숍을 낸 뒤 캐슬링하세요. f파일은 룩의 몫입니다.
+Si les Noirs prennent en f4 au lieu de jouer d5, poussez e5 : leur cavalier doit retourner en g8.	흑이 d5 대신 f4를 잡으면 e5를 미세요. 나이트는 g8로 돌아가야 합니다.
+Gambit Evans	에번스 갬빗
+On offre le pion b pour attirer le fou. Grâce à lui, c3 et d4 arrivent avec un temps d'avance.	b폰을 내주어 비숍을 유인합니다. 템포를 벌며 c3와 d4를 둘 수 있습니다.
+Les Noirs répondent.	흑이 응수합니다.
+Le fou vise f7.	비숍이 f7을 노립니다.
+Le fou noir fait de même vers f2.	흑 비숍도 똑같이 f2를 노립니다.
+Surprise : un pion offert pour détourner le fou.	깜짝 수입니다. 비숍을 끌어내려고 폰을 내줍니다.
+Les Noirs prennent le pion.	흑이 폰을 잡습니다.
+On attaque le fou, qui doit encore bouger.	비숍을 공격합니다. 비숍은 또 움직여야 합니다.
+Le fou recule et garde un œil sur c3.	비숍이 물러나 c3를 감시합니다.
+On prend tout le centre pendant que les Noirs perdaient du temps.	흑이 시간을 잃는 동안 중앙을 모두 차지합니다.
+Roquez, puis amenez la dame en b3 contre f7 et le fou en a3 pour gêner le roque noir.	캐슬링한 뒤 퀸을 b3로 보내 f7을 노리고, 비숍을 a3로 보내 흑의 캐슬링을 방해하세요.
+Vous avez un pion de moins : jouez vite. Si les Noirs finissent leur développement, ils seront mieux.	폰이 하나 모자라니 빨리 두세요. 흑이 전개를 마치면 백이 불리해집니다.
+Gambit dame refusé	퀸스 갬빗 거절
+On met la pression sur d5 avec le pion c, le cavalier et le fou. Un jeu solide et logique.	c폰, 나이트, 비숍으로 d5를 압박합니다. 견고하고 논리적인 전법입니다.
+Le pion prend le centre, déjà défendu par la dame.	폰이 중앙을 차지합니다. 이미 퀸이 지키고 있습니다.
+Les Noirs bloquent le centre.	흑이 중앙을 막습니다.
+On attaque d5. Ce pion n'est pas vraiment perdu s'il est pris.	d5를 공격합니다. 이 폰은 잡혀도 정말로 잃는 것이 아닙니다.
+Les Noirs défendent d5, mais leur fou c8 reste enfermé.	흑이 d5를 지키지만 c8 비숍은 갇혀 있습니다.
+Le cavalier ajoute un attaquant sur d5.	나이트가 d5 공격에 가담합니다.
+Le cavalier ajoute un défenseur à d5.	나이트가 d5 수비에 가담합니다.
+Le fou cloue ce défenseur devant la dame.	비숍이 그 수비수를 퀸 앞에서 핀합니다.
+Le fou noir supprime le clouage.	흑 비숍이 핀을 풉니다.
+On protège c4 et d4 et on ouvre la route du fou f1.	c4와 d4를 지키고 f1 비숍의 길을 엽니다.
+Les Noirs mettent leur roi à l'abri.	흑이 킹을 안전하게 합니다.
+Le dernier cavalier sort et surveille e5.	마지막 나이트가 나와 e5를 감시합니다.
+Tour en c1, fou en d3, roque. Ensuite, échangez en d5 et avancez vos pions de l'aile dame, ou poussez e4.	룩을 c1, 비숍을 d3로, 그리고 캐슬링. 그다음 d5에서 교환하고 퀸 쪽 폰을 전진시키거나 e4를 두세요.
+Si le cavalier noir va en d7 au lieu de Fe7, ne prenez pas deux fois en d5 : un échec en b4 vous coûterait une pièce.	비숍이 e7로 가는 대신 흑 나이트가 d7로 가면 d5를 두 번 잡지 마세요. b4의 체크로 기물을 잃습니다.
+Gambit dame accepté	퀸스 갬빗 수락
+Les Noirs prennent le pion c4, mais on le récupère en sortant le fou. On garde un beau centre.	흑이 c4 폰을 잡지만 비숍을 전개하며 되찾습니다. 좋은 중앙이 남습니다.
+Les Noirs l'arrêtent.	흑이 폰을 막아섭니다.
+On propose le pion c pour éloigner d5 du centre.	d5를 중앙에서 떼어 내려고 c폰을 내줍니다.
+Les Noirs acceptent et abandonnent un peu le centre.	흑이 받아들이고 중앙을 조금 내줍니다.
+Le cavalier empêche les Noirs de pousser e5.	나이트가 흑의 e5를 막습니다.
+Les Noirs surveillent e4.	흑이 e4를 감시합니다.
+Le fou f1 attaque maintenant le pion c4.	이제 f1 비숍이 c4 폰을 공격합니다.
+Les Noirs préparent leur développement et rendent le pion.	흑이 전개를 준비하며 폰을 돌려줍니다.
+Le pion est récupéré, avec un fou bien placé.	폰을 되찾았고 비숍도 좋은 자리입니다.
+Les Noirs attaquent d4 pour ne pas vous laisser le centre.	흑은 중앙을 넘겨주지 않으려고 d4를 공격합니다.
+Le roi est en sécurité et la tour va rejoindre le centre.	킹은 안전하고 룩도 중앙으로 갈 것입니다.
+Dame en e2, tour en d1, puis poussez e4 pour ouvrir le jeu à vos pièces actives.	퀸을 e2, 룩을 d1로 두고 e4를 밀어 활발한 기물을 위해 판을 여세요.
+Si les Noirs veulent garder leur pion avec b5, attaquez avec a4 : leur chaîne s'écroule.	흑이 b5로 폰을 지키려 하면 a4로 공격하세요. 사슬이 무너집니다.
+Système de Londres	런던 시스템
+Toujours le même schéma, quoi que jouent les Noirs : fou en f4, pions en c3, d4 et e3. Idéal pour débuter.	흑이 무엇을 두든 같은 배치입니다. 비숍은 f4, 폰은 c3, d4, e3. 입문자에게 이상적입니다.
+Le fou sort tout de suite, avant que e3 ne l'enferme.	e3가 가두기 전에 비숍이 바로 나옵니다.
+Les Noirs se développent.	흑이 전개합니다.
+Le pion soutient d4 et ouvre la route de l'autre fou.	폰이 d4를 받치고 다른 비숍의 길을 엽니다.
+Les Noirs préparent la sortie de leur fou.	흑이 비숍을 낼 준비를 합니다.
+Le cavalier contrôle e5, votre future case forte.	나이트가 앞으로 강한 칸이 될 e5를 통제합니다.
+Les Noirs proposent d'échanger votre bon fou.	흑이 당신의 좋은 비숍과 교환하자고 합니다.
+Le fou recule : s'il est pris, le pion h ouvrira une colonne à votre tour.	비숍이 물러납니다. 잡히면 h폰이 룩을 위해 파일을 엽니다.
+Les Noirs roquent.	흑이 캐슬링합니다.
+Le fou vise h7, devant le roi noir.	비숍이 흑 킹 앞의 h7을 노립니다.
+Les Noirs attaquent le centre.	흑이 중앙을 공격합니다.
+Le triangle c3-d4-e3 est complet : le centre est solide.	c3-d4-e3 삼각형이 완성되었습니다. 중앙이 단단합니다.
+Cavalier b1 en d2, puis l'autre cavalier en e5 et le pion en f4 : une attaque simple sur le roi.	b1 나이트를 d2로, 다른 나이트를 e5로, 폰을 f4로. 간단한 킹 공격입니다.
+Le départ du fou laisse b2 sans défense. Si la dame noire vient en b6, répondez dame en b3.	비숍이 없으면 b2가 무방비입니다. 흑 퀸이 b6으로 오면 퀸을 b3로 두어 응수하세요.
+Partie catalane	카탈란 오프닝
+Le fou en g2 pèse sur toute la grande diagonale, jusqu'à b7 et a8. La pression dure toute la partie.	g2의 비숍이 b7과 a8까지 긴 대각선 전체를 압박합니다. 압박은 경기 내내 이어집니다.
+Les Noirs contrôlent e4 sans avancer de pion.	흑은 폰을 밀지 않고 e4를 통제합니다.
+On gagne de l'espace et on surveille d5.	공간을 얻고 d5를 감시합니다.
+Les Noirs préparent d5 et la sortie du fou.	흑이 d5와 비숍의 출구를 준비합니다.
+On prépare le fou en g2 : c'est la marque de la catalane.	비숍을 g2로 보낼 준비. 카탈란의 상징입니다.
+Les Noirs prennent le centre et ferment la diagonale.	흑이 중앙을 차지하고 대각선을 닫습니다.
+Le fou s'installe sur sa grande diagonale.	비숍이 긴 대각선에 자리 잡습니다.
+Les Noirs prennent c4, mais rouvrent la diagonale du fou.	흑이 c4를 잡지만 비숍의 대각선이 다시 열립니다.
+On se développe d'abord. Le pion c4 sera repris plus tard.	먼저 전개합니다. c4 폰은 나중에 되찾습니다.
+Roquez, puis récupérez c4 avec la dame, en a4 ou c2, ou avec le cavalier en e5. Visez ensuite b7.	캐슬링한 뒤 퀸을 a4나 c2로, 또는 나이트를 e5로 보내 c4를 되찾으세요. 그다음 b7을 노리세요.
+Ne laissez pas les Noirs s'installer avec b5 : attaquez ce pion avec a4 ou le cavalier e5.	흑이 b5로 자리 잡게 두지 마세요. a4나 e5의 나이트로 그 폰을 공격하세요.
+Ouverture anglaise	잉글리시 오프닝
+On contrôle le centre depuis le côté, surtout la case d5, avec le pion c, le cavalier et le fou.	c폰, 나이트, 비숍으로 옆에서 중앙, 특히 d5를 통제합니다.
+Le pion c contrôle d5 sans se montrer au centre.	c폰이 중앙에 나서지 않고 d5를 통제합니다.
+Les Noirs occupent le centre.	흑이 중앙을 차지합니다.
+Le cavalier renforce le contrôle de d5.	나이트가 d5의 통제를 강화합니다.
+Les Noirs se développent et regardent aussi d5.	흑도 전개하며 d5를 바라봅니다.
+On prépare le fou en g2, qui visera d5 lui aussi.	비숍을 g2로 보낼 준비를 합니다. 역시 d5를 노리게 됩니다.
+Les Noirs ouvrent le centre.	흑이 중앙을 엽니다.
+On échange un pion du côté contre un pion du centre.	측면 폰을 중앙 폰과 교환합니다.
+Le cavalier reprend au centre.	나이트가 중앙에서 되잡습니다.
+Le fou attaque le cavalier d5 : les Noirs doivent réagir.	비숍이 d5 나이트를 공격합니다. 흑은 대응해야 합니다.
+Roquez, puis jouez d3, la tour en b1 et le pion en b4 : l'attaque se fait à l'aile dame.	캐슬링한 뒤 d3, 룩을 b1, 폰을 b4로. 공격은 퀸 쪽입니다.
+Avant de roquer, surveillez la poussée noire e4 : votre cavalier f3 doit garder une bonne case de repli.	캐슬링 전에 흑의 e4 전진을 조심하세요. f3 나이트에게 좋은 퇴로가 있어야 합니다.
+Ouverture Réti	레티 오프닝
+On laisse les Noirs prendre le centre, puis on l'attaque de loin avec le pion c et le fou g2.	흑에게 중앙을 내주고 c폰과 g2 비숍으로 멀리서 공격합니다.
+Le cavalier contrôle e5 et d4 : aucun pion n'est encore engagé.	나이트가 e5와 d4를 통제합니다. 아직 폰은 정해지지 않았습니다.
+Les Noirs prennent le centre.	흑이 중앙을 차지합니다.
+On attaque aussitôt d5 par le côté.	곧바로 옆에서 d5를 공격합니다.
+Les Noirs défendent leur pion.	흑이 폰을 지킵니다.
+On prépare le fou en g2.	비숍을 g2로 보낼 준비를 합니다.
+Les Noirs développent un cavalier et soutiennent d5.	흑이 나이트를 전개해 d5를 받칩니다.
+Le fou vise d5 à travers le cavalier f3.	비숍이 f3 나이트 너머로 d5를 노립니다.
+Les Noirs préparent le roque.	흑이 캐슬링을 준비합니다.
+Le roi est à l'abri en cinq coups.	다섯 수 만에 킹이 안전해졌습니다.
+Les Noirs roquent aussi.	흑도 캐슬링합니다.
+Jouez b3 et le fou en b2 : vos deux fous croisent leurs regards sur le centre. Puis poussez d4 ou d3.	b3와 비숍 b2를 두세요. 두 비숍의 시선이 중앙에서 만납니다. 그다음 d4나 d3를 미세요.
+Si les Noirs prennent en c4, ne vous pressez pas : dame en a4 ou cavalier en a3 récupèrent le pion.	흑이 c4를 잡아도 서두르지 마세요. 퀸을 a4로, 또는 나이트를 a3로 보내면 폰을 되찾습니다.
+Sicilienne Najdorf	시실리안 나이도르프
+On échange un pion du côté contre un pion du centre, puis a6 prépare e5 ou b5. Très combatif.	측면 폰을 중앙 폰과 교환하고, a6으로 e5나 b5를 준비합니다. 매우 전투적입니다.
+Les Blancs prennent le centre.	백이 중앙을 차지합니다.
+La sicilienne : on contrôle d4 depuis le côté.	시실리안입니다. 옆에서 d4를 통제합니다.
+Les Blancs préparent d4.	백이 d4를 준비합니다.
+Le pion contrôle e5 et ouvre la route du fou c8.	폰이 e5를 통제하고 c8 비숍의 길을 엽니다.
+Les Blancs ouvrent le centre.	백이 중앙을 엽니다.
+On échange le pion c contre un pion central : une bonne affaire.	c폰을 중앙 폰과 교환합니다. 좋은 거래입니다.
+Le cavalier reprend, au milieu de l'échiquier.	나이트가 판 한가운데에서 되잡습니다.
+On sort un cavalier en attaquant e4.	e4를 공격하며 나이트를 냅니다.
+Les Blancs défendent e4.	백이 e4를 지킵니다.
+Le coup de Najdorf : plus aucune pièce blanche ne peut venir en b5.	나이도르프의 수입니다. 이제 백의 기물은 b5로 올 수 없습니다.
+Poussez e5 ou e6, puis b5 et le fou en b7. Votre tour en c8 profitera de la colonne c ouverte.	e5나 e6을 밀고, b5와 비숍 b7을 두세요. c8의 룩이 열린 c파일을 활용합니다.
+Votre roi reste longtemps au centre : contre le fou en g5 et le pion f4, développez-vous avant d'attaquer.	킹이 오래 중앙에 남습니다. g5 비숍과 f4 폰을 상대로는 공격보다 전개가 먼저입니다.
+Sicilienne dragon	시실리안 드래곤
+Le fou en g7 domine la grande diagonale. Les rois roquent souvent de côtés opposés : course à l'attaque !	g7의 비숍이 긴 대각선을 지배합니다. 킹이 서로 반대쪽으로 캐슬링하는 일이 많아 공격 속도전이 됩니다!
+On contrôle d4 depuis le côté.	옆에서 d4를 통제합니다.
+On contrôle e5 et on libère le fou c8.	e5를 통제하고 c8 비숍을 풀어 줍니다.
+On échange contre un pion central.	중앙 폰과 교환합니다.
+Le cavalier reprend.	나이트가 되잡습니다.
+On attaque e4 en développant.	전개하면서 e4를 공격합니다.
+On prépare le fou en g7 : le dragon apparaît.	비숍을 g7로 보낼 준비. 용이 나타납니다.
+Les Blancs visent h6 et soutiennent d4.	백이 h6을 노리고 d4를 받칩니다.
+Le fou prend la grande diagonale, vers d4 et b2.	비숍이 d4와 b2를 향한 긴 대각선을 차지합니다.
+Les Blancs protègent e4 et interdisent g4 au cavalier.	백이 e4를 지키고 나이트의 g4를 막습니다.
+Le roi se met à l'abri derrière son fou.	킹이 비숍 뒤에 숨습니다.
+La dame et le fou veulent échanger votre fou en h6.	퀸과 비숍이 h6에서 당신의 비숍을 교환하려 합니다.
+Le cavalier attaque d4 : toutes vos pièces sont actives.	나이트가 d4를 공격합니다. 모든 기물이 활발합니다.
+Fou en d7, tour en c8, cavalier en e5 puis c4 : attaquez sur la colonne c pendant que les Blancs poussent h4.	비숍 d7, 룩 c8, 나이트 e5 다음 c4. 백이 h4를 미는 동안 c파일로 공격하세요.
+Ne jouez pas le cavalier en g4 dès que le fou arrive en e3 : un échec en b5 vous ferait perdre du matériel.	비숍이 e3에 오자마자 나이트를 g4로 두지 마세요. b5의 체크로 기물 손해를 봅니다.
+Défense française	프렌치 디펜스
+On construit une chaîne de pions solide, puis on attaque le centre blanc avec c5 et f6.	단단한 폰 사슬을 만들고 c5와 f6으로 백의 중앙을 공격합니다.
+On prépare d5, bien soutenu.	든든히 받치며 d5를 준비합니다.
+Les Blancs occupent tout le centre.	백이 중앙을 모두 차지합니다.
+On attaque e4 tout de suite.	곧바로 e4를 공격합니다.
+Le cavalier défend e4.	나이트가 e4를 지킵니다.
+Un deuxième attaquant sur e4.	e4에 대한 두 번째 공격입니다.
+Le fou cloue votre cavalier devant la dame.	비숍이 당신의 나이트를 퀸 앞에서 핀합니다.
+Votre fou supprime le clouage.	당신의 비숍이 핀을 풉니다.
+Le pion avance et chasse le cavalier. Le centre se ferme.	폰이 전진해 나이트를 쫓습니다. 중앙이 닫힙니다.
+Le cavalier recule en d7, d'où il soutiendra c5.	나이트가 d7로 물러나 c5를 받칠 준비를 합니다.
+Les Blancs échangent les fous.	백이 비숍을 교환합니다.
+La dame reprend. Un échange qui vous donne un peu d'air.	퀸이 되잡습니다. 이 교환으로 숨통이 트입니다.
+Les Blancs renforcent leur pion e5.	백이 e5 폰을 강화합니다.
+Le roi se met à l'abri avant de frapper au centre.	중앙을 치기 전에 킹이 몸을 숨깁니다.
+Poussez c5 contre d4, amenez le cavalier en c6, puis f6 contre e5 : la chaîne blanche se fissure.	d4를 향해 c5를 밀고, 나이트를 c6으로, 그다음 e5를 향해 f6. 백의 사슬에 금이 갑니다.
+Votre fou c8 est enfermé par e6. Pensez à lui trouver une case, par b6 ou d7, sinon il ne jouera jamais.	c8 비숍은 e6에 갇혀 있습니다. b6이나 d7을 거쳐 자리를 찾아 주지 않으면 끝까지 쓸 수 없습니다.
+Défense Caro-Kann	카로칸 디펜스
+Aussi solide que la française, mais le fou c8 sort avant d'être enfermé. Très sûr pour débuter.	프렌치만큼 견고하지만 c8 비숍이 갇히기 전에 나옵니다. 입문자에게 매우 안전합니다.
+On prépare d5 en le soutenant avec le pion c.	c폰으로 받치며 d5를 준비합니다.
+Les Blancs occupent le centre.	백이 중앙을 차지합니다.
+On attaque e4.	e4를 공격합니다.
+On échange pour simplifier le centre.	중앙을 단순하게 하려고 교환합니다.
+Le fou sort en attaquant le cavalier : c'est l'atout de la Caro-Kann.	비숍이 나이트를 공격하며 나옵니다. 카로칸의 큰 장점입니다.
+Le cavalier attaque votre fou.	나이트가 당신의 비숍을 공격합니다.
+Le fou recule et reste actif.	비숍이 물러나도 여전히 활발합니다.
+Les Blancs menacent h5, qui enfermerait le fou.	백이 h5로 비숍을 가두려고 위협합니다.
+On donne au fou la case de fuite h7.	비숍에게 h7이라는 탈출 칸을 줍니다.
+Jouez e6, le cavalier b8 en d7, l'autre en f6, puis roquez. Votre position n'a aucune faiblesse.	e6, b8 나이트를 d7로, 다른 나이트를 f6으로, 그다음 캐슬링. 약점이 없는 포지션입니다.
+N'oubliez jamais h6 après h4 : sinon le pion en h5 capture votre fou, qui n'a plus de case.	h4 다음에는 h6을 절대 잊지 마세요. 잊으면 h5의 폰이 갈 곳 없는 비숍을 잡습니다.
+Défense scandinave	스칸디나비안 디펜스
+On conteste e4 dès le premier coup. Peu de théorie à retenir et toujours le même plan.	첫 수부터 e4에 도전합니다. 외울 이론이 적고 계획은 늘 같습니다.
+On attaque ce pion immédiatement.	곧바로 이 폰을 공격합니다.
+Les Blancs prennent.	백이 잡습니다.
+La dame reprend le pion.	퀸이 폰을 되잡습니다.
+Le cavalier sort en attaquant la dame.	나이트가 퀸을 공격하며 나옵니다.
+La dame va en a5, où elle est active et en sécurité.	퀸은 활발하고 안전한 a5로 갑니다.
+On se développe et on contrôle e4 et d5.	전개하면서 e4와 d5를 통제합니다.
+Les Blancs se développent.	백이 전개합니다.
+Le pion contrôle d5 et ouvre une retraite à la dame, par c7.	폰이 d5를 통제하고 c7을 통한 퀸의 퇴로를 엽니다.
+Sortez le fou en f5 ou g4 AVANT de jouer e6, puis le cavalier en d7 et roquez.	e6을 두기 전에 비숍을 f5나 g4로 내고, 나이트를 d7로 둔 뒤 캐슬링하세요.
+Attention au fou blanc en d2 : si le cavalier c3 bouge ensuite, votre dame est attaquée. Gardez c7 libre.	d2의 백 비숍을 조심하세요. c3 나이트가 움직이면 퀸이 공격받습니다. c7을 비워 두세요.
+Défense russe (Petrov)	러시안 디펜스 (페트로프)
+Au lieu de défendre e5, on attaque e4. La position devient symétrique et très solide.	e5를 지키는 대신 e4를 공격합니다. 대칭적이고 매우 견고한 포지션이 됩니다.
+On répond au centre.	중앙에서 응수합니다.
+Les Blancs attaquent e5.	백이 e5를 공격합니다.
+On ne défend pas : on attaque e4 en retour.	지키지 않고 맞받아 e4를 공격합니다.
+Les Blancs prennent le pion.	백이 폰을 잡습니다.
+On chasse d'abord le cavalier : l'ordre des coups est essentiel.	먼저 나이트를 쫓습니다. 수순이 매우 중요합니다.
+Le cavalier recule.	나이트가 물러납니다.
+Maintenant, on reprend le pion sans danger.	이제 안전하게 폰을 되찾습니다.
+Le pion soutient votre cavalier au centre.	폰이 중앙의 나이트를 받칩니다.
+Fou en d6, roque, cavalier en c6 : développez-vous simplement et défendez votre cavalier e4.	비숍 d6, 캐슬링, 나이트 c6. 간단히 전개하고 e4 나이트를 지키세요.
+Ne prenez pas e4 avant d6 ! La dame en e2 attaque le cavalier et, s'il s'en va, le cavalier en c6 gagne votre dame.	d6 전에 e4를 잡지 마세요! e2의 퀸이 나이트를 공격하고, 나이트가 떠나면 c6으로 뛰는 백 나이트에 퀸을 잃습니다.
+Défense des deux cavaliers	투 나이츠 디펜스
+Contre l'attaque du cavalier en g5, on donne un pion pour sortir ses pièces plus vite.	g5 나이트의 공격에 맞서 폰을 내주고 기물을 더 빨리 냅니다.
+On défend e5.	e5를 지킵니다.
+On attaque e4 au lieu de défendre passivement.	수동적으로 지키는 대신 e4를 공격합니다.
+Le cavalier et le fou attaquent f7 ensemble.	나이트와 비숍이 함께 f7을 공격합니다.
+Le seul bon moyen : couper la diagonale du fou.	유일하게 좋은 방법은 비숍의 대각선을 끊는 것입니다.
+On attaque le fou c4 au lieu de reprendre.	되잡는 대신 c4 비숍을 공격합니다.
+Les Blancs donnent échec pour garder leur pion.	백이 폰을 지키려고 체크합니다.
+On pare l'échec en ouvrant le jeu.	판을 열면서 체크를 막습니다.
+Les Blancs prennent un deuxième pion.	백이 두 번째 폰을 잡습니다.
+On reprend en attaquant encore le fou.	되잡으면서 다시 비숍을 공격합니다.
+Chassez le cavalier g5 avec h6, puis le fou en d6 et roquez : votre avance vaut bien un pion.	h6으로 g5 나이트를 쫓고 비숍을 d6으로, 그리고 캐슬링. 전개 우위는 폰 하나의 가치가 있습니다.
+Après la prise en d5, ne reprenez pas avec le cavalier : le sacrifice en f7 attire votre roi au centre.	d5에서 잡힌 뒤 나이트로 되잡지 마세요. f7의 희생으로 킹이 중앙으로 끌려 나옵니다.
+Défense est-indienne	킹스 인디언 디펜스
+On laisse le centre aux Blancs, on met son roi à l'abri, puis on attaque avec e5 et f5.	백에게 중앙을 내주고 킹을 안전하게 한 뒤 e5와 f5로 공격합니다.
+On empêche d'abord e4.	우선 e4를 막습니다.
+Les Blancs gagnent de l'espace.	백이 공간을 얻습니다.
+On prépare le fou en g7.	비숍을 g7로 보낼 준비를 합니다.
+Les Blancs préparent e4.	백이 e4를 준비합니다.
+Le fou vise le centre de loin.	비숍이 멀리서 중앙을 노립니다.
+Les Blancs ont maintenant trois pions au centre.	백은 이제 중앙에 폰이 세 개입니다.
+On empêche e5 et on prépare la riposte.	e5를 막고 반격을 준비합니다.
+Le roi est en sécurité, on peut ouvrir les hostilités.	킹이 안전하니 싸움을 시작할 수 있습니다.
+Les Blancs préparent leur roque.	백이 캐슬링을 준비합니다.
+La riposte : on attaque d4.	반격입니다. d4를 칩니다.
+Les Blancs roquent.	백이 캐슬링합니다.
+Le cavalier ajoute de la pression sur d4 : les Blancs doivent se décider.	나이트가 d4의 압박을 더합니다. 백은 결정해야 합니다.
+Si les Blancs poussent d5, cavalier en e7, l'autre en d7, puis f5 et une attaque directe sur le roi.	백이 d5를 밀면 나이트를 e7, 다른 나이트를 d7로, 그다음 f5로 킹을 직접 공격합니다.
+Votre attaque doit aller vite : à l'aile dame, les Blancs percent avec c5. Ne jouez pas sans plan.	공격은 빨라야 합니다. 퀸 쪽에서는 백이 c5로 돌파합니다. 계획 없이 두지 마세요.
+Défense nimzo-indienne	님조인디언 디펜스
+On cloue le cavalier c3 pour empêcher e4, prêt à échanger le fou contre lui pour abîmer les pions blancs.	c3 나이트를 핀해 e4를 막고, 비숍과 교환해 백의 폰 구조를 망가뜨릴 준비를 합니다.
+On contrôle e4.	e4를 통제합니다.
+On ouvre la route du fou.	비숍의 길을 엽니다.
+Les Blancs veulent jouer e4.	백은 e4를 두고 싶어 합니다.
+Le fou cloue le cavalier : e4 n'est plus soutenu.	비숍이 나이트를 핀합니다. e4는 더 이상 받쳐지지 않습니다.
+Les Blancs se développent calmement.	백이 차분히 전개합니다.
+Le roi se met à l'abri.	킹이 몸을 숨깁니다.
+Le fou vise h7 et prépare le roque blanc.	비숍이 h7을 노리고 백은 캐슬링을 준비합니다.
+On prend sa part du centre.	중앙의 우리 몫을 차지합니다.
+Poussez c5 pour attaquer d4, sortez le cavalier en c6, ou b6 et le fou en b7 pour tenir e4.	c5로 d4를 공격하고 나이트를 c6으로, 또는 b6과 비숍 b7로 e4를 붙잡으세요.
+Ne donnez pas votre fou contre le cavalier sans raison : faites-le si cela double les pions en c3.	이유 없이 비숍을 나이트와 바꾸지 마세요. c3의 폰이 겹쳐진다면 바꾸세요.
+Défense slave	슬라브 디펜스
+Le pion c6 soutient d5 sans enfermer le fou c8. Solide et facile à comprendre.	c6 폰이 c8 비숍을 가두지 않고 d5를 받칩니다. 견고하고 이해하기 쉽습니다.
+On bloque le centre.	중앙을 막습니다.
+Les Blancs attaquent d5.	백이 d5를 공격합니다.
+On défend d5, et le fou c8 garde sa diagonale.	d5를 지키고 c8 비숍은 대각선을 유지합니다.
+On défend encore d5.	다시 한번 d5를 지킵니다.
+Un attaquant de plus sur d5.	d5를 공격하는 기물이 하나 늘었습니다.
+On prend c4 au bon moment : b5 le défendrait.	알맞은 때에 c4를 잡습니다. b5가 지켜 줄 것입니다.
+Les Blancs empêchent b5 pour récupérer leur pion.	백은 폰을 되찾으려고 b5를 막습니다.
+Le fou sort sur une belle case et contrôle e4.	비숍이 좋은 칸으로 나와 e4를 통제합니다.
+Jouez e6, le fou en b4, puis roquez. Vos pièces surveillent la case e4.	e6, 비숍 b4, 그다음 캐슬링. 기물들이 e4 칸을 감시합니다.
+N'essayez pas de garder le pion c4 à tout prix : rendez-le et finissez votre développement.	c4 폰을 무리하게 지키지 마세요. 돌려주고 전개를 마치세요.
+Défense Grünfeld	그륀펠트 디펜스
+On laisse les Blancs bâtir un grand centre, puis on le bombarde avec le fou g7 et le pion c5.	백이 큰 중앙을 만들게 한 뒤 g7 비숍과 c5 폰으로 집중 공격합니다.
+On frappe au centre avant qu'il ne soit trop fort.	너무 강해지기 전에 중앙을 칩니다.
+Les Blancs chassent le cavalier et prennent le centre.	백이 나이트를 쫓고 중앙을 차지합니다.
+On échange pour ne pas perdre de temps.	시간을 잃지 않으려고 교환합니다.
+Le pion reprend et soutient d4.	폰이 되잡고 d4를 받칩니다.
+Le fou vise d4 : le centre blanc devient une cible.	비숍이 d4를 노립니다. 백의 중앙이 표적이 됩니다.
+Poussez c5, cavalier en c6, fou en g4 : tout attaque d4. La tour en d8 finira le travail.	c5, 나이트 c6, 비숍 g4. 모두가 d4를 공격합니다. d8의 룩이 마무리합니다.
+Si vous n'attaquez pas vite le centre, ses pions avanceront et vous écraseront.	중앙을 빨리 공격하지 않으면 폰들이 전진해 당신을 짓누릅니다.
+Défense hollandaise	더치 디펜스
+Le pion f5 contrôle e4 et annonce une attaque sur le roi blanc. Ambitieux dès le premier coup.	f5 폰이 e4를 통제하고 백 킹에 대한 공격을 예고합니다. 첫 수부터 야심 찹니다.
+On contrôle e4 avec le pion f, pour jouer à l'aile roi.	킹 쪽에서 싸우려고 f폰으로 e4를 통제합니다.
+Les Blancs préparent leur fou en g2.	백이 비숍을 g2로 보낼 준비를 합니다.
+Le cavalier renforce le contrôle de e4.	나이트가 e4의 통제를 강화합니다.
+Le fou prend la grande diagonale.	비숍이 긴 대각선을 차지합니다.
+On prépare notre fou en g7.	우리도 비숍을 g7로 보낼 준비를 합니다.
+Les deux fous se font face de loin.	두 비숍이 멀리서 마주 봅니다.
+Le roi est à l'abri : place à l'attaque.	킹이 안전합니다. 공격할 때입니다.
+Jouez d6 puis la dame en e8 pour préparer e5. Ensuite, avancez vos pions f et g contre le roi blanc.	d6 다음 퀸을 e8로 두어 e5를 준비하세요. 그다음 f폰과 g폰을 백 킹 쪽으로 전진시키세요.
+f5 affaiblit la diagonale qui mène à g8 : surveillez les échecs de la dame ou du fou sur cette ligne.	f5는 g8로 이어지는 대각선을 약하게 합니다. 그 선에서 퀸이나 비숍의 체크를 조심하세요.

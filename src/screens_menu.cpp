@@ -1,0 +1,521 @@
+// Accueil, choix du bot, partie à deux, réglages et apparence.
+#include "bots.hpp"
+#include "screens.hpp"
+#include "widgets.hpp"
+
+#include <algorithm>
+
+namespace {
+
+using chess::Color;
+using chess::PieceType;
+
+void startBotGame(App& app) {
+    GameSetup setup;
+    setup.opponent = app.settings.bot;
+    chooseSide(app, setup, app.settings.botColor);
+    app.push(makeGameScreen(setup));
+}
+
+}  // namespace
+
+void chooseSide(App& app, GameSetup& setup, int side) {
+    setup.randomSide = side != 0 && side != 1;
+    if (setup.randomSide) side = static_cast<int>(app.random() % 2);
+    setup.human = side == 1 ? Color::Black : Color::White;
+}
+
+void randomBot(App& app) {
+    std::string other;
+    do other = bots()[app.random() % bots().size()].key; while (other == app.settings.bot);
+    app.settings.bot = other;
+    app.settings.save();
+    app.audio.play(AudioCue::Notify);
+}
+
+namespace {
+
+struct Tile {
+    const char* title;
+    const char* subtitle;
+    PieceType piece;
+    Color color = Color::White;
+};
+
+class HomeScreen : public Screen {
+public:
+    void update(App& app, const Input& input) override {
+        const int chosen = focus_.update(app, input);
+        if (input.action == Action::Plus || input.action == Action::Back) {
+            app.ask("Quitter SwitChess ?", "Vos réglages et votre progression sont enregistrés.",
+                    {"Rester", "Quitter"}, [&app](int choice) { if (choice == 1) app.quit(); });
+            return;
+        }
+        if (input.action == Action::Y) return app.push(makeSettingsScreen());
+        if (input.action == Action::X) return app.push(makeBotsScreen());
+        switch (chosen) {
+            case 0: startBotGame(app); break;
+            case 1: app.push(makeBotsScreen()); break;
+            case 2: app.push(makeTrainingScreen()); break;
+            case 3: app.push(makeHotseatScreen()); break;
+            case 4: app.push(makeLichessScreen()); break;
+            case 5: app.push(makeCoursesScreen()); break;
+            case 6: app.push(makeOpeningsScreen()); break;
+            case 7: app.push(makePuzzlesScreen()); break;
+            case 8: app.push(makeChessComScreen()); break;
+            case 9: app.push(makeAppearanceScreen()); break;
+            case 10: app.push(makeSettingsScreen()); break;
+            default: break;
+        }
+    }
+
+    void draw(App& app) override {
+        static const Tile tiles[9] = {
+            {"Entraînement", "Bilan en direct, menaces", PieceType::Queen},
+            {"À deux", "Côte à côte", PieceType::Pawn},
+            {"En ligne", "En direct sur Lichess", PieceType::Rook},
+            {"Leçons", "Tactique, finales, méthode", PieceType::King, Color::Black},
+            {"Ouvertures", "Apprendre et explorer", PieceType::Bishop},
+            {"Problèmes", "Tactiques à votre niveau", PieceType::Knight},
+            {"Chess.com", "Parties et bilan complet", PieceType::Queen, Color::Black},
+            {"Apparence", "Thèmes et pièces", PieceType::King},
+            {"Réglages", "Sons et notation", PieceType::Rook, Color::Black},
+        };
+        const Theme& t = app.theme();
+        app.gfx.image("logo", {48, 40, 88, 88});
+        app.gfx.text("Swit", 154, 30, 62, t.text, Align::Left, true);
+        app.gfx.text("Chess", 154 + app.gfx.textWidth("Swit", 62, true), 30, 62, t.accent, Align::Left, true);
+        app.gfx.text("par lucarchives", 156, 104, 19, t.muted);
+
+        const std::pair<const char*, std::string> stats[4] = {
+            {"Niveau tactique", std::to_string(app.settings.puzzleRating)}, {"Résolus", std::to_string(app.settings.puzzlesSolved)},
+            {"Série", std::to_string(app.settings.puzzleStreak)},
+            {"Bots battus", std::to_string(app.settings.beatenBots.size()) + "/" + std::to_string(bots().size())}};
+        for (int i = 0; i < 4; ++i) {
+            const SDL_Rect box{620 + i * 157, 44, 145, 80};
+            card(app, box);
+            app.gfx.text(stats[i].second, box.x + 72, box.y + 9, 30, i == 3 ? t.accent : t.text, Align::Center, true);
+            app.gfx.text(stats[i].first, box.x + 72, box.y + 50, 16, t.muted, Align::Center);
+        }
+
+        // Prochain adversaire, à portée immédiate.
+        const BotProfile& bot = botByKey(app.settings.bot);
+        const SDL_Rect hero{48, 150, 440, 462};
+        app.gfx.shadow(hero);
+        app.gfx.ring(hero, 28, 1, mix(t.card, t.muted, 0.3F), t.card);
+        app.gfx.portrait(bot.key, {hero.x + 24, hero.y + 24, 188, 188}, 34);
+        app.gfx.text("VOTRE ADVERSAIRE", hero.x + 232, hero.y + 34, 15, t.accent, Align::Left, true);
+        app.gfx.text(bot.name, hero.x + 232, hero.y + 56, 38, t.text, Align::Left, true, 190);
+        app.gfx.text("Elo " + std::to_string(bot.elo), hero.x + 232, hero.y + 106, 23, t.muted, Align::Left, true);
+        app.gfx.paragraph(bot.title, hero.x + 232, hero.y + 144, 190, 19, t.text);
+        app.gfx.paragraph(bot.description, hero.x + 26, hero.y + 230, 390, 18, t.muted);
+        const SDL_Rect play{hero.x + 24, hero.y + 322, 392, 62}, choose{hero.x + 24, hero.y + 394, 392, 48};
+        button(app, play, say("Jouer contre {0}", {bot.name}), focus_.id == 0, true);
+        app.zone(play, 0);
+        app.gfx.round(choose, 14, t.raised);
+        if (focus_.id == 1) card(app, choose, true, 14);
+        app.gfx.text("Choisir un autre bot", choose.x + choose.w / 2, choose.y + 11, 20, t.text, Align::Center, true);
+        app.zone(choose, 1);
+
+        for (int i = 0; i < 9; ++i) {
+            const SDL_Rect rect{508 + i % 3 * 244, 150 + i / 3 * 158, 236, 146};
+            const bool focused = focus_.id == i + 2;
+            card(app, rect, focused, 22);
+            app.gfx.round({rect.x + 16, rect.y + 14, 66, 66}, 20, focused ? t.accent : app.gfx.darkSquare());
+            app.gfx.piece({tiles[i].piece, tiles[i].color}, {rect.x + 20, rect.y + 18, 58, 58});
+            app.gfx.text(tiles[i].title, rect.x + 18, rect.y + 86, 23, t.text, Align::Left, true, 206);
+            app.gfx.text(tiles[i].subtitle, rect.x + 18, rect.y + 116, 16, t.muted, Align::Left, false, 206);
+            app.zone(rect, i + 2);
+        }
+        footer(app, {{Action::Confirm, "Choisir"}, {Action::X, "Bots"}, {Action::Y, "Réglages"}, {Action::Plus, "Quitter"}});
+    }
+
+private:
+    Focus focus_;
+};
+
+class BotsScreen : public Screen {
+public:
+    void update(App& app, const Input& input) override {
+        if (input.action == Action::Back) return app.pop();
+        if (first_) {
+            first_ = false;
+            for (std::size_t i = 0; i < bots().size(); ++i) if (app.settings.bot == bots()[i].key) focus_.id = static_cast<int>(i);
+        }
+        if (input.action == Action::Y || (input.tapped && app.hit(input.x, input.y) == 101)) {
+            randomBot(app);
+            first_ = true;  // le curseur rejoint le bot tiré
+            return;
+        }
+        const int chosen = focus_.update(app, input);
+        if (focus_.id < static_cast<int>(bots().size())) app.settings.bot = bots()[focus_.id].key;
+        if (chosen >= 200) app.settings.botColor = chosen - 200;
+        // Au doigt, un portrait sélectionne ; à la manette, A lance la partie.
+        const bool onBot = chosen >= 0 && chosen < static_cast<int>(bots().size()) && !input.tapped;
+        if (chosen >= 0 || input.action == Action::Plus) app.settings.save();
+        if (input.action == Action::Plus || chosen == 100 || onBot) startBotGame(app);
+    }
+
+    void draw(App& app) override {
+        const Theme& t = app.theme();
+        header(app, "Choisissez votre adversaire", say("{0} sur {1}", {plural(app.settings.beatenBots.size(), "bot battu", "bots battus"), std::to_string(bots().size())}));
+        for (std::size_t tier = 0; tier < botTiers().size(); ++tier) {
+            app.gfx.text(botTiers()[tier], 40 + static_cast<int>(tier) * 134 + 63, 102, 18, t.muted, Align::Center, true);
+        }
+        for (int i = 0; i < static_cast<int>(bots().size()); ++i) {
+            const BotProfile& bot = bots()[i];
+            const SDL_Rect rect{40 + i / BotsPerTier * 134, 132 + i % BotsPerTier * 176, 126, 168};
+            const bool selected = app.settings.bot == bot.key;
+            card(app, rect, focus_.id == i, 20);
+            if (selected && focus_.id != i) app.gfx.ring(rect, 20, 2, t.accent, t.raised);
+            app.gfx.portrait(bot.key, {rect.x + 13, rect.y + 13, 100, 100}, 20);
+            app.gfx.text(bot.name, rect.x + 63, rect.y + 116, 20, t.text, Align::Center, true, 116);
+            app.gfx.text(std::to_string(bot.elo), rect.x + 63, rect.y + 140, 17, t.muted, Align::Center, true);
+            if (app.settings.beatenBots.count(bot.key) > 0) app.gfx.image("badges/meilleur", {rect.x + 90, rect.y + 6, 30, 30});
+            app.zone(rect, i);
+        }
+
+        const BotProfile& bot = botByKey(app.settings.bot);
+        const SDL_Rect panel{856, 102, 384, 552};
+        app.gfx.shadow(panel);
+        app.gfx.ring(panel, 26, 1, mix(t.card, t.muted, 0.3F), t.card);
+        app.gfx.portrait(bot.key, {panel.x + 22, panel.y + 22, 118, 118}, 26);
+        app.gfx.text(bot.name, panel.x + 158, panel.y + 26, 34, t.text, Align::Left, true, 210);
+        app.gfx.text("Elo " + std::to_string(bot.elo), panel.x + 158, panel.y + 70, 22, t.accent, Align::Left, true);
+        app.gfx.text(bot.title, panel.x + 158, panel.y + 104, 18, t.muted, Align::Left, false, 214);
+        app.gfx.paragraph(bot.description, panel.x + 24, panel.y + 156, 338, 18, t.text);
+        static const char* names[4] = {"Attaque", "Défense", "Tactique", "Stratégie"};
+        for (int k = 0; k < 4; ++k) {
+            const int y = panel.y + 270 + k * 30;
+            app.gfx.text(names[k], panel.x + 24, y, 18, t.muted);
+            for (int j = 0; j < 5; ++j) {
+                app.gfx.round({panel.x + 134 + j * 46, y + 7, 40, 10}, 5, j < bot.traits[k] ? t.accent : t.raised);
+            }
+        }
+        static const char* colors[3] = {"Blancs", "Noirs", "Hasard"};
+        for (int k = 0; k < 3; ++k) {
+            const SDL_Rect rect{panel.x + 22 + k * 116, panel.y + 402, 108, 56};
+            const bool on = app.settings.botColor == k;
+            app.gfx.round(rect, 14, on ? t.accent : t.raised);
+            if (focus_.id == 200 + k) card(app, rect, true, 14);
+            app.gfx.text(colors[k], rect.x + 54, rect.y + 16, 19, on && focus_.id != 200 + k ? t.onAccent : on ? t.accent : t.text, Align::Center, true);
+            app.zone(rect, 200 + k);
+        }
+        const SDL_Rect go{panel.x + 22, panel.y + 470, 340, 62};
+        button(app, go, "Jouer", focus_.id == 100, true);
+        app.zone(go, 100);
+        footer(app, {{Action::Confirm, "Jouer"}, {Action::Y, "Bot au hasard"}, {Action::Back, "Retour"}});
+    }
+
+private:
+    Focus focus_;
+    bool first_ = true;
+};
+
+class HotseatScreen : public Screen {
+public:
+    void update(App& app, const Input& input) override {
+        if (input.action == Action::Back) return app.pop();
+        const int chosen = focus_.update(app, input);
+        if (input.action == Action::Plus || chosen == 100) {
+            GameSetup setup;
+            setup.bot = false;
+            setup.autoRotate = app.settings.autoRotate;
+            chooseSide(app, setup, app.settings.hotseatSide);
+            setup.twoPads = app.settings.twoPads;
+            if (setup.twoPads && !app.pairPads()) return app.toast("Il faut deux Joy-Con ou deux manettes. Sinon, choisissez Tactile");
+            return app.replace(makeGameScreen(setup));
+        }
+        if (chosen < 0) return;
+        if (chosen >= 300) app.settings.twoPads = chosen == 301;
+        else if (chosen >= 200) app.settings.hotseatSide = chosen - 200;
+        else app.settings.autoRotate = chosen == 1;
+        app.settings.save();
+    }
+
+    void draw(App& app) override {
+        const Theme& t = app.theme();
+        header(app, "Partie à deux", "Au tactile, ou chacun son Joy-Con");
+        static const char* names[2] = {"Plateau fixe", "Rotation automatique"};
+        static const char* details[2] = {"Le joueur 1 reste en bas", "Le plateau se tourne vers le joueur au trait"};
+        for (int i = 0; i < 2; ++i) {
+            const SDL_Rect rect{40 + i * 608, 110, 592, 300};
+            const bool on = app.settings.autoRotate == (i == 1);
+            card(app, rect, focus_.id == i, 24);
+            const SDL_Rect board{rect.x + 14, rect.y + 14, 272, 272};
+            app.gfx.board(board);
+            static const PieceType order[8] = {PieceType::Rook, PieceType::Knight, PieceType::Bishop, PieceType::Queen,
+                                               PieceType::King, PieceType::Bishop, PieceType::Knight, PieceType::Rook};
+            for (int file = 0; file < 8; ++file) {
+                app.gfx.piece({order[i == 1 ? 7 - file : file], i == 1 ? Color::White : Color::Black}, {board.x + file * 34 + 1, board.y + 1, 32, 32});
+                app.gfx.piece({order[i == 1 ? 7 - file : file], i == 1 ? Color::Black : Color::White}, {board.x + file * 34 + 1, board.y + 239, 32, 32});
+            }
+            app.gfx.circle(rect.x + 336, rect.y + 60, 14, on ? t.accent : t.muted);
+            app.gfx.circle(rect.x + 336, rect.y + 60, on ? 6 : 11, on ? t.onAccent : t.card);
+            app.gfx.paragraph(names[i], rect.x + 322, rect.y + 92, 250, 27, t.text);
+            app.gfx.paragraph(details[i], rect.x + 322, rect.y + 172, 240, 19, t.muted);
+            app.zone(rect, i);
+        }
+        app.gfx.paragraph(app.settings.twoPads
+                              ? "Détachez les Joy-Con et tenez-les de côté, un par joueur : le stick déplace le curseur, le bouton de droite valide, celui du bas annule, celui du haut reprend le coup. Deux manettes complètes conviennent aussi, et le tactile reste actif."
+                              : "Posez la console entre vous ou passez-la à chaque coup : touchez une pièce puis sa case, ou faites-la glisser. La manette reste active, commune aux deux joueurs.",
+                          42, 548, 1190, 18, t.muted);
+        app.gfx.text("Couleur du joueur 1", 42, 428, 18, t.muted, Align::Left, true);
+        static const char* colors[3] = {"Blancs", "Noirs", "Hasard"};
+        for (int k = 0; k < 3; ++k) {
+            const SDL_Rect rect{40 + k * 124, 460, 116, 66};
+            const bool on = app.settings.hotseatSide == k;
+            app.gfx.round(rect, 14, on ? t.accent : t.raised);
+            if (focus_.id == 200 + k) card(app, rect, true, 14);
+            app.gfx.text(colors[k], rect.x + 58, rect.y + 20, 20, on && focus_.id != 200 + k ? t.onAccent : on ? t.accent : t.text, Align::Center, true);
+            app.zone(rect, 200 + k);
+        }
+        app.gfx.text("Commandes", 436, 428, 18, t.muted, Align::Left, true);
+        static const char* controls[2] = {"Tactile", "2 Joy-Con"};
+        for (int k = 0; k < 2; ++k) {
+            const SDL_Rect rect{434 + k * 164, 460, 156, 66};
+            const bool on = app.settings.twoPads == (k == 1);
+            app.gfx.round(rect, 14, on ? t.accent : t.raised);
+            if (focus_.id == 300 + k) card(app, rect, true, 14);
+            app.gfx.text(controls[k], rect.x + 78, rect.y + 20, 20, on && focus_.id != 300 + k ? t.onAccent : on ? t.accent : t.text, Align::Center, true);
+            app.zone(rect, 300 + k);
+        }
+        const SDL_Rect go{788, 460, 444, 66};
+        button(app, go, "Commencer la partie", focus_.id == 100, true);
+        app.zone(go, 100);
+        footer(app, {{Action::Confirm, "Choisir"}, {Action::Plus, "Commencer"}, {Action::Back, "Retour"}});
+    }
+
+private:
+    Focus focus_{100};
+};
+
+class AppearanceScreen : public Screen {
+public:
+    void update(App& app, const Input& input) override {
+        if (input.action == Action::Back) return app.pop();
+        if (first_) {
+            first_ = false;
+            for (std::size_t i = 0; i < themes().size(); ++i) if (app.settings.theme == themes()[i].key) focus_.id = static_cast<int>(i);
+        }
+        const int chosen = focus_.update(app, input);
+        if (chosen < 0) return;
+        Settings& s = app.settings;
+        if (chosen < 100) {
+            s.theme = themes()[chosen].key;
+            app.applyTheme();
+        } else if (chosen < 200) {
+            s.board = boardStyles()[chosen - 100].key;
+        } else if (chosen < 300) {
+            s.pieces = pieceSets()[chosen - 200].key;
+        } else {
+            return cycleSkin(app);
+        }
+        // Un skin de la carte SD remplacerait ce choix : on l'enlève.
+        if (chosen >= 100 && !app.skins->activePack().empty()) {
+            std::string error;
+            if (!app.skins->setActivePack("", error)) app.toast(error);
+        }
+        app.applySkin();
+        if (!s.save()) app.toast("Enregistrement des réglages impossible");
+    }
+
+    void draw(App& app) override {
+        const Theme& t = app.theme();
+        header(app, "Apparence", "Combinez librement thème, plateau et pièces");
+        drawPreview(app, {40, 112, 440, 440});
+        const SDL_Rect skin{40, 582, 440, 70};
+        card(app, skin, focus_.id == 300, 16);
+        const std::string active = app.skins->activePack();
+        app.gfx.text("Skin de la carte SD", skin.x + 22, skin.y + 11, 20, t.text, Align::Left, true);
+        app.gfx.text(say("{0} dans switch/ChessSkins", {plural(app.skins->packs().size(), "skin", "skins")}), skin.x + 22, skin.y + 39, 16, t.muted);
+        app.gfx.text(active.empty() ? "Aucun" : active, skin.x + skin.w - 22, skin.y + 22, 20, t.accent, Align::Right, true, 170);
+        app.zone(skin, 300);
+
+        app.gfx.text("Thème de l'interface", 512, 98, 18, t.muted, Align::Left, true);
+        for (int i = 0; i < static_cast<int>(themes().size()); ++i) {
+            const Theme& theme = themes()[i];
+            const SDL_Rect rect{510 + i * 81, 126, 76, 84};
+            tile(app, rect, i, app.settings.theme == theme.key, theme.name);
+            app.gfx.ring({rect.x + 10, rect.y + 10, 56, 42}, 10, 2, mix(theme.card, theme.muted, 0.6F), theme.card);
+            app.gfx.round({rect.x + 18, rect.y + 18, 24, 26}, 5, theme.accent);
+            app.gfx.round({rect.x + 46, rect.y + 18, 13, 26}, 4, theme.text);
+            check(app, rect, app.settings.theme == theme.key);
+        }
+        app.gfx.text("Plateau", 512, 220, 18, t.muted, Align::Left, true);
+        for (int i = 0; i < static_cast<int>(boardStyles().size()); ++i) {
+            const SDL_Rect rect{510 + i % 6 * 122, 248 + i / 6 * 100, 114, 94};
+            tile(app, rect, 100 + i, app.settings.board == boardStyles()[i].key, boardStyles()[i].name);
+            // Un quart de plateau suffit à voir la matière.
+            const SDL_Rect window{rect.x + 25, rect.y + 8, 64, 58};
+            app.gfx.clip(&window);
+            app.gfx.board({window.x, window.y, 128, 128}, boardStyles()[i]);
+            app.gfx.clip(nullptr);
+            check(app, rect, app.settings.board == boardStyles()[i].key);
+        }
+        app.gfx.text("Pièces", 512, 450, 18, t.muted, Align::Left, true);
+        for (int i = 0; i < static_cast<int>(pieceSets().size()); ++i) {
+            const SDL_Rect rect{510 + i % 5 * 146, 478 + i / 5 * 92, 138, 86};
+            tile(app, rect, 200 + i, app.settings.pieces == pieceSets()[i].key, pieceSets()[i].name);
+            const std::string folder = std::string("pieces/") + pieceSets()[i].key;
+            app.gfx.round({rect.x + 14, rect.y + 7, 110, 53}, 10, mix(app.gfx.lightSquare(), app.gfx.darkSquare(), 0.6F));
+            app.gfx.image(folder + "/wn", {rect.x + 18, rect.y + 8, 51, 51});
+            app.gfx.image(folder + "/bq", {rect.x + 70, rect.y + 8, 51, 51});
+            check(app, rect, app.settings.pieces == pieceSets()[i].key);
+        }
+        footer(app, {{Action::Confirm, "Appliquer"}, {Action::Back, "Retour"}});
+    }
+
+private:
+    void tile(App& app, const SDL_Rect& rect, int id, bool active, const char* name) {
+        const Theme& t = app.theme();
+        card(app, rect, focus_.id == id, 14);
+        app.gfx.text(name, rect.x + rect.w / 2, rect.y + rect.h - 25, 15, active ? t.accent : t.text, Align::Center, true, rect.w - 6);
+        app.zone(rect, id);
+    }
+
+    // Le cadre montre le curseur ; la coche, dessinée en dernier, le choix actif.
+    static void check(App& app, const SDL_Rect& rect, bool active) {
+        if (active) app.gfx.image("badges/bon", {rect.x + rect.w - 23, rect.y - 5, 28, 28});
+    }
+
+    static void drawPreview(App& app, const SDL_Rect& rect) {
+        static const chess::Position position = chess::positionFromFen("r2q1rk1/ppp2ppp/2npbn2/2b1p3/2B1P3/2NPBN2/PPP2PPP/R2Q1RK1 w - - 0 8");
+        app.gfx.shadow(rect);
+        app.gfx.round({rect.x - 6, rect.y - 6, rect.w + 12, rect.h + 12}, 10, app.theme().raised);
+        app.gfx.board(rect);
+        const int size = rect.w / 8;
+        for (int square = 0; square < 64; ++square) {
+            app.gfx.piece(position.squares[square], {rect.x + square % 8 * size + 2, rect.y + (7 - square / 8) * size + 2, size - 4, size - 4});
+        }
+    }
+
+    void cycleSkin(App& app) {
+        std::string error;
+        if (!app.skins->refresh(error)) return app.toast(error);
+        std::vector<std::string> names{""};
+        for (const TexturePack& pack : app.skins->packs()) {
+            if (pack.usable()) names.push_back(pack.name);
+        }
+        if (names.size() == 1) return app.toast("Ajoutez un skin dans switch/ChessSkins sur la carte SD");
+        const auto current = std::find(names.begin(), names.end(), app.skins->activePack());
+        const std::size_t next = current == names.end() ? 0 : (current - names.begin() + 1) % names.size();
+        if (!app.skins->setActivePack(names[next], error)) return app.toast(error);
+        app.applySkin();
+        const TexturePack* pack = app.skins->findPack(names[next]);
+        if (pack != nullptr && pack->validAssetCount < static_cast<int>(pack->assets.size())) {
+            app.toast(say("Skin incomplet : {0}, {1}", {plural(pack->missingCount(), "fichier absent", "fichiers absents"),
+                                                    plural(pack->invalidCount(), "invalide", "invalides")}));
+        }
+    }
+
+    Focus focus_;
+    bool first_ = true;
+};
+
+class LanguageScreen : public Screen {
+public:
+    explicit LanguageScreen(const App& app) {
+        for (int i = 0; i < static_cast<int>(languages().size()); ++i) if (app.settings.language == languages()[i].code) focus_.id = i + 1;
+    }
+
+    void update(App& app, const Input& input) override {
+        if (input.action == Action::Back) return app.pop();
+        const int chosen = focus_.update(app, input);
+        if (chosen < 0) return;
+        app.settings.language = chosen == 0 ? "" : languages()[chosen - 1].code;
+        app.applyLanguage();
+        if (!app.settings.save()) app.toast("Enregistrement des réglages impossible");
+    }
+
+    void draw(App& app) override {
+        const Theme& t = app.theme();
+        header(app, "Langue", "Choisissez la langue de l'application");
+        for (int i = 0; i <= static_cast<int>(languages().size()); ++i) {
+            const SDL_Rect rect{40 + i % 3 * 404, 112 + i / 3 * 106, 392, 94};
+            const bool on = i == 0 ? app.settings.language.empty() : app.settings.language == languages()[i - 1].code;
+            card(app, rect, focus_.id == i, 18);
+            app.gfx.text(i == 0 ? "Langue de la console" : languages()[i - 1].name, rect.x + 24, rect.y + (i == 0 ? 20 : 33), 24,
+                         on ? t.accent : t.text, Align::Left, i == 0 || std::string(languages()[i - 1].code) != "ru", rect.w - 80);
+            if (i == 0) app.gfx.text(on ? language().name : "Automatique", rect.x + 24, rect.y + 54, 17, t.muted, Align::Left, false, rect.w - 80);
+            if (on) app.gfx.image("badges/bon", {rect.x + rect.w - 50, rect.y + 31, 32, 32});
+            app.zone(rect, i);
+        }
+        footer(app, {{Action::Confirm, "Appliquer"}, {Action::Back, "Retour"}});
+    }
+
+private:
+    Focus focus_;
+};
+
+class SettingsScreen : public Screen {
+public:
+    void update(App& app, const Input& input) override {
+        if (input.action == Action::Back) return app.pop();
+        const int chosen = focus_.update(app, input);
+        if (chosen < 0) return;
+        Settings& s = app.settings;
+        switch (chosen) {
+            case 0: return app.push(makeAppearanceScreen());
+            case 1:
+                s.sounds = !s.sounds;
+                app.audio.setEnabled(s.sounds);
+                app.audio.play(AudioCue::Move);
+                break;
+            case 2: s.localNotation = !s.localNotation; break;
+            case 3: s.coordinates = !s.coordinates; break;
+            case 4: s.legalMoves = !s.legalMoves; break;
+            case 5: return app.push(std::make_unique<LanguageScreen>(app));
+            default: break;
+        }
+        if (!s.save()) app.toast("Enregistrement des réglages impossible");
+    }
+
+    void draw(App& app) override {
+        const Theme& t = app.theme();
+        const Settings& s = app.settings;
+        header(app, "Réglages", "Langue, affichage, sons et notation");
+        // Toujours lisible sans connaître la langue affichée.
+        row(app, 0, 5, std::string(language().code) == "en" ? "Language" : tr("Langue") + "  ·  Language", language().name,
+            s.language.empty() ? "Suit la langue de la console" : "Choisie dans l'application");
+        row(app, 1, 0, "Apparence", "Ouvrir", "Thèmes, plateaux et pièces");
+        row(app, 2, 1, "Sons", s.sounds ? "Activés" : "Coupés", "Coups, prises, échecs et fin de partie");
+        // Certaines langues n'ont pas d'initiales à elles : la notation internationale y est la seule.
+        const bool local = s.localNotation && language().pieces[0] != 0;
+        std::string letters;
+        for (const char* piece : {"K", "Q", "R", "B", "N"}) letters += (letters.empty() ? "" : " ") + (local ? localSan(piece) : piece);
+        row(app, 3, 2, "Notation des coups", say(local ? "Locale ({0})" : "Internationale ({0})", {letters}),
+            say("Exemple : {0}", {local ? localSan("Nf3") + ", " + localSan("Qxd5+") : "Nf3, Qxd5+"}));
+        row(app, 4, 3, "Coordonnées sur le plateau", s.coordinates ? "Affichées" : "Masquées", "Lettres et chiffres dans les cases");
+        row(app, 5, 4, "Coups possibles", s.legalMoves ? "Affichés" : "Masqués", "Points sur les cases où la pièce peut aller");
+        const SDL_Rect about{40, 550, 1200, 104};
+        app.gfx.round(about, 18, t.card);
+        app.gfx.text("SwitChess 2.0, par lucarchives", about.x + 24, about.y + 14, 21, t.text, Align::Left, true);
+        app.gfx.text("Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).",
+                     about.x + 24, about.y + 45, 16, t.muted, Align::Left, false, about.w - 48);
+        app.gfx.text("Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.",
+                     about.x + 24, about.y + 69, 16, t.muted, Align::Left, false, about.w - 48);
+        footer(app, {{Action::Confirm, "Modifier"}, {Action::Back, "Retour"}});
+    }
+
+private:
+    void row(App& app, int line, int id, const std::string& label, const std::string& value, const std::string& detail) {
+        const Theme& t = app.theme();
+        const SDL_Rect rect{40, 100 + line * 74, 1200, 66};
+        card(app, rect, focus_.id == id, 18);
+        app.gfx.text(label, rect.x + 24, rect.y + 8, 22, t.text, Align::Left, true, 600);
+        app.gfx.text(detail, rect.x + 24, rect.y + 37, 17, t.muted, Align::Left, false, 600);
+        app.gfx.text(value, rect.x + rect.w - 28, rect.y + 19, 22, t.accent, Align::Right, true, 520);
+        app.zone(rect, id);
+    }
+
+    Focus focus_{5};
+};
+
+}  // namespace
+
+std::unique_ptr<Screen> makeHomeScreen() { return std::make_unique<HomeScreen>(); }
+std::unique_ptr<Screen> makeBotsScreen() { return std::make_unique<BotsScreen>(); }
+std::unique_ptr<Screen> makeHotseatScreen() { return std::make_unique<HotseatScreen>(); }
+std::unique_ptr<Screen> makeAppearanceScreen() { return std::make_unique<AppearanceScreen>(); }
+std::unique_ptr<Screen> makeSettingsScreen() { return std::make_unique<SettingsScreen>(); }

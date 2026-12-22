@@ -1,0 +1,1389 @@
+Son indisponible	サウンドを使用できません
+Réseau indisponible	ネットワークを使用できません
+Clavier indisponible	キーボードを使用できません
+Annuler	キャンセル
+Valider	決定
+Son illisible : {0}.	サウンドを読み込めません：{0}
+Promouvoir en	昇格する駒
+janvier	1月
+février	2月
+mars	3月
+avril	4月
+mai	5月
+juin	6月
+juillet	7月
+août	8月
+septembre	9月
+octobre	10月
+novembre	11月
+décembre	12月
+Rapide	ラピッド
+Différé	デイリー
+Problèmes	問題
+Problème chess.com	chess.comの問題
+Victoire	勝ち
+Échec et mat	チェックメイト
+Abandon	投了
+Temps écoulé	時間切れ
+Partie quittée	対局放棄
+Défaite	負け
+Nulle par accord	合意による引き分け
+Répétition	同一局面
+Pat	ステイルメイト
+Matériel insuffisant	駒不足
+Règle des 50 coups	50手ルール
+Temps / matériel insuffisant	時間切れ・駒不足
+Différé, {0} j/coup	デイリー、1手{0}日
+{0} min	{0}分
+{0} s	{0}秒
+{0} {1}	{0}{1}
+Introuvable sur chess.com	chess.comに見つかりません
+Trop de requêtes, réessayez dans une minute	リクエストが多すぎます。1分後にお試しください
+chess.com a répondu par une erreur {0}	chess.comがエラー{0}を返しました
+Réponse de chess.com illisible	chess.comの応答を読み取れません
+Ce problème chess.com est illisible	このchess.comの問題は読み取れません
+Image illisible : {0}	画像を読み込めません：{0}
+Le serveur ne répond pas	サーバーが応答しません
+Connexion impossible ({0})	接続できません（{0}）
+{0} j/coup	1手{0}日
+illimité	無制限
+Limite de requêtes Lichess atteinte. Attendez une minute.	Lichessのリクエスト上限です。1分お待ちください。
+Connexion Lichess refusée ou expirée. Reconnectez-vous.	Lichessへのログインが拒否されたか期限切れです。もう一度ログインしてください。
+Accès refusé : le jeton doit avoir la permission board:play.	アクセス拒否：トークンにはboard:playの権限が必要です。
+Connexion à Lichess impossible : {0}	Lichessに接続できません：{0}
+Connexion à Lichess impossible.	Lichessに接続できません。
+Lichess a refusé la demande (HTTP {0}).	Lichessがリクエストを拒否しました（HTTP {0}）。
+Réseau indisponible.	ネットワークを使用できません。
+Le jeton Lichess enregistré est invalide.	保存されたLichessトークンが無効です。
+Lecture du jeton Lichess impossible.	Lichessトークンを読み取れません。
+Connexion à Lichess...	Lichessに接続中...
+Ce jeton Lichess n'est pas valide.	このLichessトークンは無効です。
+Vérification du jeton déjà en cours.	トークンを確認中です。
+Vérification du jeton Lichess...	Lichessトークンを確認中...
+Vérification du jeton annulée.	トークンの確認を中止しました。
+Déconnecté de Lichess.	Lichessからログアウトしました。
+Déconnecté, mais le fichier du jeton n'a pas pu être supprimé.	ログアウトしましたが、トークンのファイルを削除できませんでした。
+Erreur du client réseau Lichess.	Lichess通信エラー。
+Pseudo Lichess invalide.	Lichessのユーザー名が無効です。
+Connectez-vous à Lichess pour chercher une partie.	対局を探すにはLichessにログインしてください。
+Recherche par correspondance publiée sur Lichess ; elle y reste visible.	通信対局の募集をLichessに公開しました。募集は残ります。
+Recherche d'un adversaire : {0}	対戦相手を検索中：{0}
+Recherche annulée avant l'envoi.	送信前に検索を中止しました。
+Attente arrêtée, mais Lichess garde la recherche par correspondance active.	待機を終了しましたが、Lichessの通信対局の募集は有効です。
+Recherche annulée.	検索を中止しました。
+Le coup n'a pas pu être envoyé.	手を送信できませんでした。
+Connectez-vous d'abord à Lichess.	先にLichessにログインしてください。
+Requête Lichess impossible.	Lichessへのリクエストに失敗しました。
+Flux Lichess indisponible.	Lichessのストリームを使用できません。
+Message Lichess illisible.	Lichessのメッセージを読み取れません。
+Défi reçu de {0}.	{0}から挑戦が届きました。
+Ce défi n'est plus disponible.	この挑戦はもう受けられません。
+La partie commence.	対局開始です。
+Partie terminée.	対局終了です。
+Adversaire déconnecté. La partie continue.	相手が切断しました。対局は続きます。
+Adversaire reconnecté.	相手が再接続しました。
+Jeton Lichess invalide ou expiré.	Lichessトークンが無効か期限切れです。
+Jeton refusé ou permissions insuffisantes.	トークンが拒否されたか、権限が足りません。
+Jeton enregistré invalide ou expiré ; reconnectez-vous.	保存されたトークンが無効か期限切れです。もう一度ログインしてください。
+Le jeton enregistré n'a pas accès au compte.	保存されたトークンではアカウントを利用できません。
+Réponse de compte Lichess illisible.	Lichessのアカウント情報を読み取れません。
+Réponse Lichess sans nom d'utilisateur.	Lichessの応答にユーザー名がありません。
+Connecté : {0}	ログイン中：{0}
+Défi envoyé.	挑戦を送りました。
+Recherche par correspondance créée.	通信対局の募集を作成しました。
+Jeton Lichess révoqué.	Lichessトークンを無効にしました。
+La recherche s'est terminée sans adversaire.	相手が見つからず検索を終了しました。
+Limite de requêtes Lichess atteinte. Reconnexion dans une minute.	Lichessのリクエスト上限です。1分後に再接続します。
+Connexion interrompue, reconnexion automatique.	接続が切れました。自動で再接続します。
+Lichess injoignable pour vérifier le jeton : {0}	トークン確認のためLichessに接続できません：{0}
+Création du dossier de réglages impossible.	設定フォルダを作成できません。
+Enregistrement du jeton impossible.	トークンを保存できません。
+Protection du fichier du jeton impossible.	トークンのファイルを保護できません。
+rapide 10+0	ラピッド 10+0
+classique 30+0	クラシカル 30+0
+correspondance	通信対局
+Stockfish niveau {0}	Stockfish レベル{0}
+Anonyme	匿名
+Position de départ non prise en charge	未対応の開始局面
+Coup Lichess illisible	Lichessの手を読み取れません
+Partie Lichess impossible à synchroniser (variante ?)	Lichessの対局を同期できません（変則ルール？）
+Mise à jour Lichess incomplète	Lichessの更新が不完全です
+Partie nulle	引き分け
+Partie annulée	対局中止
+échec et mat	チェックメイト
+abandon	投了
+pat	ステイルメイト
+temps écoulé	時間切れ
+{0}, {1}	{0}、{1}
+{0} j	{0}日
+Adversaire	相手
+Partie Lichess en cours contre {0}	{0}とのLichess対局が進行中
+L'adversaire propose la nulle (X pour répondre)	相手が引き分けを提案（Xで返答）
+Fichier d'ouvertures introuvable	オープニングのファイルが見つかりません
+Fichier d'ouvertures vide	オープニングのファイルが空です
+Défense sicilienne	シシリアン・ディフェンス
+Gambit dame	クイーンズ・ギャンビット
+Partie du pion dame	クイーンズ・ポーン・ゲーム
+Défense semi-slave	セミスラヴ・ディフェンス
+Défense Benoni	ベノニ・ディフェンス
+Défense néo-Grünfeld	ネオ・グリュンフェルト・ディフェンス
+Défense ouest-indienne	クイーンズ・インディアン・ディフェンス
+Défense Alekhine	アレヒン・ディフェンス
+Défense indienne	インディアン・ディフェンス
+Partie des quatre cavaliers	フォーナイツ・ゲーム
+Partie des trois cavaliers	スリーナイツ・ゲーム
+Ouverture Zukertort	ツケルトルト・オープニング
+Défense Philidor	フィリドール・ディフェンス
+Défense Nimzowitsch	ニムゾヴィッチ・ディフェンス
+Gambit viennois	ウィーン・ギャンビット
+Partie du fou	ビショップス・オープニング
+Défense moderne	モダン・ディフェンス
+Partie du pion roi	キングズ・ポーン・ゲーム
+Ouverture du pion roi	キングズ・ポーン・オープニング
+Ouverture du cavalier roi	キングズ・ナイト・オープニング
+Ouverture Van Geet	ファン・ヘート・オープニング
+Défense ptérodactyle	プテロダクティル・ディフェンス
+Défense Pirc	ピルツ・ディフェンス
+Ouverture Bird	バード・オープニング
+Défense Tarrasch	タラッシュ・ディフェンス
+Ouverture polonaise	ポーリッシュ・オープニング
+Défense polonaise	ポーリッシュ・ディフェンス
+Gambit Blackmar-Diemer	ブラックマー・ディーマー・ギャンビット
+Défense bogo-indienne	ボゴ・インディアン・ディフェンス
+Attaque est-indienne	キングズ・インディアン・アタック
+Ouverture hongroise	ハンガリアン・オープニング
+Ouverture Grob	グロブ・オープニング
+Attaque Nimzo-Larsen	ニムゾ・ラーセン・アタック
+Partie du centre	センター・ゲーム
+Gambit letton	ラトビアン・ギャンビット
+Ouverture Ponziani	ポンツィアーニ・オープニング
+Défense vieille-indienne	オールド・インディアン・ディフェンス
+Défense du rat	ラット・ディフェンス
+Attaque Trompowsky	トロンポウスキー・アタック
+Gambit Benko	ベンコ・ギャンビット
+Gambit Englund	イングランド・ギャンビット
+Attaque Richter-Veresov	リヒター・ヴェレソフ・アタック
+Défense Owen	オーウェン・ディフェンス
+Défense anglaise	イングリッシュ・ディフェンス
+Attaque Torre	トーレ・アタック
+Défense du lion	ライオン・ディフェンス
+Gambit danois	デニッシュ・ギャンビット
+Système Colle	コーレ・システム
+Gambit de l'éléphant	エレファント・ギャンビット
+Ouverture portugaise	ポーチュギーズ・オープニング
+Système Rapport-Jobava	ラポート・ジョバヴァ・システム
+Défense Saint-Georges	セント・ジョージ・ディフェンス
+Mats élémentaires	基本のメイト
+Mats	メイト
+Tableaux de mat 1	メイトの形1
+Tableaux de mat 2	メイトの形2
+Tableaux de mat 3	メイトの形3
+Tableaux de mat 4	メイトの形4
+Mats difficiles	難しいメイト
+La découverte	ディスカバード・アタック
+L'échec double	ダブルチェック
+La surcharge	過負荷
+Coup intermédiaire	中間手
+Les rayons X	X線
+Le zugzwang	ツークツワンク
+Tactique avancée	上級の戦術
+L'interception	遮断
+Le cadeau grec	グリークギフト
+La déviation	そらし
+L'attraction	おびき寄せ
+Sous-promotion	アンダープロモーション
+Le desperado	デスペラード
+Le contre-échec	カウンターチェック
+Saper la défense	守り崩し
+Le dégagement	クリアランス
+Les cases clés	キースクエア
+Finales de pions	ポーン終盤
+Dame contre pion	クイーン対ポーン
+Tours : les bases	ルーク：基本
+Finales de tours	ルーク終盤
+Tours : la suite	ルーク：続き
+Tours en pratique	ルークの実戦
+coup	{0}手
+coups	{0}手
+Faites échec et mat.	チェックメイトしましょう。
+Faites échec et mat en {0}.	{0}でチェックメイトしましょう。
+Menez un pion à promotion sans rien perdre.	何も失わずにポーンを昇格させましょう。
+Rétablissez l'égalité en {0}.	{0}で互角に戻しましょう。
+Tenez la nulle pendant {0}.	{0}の間、引き分けを守りましょう。
+Obtenez un avantage gagnant en {0}.	{0}で勝勢を築きましょう。
+Prenez l'avantage en {0}.	{0}で優位に立ちましょう。
+Problème Lichess	Lichessの問題
+Introuvable sur Lichess	Lichessに見つかりません
+Lichess a répondu par une erreur {0}	Lichessがエラー{0}を返しました
+Ce problème Lichess est illisible	このLichessの問題は読み取れません
+Aucun exercice lisible dans cette série	このシリーズに読める練習問題がありません
+Bois	ウッド
+Pierre	ストーン
+Bronze	ブロンズ
+Argent	シルバー
+Or	ゴールド
+Platine	プラチナ
+Émeraude	エメラルド
+Rubis	ルビー
+Diamant	ダイヤモンド
+Légende	レジェンド
+{0}, niveau {1}	{0}、レベル{1}
+Entraînement adapté	おまかせトレーニング
+Tous les thèmes, à votre niveau	すべてのテーマをあなたのレベルで
+Mat en 1	1手メイト
+Un seul coup suffit	1手で決めましょう
+Mat en 2	2手メイト
+Deux coups pour mater	2手でメイト
+Mat en 3	3手メイト
+Calculez plus loin	もっと先を読みましょう
+Fourchette	フォーク
+Attaquer deux cibles à la fois	同時に2つを攻撃
+Clouage	ピン
+Une pièce ne peut plus bouger	駒を動けなくする
+Enfilade	スキュア
+La pièce importante doit s'écarter	大事な駒がどくしかない
+Attaque à la découverte	ディスカバード・アタック
+Démasquer une menace	隠れた脅威を開く
+Sacrifice	サクリファイス
+Donner pour mieux recevoir	渡して、もっと得る
+Déviation	そらし
+Éloigner un défenseur	守り手を引き離す
+Pièce en prise	浮き駒
+Punir une pièce non défendue	守りのない駒を取る
+Mat du couloir	バックランク・メイト
+Profiter de la dernière rangée	最後の段を突く
+Promotion	昇格
+Pousser le pion jusqu'au bout	ポーンを最後まで進める
+Finale de pions	ポーン終盤
+Roi, opposition et tempo	キング、オポジション、テンポ
+Finale de tours	ルーク終盤
+La finale la plus fréquente	もっともよく出る終盤
+Toutes les finales	すべての終盤
+Peu de pièces, beaucoup de précision	少ない駒で正確に
+Fichier de problèmes introuvable ou vide	問題ファイルがないか空です
+un pion	ポーン
+un cavalier	ナイト
+un fou	ビショップ
+une tour	ルーク
+la dame	クイーン
+une pièce	駒
+Brillants	ブリリアント
+{0} est brillant	{0}はブリリアントな手です
+Très bons	グレート
+{0} est un très bon coup	{0}はとても良い手です
+Meilleurs	最善
+{0} est le meilleur coup	{0}は最善手です
+Excellents	すばらしい
+{0} est excellent	{0}はすばらしい手です
+Bons	良い
+{0} est un bon coup	{0}は良い手です
+Théorie	定跡
+{0} est un coup de théorie	{0}は定跡の手です
+Imprécisions	不正確
+{0} est une imprécision	{0}は不正確な手です
+Erreurs	ミス
+{0} est une erreur	{0}はミスです
+Coups manqués	逃したチャンス
+{0} est une occasion manquée	{0}はチャンスを逃しました
+Gaffes	大悪手
+{0} est une gaffe	{0}は大悪手です
+Forcés	強制
+{0} était le seul coup légal	{0}は唯一の合法手でした
+Échec et mat !	チェックメイト！
+Coup connu des livres d'ouvertures.	定跡書にある手です。
+{0}.	{0}。
+Il n'y avait pas d'autre choix.	ほかに選択肢はありませんでした。
+du matériel	駒
+Offre {0}, et la position le justifie.	{0}を捧げましたが、局面がそれを裏付けます。
+Le seul coup qui garde tout l'avantage.	優位をすべて保つ唯一の手です。
+Le seul coup qui tient vraiment la position.	局面を本当に支える唯一の手です。
+Le mat est en vue, en {0}.	メイトが見えています。あと{0}手。
+Gagne {0}.	{0}を得します。
+Solide, même s'il existait un peu mieux.	堅実ですが、もう少し良い手がありました。
+Rien à redire.	申し分ありません。
+Un mat en {0} était possible.	{0}手メイトがありました。
+Permet un mat en {0}.	{0}手メイトを許します。
+Laisse {0} en prise en {1}.	{1}の{0}がただで取られます。
+On pouvait gagner {0} en {1}.	{1}で{0}を得するチャンスでした。
+L'avantage s'envole.	優位が消えました。
+L'adversaire prend l'avantage.	相手が優位に立ちます。
+La position devient un peu plus difficile.	局面が少し難しくなります。
+La position se dégrade nettement.	局面がはっきり悪くなります。
+A pour rejouer	Aでもう一局
+Position libre	自由な局面
+Bilan complet de la partie	対局の完全レビュー
+Bilan	レビュー
+Annuler le coup	手を戻す
+Retourner	盤を回す
+Quitter	終了
+Précédent	前へ
+Suivant	次へ
+Dernier coup	最後の手
+Rejouer	もう一局
+Les deux manettes sont prêtes	両方のコントローラーの準備ができました
+Manette déconnectée : reconnectez-la, ou jouez au tactile	コントローラーが外れました。再接続するか、タッチで指してください
+C'est au joueur {0} de jouer	プレイヤー{0}の番です
+Pré-coup impossible : à vous de jouer	先行入力できません。あなたの番です
+Bilan en direct	ライブレビュー
+Jouez : chaque coup sera jugé et expliqué ici.	指してみましょう。ここで一手ごとに評価と解説をします。
+Analyse en cours...	解析中...
+Meilleur : {0}. X pour l'annuler.	最善：{0}。Xで戻す。
+Meilleur : {0}	最善：{0}
+Pré-coups : {0}  (B annule)	先行入力：{0}  （Bで取消）
+Pré-coup : {0}  (B annule)	先行入力：{0}  （Bで取消）
+Menace : {0}	脅威：{0}
+Menace : {0}, mat en {1}	脅威：{0}、{1}手メイト
+Pièce attaquée en {0}	{0}の駒が攻撃されています
+aucune menace	脅威なし
+Coups	指し手
+Menaces	脅威
+Conseils	アドバイス
+Pré-coups	先行入力
+Aides	補助
+Blancs	白
+Noirs	黒
+Joueur 1	プレイヤー1
+Joueur 2	プレイヤー2
+Vous	あなた
+Précision {0}	精度 {0}
+{0}, précision {1}	{0}、精度 {1}
+Coup {0} sur {1}, partie en pause	{1}手中{0}手目、一時停止中
+Trait aux Blancs	白の番
+Trait aux Noirs	黒の番
+À vous de jouer	あなたの番
+{0} réfléchit...	{0}が考え中...
+Échec ! {0}	チェック！ {0}
+Partie nulle. On remet ça ?	引き分け。もう一局？
+Nouveau bot battu : {0} !	新しいボットに勝利：{0}！
+Aucun coup à annuler	戻せる手がありません
+Quitter la partie ?	対局をやめますか？
+La partie en cours sera perdue.	進行中の対局は失われます。
+Continuer à jouer	対局を続ける
+Terminez d'abord le niveau précédent	先に前のレベルをクリアしてください
+Parcours	コース
+{0} étoiles sur {1}	星 {0}／{1}
+Difficulté {0}	難易度 {0}
+5 problèmes. Trouvez-en au moins 3 du premier coup pour débloquer la suite, 5 pour trois étoiles.	全5問。1回目で3問以上正解すると次へ、5問で星3つです。
+Verrouillé : terminez le niveau précédent pour l'ouvrir.	ロック中：前のレベルをクリアすると開きます。
+Verrouillé	ロック中
+Jouer	プレイ
+Rang précédent	前のランク
+Rang suivant	次のランク
+Retour	戻る
+Aucun moment clé après celui-ci	これより後に重要な場面はありません
+Aucun moment clé avant celui-ci	これより前に重要な場面はありません
+Choisissez d'abord une erreur	先にミスを選んでください
+Trouvez mieux que {0}	{0}より良い手を探しましょう
+Jouez la pièce en bleu	青い駒を動かしてください
+Oui, c'était le meilleur coup !	そう、それが最善手でした！
+Ce n'est pas le meilleur coup, essayez encore	最善手ではありません。もう一度
+Bilan de la partie	対局レビュー
+Analyse des coups...	指し手を解析中...
+Partie à deux	2人対局
+Précision	精度
+Ouverture	序盤
+Milieu de jeu	中盤
+Finale	終盤
+Précision par phase	段階ごとの精度
+Revoir les coups	指し手を見る
+Bien joué	お見事
+Position de départ	開始局面
+Avancez coup par coup, ou sautez d'un moment clé à l'autre avec haut et bas.	一手ずつ進めるか、上下で重要な場面へ移動できます。
+Réessayer	やり直す
+Continuer	続ける
+Indice	ヒント
+Abandonner	あきらめる
+Reculer	戻る
+Avancer	進む
+Masquer la flèche	矢印を隠す
+Meilleur coup	最善手
+Entraînement	トレーニング
+Les aides restent modifiables pendant la partie	補助は対局中にも変更できます
+Vous jouez	あなたの色
+Hasard	ランダム
+Les deux	両方
+Sans adversaire	相手なし
+Vous déplacez les deux camps, pour essayer une idée ou refaire une partie.	両方の駒を動かし、アイデアを試したり対局を並べたりできます。
+Commencer	始める
+Chaque coup est jugé et expliqué dès qu'il est joué	指すたびにすぐ評価と解説をします
+Coups possibles	動ける場所
+Les cases où va la pièce que vous touchez	触れた駒が動けるマス
+Vos pièces en danger, et ce que prépare l'adversaire	危険な自分の駒と、相手の狙い
+Meilleurs coups	最善手
+Les trois meilleurs coups selon Stockfish	Stockfishが選ぶ上位3手
+Préparez vos coups pendant que l'adversaire réfléchit	相手が考えている間に手を準備
+Choisir	選ぶ
+Bot au hasard	ランダムなボット
+Partie lue partiellement	対局の一部だけ読み込みました
+Jouer d'ici	ここから指す
+Partie en cours, consultation seule	進行中の対局（閲覧のみ）
+Partie nulle ({0})	引き分け（{0}）
+Victoire des Blancs ({0})	白の勝ち（{0}）
+Victoire des Noirs ({0})	黒の勝ち（{0}）
+Données publiques en lecture seule	公開データ（閲覧のみ）
+Record {0}	最高 {0}
+partie	{0}局
+parties	{0}局
+Parties en cours	進行中の対局
+Parties de {0}	{0}の対局
+variante masquée	変則ルール{0}局を非表示
+variantes masquées	変則ルール{0}局を非表示
+Chargement des parties...	対局を読み込み中...
+Aucune partie ici	対局はありません
+Revoir	見る
+Mois précédent	前の月
+Mois suivant	次の月
+Terminées	終了
+En cours	進行中
+Autre joueur	別のプレイヤー
+Retrouvez votre compte chess.com	chess.comアカウントを探す
+Impossible d'ouvrir ce profil	このプロフィールを開けません
+Chargement du profil...	プロフィールを読み込み中...
+Indiquez seulement votre pseudo : classements, parties et bilan complet.	ユーザー名だけで、レーティング、対局、完全レビューを見られます。
+Chess.com ne laisse aucune application tierce jouer des coups.	Chess.comでは他のアプリから指すことはできません。
+Pour affronter quelqu'un en ligne, passez par Lichess depuis l'accueil.	オンラインで対戦するには、ホームからLichessを使ってください。
+Saisir mon pseudo	ユーザー名を入力
+Changer de pseudo	ユーザー名を変更
+À suivre sur chess.com	続きはchess.comで
+Pseudo chess.com	chess.comのユーザー名
+Votre pseudo public, sans mot de passe.	公開ユーザー名です。パスワードは不要です。
+Ce pseudo n'est pas valide	このユーザー名は無効です
+Leçons	レッスン
+{0} sur {1}	{0}／{1}
+leçon terminée	{0}レッスン完了
+leçons terminées	{0}レッスン完了
+Exercices de Lichess	Lichessの練習問題
+À retenir	ポイント
+À vous	あなたの番
+Les Blancs jouent	白の番
+Les Noirs jouent	黒の番
+Bravo !	お見事！
+Pas tout à fait	惜しい
+Ce n'est pas l'idée de la leçon. Réessayez, ou demandez un indice.	このレッスンの狙いとは違います。もう一度試すか、ヒントを見ましょう。
+Très bien. Continuez !	いいですね。続けましょう！
+Trouvez le coup sur l'échiquier.	盤上で手を見つけましょう。
+Terminer la leçon	レッスンを終える
+Montrer le coup	手を見せる
+Il reste un exercice à réussir	あと1問残っています
+Leçon terminée. C'était la dernière !	レッスン完了。これが最後でした！
+Leçon terminée	レッスン完了
+Leçon suivante : {0}.	次のレッスン：{0}
+Sommaire	目次
+{0} positions disponibles hors ligne	{0}局面をオフラインで利用可能
+Niveau {0} sur {1}	レベル {0}／{1}
+Votre niveau	あなたのレベル
+Résolus	正解
+Réussite	正解率
+Record	最高
+Du jour	今日の問題
+Surprise	おまかせ
+Sans limite	無制限
+Ce thème sur Lichess	Lichessでこのテーマ
+Quitter le niveau ?	レベルをやめますか？
+Il faudra recommencer ses cinq problèmes.	5問を最初からやり直すことになります。
+Problème indisponible	問題を利用できません
+Chargement...	読み込み中...
+Entraînement de mémoire	暗記トレーニング
+Problème {0} sur {1}, difficulté {2}	問題 {0}／{1}、難易度 {2}
+Problème Lichess, difficulté {0}	Lichessの問題、難易度 {0}
+Problème chess.com, non classé	chess.comの問題、レート対象外
+Vous avez les Blancs	あなたは白です
+Vous avez les Noirs	あなたは黒です
+Niveau {0}	レベル {0}
+Récupération du problème sur {0}	{0}から問題を取得中
+A pour réessayer	Aでもう一度
+Un instant	少々お待ちください
+Voici la solution	これが正解です
+Variante maîtrisée !	変化をマスターしました！
+Résolu, avec un coup de pouce	少し助けを借りて正解
+Bravo, problème résolu !	お見事、正解です！
+R pour dérouler les coups	Rで手順を見る
+A pour recommencer, X pour explorer la suite	Aで最初から、Xで続きを調べる
+A pour voir votre résultat	Aで結果を見る
+A pour continuer	Aで続ける
+Niveau {0}. A pour continuer	レベル {0}。Aで続ける
+Ce n'est pas le coup de la variante	この変化の手ではありません
+Ce n'est pas le bon coup	正しい手ではありません
+Réessayez, ou X pour un indice	もう一度、またはXでヒント
+Jouez la variante de mémoire	変化を記憶で指しましょう
+Trouvez le meilleur coup	最善手を見つけましょう
+Bien vu, continuez	その調子です
+Coup {0} sur {1}	{1}手中{0}手目
+Jouez la pièce en bleu, ou X pour voir le coup	青い駒を動かすか、Xで手を見る
+Recommencer	最初から
+Explorer	調べる
+Solution	正解
+Et ensuite ? {0}	この先は？ {0}
+Le but du coup : {0}	この手の狙い：{0}
+Aucun problème disponible pour ce thème	このテーマの問題はありません
+{0} du premier coup sur 5.	5問中、1回目で{0}。
+problème trouvé	{0}問正解
+problèmes trouvés	{0}問正解
+Niveau à refaire	レベルをやり直し
+Il en faut 3 pour passer au suivant.	次へ進むには3問必要です。
+Retour au parcours	コースに戻る
+Nouveau rang : {0} !	新しいランク：{0}！
+Niveau réussi !	レベルクリア！
+Vous gagnez {0}.	{0}を獲得しました。
+étoile	星{0}つ
+étoiles	星{0}つ
+Niveau suivant	次のレベル
+Une recherche est déjà en cours	すでに検索中です
+Défier un joueur	プレイヤーに挑戦
+Pseudo Lichess, partie amicale 10+0.	Lichessユーザー名、フレンド戦 10+0。
+Défi envoyé à {0}	{0}に挑戦を送りました
+Se déconnecter de Lichess ?	Lichessからログアウトしますか？
+Le jeton sera révoqué et effacé de la console.	トークンは無効になり、本体から削除されます。
+Rester connecté	ログインしたまま
+Se déconnecter	ログアウト
+Défi de {0}	{0}からの挑戦
+Cadence : {0}	持ち時間：{0}
+Refuser	断る
+Accepter	受ける
+Jouer en ligne	オンライン対局
+Connecté à Lichess : {0}	Lichessにログイン中：{0}
+Avec un compte Lichess gratuit	無料のLichessアカウントで
+Rapide 10+0	ラピッド 10+0
+Classique 30+0	クラシカル 30+0
+Correspondance	通信対局
+10 minutes chacun	それぞれ10分
+30 minutes chacun	それぞれ30分
+Un jour par coup	1手1日
+Partie amicale 10+0 par pseudo	ユーザー名を指定して 10+0
+Révoque le jeton enregistré	保存されたトークンを無効にします
+Recherche d'un adversaire	対戦相手を検索中
+X pour annuler	Xでキャンセル
+Reprendre	再開
+Défis reçus	届いた挑戦
+L'ordinateur n'intervient jamais dans vos parties en ligne.	オンライン対局にコンピューターが介入することはありません。
+Annuler la recherche	検索を中止
+Rien pour l'instant	まだありません
+Connecter votre compte	アカウントを接続
+Sur un téléphone ou un ordinateur, ouvrez	スマートフォンやパソコンで開く
+Créez un jeton avec la seule permission	この権限だけのトークンを作成
+Jouer des parties avec l'API board (board:play)	board APIで対局する（board:play）
+Saisissez ce jeton ici	ここにトークンを入力
+Il est enregistré en clair sur la carte SD : ne la prêtez pas sans vous déconnecter	SDカードに暗号化せずに保存されます。貸す前にログアウトしてください
+Vérification...	確認中...
+Saisir le jeton	トークンを入力
+Saisir	入力
+Jeton Lichess	Lichessトークン
+Jeton personnel avec la permission board:play.	board:play権限のある個人トークン。
+Abandonner ?	投了しますか？
+La partie sera perdue.	対局は負けになります。
+Connexion à la partie...	対局に接続中...
+Envoi du coup...	手を送信中...
+Au tour de l'adversaire	相手の番
+X pour le bilan complet, A pour revenir au menu	Xで完全レビュー、Aでメニューに戻る
+Nulle proposée par l'adversaire, X pour répondre	相手が引き分けを提案、Xで返答
+Nulle proposée avec votre prochain coup	次の手で引き分けを提案します
+Adversaire déconnecté	相手が切断しました
+Nulle	引き分け
+Accepter la nulle ?	引き分けを受けますか？
+Votre adversaire propose de partager le point.	相手が引き分けを提案しています。
+La nulle sera proposée avec votre prochain coup	次の手で引き分けを提案します
+Proposition de nulle retirée	引き分けの提案を取り消しました
+Elle continue sur Lichess et votre pendule tourne. Vous pourrez la reprendre.	対局はLichessで続き、時計も動いています。あとで再開できます。
+Rester	残る
+Quitter SwitChess ?	SwitChessを終了しますか？
+Vos réglages et votre progression sont enregistrés.	設定と進行状況は保存されています。
+Bilan en direct, menaces	ライブレビュー、脅威
+À deux	2人で対局
+Côte à côte	並んで対戦
+En ligne	オンライン
+En direct sur Lichess	Lichessでライブ対局
+Tactique, finales, méthode	戦術、終盤、考え方
+Ouvertures	オープニング
+Apprendre et explorer	学ぶ・調べる
+Tactiques à votre niveau	あなたのレベルの戦術
+Parties et bilan complet	対局と完全レビュー
+Apparence	外観
+Thèmes et pièces	テーマと駒
+Réglages	設定
+Sons et notation	音と棋譜表記
+par lucarchives	作者 lucarchives
+Niveau tactique	戦術レベル
+Série	連続正解
+Bots battus	勝ったボット
+VOTRE ADVERSAIRE	対戦相手
+Jouer contre {0}	{0}と対局
+Choisir un autre bot	別のボットを選ぶ
+Bots	ボット
+Choisissez votre adversaire	対戦相手を選んでください
+bot battu	{0}体に勝利
+bots battus	{0}体に勝利
+Attaque	攻撃
+Défense	守り
+Il faut deux Joy-Con ou deux manettes. Sinon, choisissez Tactile	Joy-Con2本かコントローラー2台が必要です。なければタッチを選んでください
+Au tactile, ou chacun son Joy-Con	タッチ、または1人1本のJoy-Con
+Plateau fixe	盤を固定
+Rotation automatique	自動回転
+Le joueur 1 reste en bas	プレイヤー1が常に下
+Le plateau se tourne vers le joueur au trait	手番のプレイヤーに盤が向きます
+Détachez les Joy-Con et tenez-les de côté, un par joueur : le stick déplace le curseur, le bouton de droite valide, celui du bas annule, celui du haut reprend le coup. Deux manettes complètes conviennent aussi, et le tactile reste actif.	Joy-Conを取り外して横に持ち、1人1本使います。スティックでカーソル移動、右ボタンで決定、下ボタンでキャンセル、上ボタンで手を戻します。コントローラー2台でも遊べ、タッチも使えます。
+Posez la console entre vous ou passez-la à chaque coup : touchez une pièce puis sa case, ou faites-la glisser. La manette reste active, commune aux deux joueurs.	本体を2人の間に置くか、一手ごとに渡します。駒に触れてからマスに触れるか、駒をドラッグします。コントローラーも2人で共用できます。
+Couleur du joueur 1	プレイヤー1の色
+Commandes	操作
+Tactile	タッチ
+2 Joy-Con	Joy-Con 2本
+Commencer la partie	対局開始
+Enregistrement des réglages impossible	設定を保存できません
+Combinez librement thème, plateau et pièces	テーマ、盤、駒を自由に組み合わせ
+Skin de la carte SD	SDカードのスキン
+{0} dans switch/ChessSkins	switch/ChessSkinsに{0}
+skin	スキン{0}個
+skins	スキン{0}個
+Aucun	なし
+Thème de l'interface	画面のテーマ
+Plateau	盤
+Pièces	駒
+Appliquer	適用
+Ajoutez un skin dans switch/ChessSkins sur la carte SD	SDカードのswitch/ChessSkinsにスキンを追加してください
+Skin incomplet : {0}, {1}	不完全なスキン：{0}、{1}
+fichier absent	不足ファイル{0}個
+fichiers absents	不足ファイル{0}個
+invalide	無効{0}個
+invalides	無効{0}個
+Langue	言語
+Choisissez la langue de l'application	アプリの言語を選んでください
+Langue de la console	本体の言語
+Automatique	自動
+Langue, affichage, sons et notation	言語、表示、音、棋譜表記
+Suit la langue de la console	本体の言語に合わせます
+Choisie dans l'application	アプリで選択
+Ouvrir	開く
+Thèmes, plateaux et pièces	テーマ、盤、駒
+Sons	サウンド
+Activés	オン
+Coupés	オフ
+Coups, prises, échecs et fin de partie	指し手、取る音、チェック、終局
+Notation des coups	棋譜表記
+Locale ({0})	ローカル（{0}）
+Internationale ({0})	国際式（{0}）
+Exemple : {0}	例：{0}
+Coordonnées sur le plateau	盤の座標
+Affichées	表示
+Masquées	非表示
+Lettres et chiffres dans les cases	マス内の文字と数字
+Affichés	表示
+Masqués	非表示
+Points sur les cases où la pièce peut aller	駒が動けるマスに点を表示
+SwitChess 2.0, par lucarchives	SwitChess 2.0、作者 lucarchives
+Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	DanyBOMBのChess NX（MIT）がベース。レビューとマスターボット：Stockfish 11（GPLv3）。駒：Green Chess（CC BY-SA 3.0）を基に作成。
+Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	GPLv3ライセンスの自由ソフトウェア。Nintendo、Chess.com、Lichessとは無関係の非公式プロジェクトです。
+Modifier	変更
+Apprendre pas à pas	一歩ずつ学ぶ
+S'entraîner de mémoire	記憶で練習
+Chaque leçon explique tous les coups, le plan et le piège à éviter	各レッスンで、すべての手、計画、避けたいわなを解説します
+Avec les Blancs	白で
+Avec les Noirs	黒で
+Explorateur libre	自由に調べる
+Jouez les coups de votre choix : l'application vous dit le nom de l'ouverture et les réponses connues ({0} variantes)	好きな手を指すと、オープニング名と知られている応手を表示します（{0}変化）
+Explorateur	エクスプローラー
+Vous jouez les Blancs	白で指します
+Vous jouez les Noirs	黒で指します
+Introduction	はじめに
+L'idée	狙い
+Appuyez sur A pour jouer le premier coup. Chaque coup sera expliqué.	Aで最初の手を指します。一手ごとに解説します。
+Votre coup	あなたの手
+L'adversaire	相手
+Et ensuite ?	この先は？
+Piège à éviter	避けたいわな
+À vous : jouez-la de mémoire	あなたの番：記憶で指しましょう
+Coup suivant	次の手
+Explorer d'ici	ここから調べる
+S'entraîner	練習する
+Fin des coups connus : à vous d'inventer la suite	知られている手はここまで。続きは自由に指しましょう
+{0}. Le nombre à droite : ses variantes	{0}。右の数字は変化の数
+réponse connue	知られている応手{0}つ
+réponses connues	知られている応手{0}つ
+Vers d'autres variantes	ほかの変化へ
+variante	{0}変化
+variantes	{0}変化
+Aucun coup connu à partir d'ici	ここから知られている手はありません
+Liste	一覧
+Départ	最初
+En ligne, sans compte. Atteignez l'objectif contre Stockfish	オンライン、アカウント不要。Stockfish相手に目標を達成しましょう
+réussi	{0}問クリア
+réussis	{0}問クリア
+Série terminée !	シリーズ完了！
+Chargement des exercices...	練習問題を読み込み中...
+Objectif	目標
+Objectif atteint !	目標達成！
+Objectif manqué. Réessayez !	目標失敗。もう一度！
+Stockfish réfléchit...	Stockfishが考え中...
+{0}, coup {1} sur {2}	{0}、{2}手中{1}手目
+Exercice suivant	次の練習問題
+Terminer	終える
+Masquer l'aide	ヘルプを隠す
+Aide	ヘルプ
+Création du dossier ChessSkins impossible : {0}	ChessSkinsフォルダを作成できません：{0}
+Création du dossier de réglages impossible : {0}	設定フォルダを作成できません：{0}
+Lecture du dossier ChessSkins impossible : {0}	ChessSkinsフォルダを読み取れません：{0}
+Ce skin n'existe plus.	このスキンはもうありません。
+Ce skin ne contient aucun fichier utilisable.	このスキンに使えるファイルがありません。
+Choix de skin illisible : skin par défaut.	スキンの設定を読み取れません。標準スキンを使います。
+Le nom du dossier de ce skin est trop long.	このスキンのフォルダ名が長すぎます。
+Enregistrement du skin impossible.	スキンを保存できません。
+Clair	ライト
+Noyer	クルミ
+Océan	オーシャン
+Améthyste	アメジスト
+Graphite	黒鉛
+Minuit	真夜中
+Braise	エンバー
+Du thème	テーマに合わせる
+Marbre	マーブル
+Feutre	フェルト
+Acier	スチール
+Nuit étoilée	星空
+Tournoi	トーナメント
+Glacier	氷河
+Corail	コーラル
+Lavande	ラベンダー
+Sable	サンド
+Encre	インク
+Classique	クラシック
+Or et acier	ゴールドとスチール
+Cristal	クリスタル
+Néon	ネオン
+Bonbon	キャンディ
+Pixel	ピクセル
+Minimal	ミニマル
+Jetons	トークン
+Les coups s'afficheront ici	ここに指し手が表示されます
+Échec et mat, les Blancs gagnent	チェックメイト、白の勝ち
+Échec et mat, les Noirs gagnent	チェックメイト、黒の勝ち
+Pat, partie nulle	ステイルメイト、引き分け
+Nulle, matériel insuffisant	引き分け、駒不足
+Nulle, règle des 50 coups	引き分け、50手ルール
+Nulle, triple répétition	引き分け、同一局面3回
+Débutant	初心者
+Amateur	アマチュア
+Joueur de club	クラブプレイヤー
+Confirmé	上級者
+Expert	エキスパート
+Maître	マスター
+Débutants	初心者
+Amateurs	アマチュア
+Club	クラブ
+Confirmés	上級者
+Experts	エキスパート
+Maîtres	マスター
+Le petit nouveau	新入り
+Il vient d'apprendre les règles. Il avance ce qui lui plaît et oublie souvent ses pièces.	ルールを覚えたばかり。好きなように指し、駒をよく置き忘れます。
+Salut ! Le cheval, il saute, c'est ça ?	こんにちは！ お馬さんは跳ぶんだよね？
+Oh, je peux prendre ça !	あっ、これ取れるよ！
+Échec ! C'est bien, non ?	チェック！ いい手だよね？
+J'ai gagné ? Pour de vrai ?	ぼくの勝ち？ ほんとに？
+Bravo ! Tu m'apprends ?	すごい！ 教えてくれる？
+La dame pressée	せっかちなクイーン
+Elle sort sa dame dès les premiers coups et la promène partout. Attaquez-la en développant vos pièces.	序盤からクイーンを出して歩き回ります。駒を展開しながら追いかけましょう。
+Ma dame a très envie de sortir.	わたしのクイーン、お出かけしたいの。
+Ma dame adore ça !	クイーンも大喜び！
+La reine te salue !	クイーンからのごあいさつよ！
+Tu vois, une dame suffit !	ほらね、クイーンだけで十分！
+Ma dame s'est encore perdue...	クイーンがまた迷子に…
+Le gourmand	食いしん坊
+Il prend tout ce qui se présente, sans se demander pourquoi. Tendez-lui des pièges.	理由も考えず、目の前の駒を何でも取ります。わなを仕掛けましょう。
+J'ai une de ces faims...	おなかぺこぺこだ…
+Miam ! Un de plus.	もぐもぐ！ もう1つ。
+Échec, et je passe à table.	チェック、さあ食事の時間だ。
+Je n'en ai laissé aucune miette.	ひとかけらも残さなかったぞ。
+J'ai eu les yeux plus gros que le ventre.	欲ばりすぎたみたいだ。
+La vague de pions	ポーンの波
+Elle lance ses pions à l'assaut et laisse des trous derrière elle. Contre-attaquez au centre.	ポーンを次々に突き進め、後ろに穴を残します。中央で反撃しましょう。
+En avant, les petits pions !	進め、小さなポーンたち！
+Un pion de moins sur ma route.	じゃまなポーンが1つ減ったわ。
+Les pions poussent ton roi !	ポーンがキングに迫るわよ！
+La vague a tout emporté !	波がすべてをさらったわ！
+Mes pions étaient un peu seuls.	ポーンたち、ちょっと心細かったみたい。
+Le prudent	慎重派
+Il se barricade, roque vite et attend vos erreurs. Prenez de l'espace sans vous précipiter.	守りを固め、早くキャスリングしてミスを待ちます。あわてずに陣地を広げましょう。
+Doucement. J'installe mes défenses.	落ち着いて。まずは守りからだ。
+Celui-là, je peux le prendre sans risque.	これは安全に取れるね。
+Échec. Prudemment.	チェック。慎重にね。
+La patience paie toujours.	忍耐はいつも報われる。
+Mon mur avait donc une brèche.	私の壁にもすき間があったか。
+Le coup du berger	スカラーズメイト
+Elle rêve de mater en quatre coups. Défendez f7, et son attaque s'éteint.	4手でのメイトを夢見ています。f7を守れば攻めは止まります。
+Quatre coups, je n'en demande pas plus.	4手だけ、ちょうだいね。
+Ton roi se sent seul ?	キング、さみしくない？
+Échec ! Ça sent le mat.	チェック！ メイトの予感。
+Le berger a encore frappé !	4手メイト、またまた成功！
+Bon, il fallait un cinquième coup.	うーん、5手目が必要だったわ。
+Le simplificateur	単純化の名人
+Il échange tout pour arriver en finale. Gardez vos pièces pour compliquer la partie.	エンドゲームを目指して何でも交換します。駒を残して複雑にしましょう。
+Et si on simplifiait tout ça ?	すっきりさせようか？
+Un échange, et on y voit plus clair.	1つ交換すると見通しがよくなる。
+Échec. On échange ?	チェック。交換しない？
+Une finale simple et propre.	シンプルできれいな終盤だ。
+Trop de pièces pour moi.	駒が多すぎて困ったよ。
+La cavalière	女騎手
+Ses cavaliers sont ses pièces préférées : attention aux fourchettes. Ouvrez la position pour vos fous.	ナイトが大好き。フォークに注意。ビショップのために局面を開きましょう。
+Mes cavaliers sont sellés.	ナイトの準備はできてるわ。
+Belle prise, au galop !	駆け足で、いただき！
+Échec ! Regarde bien la fourchette.	チェック！ フォークをよく見て。
+Rien n'arrête un bon cavalier.	良いナイトは誰にも止められない。
+Désarçonnée...	落馬しちゃった…
+Le gambiteur	ギャンビット使い
+Il offre un pion pour prendre l'initiative. Acceptez, rendez-le au bon moment et restez solide.	主導権のためにポーンを差し出します。受け取って、良い時に返し、堅く指しましょう。
+Un pion ? Je te l'offre.	ポーンを1つ、おごるよ。
+Voilà mon pion remboursé.	はい、ポーンは返してもらった。
+Échec ! L'initiative a un prix.	チェック！ 主導権には値段がある。
+Un pion bien investi !	ポーンの投資は大成功！
+J'ai trop donné.	あげすぎたな。
+La stratège	戦略家
+Système de Londres, cases fortes, petits avantages : elle joue lentement mais ne lâche rien.	ロンドン・システム、強いマス、小さな優位。ゆっくり指しますが、決して離しません。
+Un bon plan vaut mieux qu'une menace.	良い計画は脅しに勝るわ。
+Un petit avantage de plus.	また小さな優位を1つ。
+Échec, pour améliorer ma position.	チェック。陣形を良くするためよ。
+Les petits avantages s'additionnent.	小さな優位も積もれば大きいの。
+Ton plan était meilleur.	あなたの計画の方が上だったわ。
+L'attaquant	アタッカー
+Roques opposés, pions lancés, sacrifices : tout pour atteindre votre roi. Échangez les dames si possible.	逆側キャスリング、ポーンの突撃、犠牲。キングに迫るためなら何でもします。できればクイーンを交換しましょう。
+Ton roi ferait mieux de courir.	キングは逃げた方がいいぞ。
+La brèche s'ouvre !	突破口が開くぞ！
+Échec ! Et ce n'est que le début.	チェック！ まだ始まりだ。
+L'attaque était trop belle.	美しすぎる攻めだった。
+Mon feu s'est éteint.	おれの炎が消えた。
+La contre-attaque	カウンターの名手
+Elle vous laisse le centre, puis le démolit. Ne vous étendez pas trop.	中央を譲ってから打ち壊します。前に出すぎないようにしましょう。
+Prends le centre, je t'en prie.	中央はどうぞ、あなたに。
+Ton centre s'effrite.	あなたの中央、崩れてるわ。
+Échec, au bon moment.	チェック、ぴったりのタイミング。
+Tu avançais trop vite.	進むのが早すぎたわね。
+Ton centre a tenu. Respect.	中央を守り切ったのね。さすが。
+La muraille	壁
+Française, Caro-Kann, structures en béton. Il faut un vrai plan pour le faire céder.	フレンチ、カロ・カン、コンクリートの構え。崩すには本物の計画が必要です。
+Tu peux frapper. Le mur est épais.	さあ攻めてこい。壁は厚いぞ。
+Une pierre de plus.	石をもう1つ。
+Échec. Mur contre mur.	チェック。壁対壁だ。
+La muraille tient encore.	壁はまだ立っている。
+Une fissure, enfin. Bien joué.	ついにひびが入ったか。見事だ。
+La reine des finales	終盤の女王
+Elle échange les dames et gagne avec un pion de plus. Gagnez avant la finale.	クイーンを交換し、ポーン1つの差で勝ちます。終盤の前に勝ちましょう。
+Rendez-vous en finale.	終盤で会いましょう。
+Chaque pion comptera.	ポーン1つ1つが大事よ。
+Échec. Ton roi s'éloigne du centre.	チェック。キングが中央を離れるわ。
+Un pion d'avance, c'est tout.	ポーン1つの差、それだけよ。
+Finale parfaite de ta part.	完璧な終盤だったわ。
+Le tacticien	タクティシャン
+Il calcule vite et loin. Une pièce mal protégée lui suffit pour gagner.	速く、深く読みます。守りの弱い駒が1つあれば勝ちにきます。
+Une pièce sans défense, et c'est fini.	浮いた駒が1つあれば終わりだ。
+Je l'avais vu venir.	読み筋どおりだ。
+Échec. La suite est forcée.	チェック。あとは一本道。
+Tout était calculé.	すべて計算済みだ。
+Tu as vu plus loin que moi.	私より先まで読んでいたとは。
+L'universelle	オールラウンダー
+À l'aise partout, sans faiblesse évidente. Il faudra la surpasser à chaque phase.	どこでも強く、目立つ弱点がありません。すべての段階で上回る必要があります。
+Montre-moi ton meilleur jeu.	あなたの最高のチェスを見せて。
+C'était le coup juste.	正しい手だったわ。
+Échec.	チェック。
+Une belle partie, merci.	良い対局でした、ありがとう。
+Remarquable. Tu l'as méritée.	見事ね。勝ってふさわしいわ。
+Le rouleau compresseur	ローラー
+Il gagne les positions égales en jouant sans relâche. Restez actif jusqu'au bout.	決して手を緩めず、互角の局面を勝ち切ります。最後まで積極的に指しましょう。
+On a tout notre temps.	時間ならいくらでもある。
+Je prends, et je continue.	取って、先へ進む。
+Échec. Encore un effort.	チェック。もうひと押し。
+À la longue, tout cède.	いつかは必ず崩れるものだ。
+Tu n'as rien lâché. Bravo.	最後まで粘ったな。見事だ。
+La déesse des échecs	チェスの女神
+La muse du jeu : Stockfish à pleine puissance. Aucun humain ne l'a encore battue.	このゲームの女神。全力のStockfishです。まだどの人間も勝っていません。
+Les mortels commencent, je termine.	人が始め、わたしが終わらせる。
+Un tribut acceptable.	まずまずの捧げ物ね。
+Échec, mortel.	チェックよ、人の子。
+Tel était ton destin.	これがあなたの運命。
+Tu mérites ta place sur l'Olympe.	オリュンポスの座にふさわしいわ。
+Les bases	基本
+La valeur des pièces	駒の価値
+Facile	やさしい
+Savoir ce que l'on gagne et ce que l'on perd	何を得て、何を失うかを知る
+Chaque pièce a une valeur : pion 1, cavalier 3, fou 3, tour 5, dame 9. Le roi n'a pas de prix : le perdre, c'est perdre la partie.	駒には価値があります。ポーン1、ナイト3、ビショップ3、ルーク5、クイーン9。キングは値段がつきません。失えば負けです。
+Votre cavalier attaque deux choses à la fois. Prenez celle qui vaut le plus.	あなたのナイトは同時に2つを攻撃しています。価値の高い方を取りましょう。
+Une tour vaut 5, un pion 1 : le choix est vite fait.	ルークは5、ポーンは1。選ぶのは簡単です。
+Une pièce protégée peut coûter cher. Ici le pion d5 est défendu par le pion e6. Trouvez plutôt la pièce que personne ne défend.	守られた駒を取ると高くつくことがあります。ここではd5のポーンをe6のポーンが守っています。誰も守っていない駒を探しましょう。
+Prendre en d5 aurait donné une dame pour un pion. Le cavalier, lui, était gratuit.	d5を取るとポーン1つでクイーンを失っていました。ナイトはただで取れました。
+Avant chaque prise, comptez : qu'est-ce que je prends, qu'est-ce qu'on me reprend ? Donner un cavalier (3) pour une tour (5) est une bonne affaire : on dit qu'on gagne la qualité.	取る前に数えましょう。何を取り、何を取り返されるか。ナイト（3）でルーク（5）を取れるなら得です。これを交換得といいます。
+Échec, mat et pat	チェック、メイト、ステイルメイト
+Gagner, et ne pas laisser filer la victoire	勝つこと、そして勝ちを逃さないこと
+Un roi attaqué est en échec. Il y a trois réponses : fuir, bloquer, ou prendre la pièce qui attaque. Ici la tour e8 donne échec : le fou peut bloquer en e3.	攻撃されたキングはチェックです。答えは3つ。逃げる、間に入る、取る。ここではe8のルークがチェックしています。ビショップがe3に入れます。
+Le cavalier donne échec. On ne peut jamais bloquer un cavalier, mais on peut le prendre.	ナイトのチェックです。ナイトの前に駒を入れて防ぐことはできませんが、取ることはできます。
+Prendre la pièce qui donne échec est souvent la meilleure réponse.	チェックしている駒を取るのは、たいてい最善の答えです。
+Si aucune des trois réponses n'est possible, c'est échec et mat. Trouvez le mat en un coup.	3つの答えがどれもなければチェックメイトです。1手メイトを見つけましょう。
+Le roi est enfermé par ses propres pions : mat !	キングは自分のポーンに閉じ込められています。メイト！
+Attention au pat : les Noirs sont au trait, ne sont pas en échec et n'ont aucun coup. La partie est nulle, malgré la dame d'avance !	ステイルメイトに注意。黒の番で、チェックではなく、動ける手もありません。クイーンが多くても引き分けです！
+À vous : matez en un coup, sans faire pat.	あなたの番です。ステイルメイトにせず、1手でメイトしましょう。
+Quand le roi adverse n'a presque plus de cases, donnez échec ou laissez-lui un coup.	相手のキングの逃げ場が少ない時は、チェックするか、動ける手を残しましょう。
+Les coups spéciaux	特別な手
+Roque, prise en passant et promotion	キャスリング、アンパッサン、昇格
+Le roque met le roi à l'abri et sort la tour, en un seul coup. Le roi avance de deux cases vers la tour. Roquez du petit côté.	キャスリングは1手でキングを安全にし、ルークを出します。キングはルークの方へ2マス動きます。キング側にキャスリングしましょう。
+Impossible si le roi ou la tour a déjà bougé, si le roi est en échec, ou s'il traverse une case attaquée.	キングかルークが動いたあと、チェックされている時、攻撃されたマスを通る時はできません。
+Le pion noir vient d'avancer de deux cases, de d7 à d5, juste à côté du vôtre. Vous pouvez le prendre comme s'il n'avait avancé que d'une case.	黒のポーンがd7からd5へ2マス進み、あなたのポーンの隣に来ました。1マスだけ進んだものとして取れます。
+C'est la prise en passant. Elle n'est permise qu'au coup qui suit.	これがアンパッサンです。すぐ次の手でしかできません。
+Un pion qui atteint la dernière rangée se transforme. Presque toujours, on choisit la dame.	最後の段に着いたポーンは別の駒に変わります。ほとんどの場合クイーンを選びます。
+On peut très bien avoir deux dames.	クイーンが2つあってもかまいません。
+Presque toujours... Ici, une autre pièce gagne la dame noire. Laquelle ?	ほとんどの場合…ですが、ここでは別の駒なら黒のクイーンを取れます。どれでしょう？
+Le nouveau cavalier donne échec au roi et attaque la dame en même temps.	新しいナイトがキングにチェックしながら、同時にクイーンを攻撃します。
+Bien débuter une partie	対局の始め方
+Les trois buts de l'ouverture	序盤の3つの目標
+Premier but : le centre. Depuis e4, d4, e5 et d5, les pièces contrôlent tout l'échiquier. Avancez le pion du roi de deux cases.	第1の目標は中央です。e4、d4、e5、d5からは盤全体に駒が利きます。キングの前のポーンを2マス進めましょう。
+Le pion prend le centre et ouvre le chemin au fou et à la dame.	ポーンが中央を取り、ビショップとクイーンの道を開きます。
+Deuxième but : sortir les pièces. Développez un cavalier en attaquant le pion e5.	第2の目標は駒を出すこと。e5のポーンを攻撃しながらナイトを展開しましょう。
+Un coup qui développe et menace en même temps : l'idéal.	展開と攻撃を同時にする手。理想的です。
+Continuez : placez le fou sur la diagonale qui vise f7, le point faible des Noirs.	続けて、黒の弱点f7を狙う斜線にビショップを置きましょう。
+Seul le roi noir défend f7.	f7を守るのは黒のキングだけです。
+Troisième but : mettre le roi à l'abri en roquant tôt. Et trois pièges à éviter : jouer deux fois la même pièce sans raison, sortir la dame trop tôt, avancer trop de pions.	第3の目標は、早いキャスリングでキングを安全にすること。避けたいのは、同じ駒を理由なく2回動かす、クイーンを早く出す、ポーンを突きすぎる、の3つです。
+Tactique	戦術
+La fourchette	フォーク
+Une pièce, deux cibles	1つの駒で2つの標的
+Une fourchette attaque deux cibles à la fois : l'adversaire ne peut en sauver qu'une. Le cavalier en est le spécialiste. Trouvez l'échec qui attaque aussi la tour.	フォークは2つの標的を同時に攻撃します。相手は1つしか救えません。ナイトの得意技です。ルークも攻撃するチェックを探しましょう。
+Le roi doit bouger, et la tour tombe.	キングは動くしかなく、ルークが取れます。
+Même un pion peut le faire ! Attaquez les deux cavaliers en un coup.	ポーンにもできます！ 1手で2つのナイトを攻撃しましょう。
+Un pion qui gagne une pièce : la fourchette la plus rentable.	ポーンで駒を取る。いちばん得なフォークです。
+La dame attaque dans toutes les directions. Cherchez les pièces sans défense, puis la case qui les vise toutes les deux.	クイーンは全方向に利きます。守られていない駒を探し、両方を狙えるマスを見つけましょう。
+Les pièces non défendues sont les cibles des fourchettes. Comptez-les à chaque coup.	守られていない駒がフォークの標的です。毎手数えましょう。
+Le clouage	ピン
+Immobiliser une pièce	駒を動けなくする
+Le cavalier c6 est cloué : s'il bougeait, son roi serait en échec. Il ne défend donc plus vraiment, et ne peut pas s'enfuir.	c6のナイトはピンされています。動くと自分のキングがチェックされます。本当には守れておらず、逃げることもできません。
+Clouez la dame sur son roi. Votre fou sera protégé.	クイーンをキングの前でピンしましょう。あなたのビショップは守られます。
+La dame ne peut pas quitter la diagonale : elle est perdue.	クイーンは斜線を離れられません。もう助かりません。
+Une pièce clouée ne peut pas fuir : attaquez-la une deuxième fois, de préférence avec un pion.	ピンされた駒は逃げられません。もう一度、できればポーンで攻撃しましょう。
+Clouer, puis attaquer la pièce clouée : la méthode à retenir.	ピンして、その駒を攻撃する。覚えておきたい手順です。
+L'enfilade	スキュア
+Moyen	ふつう
+Le clouage à l'envers	逆向きのピン
+Dans une enfilade, la pièce la plus précieuse est devant. Elle doit bouger, et celle de derrière tombe. Donnez échec avec la tour.	スキュアでは価値の高い駒が前にいます。それがどくと、後ろの駒が取れます。ルークでチェックしましょう。
+Roi et dame sur la même rangée : pensez à l'enfilade.	キングとクイーンが同じ段にいたら、スキュアを考えましょう。
+Même idée en diagonale. Le roi et la tour sont alignés.	斜線でも同じ考え方です。キングとルークが並んでいます。
+Regardez toujours les pièces alignées : rangées, colonnes et diagonales.	一直線に並んだ駒をいつも探しましょう。段、ファイル、斜線です。
+L'attaque à la découverte	ディスカバード・アタック
+Deux menaces en un seul coup	1手で2つの脅威
+Le cavalier cache la tour e1. S'il part, elle donne échec ! Il peut donc aller où il veut : choisissez la case qui attaque la dame.	ナイトがe1のルークを隠しています。ナイトが動けばルークのチェック！ どこへでも行けるので、クイーンを攻撃するマスを選びましょう。
+Le roi doit répondre à l'échec : la dame est perdue.	キングはチェックに応じるしかなく、クイーンが取れます。
+Encore plus fort : l'échec double, donné par deux pièces à la fois. Seul le roi peut répondre. Commencez par sacrifier la dame !	さらに強いのがダブルチェック。2つの駒が同時にチェックし、応じられるのはキングだけ。まずクイーンを捧げましょう！
+Une victoire célèbre de Réti contre Tartakover, à Vienne en 1910.	1910年ウィーン、レティがタルタコワに勝った有名な対局です。
+Les mats	メイトの形
+Le mat du couloir	バックランク・メイト
+Le roi prisonnier de ses pions	自分のポーンに閉じ込められたキング
+Un roi derrière ses trois pions n'a pas de sortie vers le haut. Une tour ou une dame sur la dernière rangée suffit. Ici, la tour a8 défend : forcez le passage.	3つのポーンの後ろのキングは前に逃げられません。最後の段にルークかクイーンがいれば十分です。ここではa8のルークが守っています。こじ開けましょう。
+La dame dévie la tour, et la dernière rangée s'ouvre.	クイーンがルークを引き離し、最後の段が開きます。
+À votre tour d'être prudent : la tour noire menace d'arriver en d1. Donnez de l'air à votre roi en avançant le pion h d'une case.	今度は用心する番です。黒のルークがd1を狙っています。hのポーンを1マス進め、キングの逃げ道を作りましょう。
+Le roi a maintenant une case de fuite en h2. Ce petit coup évite bien des défaites.	キングにh2という逃げ場ができました。この小さな手が多くの負けを防ぎます。
+Le mat à l'étouffée	スマザード・メイト
+Le cavalier contre un roi bloqué	動けないキングにナイトで
+Le roi noir est entouré de ses propres pièces. Seul un cavalier peut l'atteindre. Obligez la tour à lui prendre sa dernière case.	黒のキングは自分の駒に囲まれています。届くのはナイトだけ。ルークに最後の逃げ場をふさがせましょう。
+La dame est protégée par le cavalier : le roi ne peut pas la prendre.	クイーンはナイトに守られ、キングは取れません。
+La manœuvre complète, à connaître par cœur : échec, échec double, sacrifice, mat.	手順全体を覚えましょう。チェック、ダブルチェック、犠牲、メイト。
+On l'appelle aussi le mat de Philidor.	フィリドールのメイトとも呼ばれます。
+Les deux tours	2つのルーク
+Le mat de l'escalier	はしごのメイト
+Deux tours matent sans l'aide du roi : l'une barre une rangée, l'autre donne échec sur la suivante, comme on monte un escalier. Faites monter la tour a.	2つのルークはキングの助けなしでメイトできます。1つが段を断ち、もう1つが次の段でチェック。はしごを登るように。aのルークを上げましょう。
+Si le roi s'approche d'une tour, éloignez-la de l'autre côté sur la même rangée.	キングがルークに近づいたら、同じ段の反対側へ移しましょう。
+Terminez : la tour h7 tient déjà la septième rangée.	仕上げです。h7のルークがすでに7段目を押さえています。
+Mat ! Cette technique marche aussi avec une dame et une tour.	メイト！ この方法はクイーンとルークでも使えます。
+Dame et roi contre roi	クイーンとキング対キング
+Le mat à savoir faire les yeux fermés	目を閉じてもできるようにしたいメイト
+Placez la dame à un saut de cavalier du roi adverse : elle réduit sa cage sans jamais donner échec. Puis suivez-le quand il recule.	相手のキングからナイトの動き1つ分の所にクイーンを置きます。チェックせずに檻が狭まります。下がるキングを追いましょう。
+Une fois le roi au bord, approchez votre propre roi. Quand ils sont face à face, la dame mate. À vous.	キングが端に来たら自分のキングを近づけます。向かい合ったらクイーンでメイト。あなたの番です。
+Votre roi garde les trois cases de la fuite.	あなたのキングが3つの逃げ場を見張っています。
+Dans le coin, le pat guette : la dame en c7 ferait partie nulle. Trouvez le vrai mat.	隅ではステイルメイトに注意。c7のクイーンでは引き分けです。本当のメイトを見つけましょう。
+Avant de jouer, vérifiez toujours : si je ne donne pas échec, a-t-il encore un coup ?	指す前にいつも確認。チェックしないなら、相手に動ける手はあるか？
+Stratégie	戦略
+Les colonnes ouvertes	オープンファイル
+Donner des routes à vos tours	ルークに道を与える
+Une colonne sans pion est ouverte : c'est la route des tours. Occupez la colonne d avec la tour f.	ポーンのないファイルは開いています。ルークの大通りです。fのルークでdファイルを取りましょう。
+Le premier arrivé la contrôle. Ensuite, on peut y doubler les tours.	先に着いた方が支配します。そのあとルークを重ねることもできます。
+Le but de la colonne ouverte : entrer dans le camp adverse. Installez la tour sur la septième rangée.	オープンファイルの目的は敵陣への侵入です。ルークを7段目に置きましょう。
+En septième, la tour attaque les pions restés sur leur case et enferme le roi.	7段目のルークは、まだ動いていないポーンを攻撃し、キングを閉じ込めます。
+Les avant-postes	アウトポスト
+Une case à soi chez l'adversaire	敵陣の中の自分のマス
+Un avant-poste est une case qu'aucun pion adverse ne peut plus attaquer, et qu'un de vos pions soutient. En d5, il n'y a plus de pion noir en c ou en e pour chasser votre pièce.	アウトポストとは、相手のポーンがもう攻撃できず、自分のポーンが支えるマスです。cとeに黒のポーンがないので、d5の駒は追われません。
+Installez-y votre cavalier.	そこにナイトを置きましょう。
+Un cavalier au centre, soutenu et impossible à chasser, gêne l'adversaire pendant toute la partie.	支えがあり追い払えない中央のナイトは、最後まで相手を苦しめます。
+La structure de pions	ポーンの形
+Difficile	むずかしい
+Les pions ne reculent jamais	ポーンは後ろに戻れない
+Le pion d4 est isolé : aucun pion voisin ne peut le défendre. Les pions g2 et g3 sont doublés : ils se gênent. Ce sont des cibles durables.	d4のポーンは孤立しています。隣で守るポーンがありません。g2とg3のポーンは重なり、じゃまし合います。ずっと狙われる弱点です。
+Le pion d5 est passé : plus aucun pion adverse ne peut l'arrêter. Un pion passé doit avancer, soutenu par ses pièces.	d5のポーンはパスポーンです。もう止める相手のポーンがいません。駒で支えながら進めましょう。
+Trois pions contre trois, et pourtant les Blancs gagnent en créant un pion passé. Sacrifiez d'abord celui du milieu !	ポーン3つ対3つでも、パスポーンを作れば白の勝ちです。まず真ん中を捧げましょう！
+Deux pions donnés, un pion passé que personne ne rattrape : c'est la percée.	ポーンを2つ渡して、誰も追いつけないパスポーンを作る。これがブレイクスルーです。
+Bon et mauvais fou	良いビショップと悪いビショップ
+Des pions qui aident ou qui gênent	助けるポーン、じゃまするポーン
+Le fou noir et ses pions sont tous sur des cases claires : il est enfermé, c'est un mauvais fou. Vos pions sont sur des cases foncées : votre fou circule librement.	黒のビショップとポーンはすべて白マスにいます。閉じ込められた悪いビショップです。あなたのポーンは黒マスにあり、ビショップは自由に動けます。
+La règle : placez vos pions sur la couleur opposée à celle de votre fou. Soutenez e5 en avançant le pion f sur une case foncée.	ルール：ポーンはビショップと違う色のマスに置くこと。fのポーンを黒マスに進めてe5を支えましょう。
+Le fou d3 garde toutes ses diagonales, et la chaîne de pions tient bon.	d3のビショップの斜線はすべて開いたまま、ポーンの鎖もしっかりしています。
+Finales	終盤
+La règle du carré	正方形のルール
+Le roi rattrape-t-il le pion ?	キングはポーンに追いつけるか？
+Tracez un carré du pion jusqu'à la dernière rangée. Si le roi adverse peut y entrer à son tour, il rattrape le pion. Ici c'est à vous : courez !	ポーンから最後の段まで正方形を描きます。相手のキングが自分の番でその中に入れれば追いつけます。ここはあなたの番。走りましょう！
+Le carré rétrécit à chaque pas du pion : le roi arrive trop tard.	ポーンが進むたびに正方形は縮みます。キングは間に合いません。
+Même position, mais ce sont les Noirs qui jouent. Entrez dans le carré avec le roi.	同じ局面で黒の番です。キングを正方形の中に入れましょう。
+Un seul coup change tout : le pion sera pris.	1手ですべてが変わります。ポーンは取られます。
+L'opposition	オポジション
+Le duel des rois	キング同士の対決
+Deux rois face à face, séparés d'une case : celui qui doit jouer est obligé de céder le passage. L'autre a l'opposition. Ici, faites perdre un temps aux Noirs avec le pion.	キングが1マスを挟んで向き合うと、手番の方が道を譲ります。もう一方がオポジションを持っています。ここではポーンで黒に手番を渡しましょう。
+C'est maintenant aux Noirs de céder. Votre roi passera devant le pion et le mènera à dame.	今度は黒が譲る番です。あなたのキングがポーンの前に出て、昇格へ導きます。
+En défense, l'opposition sauve la partie. Les Noirs jouent : une seule case fait nulle.	守る側もオポジションで救われます。黒の番。引き分けになるマスは1つだけです。
+Face à face, avec les Blancs au trait : ils ne peuvent plus progresser.	向かい合って白の番。白はもう前に進めません。
+La position de Lucena	ルセナの局面
+Gagner la finale de tours	ルーク終盤に勝つ
+Votre pion est à une case de la promotion, mais votre roi lui barre la route, et dès qu'il sort la tour noire donne des échecs. La solution s'appelle construire un pont.	ポーンはあと1マスで昇格ですが、自分のキングが道をふさぎ、出ると黒のルークにチェックされます。解決法は「橋をかける」です。
+Montez d'abord la tour sur la quatrième rangée. Puis sortez le roi et avancez-le jusqu'à ce que la tour puisse bloquer les échecs.	まずルークを4段目へ。それからキングを出し、ルークでチェックを防げる所まで進めます。
+Le pont est construit : plus d'échecs, et le pion devient dame.	橋が完成。もうチェックはなく、ポーンはクイーンになります。
+La défense de Philidor	フィリドールの守り
+Annuler avec une tour et un pion de moins	ポーン1つ少ないルーク終盤で引き分ける
+Vous avez les Noirs et un pion de moins. Placez la tour sur votre troisième rangée, la sixième : le roi blanc ne peut plus avancer. Si le pion avance, filez tout en bas pour donner des échecs par derrière.	あなたは黒でポーンが1つ少ない局面です。ルークを自分から3段目、つまり6段目に置くと、白のキングは進めません。ポーンが進んだら、一番下まで走って後ろからチェックします。
+Le pion en e6 n'abrite plus son roi : les échecs ne s'arrêtent pas, la partie est nulle.	e6のポーンはもうキングを隠せません。チェックが続き、引き分けです。
+Méthode	考え方
+Que veut l'adversaire ?	相手の狙いは？
+La question à se poser à chaque coup	毎手考えたい質問
+Avant de jouer votre idée, regardez la sienne. La dame et le fou visent f7 : les Blancs menacent mat ! Vous avez les Noirs, parez la menace.	自分の手の前に、相手の狙いを見ましょう。クイーンとビショップがf7を狙い、白はメイトを狙っています！ あなたは黒。防ぎましょう。
+Le mat est paré. Attention : sortir le cavalier en f6 attaquait la dame, mais laissait le mat.	メイトを防ぎました。注意：f6へのナイトはクイーンを攻撃しますが、メイトを許していました。
+La dame recule en f3 et menace encore f7 ! Parez en développant une pièce.	クイーンはf3に下がり、またf7を狙います！ 駒を展開しながら防ぎましょう。
+Menace parée, pièce sortie. La dame blanche s'est montrée trop tôt.	脅威を防ぎ、駒も展開できました。白のクイーンは出るのが早すぎました。
+Échecs, prises, menaces	チェック、取る手、脅威
+Trouver les coups forts à tous les coups	毎回強い手を見つける
+À chaque coup, passez en revue dans cet ordre : les échecs, les prises, puis les menaces. Commencez par les échecs.	毎手この順番で確認しましょう。チェック、取る手、それから脅威。まずチェックからです。
+Un seul échec était bon, et c'était mat : il suffisait de regarder.	良いチェックは1つだけ、それがメイトでした。見るだけでよかったのです。
+Cette fois le cavalier f6 garde h7, et il attaque votre dame. Pas d'échec utile : examinez les prises.	今度はf6のナイトがh7を守り、クイーンを攻撃しています。役立つチェックはありません。取る手を見ましょう。
+Éliminer le défenseur : quand une pièce garde tout, c'est elle qu'il faut prendre.	守り手を取り除く。1つの駒がすべてを守っているなら、それを取りましょう。
+Attaquer le roi	キングを攻める
+Le sacrifice du cadeau grec	グリークギフトの犠牲
+Une attaque réussit quand vous avez plus de pièces près du roi que l'adversaire de défenseurs. Ici, le fou d3, le cavalier f3 et la dame visent le roque, et aucun cavalier noir ne garde h7.	相手の守り手より多くの駒がキングの近くにあれば、攻めは成功します。ここではd3のビショップ、f3のナイト、クイーンがキングを狙い、h7を守る黒のナイトはいません。
+Lancez l'attaque : le fou ouvre le roque, le cavalier arrive avec échec, puis la dame.	攻撃開始。ビショップが守りを開き、ナイトがチェックで続き、それからクイーンです。
+Le mat en h7 menace, et le roi noir est presque seul. Vérifiez toujours la suite avant de sacrifier !	h7のメイトが迫り、黒のキングはほぼ独りです。犠牲の前には必ず先を確かめましょう！
+Savoir échanger	交換のしかた
+Quand simplifier la partie	いつ単純にするか
+Vous avez un cavalier d'avance. Moins il reste de pièces, plus cet avantage compte. Proposez l'échange des dames, et acceptez-le.	あなたはナイト1つ多い局面です。駒が減るほどこの差は大きくなります。クイーンの交換を持ちかけ、応じましょう。
+Avec du matériel d'avance, échangez les pièces mais gardez les pions : il en faudra un pour faire une dame.	駒得の時は駒を交換し、ポーンは残しましょう。クイーンを作るために必要です。
+Et à l'inverse : quand vous êtes en retard, évitez l'échange des pièces et échangez les pions. Sans pions, un fou ou un cavalier seul ne peut pas mater : c'est nulle.	反対に、駒損の時は駒の交換を避け、ポーンを交換しましょう。ポーンがなければ、ビショップやナイト1つではメイトできず、引き分けです。
+Partie italienne	イタリアン・ゲーム
+Le fou en c4 vise f7, le point faible des Noirs. On prépare d4 avec c3 et on met vite le roi à l'abri.	c4のビショップは黒の弱点f7を狙います。c3でd4を準備し、早めにキングを安全にします。
+Les Noirs prennent leur part du centre et bloquent le pion e4.	黒も中央に陣地を取り、e4のポーンを止めます。
+Le cavalier sort en attaquant le pion e5.	ナイトが出て、e5のポーンを攻撃します。
+Le cavalier défend e5 tout en se développant.	ナイトが展開しながらe5を守ります。
+Le fou vise f7, une case que seul le roi noir défend.	ビショップがf7を狙います。このマスを守るのは黒のキングだけです。
+Les Noirs font pareil : leur fou regarde f2.	黒も同じです。このビショップはf2を見ています。
+Ce petit coup prépare la poussée d4 : un pion pourra reprendre en d4.	この小さな手がd4を準備します。d4でポーンが取り返せるようになります。
+Le cavalier sort et attaque le pion e4.	ナイトが出て、e4のポーンを攻撃します。
+Le pion défend e4 solidement et ouvre la route du fou c1.	ポーンがe4をしっかり守り、c1のビショップの道を開きます。
+Les Noirs protègent e5 et libèrent leur fou c8.	黒はe5を守り、c8のビショップを自由にします。
+Le roque met le roi à l'abri et fait entrer la tour en jeu.	キャスリングでキングが安全になり、ルークも働きます。
+Les Noirs roquent aussi : le développement est presque fini.	黒もキャスリング。展開はほぼ完了です。
+Placez la tour en e1 et le cavalier b1 en d2, puis en f1 et g3. Poussez d4 quand tout est prêt.	ルークをe1へ、b1のナイトをd2へ、続いてf1、g3へ。準備が整ったらd4を突きましょう。
+Ne poussez pas d4 tant que e4 est mal défendu : vous perdriez ce pion.	e4の守りが弱いうちはd4を突かないこと。そのポーンを失います。
+Partie espagnole	ルイ・ロペス
+Le fou met la pression sur c6, le cavalier qui défend e5. Le grand plan est de jouer c3 puis d4.	ビショップが、e5を守るc6のナイトに圧力をかけます。大きな計画はc3からd4です。
+Le pion occupe le centre et libère le fou et la dame.	ポーンが中央を取り、ビショップとクイーンの道を開きます。
+Les Noirs répondent au centre.	黒も中央で応じます。
+Le cavalier attaque le pion e5.	ナイトがe5のポーンを攻撃します。
+Le cavalier défend e5.	ナイトがe5を守ります。
+Le fou attaque le défenseur de e5 : c'est toute l'idée de l'espagnole.	ビショップがe5の守り手を攻撃します。これがルイ・ロペスの狙いです。
+Les Noirs demandent au fou ce qu'il veut faire.	黒はビショップにどうするのかと問いかけます。
+Le fou recule d'une case et garde la pression sur c6.	ビショップは1マス下がり、c6への圧力を保ちます。
+Le cavalier sort et attaque e4.	ナイトが出て、e4を攻撃します。
+On roque sans défendre e4 : s'il est pris, la tour en e1 fera regagner le pion.	e4を守らずにキャスリング。取られてもe1のルークがポーンを取り返します。
+Les Noirs ferment la colonne e devant leur roi avant de roquer.	黒はキャスリングの前に、キングの前のeファイルを閉じます。
+La tour défend e4. Maintenant, prendre en e5 devient une vraie menace.	ルークがe4を守ります。これでe5を取る手が本当の脅威になります。
+Les Noirs chassent le fou et éloignent le danger de c6.	黒はビショップを追い払い、c6の危険をなくします。
+Le fou trouve une belle diagonale, vers f7.	ビショップはf7に向かう良い斜線に落ち着きます。
+Le pion protège e5 et ouvre la voie au fou c8.	ポーンがe5を守り、c8のビショップの道を開きます。
+On prépare d4, et le fou pourra se cacher en c2 si on l'attaque.	d4を準備します。ビショップは攻撃されたらc2に隠れられます。
+Les deux rois sont à l'abri : le vrai combat commence.	両方のキングが安全になり、本当の戦いが始まります。
+Jouez h3 pour empêcher le clouage en g4, puis d4. Le cavalier b1 passe par d2 et f1 pour attaquer le roi.	h3でg4からのピンを防ぎ、それからd4。b1のナイトはd2、f1を通ってキングを攻めます。
+Juste après a6, prendre en c6 puis en e5 ne gagne pas de pion : la dame noire en d4 le reprend.	a6の直後にc6、続いてe5を取っても得になりません。黒のクイーンがd4から取り返します。
+Partie écossaise	スコッチ・ゲーム
+On ouvre le centre tout de suite pour gagner de l'espace et donner des lignes aux pièces.	すぐに中央を開き、スペースを得て駒の通り道を作ります。
+Le pion prend le centre.	ポーンが中央を取ります。
+Les Noirs l'imitent.	黒も同じ手を指します。
+Le cavalier attaque e5.	ナイトがe5を攻撃します。
+On ouvre le centre sans attendre : c'est l'écossaise.	待たずに中央を開く。これがスコッチです。
+Les Noirs échangent, sinon leur pion e5 serait en danger.	黒は交換します。そうしないとe5のポーンが危険です。
+Le cavalier reprend et s'installe au milieu.	ナイトが取り返し、中央に構えます。
+Les Noirs attaquent le pion e4.	黒がe4のポーンを攻撃します。
+On échange les cavaliers pour pouvoir avancer le pion ensuite.	次にポーンを進めるため、ナイトを交換します。
+Le pion b reprend et renforce le centre noir.	bのポーンが取り返し、黒の中央を強くします。
+Le pion chasse le cavalier et gagne de l'espace.	ポーンがナイトを追い、スペースを広げます。
+La dame cloue le pion : s'il prend en f6, le roi blanc est en échec.	クイーンがポーンをピンします。f6を取ると、白のキングがチェックされます。
+La dame défend e5. Le cavalier noir est vraiment attaqué.	クイーンがe5を守ります。これで黒のナイトは本当に攻撃されています。
+Le cavalier se réfugie au centre.	ナイトは中央に逃げます。
+Le pion attaque encore le cavalier et gagne du terrain.	ポーンが再びナイトを攻撃し、陣地を広げます。
+Développez vite : b3, le fou en b2, puis le cavalier. Votre pion e5 gêne les Noirs, gardez-le défendu.	早く展開しましょう。b3、ビショップをb2へ、それからナイト。e5のポーンは黒の邪魔になるので、しっかり守ります。
+Si le fou noir vient en a6, le pion c4 est cloué sur votre dame : ne prenez pas en d5, jouez b3.	黒のビショップがa6に来ると、c4のポーンはあなたのクイーンにピンされます。d5を取らず、b3を指しましょう。
+Gambit du roi	キングズ・ギャンビット
+On donne un pion pour ouvrir la colonne f et attaquer le roi noir. Spectaculaire, mais risqué.	fファイルを開いて黒のキングを攻めるため、ポーンを1つ差し出します。華やかですが危険です。
+Le gambit : on offre un pion pour attirer e5 loin du centre.	ギャンビット。e5を中央からそらすためにポーンを差し出します。
+Les Noirs acceptent le cadeau.	黒は贈り物を受け取ります。
+Le cavalier empêche un échec de la dame en h4 et prépare le roque.	ナイトがh4からのクイーンのチェックを防ぎ、キャスリングを準備します。
+Les Noirs protègent leur pion de plus en f4.	黒はf4の余分なポーンを守ります。
+On casse tout de suite la chaîne de pions noire.	すぐに黒のポーンの鎖を崩します。
+Le pion avance et chasse le cavalier.	ポーンが進んでナイトを追います。
+Le cavalier s'installe au centre et vise g4 et f7.	ナイトが中央に構え、g4とf7を狙います。
+Jouez d4 pour récupérer f4 avec le fou, puis le fou en c4 : toutes vos pièces visent f7.	d4でビショップによるf4の取り返しを狙い、次にビショップをc4へ。すべての駒がf7を狙います。
+Votre roi n'a plus son pion f. Développez-vous vite : si l'attaque s'arrête, vous avez un pion de moins.	あなたのキングの前にはfのポーンがいません。早く展開を。攻めが止まればポーン損です。
+Partie viennoise	ウィーン・ゲーム
+Le cavalier soutient d'abord e4, puis on lance f4 : un gambit du roi plus sûr.	まずナイトでe4を支え、それからf4。より安全なキングズ・ギャンビットです。
+Les Noirs font de même.	黒も同じです。
+Le cavalier défend e4 à l'avance et surveille d5.	ナイトがあらかじめe4を守り、d5を見張ります。
+Les Noirs sortent un cavalier vers e4.	黒はe4に向けてナイトを出します。
+On attaque e5 avec le pion f.	fのポーンでe5を攻撃します。
+La meilleure réponse : contre-attaquer au centre.	最善の応手は中央での反撃です。
+On prend en e5, et le cavalier f6 est attaqué.	e5を取ると、f6のナイトが攻撃されます。
+Le cavalier saute au centre en prenant e4.	ナイトが中央に跳び、e4を取ります。
+Le cavalier empêche l'échec de la dame en h4 et prépare le roque.	ナイトがh4からのクイーンのチェックを防ぎ、キャスリングを準備します。
+Poussez d3 pour chasser le cavalier e4, sortez les fous, puis roquez : la colonne f est pour votre tour.	d3でe4のナイトを追い、ビショップを出してキャスリング。fファイルはルークのものです。
+Si les Noirs prennent en f4 au lieu de jouer d5, poussez e5 : leur cavalier doit retourner en g8.	黒がd5の代わりにf4を取ったら、e5を突きましょう。ナイトはg8に戻るしかありません。
+Gambit Evans	エヴァンズ・ギャンビット
+On offre le pion b pour attirer le fou. Grâce à lui, c3 et d4 arrivent avec un temps d'avance.	bのポーンを差し出してビショップを誘います。手得をしながらc3とd4が指せます。
+Les Noirs répondent.	黒が応じます。
+Le fou vise f7.	ビショップがf7を狙います。
+Le fou noir fait de même vers f2.	黒のビショップも同じくf2を狙います。
+Surprise : un pion offert pour détourner le fou.	意外な手。ビショップをそらすためにポーンを差し出します。
+Les Noirs prennent le pion.	黒がポーンを取ります。
+On attaque le fou, qui doit encore bouger.	ビショップを攻撃します。また動かなければなりません。
+Le fou recule et garde un œil sur c3.	ビショップは下がり、c3を見張ります。
+On prend tout le centre pendant que les Noirs perdaient du temps.	黒が手数を失う間に、中央をすべて取ります。
+Roquez, puis amenez la dame en b3 contre f7 et le fou en a3 pour gêner le roque noir.	キャスリングのあと、クイーンをb3へ出してf7を狙い、ビショップをa3へ出して黒のキャスリングを妨げます。
+Vous avez un pion de moins : jouez vite. Si les Noirs finissent leur développement, ils seront mieux.	ポーン損なので素早く指しましょう。黒の展開が終わると白が不利になります。
+Gambit dame refusé	クイーンズ・ギャンビット拒否
+On met la pression sur d5 avec le pion c, le cavalier et le fou. Un jeu solide et logique.	cのポーン、ナイト、ビショップでd5に圧力をかけます。堅実で筋の通った指し方です。
+Le pion prend le centre, déjà défendu par la dame.	ポーンが中央を取ります。すでにクイーンが守っています。
+Les Noirs bloquent le centre.	黒が中央を止めます。
+On attaque d5. Ce pion n'est pas vraiment perdu s'il est pris.	d5を攻撃します。このポーンは取られても本当に失うわけではありません。
+Les Noirs défendent d5, mais leur fou c8 reste enfermé.	黒はd5を守りますが、c8のビショップは閉じ込められたままです。
+Le cavalier ajoute un attaquant sur d5.	ナイトがd5への攻撃に加わります。
+Le cavalier ajoute un défenseur à d5.	ナイトがd5の守りに加わります。
+Le fou cloue ce défenseur devant la dame.	ビショップがその守り手をクイーンの前でピンします。
+Le fou noir supprime le clouage.	黒のビショップがピンを外します。
+On protège c4 et d4 et on ouvre la route du fou f1.	c4とd4を守り、f1のビショップの道を開きます。
+Les Noirs mettent leur roi à l'abri.	黒がキングを安全にします。
+Le dernier cavalier sort et surveille e5.	最後のナイトが出て、e5を見張ります。
+Tour en c1, fou en d3, roque. Ensuite, échangez en d5 et avancez vos pions de l'aile dame, ou poussez e4.	ルークをc1、ビショップをd3へ、そしてキャスリング。次にd5で交換してクイーン側のポーンを進めるか、e4を突きます。
+Si le cavalier noir va en d7 au lieu de Fe7, ne prenez pas deux fois en d5 : un échec en b4 vous coûterait une pièce.	ビショップがe7に出ず、黒のナイトがd7に来たら、d5を2回取らないこと。b4のチェックで駒を1つ失います。
+Gambit dame accepté	クイーンズ・ギャンビット受諾
+Les Noirs prennent le pion c4, mais on le récupère en sortant le fou. On garde un beau centre.	黒はc4のポーンを取りますが、ビショップを展開しながら取り返します。良い中央が残ります。
+Les Noirs l'arrêtent.	黒がそれを止めます。
+On propose le pion c pour éloigner d5 du centre.	d5を中央から離すため、cのポーンを差し出します。
+Les Noirs acceptent et abandonnent un peu le centre.	黒は受け取り、中央を少し譲ります。
+Le cavalier empêche les Noirs de pousser e5.	ナイトが黒のe5を防ぎます。
+Les Noirs surveillent e4.	黒がe4を見張ります。
+Le fou f1 attaque maintenant le pion c4.	f1のビショップがc4のポーンを攻撃しています。
+Les Noirs préparent leur développement et rendent le pion.	黒は展開を準備し、ポーンを返します。
+Le pion est récupéré, avec un fou bien placé.	ポーンを取り返し、ビショップも良い位置です。
+Les Noirs attaquent d4 pour ne pas vous laisser le centre.	黒は中央を渡さないようd4を攻撃します。
+Le roi est en sécurité et la tour va rejoindre le centre.	キングは安全で、ルークも中央に向かいます。
+Dame en e2, tour en d1, puis poussez e4 pour ouvrir le jeu à vos pièces actives.	クイーンをe2、ルークをd1へ。それからe4を突き、活発な駒のために局面を開きます。
+Si les Noirs veulent garder leur pion avec b5, attaquez avec a4 : leur chaîne s'écroule.	黒がb5でポーンを守ろうとしたら、a4で攻めましょう。鎖が崩れます。
+Système de Londres	ロンドン・システム
+Toujours le même schéma, quoi que jouent les Noirs : fou en f4, pions en c3, d4 et e3. Idéal pour débuter.	黒が何を指しても同じ形。ビショップはf4、ポーンはc3、d4、e3。初心者に最適です。
+Le fou sort tout de suite, avant que e3 ne l'enferme.	e3で閉じ込められる前に、ビショップがすぐ出ます。
+Les Noirs se développent.	黒が展開します。
+Le pion soutient d4 et ouvre la route de l'autre fou.	ポーンがd4を支え、もう一方のビショップの道を開きます。
+Les Noirs préparent la sortie de leur fou.	黒はビショップを出す準備をします。
+Le cavalier contrôle e5, votre future case forte.	ナイトがe5を押さえます。将来の強いマスです。
+Les Noirs proposent d'échanger votre bon fou.	黒はあなたの良いビショップとの交換を求めます。
+Le fou recule : s'il est pris, le pion h ouvrira une colonne à votre tour.	ビショップは下がります。取られれば、hのポーンがルークのためにファイルを開きます。
+Les Noirs roquent.	黒がキャスリングします。
+Le fou vise h7, devant le roi noir.	ビショップが黒のキングの前のh7を狙います。
+Les Noirs attaquent le centre.	黒が中央を攻撃します。
+Le triangle c3-d4-e3 est complet : le centre est solide.	c3-d4-e3の三角形が完成。中央は堅固です。
+Cavalier b1 en d2, puis l'autre cavalier en e5 et le pion en f4 : une attaque simple sur le roi.	b1のナイトをd2へ、もう一方のナイトをe5へ、ポーンをf4へ。シンプルなキング攻めです。
+Le départ du fou laisse b2 sans défense. Si la dame noire vient en b6, répondez dame en b3.	ビショップがいないのでb2は無防備です。黒のクイーンがb6に来たら、クイーンをb3へ。
+Partie catalane	カタラン・オープニング
+Le fou en g2 pèse sur toute la grande diagonale, jusqu'à b7 et a8. La pression dure toute la partie.	g2のビショップが長い斜線全体、b7とa8まで圧力をかけます。圧力は最後まで続きます。
+Les Noirs contrôlent e4 sans avancer de pion.	黒はポーンを進めずにe4を押さえます。
+On gagne de l'espace et on surveille d5.	スペースを得て、d5を見張ります。
+Les Noirs préparent d5 et la sortie du fou.	黒はd5とビショップの出口を準備します。
+On prépare le fou en g2 : c'est la marque de la catalane.	ビショップをg2へ出す準備。カタランの目印です。
+Les Noirs prennent le centre et ferment la diagonale.	黒が中央を取り、斜線を閉じます。
+Le fou s'installe sur sa grande diagonale.	ビショップが長い斜線に構えます。
+Les Noirs prennent c4, mais rouvrent la diagonale du fou.	黒はc4を取りますが、ビショップの斜線がまた開きます。
+On se développe d'abord. Le pion c4 sera repris plus tard.	まず展開します。c4のポーンはあとで取り返します。
+Roquez, puis récupérez c4 avec la dame, en a4 ou c2, ou avec le cavalier en e5. Visez ensuite b7.	キャスリングのあと、クイーンをa4かc2、またはナイトをe5に置いてc4を取り返します。次はb7を狙います。
+Ne laissez pas les Noirs s'installer avec b5 : attaquez ce pion avec a4 ou le cavalier e5.	b5で黒を落ち着かせないこと。a4かe5のナイトでそのポーンを攻めましょう。
+Ouverture anglaise	イングリッシュ・オープニング
+On contrôle le centre depuis le côté, surtout la case d5, avec le pion c, le cavalier et le fou.	cのポーン、ナイト、ビショップで、横から中央、特にd5を押さえます。
+Le pion c contrôle d5 sans se montrer au centre.	cのポーンは中央に出ずにd5を押さえます。
+Les Noirs occupent le centre.	黒が中央を占めます。
+Le cavalier renforce le contrôle de d5.	ナイトがd5の支配を強めます。
+Les Noirs se développent et regardent aussi d5.	黒も展開し、d5を見ます。
+On prépare le fou en g2, qui visera d5 lui aussi.	ビショップをg2へ出す準備です。これもd5を狙います。
+Les Noirs ouvrent le centre.	黒が中央を開きます。
+On échange un pion du côté contre un pion du centre.	端のポーンを中央のポーンと交換します。
+Le cavalier reprend au centre.	ナイトが中央で取り返します。
+Le fou attaque le cavalier d5 : les Noirs doivent réagir.	ビショップがd5のナイトを攻撃します。黒は対応が必要です。
+Roquez, puis jouez d3, la tour en b1 et le pion en b4 : l'attaque se fait à l'aile dame.	キャスリング、d3、ルークをb1、ポーンをb4へ。攻めるのはクイーン側です。
+Avant de roquer, surveillez la poussée noire e4 : votre cavalier f3 doit garder une bonne case de repli.	キャスリングの前に黒のe4に注意。f3のナイトに良い逃げ場を残しましょう。
+Ouverture Réti	レティ・オープニング
+On laisse les Noirs prendre le centre, puis on l'attaque de loin avec le pion c et le fou g2.	黒に中央を取らせ、cのポーンとg2のビショップで遠くから攻めます。
+Le cavalier contrôle e5 et d4 : aucun pion n'est encore engagé.	ナイトがe5とd4を押さえます。ポーンの形はまだ決めません。
+Les Noirs prennent le centre.	黒が中央を取ります。
+On attaque aussitôt d5 par le côté.	すぐに横からd5を攻撃します。
+Les Noirs défendent leur pion.	黒がポーンを守ります。
+On prépare le fou en g2.	ビショップをg2へ出す準備です。
+Les Noirs développent un cavalier et soutiennent d5.	黒はナイトを展開し、d5を支えます。
+Le fou vise d5 à travers le cavalier f3.	ビショップがf3のナイト越しにd5を狙います。
+Les Noirs préparent le roque.	黒がキャスリングを準備します。
+Le roi est à l'abri en cinq coups.	5手でキングが安全になりました。
+Les Noirs roquent aussi.	黒もキャスリングします。
+Jouez b3 et le fou en b2 : vos deux fous croisent leurs regards sur le centre. Puis poussez d4 ou d3.	b3からビショップをb2へ。2つのビショップが中央で交差します。それからd4かd3を突きます。
+Si les Noirs prennent en c4, ne vous pressez pas : dame en a4 ou cavalier en a3 récupèrent le pion.	黒がc4を取っても慌てずに。クイーンをa4、またはナイトをa3に出せば取り返せます。
+Sicilienne Najdorf	シシリアン・ナイドルフ
+On échange un pion du côté contre un pion du centre, puis a6 prépare e5 ou b5. Très combatif.	端のポーンを中央のポーンと交換し、a6でe5やb5を準備します。とても戦闘的です。
+Les Blancs prennent le centre.	白が中央を取ります。
+La sicilienne : on contrôle d4 depuis le côté.	シシリアン。横からd4を押さえます。
+Les Blancs préparent d4.	白がd4を準備します。
+Le pion contrôle e5 et ouvre la route du fou c8.	ポーンがe5を押さえ、c8のビショップの道を開きます。
+Les Blancs ouvrent le centre.	白が中央を開きます。
+On échange le pion c contre un pion central : une bonne affaire.	cのポーンを中央のポーンと交換。良い取引です。
+Le cavalier reprend, au milieu de l'échiquier.	ナイトが盤の真ん中で取り返します。
+On sort un cavalier en attaquant e4.	e4を攻撃しながらナイトを出します。
+Les Blancs défendent e4.	白がe4を守ります。
+Le coup de Najdorf : plus aucune pièce blanche ne peut venir en b5.	ナイドルフの手。白の駒はもうb5に来られません。
+Poussez e5 ou e6, puis b5 et le fou en b7. Votre tour en c8 profitera de la colonne c ouverte.	e5かe6を突き、次にb5、ビショップをb7へ。c8のルークが開いたcファイルを活かします。
+Votre roi reste longtemps au centre : contre le fou en g5 et le pion f4, développez-vous avant d'attaquer.	キングは長く中央に残ります。g5のビショップとf4のポーンには、攻める前にまず展開を。
+Sicilienne dragon	シシリアン・ドラゴン
+Le fou en g7 domine la grande diagonale. Les rois roquent souvent de côtés opposés : course à l'attaque !	g7のビショップが長い斜線を支配します。キングが反対側に分かれることが多く、攻め合いになります！
+On contrôle d4 depuis le côté.	横からd4を押さえます。
+On contrôle e5 et on libère le fou c8.	e5を押さえ、c8のビショップを自由にします。
+On échange contre un pion central.	中央のポーンと交換します。
+Le cavalier reprend.	ナイトが取り返します。
+On attaque e4 en développant.	展開しながらe4を攻撃します。
+On prépare le fou en g7 : le dragon apparaît.	ビショップをg7へ出す準備。ドラゴンの登場です。
+Les Blancs visent h6 et soutiennent d4.	白はh6を狙い、d4を支えます。
+Le fou prend la grande diagonale, vers d4 et b2.	ビショップがd4とb2に向かう長い斜線を取ります。
+Les Blancs protègent e4 et interdisent g4 au cavalier.	白はe4を守り、ナイトのg4を奪います。
+Le roi se met à l'abri derrière son fou.	キングがビショップの後ろに隠れます。
+La dame et le fou veulent échanger votre fou en h6.	クイーンとビショップがh6でビショップの交換を狙います。
+Le cavalier attaque d4 : toutes vos pièces sont actives.	ナイトがd4を攻撃します。すべての駒が働いています。
+Fou en d7, tour en c8, cavalier en e5 puis c4 : attaquez sur la colonne c pendant que les Blancs poussent h4.	ビショップをd7、ルークをc8、ナイトをe5からc4へ。白がh4を突く間にcファイルから攻めます。
+Ne jouez pas le cavalier en g4 dès que le fou arrive en e3 : un échec en b5 vous ferait perdre du matériel.	ビショップがe3に来てすぐにナイトをg4へ跳ばないこと。b5のチェックで駒損になります。
+Défense française	フレンチ・ディフェンス
+On construit une chaîne de pions solide, puis on attaque le centre blanc avec c5 et f6.	堅いポーンの鎖を作り、c5とf6で白の中央を攻めます。
+On prépare d5, bien soutenu.	しっかり支えてd5を準備します。
+Les Blancs occupent tout le centre.	白が中央をすべて取ります。
+On attaque e4 tout de suite.	すぐにe4を攻撃します。
+Le cavalier défend e4.	ナイトがe4を守ります。
+Un deuxième attaquant sur e4.	e4への2つ目の攻撃です。
+Le fou cloue votre cavalier devant la dame.	ビショップがあなたのナイトをクイーンの前でピンします。
+Votre fou supprime le clouage.	あなたのビショップがピンを外します。
+Le pion avance et chasse le cavalier. Le centre se ferme.	ポーンが進んでナイトを追います。中央が閉じます。
+Le cavalier recule en d7, d'où il soutiendra c5.	ナイトはd7に下がり、そこからc5を支えます。
+Les Blancs échangent les fous.	白がビショップを交換します。
+La dame reprend. Un échange qui vous donne un peu d'air.	クイーンが取り返します。交換で少し楽になります。
+Les Blancs renforcent leur pion e5.	白がe5のポーンを強化します。
+Le roi se met à l'abri avant de frapper au centre.	中央で反撃する前に、キングを安全にします。
+Poussez c5 contre d4, amenez le cavalier en c6, puis f6 contre e5 : la chaîne blanche se fissure.	d4に向けてc5、ナイトをc6へ、それからe5に向けてf6。白の鎖にひびが入ります。
+Votre fou c8 est enfermé par e6. Pensez à lui trouver une case, par b6 ou d7, sinon il ne jouera jamais.	c8のビショップはe6に閉じ込められています。b6かd7から居場所を見つけないと、最後まで働きません。
+Défense Caro-Kann	カロ・カン・ディフェンス
+Aussi solide que la française, mais le fou c8 sort avant d'être enfermé. Très sûr pour débuter.	フレンチと同じく堅実ですが、c8のビショップが閉じ込められる前に出ます。初心者にも安心です。
+On prépare d5 en le soutenant avec le pion c.	cのポーンで支えてd5を準備します。
+Les Blancs occupent le centre.	白が中央を占めます。
+On attaque e4.	e4を攻撃します。
+On échange pour simplifier le centre.	中央を単純にするため交換します。
+Le fou sort en attaquant le cavalier : c'est l'atout de la Caro-Kann.	ナイトを攻撃しながらビショップが出ます。カロ・カンの大きな長所です。
+Le cavalier attaque votre fou.	ナイトがあなたのビショップを攻撃します。
+Le fou recule et reste actif.	ビショップは下がっても働き続けます。
+Les Blancs menacent h5, qui enfermerait le fou.	白はh5でビショップを捕まえようとしています。
+On donne au fou la case de fuite h7.	ビショップに逃げ場h7を作ります。
+Jouez e6, le cavalier b8 en d7, l'autre en f6, puis roquez. Votre position n'a aucune faiblesse.	e6、b8のナイトをd7、もう一方をf6へ、それからキャスリング。弱点のない局面です。
+N'oubliez jamais h6 après h4 : sinon le pion en h5 capture votre fou, qui n'a plus de case.	h4のあとはh6を忘れずに。忘れるとh5のポーンに、逃げ場のないビショップを取られます。
+Défense scandinave	スカンジナビアン・ディフェンス
+On conteste e4 dès le premier coup. Peu de théorie à retenir et toujours le même plan.	初手からe4に挑みます。覚える定跡が少なく、計画はいつも同じです。
+On attaque ce pion immédiatement.	すぐにこのポーンを攻撃します。
+Les Blancs prennent.	白が取ります。
+La dame reprend le pion.	クイーンがポーンを取り返します。
+Le cavalier sort en attaquant la dame.	ナイトがクイーンを攻撃しながら出ます。
+La dame va en a5, où elle est active et en sécurité.	クイーンは働きがよく安全なa5へ。
+On se développe et on contrôle e4 et d5.	展開しながらe4とd5を押さえます。
+Les Blancs se développent.	白が展開します。
+Le pion contrôle d5 et ouvre une retraite à la dame, par c7.	ポーンがd5を押さえ、c7へのクイーンの退路を開きます。
+Sortez le fou en f5 ou g4 AVANT de jouer e6, puis le cavalier en d7 et roquez.	e6を指す前に、ビショップをf5かg4へ。それからナイトをd7へ出してキャスリング。
+Attention au fou blanc en d2 : si le cavalier c3 bouge ensuite, votre dame est attaquée. Gardez c7 libre.	d2の白のビショップに注意。c3のナイトが動くとクイーンが攻撃されます。c7は空けておきましょう。
+Défense russe (Petrov)	ロシアン・ディフェンス（ペトロフ）
+Au lieu de défendre e5, on attaque e4. La position devient symétrique et très solide.	e5を守る代わりにe4を攻撃します。左右対称でとても堅実な局面になります。
+On répond au centre.	中央で応じます。
+Les Blancs attaquent e5.	白がe5を攻撃します。
+On ne défend pas : on attaque e4 en retour.	守らずに、お返しにe4を攻撃します。
+Les Blancs prennent le pion.	白がポーンを取ります。
+On chasse d'abord le cavalier : l'ordre des coups est essentiel.	まずナイトを追います。手順がとても大切です。
+Le cavalier recule.	ナイトが下がります。
+Maintenant, on reprend le pion sans danger.	これで安全にポーンを取り返せます。
+Le pion soutient votre cavalier au centre.	ポーンが中央のナイトを支えます。
+Fou en d6, roque, cavalier en c6 : développez-vous simplement et défendez votre cavalier e4.	ビショップをd6へ、キャスリング、ナイトをc6へ。素直に展開し、e4のナイトを守りましょう。
+Ne prenez pas e4 avant d6 ! La dame en e2 attaque le cavalier et, s'il s'en va, le cavalier en c6 gagne votre dame.	d6の前にe4を取らないこと！ e2のクイーンがナイトを攻撃し、逃げるとナイトがc6に来てクイーンを失います。
+Défense des deux cavaliers	ツーナイツ・ディフェンス
+Contre l'attaque du cavalier en g5, on donne un pion pour sortir ses pièces plus vite.	g5へのナイトの攻めに対し、ポーンを1つ渡して駒を早く出します。
+On défend e5.	e5を守ります。
+On attaque e4 au lieu de défendre passivement.	受け身にならず、e4を攻撃します。
+Le cavalier et le fou attaquent f7 ensemble.	ナイトとビショップが一緒にf7を攻撃します。
+Le seul bon moyen : couper la diagonale du fou.	唯一の良い手段。ビショップの斜線を断ちます。
+On attaque le fou c4 au lieu de reprendre.	取り返さずに、c4のビショップを攻撃します。
+Les Blancs donnent échec pour garder leur pion.	白はポーンを保つためにチェックします。
+On pare l'échec en ouvrant le jeu.	局面を開きながらチェックを防ぎます。
+Les Blancs prennent un deuxième pion.	白が2つ目のポーンを取ります。
+On reprend en attaquant encore le fou.	取り返しながら、またビショップを攻撃します。
+Chassez le cavalier g5 avec h6, puis le fou en d6 et roquez : votre avance vaut bien un pion.	h6でg5のナイトを追い、ビショップをd6へ、そしてキャスリング。展開の差はポーン1つ分の価値があります。
+Après la prise en d5, ne reprenez pas avec le cavalier : le sacrifice en f7 attire votre roi au centre.	d5で取られたあと、ナイトで取り返さないこと。f7への犠牲でキングが中央に引き出されます。
+Défense est-indienne	キングズ・インディアン・ディフェンス
+On laisse le centre aux Blancs, on met son roi à l'abri, puis on attaque avec e5 et f5.	白に中央を譲ってキングを安全にし、それからe5とf5で攻めます。
+On empêche d'abord e4.	まずe4を防ぎます。
+Les Blancs gagnent de l'espace.	白がスペースを得ます。
+On prépare le fou en g7.	ビショップをg7へ出す準備です。
+Les Blancs préparent e4.	白がe4を準備します。
+Le fou vise le centre de loin.	ビショップが遠くから中央を狙います。
+Les Blancs ont maintenant trois pions au centre.	白は中央にポーンが3つになりました。
+On empêche e5 et on prépare la riposte.	e5を防ぎ、反撃を準備します。
+Le roi est en sécurité, on peut ouvrir les hostilités.	キングは安全。戦いを始められます。
+Les Blancs préparent leur roque.	白がキャスリングを準備します。
+La riposte : on attaque d4.	反撃開始。d4を突き崩します。
+Les Blancs roquent.	白がキャスリングします。
+Le cavalier ajoute de la pression sur d4 : les Blancs doivent se décider.	ナイトがd4への圧力を強めます。白は決断を迫られます。
+Si les Blancs poussent d5, cavalier en e7, l'autre en d7, puis f5 et une attaque directe sur le roi.	白がd5を突いたら、ナイトをe7、もう一方をd7へ、次にf5で直接キングを攻めます。
+Votre attaque doit aller vite : à l'aile dame, les Blancs percent avec c5. Ne jouez pas sans plan.	攻めは素早く。クイーン側では白がc5で突破してきます。計画なしに指さないこと。
+Défense nimzo-indienne	ニムゾ・インディアン・ディフェンス
+On cloue le cavalier c3 pour empêcher e4, prêt à échanger le fou contre lui pour abîmer les pions blancs.	c3のナイトをピンしてe4を防ぎ、ビショップと交換して白のポーンの形を崩します。
+On contrôle e4.	e4を押さえます。
+On ouvre la route du fou.	ビショップの道を開きます。
+Les Blancs veulent jouer e4.	白はe4を指したがっています。
+Le fou cloue le cavalier : e4 n'est plus soutenu.	ビショップがナイトをピン。e4は支えを失います。
+Les Blancs se développent calmement.	白は落ち着いて展開します。
+Le roi se met à l'abri.	キングを安全にします。
+Le fou vise h7 et prépare le roque blanc.	ビショップがh7を狙い、白はキャスリングを準備します。
+On prend sa part du centre.	中央に自分の陣地を取ります。
+Poussez c5 pour attaquer d4, sortez le cavalier en c6, ou b6 et le fou en b7 pour tenir e4.	c5でd4を攻め、ナイトをc6へ。またはb6からビショップをb7へ出してe4を押さえます。
+Ne donnez pas votre fou contre le cavalier sans raison : faites-le si cela double les pions en c3.	理由なくビショップをナイトと交換しないこと。c3のポーンが重なるなら交換しましょう。
+Défense slave	スラヴ・ディフェンス
+Le pion c6 soutient d5 sans enfermer le fou c8. Solide et facile à comprendre.	c6のポーンが、c8のビショップを閉じ込めずにd5を支えます。堅実で分かりやすい形です。
+On bloque le centre.	中央を止めます。
+Les Blancs attaquent d5.	白がd5を攻撃します。
+On défend d5, et le fou c8 garde sa diagonale.	d5を守り、c8のビショップの斜線も残ります。
+On défend encore d5.	もう一度d5を守ります。
+Un attaquant de plus sur d5.	d5への攻撃がもう1つ増えます。
+On prend c4 au bon moment : b5 le défendrait.	良いタイミングでc4を取ります。b5で守れるからです。
+Les Blancs empêchent b5 pour récupérer leur pion.	白はポーンを取り返すためにb5を防ぎます。
+Le fou sort sur une belle case et contrôle e4.	ビショップが良いマスに出て、e4を押さえます。
+Jouez e6, le fou en b4, puis roquez. Vos pièces surveillent la case e4.	e6、ビショップをb4へ、それからキャスリング。駒がe4のマスを見張ります。
+N'essayez pas de garder le pion c4 à tout prix : rendez-le et finissez votre développement.	c4のポーンに固執しないこと。返して展開を終えましょう。
+Défense Grünfeld	グリュンフェルト・ディフェンス
+On laisse les Blancs bâtir un grand centre, puis on le bombarde avec le fou g7 et le pion c5.	白に大きな中央を作らせ、g7のビショップとc5のポーンで集中攻撃します。
+On frappe au centre avant qu'il ne soit trop fort.	強くなりすぎる前に中央を突きます。
+Les Blancs chassent le cavalier et prennent le centre.	白がナイトを追い、中央を取ります。
+On échange pour ne pas perdre de temps.	手数を失わないように交換します。
+Le pion reprend et soutient d4.	ポーンが取り返し、d4を支えます。
+Le fou vise d4 : le centre blanc devient une cible.	ビショップがd4を狙います。白の中央が標的になります。
+Poussez c5, cavalier en c6, fou en g4 : tout attaque d4. La tour en d8 finira le travail.	c5、ナイトをc6、ビショップをg4へ。すべてがd4を攻めます。d8のルークが仕上げます。
+Si vous n'attaquez pas vite le centre, ses pions avanceront et vous écraseront.	早く中央を攻めないと、ポーンが進んできて押しつぶされます。
+Défense hollandaise	ダッチ・ディフェンス
+Le pion f5 contrôle e4 et annonce une attaque sur le roi blanc. Ambitieux dès le premier coup.	f5のポーンがe4を押さえ、白のキングへの攻めを予告します。初手から意欲的です。
+On contrôle e4 avec le pion f, pour jouer à l'aile roi.	キング側で戦うため、fのポーンでe4を押さえます。
+Les Blancs préparent leur fou en g2.	白がビショップをg2へ出す準備をします。
+Le cavalier renforce le contrôle de e4.	ナイトがe4の支配を強めます。
+Le fou prend la grande diagonale.	ビショップが長い斜線を取ります。
+On prépare notre fou en g7.	こちらもビショップをg7へ出す準備です。
+Les deux fous se font face de loin.	2つのビショップが遠くで向き合います。
+Le roi est à l'abri : place à l'attaque.	キングは安全。攻める時です。
+Jouez d6 puis la dame en e8 pour préparer e5. Ensuite, avancez vos pions f et g contre le roi blanc.	d6、クイーンをe8へ出してe5を準備します。それからfとgのポーンで白のキングに迫ります。
+f5 affaiblit la diagonale qui mène à g8 : surveillez les échecs de la dame ou du fou sur cette ligne.	f5はg8に通じる斜線を弱めます。その線でのクイーンやビショップのチェックに注意しましょう。

@@ -1,0 +1,1389 @@
+Son indisponible	Geluid niet beschikbaar
+Réseau indisponible	Netwerk niet beschikbaar
+Clavier indisponible	Toetsenbord niet beschikbaar
+Annuler	Annuleren
+Valider	OK
+Son illisible : {0}.	Geluid onleesbaar: {0}.
+Promouvoir en	Promoveren tot
+janvier	januari
+février	februari
+mars	maart
+avril	april
+mai	mei
+juin	juni
+juillet	juli
+août	augustus
+septembre	september
+octobre	oktober
+novembre	november
+décembre	december
+Rapide	Rapid
+Différé	Dagelijks
+Problèmes	Puzzels
+Problème chess.com	Chess.com-puzzel
+Victoire	Winst
+Échec et mat	Schaakmat
+Abandon	Opgave
+Temps écoulé	Tijd verstreken
+Partie quittée	Partij verlaten
+Défaite	Verlies
+Nulle par accord	Remise overeengekomen
+Répétition	Herhaling
+Pat	Pat
+Matériel insuffisant	Onvoldoende materiaal
+Règle des 50 coups	50-zettenregel
+Temps / matériel insuffisant	Tijd / onvoldoende materiaal
+Différé, {0} j/coup	Dagelijks, {0} d/zet
+{0} min	{0} min
+{0} s	{0} s
+{0} {1}	{0} {1}
+Introuvable sur chess.com	Niet gevonden op chess.com
+Trop de requêtes, réessayez dans une minute	Te veel verzoeken, probeer het over een minuut opnieuw
+chess.com a répondu par une erreur {0}	chess.com gaf fout {0}
+Réponse de chess.com illisible	Antwoord van chess.com onleesbaar
+Ce problème chess.com est illisible	Deze chess.com-puzzel is onleesbaar
+Image illisible : {0}	Afbeelding onleesbaar: {0}
+Le serveur ne répond pas	De server antwoordt niet
+Connexion impossible ({0})	Verbinding mislukt ({0})
+{0} j/coup	{0} d/zet
+illimité	onbeperkt
+Limite de requêtes Lichess atteinte. Attendez une minute.	Limiet van Lichess bereikt. Wacht een minuut.
+Connexion Lichess refusée ou expirée. Reconnectez-vous.	Lichess-aanmelding geweigerd of verlopen. Meld u opnieuw aan.
+Accès refusé : le jeton doit avoir la permission board:play.	Toegang geweigerd: het token heeft de machtiging board:play nodig.
+Connexion à Lichess impossible : {0}	Verbinding met Lichess mislukt: {0}
+Connexion à Lichess impossible.	Verbinding met Lichess mislukt.
+Lichess a refusé la demande (HTTP {0}).	Lichess weigerde het verzoek (HTTP {0}).
+Réseau indisponible.	Netwerk niet beschikbaar.
+Le jeton Lichess enregistré est invalide.	Het opgeslagen Lichess-token is ongeldig.
+Lecture du jeton Lichess impossible.	Lichess-token kan niet worden gelezen.
+Connexion à Lichess...	Verbinden met Lichess...
+Ce jeton Lichess n'est pas valide.	Dit Lichess-token is ongeldig.
+Vérification du jeton déjà en cours.	Het token wordt al gecontroleerd.
+Vérification du jeton Lichess...	Lichess-token controleren...
+Vérification du jeton annulée.	Tokencontrole geannuleerd.
+Déconnecté de Lichess.	Afgemeld bij Lichess.
+Déconnecté, mais le fichier du jeton n'a pas pu être supprimé.	Afgemeld, maar het tokenbestand kon niet worden verwijderd.
+Erreur du client réseau Lichess.	Fout in de Lichess-netwerkclient.
+Pseudo Lichess invalide.	Ongeldige Lichess-naam.
+Connectez-vous à Lichess pour chercher une partie.	Meld u aan bij Lichess om een partij te zoeken.
+Recherche par correspondance publiée sur Lichess ; elle y reste visible.	Correspondentiezoekopdracht op Lichess geplaatst; ze blijft daar zichtbaar.
+Recherche d'un adversaire : {0}	Tegenstander zoeken: {0}
+Recherche annulée avant l'envoi.	Zoeken geannuleerd voor verzending.
+Attente arrêtée, mais Lichess garde la recherche par correspondance active.	Wachten gestopt, maar Lichess houdt de correspondentiezoekopdracht actief.
+Recherche annulée.	Zoeken geannuleerd.
+Le coup n'a pas pu être envoyé.	De zet kon niet worden verzonden.
+Connectez-vous d'abord à Lichess.	Meld u eerst aan bij Lichess.
+Requête Lichess impossible.	Lichess-verzoek mislukt.
+Flux Lichess indisponible.	Lichess-stream niet beschikbaar.
+Message Lichess illisible.	Lichess-bericht onleesbaar.
+Défi reçu de {0}.	Uitdaging ontvangen van {0}.
+Ce défi n'est plus disponible.	Deze uitdaging is niet meer beschikbaar.
+La partie commence.	De partij begint.
+Partie terminée.	Partij afgelopen.
+Adversaire déconnecté. La partie continue.	Tegenstander weggevallen. De partij gaat door.
+Adversaire reconnecté.	Tegenstander is terug.
+Jeton Lichess invalide ou expiré.	Lichess-token ongeldig of verlopen.
+Jeton refusé ou permissions insuffisantes.	Token geweigerd of onvoldoende machtigingen.
+Jeton enregistré invalide ou expiré ; reconnectez-vous.	Opgeslagen token ongeldig of verlopen; meld u opnieuw aan.
+Le jeton enregistré n'a pas accès au compte.	Het opgeslagen token heeft geen toegang tot het account.
+Réponse de compte Lichess illisible.	Accountantwoord van Lichess onleesbaar.
+Réponse Lichess sans nom d'utilisateur.	Antwoord van Lichess zonder gebruikersnaam.
+Connecté : {0}	Aangemeld: {0}
+Défi envoyé.	Uitdaging verzonden.
+Recherche par correspondance créée.	Correspondentiezoekopdracht aangemaakt.
+Jeton Lichess révoqué.	Lichess-token ingetrokken.
+La recherche s'est terminée sans adversaire.	Het zoeken eindigde zonder tegenstander.
+Limite de requêtes Lichess atteinte. Reconnexion dans une minute.	Limiet van Lichess bereikt. Opnieuw verbinden over een minuut.
+Connexion interrompue, reconnexion automatique.	Verbinding verbroken, automatisch opnieuw verbinden.
+Lichess injoignable pour vérifier le jeton : {0}	Lichess onbereikbaar voor tokencontrole: {0}
+Création du dossier de réglages impossible.	Kan de instellingenmap niet aanmaken.
+Enregistrement du jeton impossible.	Kan het token niet opslaan.
+Protection du fichier du jeton impossible.	Kan het tokenbestand niet beveiligen.
+rapide 10+0	rapid 10+0
+classique 30+0	klassiek 30+0
+correspondance	correspondentie
+Stockfish niveau {0}	Stockfish niveau {0}
+Anonyme	Anoniem
+Position de départ non prise en charge	Beginstelling niet ondersteund
+Coup Lichess illisible	Lichess-zet onleesbaar
+Partie Lichess impossible à synchroniser (variante ?)	Lichess-partij niet te synchroniseren (variant?)
+Mise à jour Lichess incomplète	Lichess-update onvolledig
+Partie nulle	Remise
+Partie annulée	Partij geannuleerd
+échec et mat	schaakmat
+abandon	opgave
+pat	pat
+temps écoulé	tijd verstreken
+{0}, {1}	{0}, {1}
+{0} j	{0} d
+Adversaire	Tegenstander
+Partie Lichess en cours contre {0}	Lopende Lichess-partij tegen {0}
+L'adversaire propose la nulle (X pour répondre)	De tegenstander biedt remise aan (X om te antwoorden)
+Fichier d'ouvertures introuvable	Openingenbestand niet gevonden
+Fichier d'ouvertures vide	Openingenbestand is leeg
+Défense sicilienne	Siciliaans
+Gambit dame	Damegambiet
+Partie du pion dame	Damepionspel
+Défense semi-slave	Halfslavisch
+Défense Benoni	Benoniverdediging
+Défense néo-Grünfeld	Neo-Grünfeldverdediging
+Défense ouest-indienne	Dame-Indisch
+Défense Alekhine	Aljechinverdediging
+Défense indienne	Indische verdediging
+Partie des quatre cavaliers	Vierpaardenspel
+Partie des trois cavaliers	Driepaardenspel
+Ouverture Zukertort	Zukertortopening
+Défense Philidor	Philidorverdediging
+Défense Nimzowitsch	Nimzowitschverdediging
+Gambit viennois	Weens gambiet
+Partie du fou	Loperspel
+Défense moderne	Moderne verdediging
+Partie du pion roi	Koningspionspel
+Ouverture du pion roi	Koningspionopening
+Ouverture du cavalier roi	Koningspaardopening
+Ouverture Van Geet	Van Geet-opening
+Défense ptérodactyle	Pterodactylverdediging
+Défense Pirc	Pircverdediging
+Ouverture Bird	Birdopening
+Défense Tarrasch	Tarraschverdediging
+Ouverture polonaise	Poolse opening
+Défense polonaise	Poolse verdediging
+Gambit Blackmar-Diemer	Blackmar-Diemergambiet
+Défense bogo-indienne	Bogo-Indisch
+Attaque est-indienne	Konings-Indische aanval
+Ouverture hongroise	Hongaarse opening
+Ouverture Grob	Grobopening
+Attaque Nimzo-Larsen	Nimzo-Larsenaanval
+Partie du centre	Middengambiet
+Gambit letton	Lets gambiet
+Ouverture Ponziani	Ponziani-opening
+Défense vieille-indienne	Oud-Indisch
+Défense du rat	Rattenverdediging
+Attaque Trompowsky	Trompowskyaanval
+Gambit Benko	Wolgagambiet
+Gambit Englund	Englundgambiet
+Attaque Richter-Veresov	Richter-Veresovaanval
+Défense Owen	Owenverdediging
+Défense anglaise	Engelse verdediging
+Attaque Torre	Torreaanval
+Défense du lion	Leeuwverdediging
+Gambit danois	Noors gambiet
+Système Colle	Collesysteem
+Gambit de l'éléphant	Olifantgambiet
+Ouverture portugaise	Portugese opening
+Système Rapport-Jobava	Rapport-Jobavasysteem
+Défense Saint-Georges	Sint-Jorisverdediging
+Mats élémentaires	Basismats
+Mats	Matbeelden
+Tableaux de mat 1	Matpatronen 1
+Tableaux de mat 2	Matpatronen 2
+Tableaux de mat 3	Matpatronen 3
+Tableaux de mat 4	Matpatronen 4
+Mats difficiles	Moeilijke mats
+La découverte	De aftrekaanval
+L'échec double	Het dubbelschaak
+La surcharge	Overbelasting
+Coup intermédiaire	Tussenzet
+Les rayons X	Röntgenwerking
+Le zugzwang	Zugzwang
+Tactique avancée	Gevorderde tactiek
+L'interception	Onderbreking
+Le cadeau grec	Het Griekse geschenk
+La déviation	Weglokken
+L'attraction	Aanlokken
+Sous-promotion	Minorpromotie
+Le desperado	Desperado
+Le contre-échec	Tegenschaak
+Saper la défense	De verdediging ondermijnen
+Le dégagement	Vrijmaken
+Les cases clés	Sleutelvelden
+Finales de pions	Pionneneindspelen
+Dame contre pion	Dame tegen pion
+Tours : les bases	Torens: de basis
+Finales de tours	Toreneindspelen
+Tours : la suite	Torens: vervolg
+Tours en pratique	Torens in de praktijk
+coup	zet
+coups	zetten
+Faites échec et mat.	Geef schaakmat.
+Faites échec et mat en {0}.	Geef schaakmat in {0}.
+Menez un pion à promotion sans rien perdre.	Laat een pion promoveren zonder iets te verliezen.
+Rétablissez l'égalité en {0}.	Maak gelijk in {0}.
+Tenez la nulle pendant {0}.	Houd {0} lang remise.
+Obtenez un avantage gagnant en {0}.	Bereik een winnend voordeel in {0}.
+Prenez l'avantage en {0}.	Pak voordeel in {0}.
+Problème Lichess	Lichess-puzzel
+Introuvable sur Lichess	Niet gevonden op Lichess
+Lichess a répondu par une erreur {0}	Lichess gaf fout {0}
+Ce problème Lichess est illisible	Deze Lichess-puzzel is onleesbaar
+Aucun exercice lisible dans cette série	Geen leesbare oefening in deze serie
+Bois	Hout
+Pierre	Steen
+Bronze	Brons
+Argent	Zilver
+Or	Goud
+Platine	Platina
+Émeraude	Smaragd
+Rubis	Robijn
+Diamant	Diamant
+Légende	Legende
+{0}, niveau {1}	{0}, niveau {1}
+Entraînement adapté	Training op maat
+Tous les thèmes, à votre niveau	Alle thema's, op uw niveau
+Mat en 1	Mat in 1
+Un seul coup suffit	Eén zet is genoeg
+Mat en 2	Mat in 2
+Deux coups pour mater	Twee zetten tot mat
+Mat en 3	Mat in 3
+Calculez plus loin	Reken verder
+Fourchette	Vork
+Attaquer deux cibles à la fois	Twee doelen tegelijk aanvallen
+Clouage	Penning
+Une pièce ne peut plus bouger	Een stuk kan niet meer bewegen
+Enfilade	Röntgenaanval
+La pièce importante doit s'écarter	Het belangrijke stuk moet opzij
+Attaque à la découverte	Aftrekaanval
+Démasquer une menace	Een dreiging onthullen
+Sacrifice	Offer
+Donner pour mieux recevoir	Geven om meer te krijgen
+Déviation	Weglokken
+Éloigner un défenseur	Een verdediger verdrijven
+Pièce en prise	Hangend stuk
+Punir une pièce non défendue	Een ongedekt stuk bestraffen
+Mat du couloir	Mat achter de paaltjes
+Profiter de la dernière rangée	De laatste rij benutten
+Promotion	Promotie
+Pousser le pion jusqu'au bout	De pion naar de overkant brengen
+Finale de pions	Pionneneindspel
+Roi, opposition et tempo	Koning, oppositie en tempo
+Finale de tours	Toreneindspel
+La finale la plus fréquente	Het vaakst voorkomende eindspel
+Toutes les finales	Alle eindspelen
+Peu de pièces, beaucoup de précision	Weinig stukken, veel precisie
+Fichier de problèmes introuvable ou vide	Puzzelbestand ontbreekt of is leeg
+un pion	een pion
+un cavalier	een paard
+un fou	een loper
+une tour	een toren
+la dame	de dame
+une pièce	een stuk
+Brillants	Briljant
+{0} est brillant	{0} is briljant
+Très bons	Zeer goed
+{0} est un très bon coup	{0} is een zeer goede zet
+Meilleurs	Beste
+{0} est le meilleur coup	{0} is de beste zet
+Excellents	Uitstekend
+{0} est excellent	{0} is uitstekend
+Bons	Goed
+{0} est un bon coup	{0} is een goede zet
+Théorie	Theorie
+{0} est un coup de théorie	{0} is een theoriezet
+Imprécisions	Onnauwkeurig
+{0} est une imprécision	{0} is een onnauwkeurigheid
+Erreurs	Fouten
+{0} est une erreur	{0} is een fout
+Coups manqués	Gemiste kansen
+{0} est une occasion manquée	{0} is een gemiste kans
+Gaffes	Blunders
+{0} est une gaffe	{0} is een blunder
+Forcés	Gedwongen
+{0} était le seul coup légal	{0} was de enige legale zet
+Échec et mat !	Schaakmat!
+Coup connu des livres d'ouvertures.	Bekende zet uit openingsboeken.
+{0}.	{0}.
+Il n'y avait pas d'autre choix.	Er was geen andere keuze.
+du matériel	materiaal
+Offre {0}, et la position le justifie.	Biedt {0} aan, en de stelling rechtvaardigt het.
+Le seul coup qui garde tout l'avantage.	De enige zet die het hele voordeel behoudt.
+Le seul coup qui tient vraiment la position.	De enige zet die de stelling echt houdt.
+Le mat est en vue, en {0}.	Mat is in zicht, in {0}.
+Gagne {0}.	Wint {0}.
+Solide, même s'il existait un peu mieux.	Solide, al was er iets beters.
+Rien à redire.	Niets op aan te merken.
+Un mat en {0} était possible.	Mat in {0} was mogelijk.
+Permet un mat en {0}.	Laat mat in {0} toe.
+Laisse {0} en prise en {1}.	Laat {0} in staan op {1}.
+On pouvait gagner {0} en {1}.	U kon {0} winnen op {1}.
+L'avantage s'envole.	Het voordeel vervliegt.
+L'adversaire prend l'avantage.	De tegenstander neemt het voordeel.
+La position devient un peu plus difficile.	De stelling wordt iets moeilijker.
+La position se dégrade nettement.	De stelling verslechtert duidelijk.
+A pour rejouer	A om opnieuw te spelen
+Position libre	Vrije stelling
+Bilan complet de la partie	Volledige analyse van de partij
+Bilan	Analyse
+Annuler le coup	Zet terugnemen
+Retourner	Draaien
+Quitter	Stoppen
+Précédent	Vorige
+Suivant	Volgende
+Dernier coup	Laatste zet
+Rejouer	Opnieuw
+Les deux manettes sont prêtes	Beide controllers zijn klaar
+Manette déconnectée : reconnectez-la, ou jouez au tactile	Controller losgekoppeld: verbind hem opnieuw of speel met touch
+C'est au joueur {0} de jouer	Speler {0} is aan zet
+Pré-coup impossible : à vous de jouer	Voorzet niet mogelijk: u bent aan zet
+Bilan en direct	Live-analyse
+Jouez : chaque coup sera jugé et expliqué ici.	Speel: elke zet wordt hier beoordeeld en uitgelegd.
+Analyse en cours...	Analyseren...
+Meilleur : {0}. X pour l'annuler.	Beter: {0}. X neemt terug.
+Meilleur : {0}	Beter: {0}
+Pré-coups : {0}  (B annule)	Voorzetten: {0}  (B annuleert)
+Pré-coup : {0}  (B annule)	Voorzet: {0}  (B annuleert)
+Menace : {0}	Dreiging: {0}
+Menace : {0}, mat en {1}	Dreiging: {0}, mat in {1}
+Pièce attaquée en {0}	Aangevallen stuk op {0}
+aucune menace	geen dreiging
+Coups	Zetten
+Menaces	Dreigingen
+Conseils	Tips
+Pré-coups	Voorzetten
+Aides	Hulp
+Blancs	Wit
+Noirs	Zwart
+Joueur 1	Speler 1
+Joueur 2	Speler 2
+Vous	U
+Précision {0}	Precisie {0}
+{0}, précision {1}	{0}, precisie {1}
+Coup {0} sur {1}, partie en pause	Zet {0} van {1}, partij gepauzeerd
+Trait aux Blancs	Wit aan zet
+Trait aux Noirs	Zwart aan zet
+À vous de jouer	U bent aan zet
+{0} réfléchit...	{0} denkt na...
+Échec ! {0}	Schaak! {0}
+Partie nulle. On remet ça ?	Remise. Nog een partij?
+Nouveau bot battu : {0} !	Nieuwe bot verslagen: {0}!
+Aucun coup à annuler	Geen zet om terug te nemen
+Quitter la partie ?	Partij verlaten?
+La partie en cours sera perdue.	De huidige partij gaat verloren.
+Continuer à jouer	Doorspelen
+Terminez d'abord le niveau précédent	Voltooi eerst het vorige niveau
+Parcours	Route
+{0} étoiles sur {1}	{0} van {1} sterren
+Difficulté {0}	Moeilijkheid {0}
+5 problèmes. Trouvez-en au moins 3 du premier coup pour débloquer la suite, 5 pour trois étoiles.	5 puzzels. Los er minstens 3 in één keer op om verder te gaan, 5 voor drie sterren.
+Verrouillé : terminez le niveau précédent pour l'ouvrir.	Vergrendeld: voltooi het vorige niveau om het te openen.
+Verrouillé	Vergrendeld
+Jouer	Spelen
+Rang précédent	Vorige rang
+Rang suivant	Volgende rang
+Retour	Terug
+Aucun moment clé après celui-ci	Geen sleutelmoment hierna
+Aucun moment clé avant celui-ci	Geen sleutelmoment hiervoor
+Choisissez d'abord une erreur	Kies eerst een fout
+Trouvez mieux que {0}	Vind iets beters dan {0}
+Jouez la pièce en bleu	Speel het blauwe stuk
+Oui, c'était le meilleur coup !	Ja, dat was de beste zet!
+Ce n'est pas le meilleur coup, essayez encore	Niet de beste zet, probeer opnieuw
+Bilan de la partie	Analyse van de partij
+Analyse des coups...	Zetten analyseren...
+Partie à deux	Partij met z'n tweeën
+Précision	Precisie
+Ouverture	Opening
+Milieu de jeu	Middenspel
+Finale	Eindspel
+Précision par phase	Precisie per fase
+Revoir les coups	Zetten doorlopen
+Bien joué	Goed gespeeld
+Position de départ	Beginstelling
+Avancez coup par coup, ou sautez d'un moment clé à l'autre avec haut et bas.	Ga zet voor zet vooruit, of spring met omhoog en omlaag tussen sleutelmomenten.
+Réessayer	Opnieuw
+Continuer	Doorgaan
+Indice	Hint
+Abandonner	Opgeven
+Reculer	Terug
+Avancer	Vooruit
+Masquer la flèche	Pijl verbergen
+Meilleur coup	Beste zet
+Entraînement	Training
+Les aides restent modifiables pendant la partie	Hulp blijft aanpasbaar tijdens de partij
+Vous jouez	U speelt
+Hasard	Willekeurig
+Les deux	Beide
+Sans adversaire	Zonder tegenstander
+Vous déplacez les deux camps, pour essayer une idée ou refaire une partie.	U speelt beide kanten, om een idee te testen of een partij na te spelen.
+Commencer	Beginnen
+Chaque coup est jugé et expliqué dès qu'il est joué	Elke zet wordt direct beoordeeld en uitgelegd
+Coups possibles	Mogelijke zetten
+Les cases où va la pièce que vous touchez	De velden die het aangeraakte stuk kan bereiken
+Vos pièces en danger, et ce que prépare l'adversaire	Uw stukken in gevaar, en wat de tegenstander van plan is
+Meilleurs coups	Beste zetten
+Les trois meilleurs coups selon Stockfish	De drie beste zetten volgens Stockfish
+Préparez vos coups pendant que l'adversaire réfléchit	Bereid uw zetten voor terwijl de tegenstander denkt
+Choisir	Kiezen
+Bot au hasard	Willekeurige bot
+Partie lue partiellement	Partij gedeeltelijk gelezen
+Jouer d'ici	Vanaf hier spelen
+Partie en cours, consultation seule	Lopende partij, alleen bekijken
+Partie nulle ({0})	Remise ({0})
+Victoire des Blancs ({0})	Wit wint ({0})
+Victoire des Noirs ({0})	Zwart wint ({0})
+Données publiques en lecture seule	Openbare gegevens, alleen lezen
+Record {0}	Record {0}
+partie	partij
+parties	partijen
+Parties en cours	Lopende partijen
+Parties de {0}	Partijen van {0}
+variante masquée	variant verborgen
+variantes masquées	varianten verborgen
+Chargement des parties...	Partijen laden...
+Aucune partie ici	Geen partijen hier
+Revoir	Bekijken
+Mois précédent	Vorige maand
+Mois suivant	Volgende maand
+Terminées	Afgelopen
+En cours	Lopend
+Autre joueur	Andere speler
+Retrouvez votre compte chess.com	Vind uw chess.com-account
+Impossible d'ouvrir ce profil	Kan dit profiel niet openen
+Chargement du profil...	Profiel laden...
+Indiquez seulement votre pseudo : classements, parties et bilan complet.	Alleen uw gebruikersnaam: ratings, partijen en volledige analyse.
+Chess.com ne laisse aucune application tierce jouer des coups.	Chess.com laat geen andere app zetten spelen.
+Pour affronter quelqu'un en ligne, passez par Lichess depuis l'accueil.	Speel online tegen iemand via Lichess op het startscherm.
+Saisir mon pseudo	Mijn naam invoeren
+Changer de pseudo	Naam wijzigen
+À suivre sur chess.com	Verder op chess.com
+Pseudo chess.com	Chess.com-naam
+Votre pseudo public, sans mot de passe.	Uw openbare naam, zonder wachtwoord.
+Ce pseudo n'est pas valide	Deze naam is ongeldig
+Leçons	Lessen
+{0} sur {1}	{0} van {1}
+leçon terminée	les voltooid
+leçons terminées	lessen voltooid
+Exercices de Lichess	Lichess-oefeningen
+À retenir	Onthouden
+À vous	Uw beurt
+Les Blancs jouent	Wit speelt
+Les Noirs jouent	Zwart speelt
+Bravo !	Bravo!
+Pas tout à fait	Niet helemaal
+Ce n'est pas l'idée de la leçon. Réessayez, ou demandez un indice.	Dat is niet het idee van de les. Probeer opnieuw of vraag een hint.
+Très bien. Continuez !	Heel goed. Ga door!
+Trouvez le coup sur l'échiquier.	Vind de zet op het bord.
+Terminer la leçon	Les afronden
+Montrer le coup	Zet tonen
+Il reste un exercice à réussir	Er is nog één oefening over
+Leçon terminée. C'était la dernière !	Les voltooid. Dat was de laatste!
+Leçon terminée	Les voltooid
+Leçon suivante : {0}.	Volgende les: {0}.
+Sommaire	Overzicht
+{0} positions disponibles hors ligne	{0} stellingen offline beschikbaar
+Niveau {0} sur {1}	Niveau {0} van {1}
+Votre niveau	Uw niveau
+Résolus	Opgelost
+Réussite	Succes
+Record	Record
+Du jour	Van de dag
+Surprise	Verrassing
+Sans limite	Onbeperkt
+Ce thème sur Lichess	Dit thema op Lichess
+Quitter le niveau ?	Niveau verlaten?
+Il faudra recommencer ses cinq problèmes.	U moet de vijf puzzels opnieuw beginnen.
+Problème indisponible	Puzzel niet beschikbaar
+Chargement...	Laden...
+Entraînement de mémoire	Geheugentraining
+Problème {0} sur {1}, difficulté {2}	Puzzel {0} van {1}, moeilijkheid {2}
+Problème Lichess, difficulté {0}	Lichess-puzzel, moeilijkheid {0}
+Problème chess.com, non classé	Chess.com-puzzel, telt niet mee
+Vous avez les Blancs	U hebt wit
+Vous avez les Noirs	U hebt zwart
+Niveau {0}	Niveau {0}
+Récupération du problème sur {0}	Puzzel ophalen van {0}
+A pour réessayer	A om opnieuw te proberen
+Un instant	Een ogenblik
+Voici la solution	Hier is de oplossing
+Variante maîtrisée !	Variant onder de knie!
+Résolu, avec un coup de pouce	Opgelost, met een beetje hulp
+Bravo, problème résolu !	Bravo, puzzel opgelost!
+R pour dérouler les coups	R om de zetten te doorlopen
+A pour recommencer, X pour explorer la suite	A om te herstarten, X om verder te verkennen
+A pour voir votre résultat	A voor uw resultaat
+A pour continuer	A om door te gaan
+Niveau {0}. A pour continuer	Niveau {0}. A om door te gaan
+Ce n'est pas le coup de la variante	Dat is niet de zet van de variant
+Ce n'est pas le bon coup	Dat is niet de juiste zet
+Réessayez, ou X pour un indice	Probeer opnieuw, of X voor een hint
+Jouez la variante de mémoire	Speel de variant uit het hoofd
+Trouvez le meilleur coup	Vind de beste zet
+Bien vu, continuez	Goed gezien, ga door
+Coup {0} sur {1}	Zet {0} van {1}
+Jouez la pièce en bleu, ou X pour voir le coup	Speel het blauwe stuk, of X om de zet te zien
+Recommencer	Herstarten
+Explorer	Verkennen
+Solution	Oplossing
+Et ensuite ? {0}	En daarna? {0}
+Le but du coup : {0}	Het doel van de zet: {0}
+Aucun problème disponible pour ce thème	Geen puzzel beschikbaar voor dit thema
+{0} du premier coup sur 5.	{0} in één keer van de 5.
+problème trouvé	puzzel opgelost
+problèmes trouvés	puzzels opgelost
+Niveau à refaire	Niveau over te doen
+Il en faut 3 pour passer au suivant.	U hebt er 3 nodig om verder te gaan.
+Retour au parcours	Terug naar de route
+Nouveau rang : {0} !	Nieuwe rang: {0}!
+Niveau réussi !	Niveau gehaald!
+Vous gagnez {0}.	U krijgt {0}.
+étoile	ster
+étoiles	sterren
+Niveau suivant	Volgend niveau
+Une recherche est déjà en cours	Er loopt al een zoekopdracht
+Défier un joueur	Speler uitdagen
+Pseudo Lichess, partie amicale 10+0.	Lichess-naam, vriendschappelijk 10+0.
+Défi envoyé à {0}	Uitdaging verzonden naar {0}
+Se déconnecter de Lichess ?	Afmelden bij Lichess?
+Le jeton sera révoqué et effacé de la console.	Het token wordt ingetrokken en van de console gewist.
+Rester connecté	Aangemeld blijven
+Se déconnecter	Afmelden
+Défi de {0}	Uitdaging van {0}
+Cadence : {0}	Speeltempo: {0}
+Refuser	Weigeren
+Accepter	Accepteren
+Jouer en ligne	Online spelen
+Connecté à Lichess : {0}	Aangemeld bij Lichess: {0}
+Avec un compte Lichess gratuit	Met een gratis Lichess-account
+Rapide 10+0	Rapid 10+0
+Classique 30+0	Klassiek 30+0
+Correspondance	Correspondentie
+10 minutes chacun	10 minuten per speler
+30 minutes chacun	30 minuten per speler
+Un jour par coup	Eén dag per zet
+Partie amicale 10+0 par pseudo	Vriendschappelijk 10+0 op naam
+Révoque le jeton enregistré	Trekt het opgeslagen token in
+Recherche d'un adversaire	Tegenstander zoeken
+X pour annuler	X om te annuleren
+Reprendre	Hervatten
+Défis reçus	Ontvangen uitdagingen
+L'ordinateur n'intervient jamais dans vos parties en ligne.	De computer grijpt nooit in tijdens uw onlinepartijen.
+Annuler la recherche	Zoeken annuleren
+Rien pour l'instant	Nog niets
+Connecter votre compte	Uw account verbinden
+Sur un téléphone ou un ordinateur, ouvrez	Open op een telefoon of computer
+Créez un jeton avec la seule permission	Maak een token met alleen de machtiging
+Jouer des parties avec l'API board (board:play)	Partijen spelen met de board-API (board:play)
+Saisissez ce jeton ici	Voer dat token hier in
+Il est enregistré en clair sur la carte SD : ne la prêtez pas sans vous déconnecter	Het staat onversleuteld op de SD-kaart: meld u af voor u de kaart uitleent
+Vérification...	Controleren...
+Saisir le jeton	Token invoeren
+Saisir	Invoeren
+Jeton Lichess	Lichess-token
+Jeton personnel avec la permission board:play.	Persoonlijk token met de machtiging board:play.
+Abandonner ?	Opgeven?
+La partie sera perdue.	De partij gaat verloren.
+Connexion à la partie...	Verbinden met de partij...
+Envoi du coup...	Zet verzenden...
+Au tour de l'adversaire	Tegenstander aan zet
+X pour le bilan complet, A pour revenir au menu	X voor de volledige analyse, A terug naar het menu
+Nulle proposée par l'adversaire, X pour répondre	De tegenstander biedt remise aan, X om te antwoorden
+Nulle proposée avec votre prochain coup	Remise aangeboden met uw volgende zet
+Adversaire déconnecté	Tegenstander weggevallen
+Nulle	Remise
+Accepter la nulle ?	Remise aannemen?
+Votre adversaire propose de partager le point.	Uw tegenstander wil het punt delen.
+La nulle sera proposée avec votre prochain coup	Remise wordt aangeboden met uw volgende zet
+Proposition de nulle retirée	Remiseaanbod ingetrokken
+Elle continue sur Lichess et votre pendule tourne. Vous pourrez la reprendre.	Ze gaat door op Lichess en uw klok loopt. U kunt haar later hervatten.
+Rester	Blijven
+Quitter SwitChess ?	SwitChess afsluiten?
+Vos réglages et votre progression sont enregistrés.	Uw instellingen en voortgang zijn opgeslagen.
+Bilan en direct, menaces	Live-analyse, dreigingen
+À deux	Met z'n tweeën
+Côte à côte	Naast elkaar
+En ligne	Online
+En direct sur Lichess	Live op Lichess
+Tactique, finales, méthode	Tactiek, eindspel, methode
+Ouvertures	Openingen
+Apprendre et explorer	Leren en verkennen
+Tactiques à votre niveau	Tactiek op uw niveau
+Parties et bilan complet	Partijen en analyse
+Apparence	Uiterlijk
+Thèmes et pièces	Thema's en stukken
+Réglages	Instellingen
+Sons et notation	Geluid en notatie
+par lucarchives	door lucarchives
+Niveau tactique	Tactiekniveau
+Série	Reeks
+Bots battus	Bots verslagen
+VOTRE ADVERSAIRE	UW TEGENSTANDER
+Jouer contre {0}	Speel tegen {0}
+Choisir un autre bot	Andere bot kiezen
+Bots	Bots
+Choisissez votre adversaire	Kies uw tegenstander
+bot battu	bot verslagen
+bots battus	bots verslagen
+Attaque	Aanval
+Défense	Verdediging
+Il faut deux Joy-Con ou deux manettes. Sinon, choisissez Tactile	Er zijn twee Joy-Con of twee controllers nodig. Kies anders Touch
+Au tactile, ou chacun son Joy-Con	Met touch, of ieder een Joy-Con
+Plateau fixe	Vast bord
+Rotation automatique	Automatisch draaien
+Le joueur 1 reste en bas	Speler 1 blijft onderaan
+Le plateau se tourne vers le joueur au trait	Het bord draait naar de speler aan zet
+Détachez les Joy-Con et tenez-les de côté, un par joueur : le stick déplace le curseur, le bouton de droite valide, celui du bas annule, celui du haut reprend le coup. Deux manettes complètes conviennent aussi, et le tactile reste actif.	Maak de Joy-Con los en houd ze dwars, één per speler: de stick beweegt de cursor, de rechterknop bevestigt, de onderste annuleert, de bovenste neemt de zet terug. Twee volledige controllers werken ook, en touch blijft actief.
+Posez la console entre vous ou passez-la à chaque coup : touchez une pièce puis sa case, ou faites-la glisser. La manette reste active, commune aux deux joueurs.	Leg de console tussen u in of geef haar na elke zet door: tik op een stuk en dan op het veld, of sleep het. De controller blijft actief voor beide spelers.
+Couleur du joueur 1	Kleur van speler 1
+Commandes	Bediening
+Tactile	Touch
+2 Joy-Con	2 Joy-Con
+Commencer la partie	Partij beginnen
+Enregistrement des réglages impossible	Kan de instellingen niet opslaan
+Combinez librement thème, plateau et pièces	Combineer thema, bord en stukken vrij
+Skin de la carte SD	Skin van de SD-kaart
+{0} dans switch/ChessSkins	{0} in switch/ChessSkins
+skin	skin
+skins	skins
+Aucun	Geen
+Thème de l'interface	Thema van de interface
+Plateau	Bord
+Pièces	Stukken
+Appliquer	Toepassen
+Ajoutez un skin dans switch/ChessSkins sur la carte SD	Zet een skin in switch/ChessSkins op de SD-kaart
+Skin incomplet : {0}, {1}	Skin onvolledig: {0}, {1}
+fichier absent	bestand ontbreekt
+fichiers absents	bestanden ontbreken
+invalide	ongeldig
+invalides	ongeldig
+Langue	Taal
+Choisissez la langue de l'application	Kies de taal van de app
+Langue de la console	Taal van de console
+Automatique	Automatisch
+Langue, affichage, sons et notation	Taal, weergave, geluid en notatie
+Suit la langue de la console	Volgt de taal van de console
+Choisie dans l'application	Gekozen in de app
+Ouvrir	Openen
+Thèmes, plateaux et pièces	Thema's, borden en stukken
+Sons	Geluid
+Activés	Aan
+Coupés	Uit
+Coups, prises, échecs et fin de partie	Zetten, slaan, schaak en einde partij
+Notation des coups	Zetnotatie
+Locale ({0})	Lokaal ({0})
+Internationale ({0})	Internationaal ({0})
+Exemple : {0}	Voorbeeld: {0}
+Coordonnées sur le plateau	Coördinaten op het bord
+Affichées	Zichtbaar
+Masquées	Verborgen
+Lettres et chiffres dans les cases	Letters en cijfers in de velden
+Affichés	Zichtbaar
+Masqués	Verborgen
+Points sur les cases où la pièce peut aller	Punten op de velden waar het stuk heen kan
+SwitChess 2.0, par lucarchives	SwitChess 2.0, door lucarchives
+Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Gebaseerd op Chess NX van DanyBOMB (MIT). Analyse en Meester-bots: Stockfish 11 (GPLv3). Stukken: naar Green Chess (CC BY-SA 3.0).
+Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Vrije software onder de GPLv3-licentie. Onofficieel project, niet verbonden met Nintendo, Chess.com of Lichess.
+Modifier	Wijzigen
+Apprendre pas à pas	Stap voor stap leren
+S'entraîner de mémoire	Uit het hoofd oefenen
+Chaque leçon explique tous les coups, le plan et le piège à éviter	Elke les legt alle zetten, het plan en de valkuil uit
+Avec les Blancs	Met wit
+Avec les Noirs	Met zwart
+Explorateur libre	Vrije verkenner
+Jouez les coups de votre choix : l'application vous dit le nom de l'ouverture et les réponses connues ({0} variantes)	Speel de zetten die u wilt: de app noemt de opening en de bekende antwoorden ({0} varianten)
+Explorateur	Verkenner
+Vous jouez les Blancs	U speelt met wit
+Vous jouez les Noirs	U speelt met zwart
+Introduction	Inleiding
+L'idée	Het idee
+Appuyez sur A pour jouer le premier coup. Chaque coup sera expliqué.	Druk op A voor de eerste zet. Elke zet wordt uitgelegd.
+Votre coup	Uw zet
+L'adversaire	De tegenstander
+Et ensuite ?	En daarna?
+Piège à éviter	Te vermijden valkuil
+À vous : jouez-la de mémoire	Uw beurt: speel haar uit het hoofd
+Coup suivant	Volgende zet
+Explorer d'ici	Vanaf hier verkennen
+S'entraîner	Oefenen
+Fin des coups connus : à vous d'inventer la suite	Einde van de bekende zetten: nu bent u aan de beurt
+{0}. Le nombre à droite : ses variantes	{0}. Rechts: het aantal varianten
+réponse connue	bekend antwoord
+réponses connues	bekende antwoorden
+Vers d'autres variantes	Naar andere varianten
+variante	variant
+variantes	varianten
+Aucun coup connu à partir d'ici	Geen bekende zet vanaf hier
+Liste	Lijst
+Départ	Begin
+En ligne, sans compte. Atteignez l'objectif contre Stockfish	Online, zonder account. Bereik het doel tegen Stockfish
+réussi	geslaagd
+réussis	geslaagd
+Série terminée !	Serie voltooid!
+Chargement des exercices...	Oefeningen laden...
+Objectif	Doel
+Objectif atteint !	Doel bereikt!
+Objectif manqué. Réessayez !	Doel gemist. Probeer opnieuw!
+Stockfish réfléchit...	Stockfish denkt na...
+{0}, coup {1} sur {2}	{0}, zet {1} van {2}
+Exercice suivant	Volgende oefening
+Terminer	Afronden
+Masquer l'aide	Hulp verbergen
+Aide	Hulp
+Création du dossier ChessSkins impossible : {0}	Kan de map ChessSkins niet aanmaken: {0}
+Création du dossier de réglages impossible : {0}	Kan de instellingenmap niet aanmaken: {0}
+Lecture du dossier ChessSkins impossible : {0}	Kan de map ChessSkins niet lezen: {0}
+Ce skin n'existe plus.	Deze skin bestaat niet meer.
+Ce skin ne contient aucun fichier utilisable.	Deze skin bevat geen bruikbaar bestand.
+Choix de skin illisible : skin par défaut.	Skinkeuze onleesbaar: standaardskin.
+Le nom du dossier de ce skin est trop long.	De mapnaam van deze skin is te lang.
+Enregistrement du skin impossible.	Kan de skin niet opslaan.
+Clair	Licht
+Noyer	Notenhout
+Océan	Oceaan
+Améthyste	Amethist
+Graphite	Grafiet
+Minuit	Nacht
+Braise	Gloed
+Du thème	Van het thema
+Marbre	Marmer
+Feutre	Vilt
+Acier	Staal
+Nuit étoilée	Sterrennacht
+Tournoi	Toernooi
+Glacier	Gletsjer
+Corail	Koraal
+Lavande	Lavendel
+Sable	Zand
+Encre	Inkt
+Classique	Klassiek
+Or et acier	Goud en staal
+Cristal	Kristal
+Néon	Neon
+Bonbon	Snoep
+Pixel	Pixel
+Minimal	Minimaal
+Jetons	Fiches
+Les coups s'afficheront ici	De zetten verschijnen hier
+Échec et mat, les Blancs gagnent	Schaakmat, wit wint
+Échec et mat, les Noirs gagnent	Schaakmat, zwart wint
+Pat, partie nulle	Pat, remise
+Nulle, matériel insuffisant	Remise, onvoldoende materiaal
+Nulle, règle des 50 coups	Remise, 50-zettenregel
+Nulle, triple répétition	Remise, drievoudige herhaling
+Débutant	Beginner
+Amateur	Amateur
+Joueur de club	Clubspeler
+Confirmé	Gevorderd
+Expert	Expert
+Maître	Meester
+Débutants	Beginners
+Amateurs	Amateurs
+Club	Club
+Confirmés	Gevorderden
+Experts	Experts
+Maîtres	Meesters
+Le petit nouveau	De nieuwkomer
+Il vient d'apprendre les règles. Il avance ce qui lui plaît et oublie souvent ses pièces.	Hij heeft net de regels geleerd. Hij speelt wat hij leuk vindt en vergeet vaak zijn stukken.
+Salut ! Le cheval, il saute, c'est ça ?	Hoi! Het paardje springt, toch?
+Oh, je peux prendre ça !	O, dat mag ik slaan!
+Échec ! C'est bien, non ?	Schaak! Dat is goed, toch?
+J'ai gagné ? Pour de vrai ?	Heb ik gewonnen? Echt waar?
+Bravo ! Tu m'apprends ?	Goed gedaan! Leer je het mij?
+La dame pressée	De gehaaste dame
+Elle sort sa dame dès les premiers coups et la promène partout. Attaquez-la en développant vos pièces.	Ze brengt haar dame in de eerste zetten naar buiten en laat haar overal rondlopen. Val haar aan terwijl u ontwikkelt.
+Ma dame a très envie de sortir.	Mijn dame wil zo graag naar buiten.
+Ma dame adore ça !	Mijn dame vindt dit heerlijk!
+La reine te salue !	De koningin groet je!
+Tu vois, une dame suffit !	Zie je, één dame is genoeg!
+Ma dame s'est encore perdue...	Mijn dame is weer verdwaald...
+Le gourmand	De veelvraat
+Il prend tout ce qui se présente, sans se demander pourquoi. Tendez-lui des pièges.	Hij slaat alles wat langskomt zonder te vragen waarom. Zet vallen voor hem.
+J'ai une de ces faims...	Ik heb zo'n honger...
+Miam ! Un de plus.	Mjam! Nog eentje.
+Échec, et je passe à table.	Schaak, en aan tafel.
+Je n'en ai laissé aucune miette.	Geen kruimel overgelaten.
+J'ai eu les yeux plus gros que le ventre.	Mijn ogen waren groter dan mijn maag.
+La vague de pions	De pionnengolf
+Elle lance ses pions à l'assaut et laisse des trous derrière elle. Contre-attaquez au centre.	Ze gooit haar pionnen naar voren en laat gaten achter. Sla terug in het centrum.
+En avant, les petits pions !	Vooruit, kleine pionnen!
+Un pion de moins sur ma route.	Eén pion minder in de weg.
+Les pions poussent ton roi !	De pionnen duwen je koning!
+La vague a tout emporté !	De golf heeft alles meegesleurd!
+Mes pions étaient un peu seuls.	Mijn pionnen waren wat eenzaam.
+Le prudent	De voorzichtige
+Il se barricade, roque vite et attend vos erreurs. Prenez de l'espace sans vous précipiter.	Hij verschanst zich, rokeert snel en wacht op uw fouten. Win ruimte zonder haast.
+Doucement. J'installe mes défenses.	Rustig aan. Ik bouw mijn verdediging op.
+Celui-là, je peux le prendre sans risque.	Die kan ik zonder risico slaan.
+Échec. Prudemment.	Schaak. Voorzichtig.
+La patience paie toujours.	Geduld wordt altijd beloond.
+Mon mur avait donc une brèche.	Mijn muur had dus een gat.
+Le coup du berger	Het herdersmat
+Elle rêve de mater en quatre coups. Défendez f7, et son attaque s'éteint.	Ze droomt van mat in vier zetten. Verdedig f7 en haar aanval dooft uit.
+Quatre coups, je n'en demande pas plus.	Vier zetten, meer vraag ik niet.
+Ton roi se sent seul ?	Voelt je koning zich alleen?
+Échec ! Ça sent le mat.	Schaak! Het ruikt naar mat.
+Le berger a encore frappé !	De herder slaat weer toe!
+Bon, il fallait un cinquième coup.	Goed, ik had een vijfde zet nodig.
+Le simplificateur	De vereenvoudiger
+Il échange tout pour arriver en finale. Gardez vos pièces pour compliquer la partie.	Hij ruilt alles om het eindspel te bereiken. Houd uw stukken om het hem lastig te maken.
+Et si on simplifiait tout ça ?	Zullen we dit vereenvoudigen?
+Un échange, et on y voit plus clair.	Eén ruil en alles wordt duidelijker.
+Échec. On échange ?	Schaak. Zullen we ruilen?
+Une finale simple et propre.	Een simpel en schoon eindspel.
+Trop de pièces pour moi.	Te veel stukken voor mij.
+La cavalière	De amazone
+Ses cavaliers sont ses pièces préférées : attention aux fourchettes. Ouvrez la position pour vos fous.	Paarden zijn haar favoriete stukken: pas op voor vorken. Open de stelling voor uw lopers.
+Mes cavaliers sont sellés.	Mijn paarden zijn gezadeld.
+Belle prise, au galop !	Mooie vangst, in galop!
+Échec ! Regarde bien la fourchette.	Schaak! Kijk goed naar de vork.
+Rien n'arrête un bon cavalier.	Niets stopt een goed paard.
+Désarçonnée...	Uit het zadel gelicht...
+Le gambiteur	De gambietspeler
+Il offre un pion pour prendre l'initiative. Acceptez, rendez-le au bon moment et restez solide.	Hij biedt een pion aan voor het initiatief. Neem aan, geef hem op tijd terug en blijf solide.
+Un pion ? Je te l'offre.	Een pion? Ik trakteer.
+Voilà mon pion remboursé.	Zo, mijn pion is terugbetaald.
+Échec ! L'initiative a un prix.	Schaak! Initiatief heeft een prijs.
+Un pion bien investi !	Een goed belegde pion!
+J'ai trop donné.	Ik heb te veel gegeven.
+La stratège	De strateeg
+Système de Londres, cases fortes, petits avantages : elle joue lentement mais ne lâche rien.	Londensysteem, sterke velden, kleine voordelen: ze speelt langzaam maar laat nooit los.
+Un bon plan vaut mieux qu'une menace.	Een goed plan is beter dan een dreiging.
+Un petit avantage de plus.	Weer een klein voordeel.
+Échec, pour améliorer ma position.	Schaak, om mijn stelling te verbeteren.
+Les petits avantages s'additionnent.	Kleine voordelen tellen op.
+Ton plan était meilleur.	Jouw plan was beter.
+L'attaquant	De aanvaller
+Roques opposés, pions lancés, sacrifices : tout pour atteindre votre roi. Échangez les dames si possible.	Tegengestelde rokades, pionnenstormen, offers: alles om uw koning te bereiken. Ruil de dames als het kan.
+Ton roi ferait mieux de courir.	Je koning kan maar beter rennen.
+La brèche s'ouvre !	De bres gaat open!
+Échec ! Et ce n'est que le début.	Schaak! En dit is nog maar het begin.
+L'attaque était trop belle.	De aanval was te mooi.
+Mon feu s'est éteint.	Mijn vuur is gedoofd.
+La contre-attaque	De countertster
+Elle vous laisse le centre, puis le démolit. Ne vous étendez pas trop.	Ze geeft u het centrum en sloopt het daarna. Ruk niet te ver op.
+Prends le centre, je t'en prie.	Neem het centrum, ga je gang.
+Ton centre s'effrite.	Je centrum brokkelt af.
+Échec, au bon moment.	Schaak, precies op tijd.
+Tu avançais trop vite.	Je bent te snel opgerukt.
+Ton centre a tenu. Respect.	Je centrum hield stand. Respect.
+La muraille	De muur
+Française, Caro-Kann, structures en béton. Il faut un vrai plan pour le faire céder.	Frans, Caro-Kann, betonnen structuren. Alleen een echt plan krijgt hem klein.
+Tu peux frapper. Le mur est épais.	Sla maar toe. De muur is dik.
+Une pierre de plus.	Nog een steen.
+Échec. Mur contre mur.	Schaak. Muur tegen muur.
+La muraille tient encore.	De muur staat nog.
+Une fissure, enfin. Bien joué.	Een scheur, eindelijk. Goed gespeeld.
+La reine des finales	De eindspelkoningin
+Elle échange les dames et gagne avec un pion de plus. Gagnez avant la finale.	Ze ruilt de dames en wint met een pluspion. Win voor het eindspel.
+Rendez-vous en finale.	Tot in het eindspel.
+Chaque pion comptera.	Elke pion zal tellen.
+Échec. Ton roi s'éloigne du centre.	Schaak. Je koning verlaat het centrum.
+Un pion d'avance, c'est tout.	Eén pion meer, dat is alles.
+Finale parfaite de ta part.	Een perfect eindspel van jou.
+Le tacticien	De tacticus
+Il calcule vite et loin. Une pièce mal protégée lui suffit pour gagner.	Hij rekent snel en ver. Eén slecht gedekt stuk is genoeg om te winnen.
+Une pièce sans défense, et c'est fini.	Eén los stuk en het is voorbij.
+Je l'avais vu venir.	Ik zag het aankomen.
+Échec. La suite est forcée.	Schaak. De rest is gedwongen.
+Tout était calculé.	Alles was berekend.
+Tu as vu plus loin que moi.	Je zag verder dan ik.
+L'universelle	De allrounder
+À l'aise partout, sans faiblesse évidente. Il faudra la surpasser à chaque phase.	Overal thuis, zonder zichtbare zwakte. U moet haar in elke fase overtreffen.
+Montre-moi ton meilleur jeu.	Laat me je beste schaak zien.
+C'était le coup juste.	Dat was de juiste zet.
+Échec.	Schaak.
+Une belle partie, merci.	Een mooie partij, dank je.
+Remarquable. Tu l'as méritée.	Opmerkelijk. Je hebt het verdiend.
+Le rouleau compresseur	De stoomwals
+Il gagne les positions égales en jouant sans relâche. Restez actif jusqu'au bout.	Hij wint gelijke stellingen door nooit te verslappen. Blijf actief tot het eind.
+On a tout notre temps.	We hebben alle tijd van de wereld.
+Je prends, et je continue.	Ik sla, en ik ga door.
+Échec. Encore un effort.	Schaak. Nog een inspanning.
+À la longue, tout cède.	Op den duur geeft alles mee.
+Tu n'as rien lâché. Bravo.	Je hebt niets losgelaten. Bravo.
+La déesse des échecs	De schaakgodin
+La muse du jeu : Stockfish à pleine puissance. Aucun humain ne l'a encore battue.	De muze van het spel: Stockfish op volle kracht. Geen mens heeft haar ooit verslagen.
+Les mortels commencent, je termine.	Stervelingen beginnen, ik maak het af.
+Un tribut acceptable.	Een aanvaardbaar eerbetoon.
+Échec, mortel.	Schaak, sterveling.
+Tel était ton destin.	Dit was je lot.
+Tu mérites ta place sur l'Olympe.	Je verdient je plek op de Olympus.
+Les bases	De basis
+La valeur des pièces	De waarde van de stukken
+Facile	Makkelijk
+Savoir ce que l'on gagne et ce que l'on perd	Weten wat je wint en wat je verliest
+Chaque pièce a une valeur : pion 1, cavalier 3, fou 3, tour 5, dame 9. Le roi n'a pas de prix : le perdre, c'est perdre la partie.	Elk stuk heeft een waarde: pion 1, paard 3, loper 3, toren 5, dame 9. De koning is onbetaalbaar: wie hem verliest, verliest de partij.
+Votre cavalier attaque deux choses à la fois. Prenez celle qui vaut le plus.	Uw paard valt twee dingen tegelijk aan. Sla wat het meest waard is.
+Une tour vaut 5, un pion 1 : le choix est vite fait.	Een toren is 5 waard, een pion 1: de keuze is makkelijk.
+Une pièce protégée peut coûter cher. Ici le pion d5 est défendu par le pion e6. Trouvez plutôt la pièce que personne ne défend.	Een gedekt stuk kan duur zijn. Hier is de pion op d5 gedekt door de pion op e6. Zoek liever het stuk dat niemand dekt.
+Prendre en d5 aurait donné une dame pour un pion. Le cavalier, lui, était gratuit.	Slaan op d5 had een dame voor een pion gekost. Het paard was juist gratis.
+Avant chaque prise, comptez : qu'est-ce que je prends, qu'est-ce qu'on me reprend ? Donner un cavalier (3) pour une tour (5) est une bonne affaire : on dit qu'on gagne la qualité.	Tel voor elke slag: wat sla ik, wat wordt er teruggeslagen? Een paard (3) geven voor een toren (5) is een goede zaak: dat heet de kwaliteit winnen.
+Échec, mat et pat	Schaak, mat en pat
+Gagner, et ne pas laisser filer la victoire	Winnen, en de winst niet laten glippen
+Un roi attaqué est en échec. Il y a trois réponses : fuir, bloquer, ou prendre la pièce qui attaque. Ici la tour e8 donne échec : le fou peut bloquer en e3.	Een aangevallen koning staat schaak. Er zijn drie antwoorden: vluchten, ertussen zetten of de aanvaller slaan. Hier geeft de toren op e8 schaak: de loper kan ertussen op e3.
+Le cavalier donne échec. On ne peut jamais bloquer un cavalier, mais on peut le prendre.	Het paard geeft schaak. Tegen een paard kunt u nooit iets ertussen zetten, maar u kunt het slaan.
+Prendre la pièce qui donne échec est souvent la meilleure réponse.	Het stuk slaan dat schaak geeft is vaak het beste antwoord.
+Si aucune des trois réponses n'est possible, c'est échec et mat. Trouvez le mat en un coup.	Is geen van de drie antwoorden mogelijk, dan is het schaakmat. Vind het mat in één zet.
+Le roi est enfermé par ses propres pions : mat !	De koning is opgesloten door zijn eigen pionnen: mat!
+Attention au pat : les Noirs sont au trait, ne sont pas en échec et n'ont aucun coup. La partie est nulle, malgré la dame d'avance !	Pas op voor pat: zwart is aan zet, staat niet schaak en kan niets spelen. De partij is remise, ondanks de extra dame!
+À vous : matez en un coup, sans faire pat.	Uw beurt: geef mat in één zet, zonder pat.
+Quand le roi adverse n'a presque plus de cases, donnez échec ou laissez-lui un coup.	Heeft de vijandelijke koning bijna geen velden meer, geef dan schaak of laat hem een zet.
+Les coups spéciaux	Bijzondere zetten
+Roque, prise en passant et promotion	Rokade, en passant en promotie
+Le roque met le roi à l'abri et sort la tour, en un seul coup. Le roi avance de deux cases vers la tour. Roquez du petit côté.	De rokade brengt de koning in veiligheid en de toren in het spel, in één zet. De koning gaat twee velden naar de toren. Rokeer kort.
+Impossible si le roi ou la tour a déjà bougé, si le roi est en échec, ou s'il traverse une case attaquée.	Niet toegestaan als koning of toren al heeft bewogen, als de koning schaak staat of over een aangevallen veld gaat.
+Le pion noir vient d'avancer de deux cases, de d7 à d5, juste à côté du vôtre. Vous pouvez le prendre comme s'il n'avait avancé que d'une case.	De zwarte pion is net twee velden opgerukt, van d7 naar d5, vlak naast de uwe. U mag hem slaan alsof hij maar één veld was opgerukt.
+C'est la prise en passant. Elle n'est permise qu'au coup qui suit.	Dat is en passant slaan. Het mag alleen op de zet direct daarna.
+Un pion qui atteint la dernière rangée se transforme. Presque toujours, on choisit la dame.	Een pion die de laatste rij bereikt, promoveert. Bijna altijd kiest u een dame.
+On peut très bien avoir deux dames.	U kunt prima twee dames hebben.
+Presque toujours... Ici, une autre pièce gagne la dame noire. Laquelle ?	Bijna altijd... Hier wint een ander stuk de zwarte dame. Welk?
+Le nouveau cavalier donne échec au roi et attaque la dame en même temps.	Het nieuwe paard geeft schaak en valt tegelijk de dame aan.
+Bien débuter une partie	Een partij goed beginnen
+Les trois buts de l'ouverture	De drie doelen van de opening
+Premier but : le centre. Depuis e4, d4, e5 et d5, les pièces contrôlent tout l'échiquier. Avancez le pion du roi de deux cases.	Eerste doel: het centrum. Vanaf e4, d4, e5 en d5 beheersen de stukken het hele bord. Speel de koningspion twee velden vooruit.
+Le pion prend le centre et ouvre le chemin au fou et à la dame.	De pion neemt het centrum en opent de weg voor de loper en de dame.
+Deuxième but : sortir les pièces. Développez un cavalier en attaquant le pion e5.	Tweede doel: de stukken ontwikkelen. Ontwikkel een paard dat de pion op e5 aanvalt.
+Un coup qui développe et menace en même temps : l'idéal.	Een zet die ontwikkelt en tegelijk dreigt: ideaal.
+Continuez : placez le fou sur la diagonale qui vise f7, le point faible des Noirs.	Ga door: zet de loper op de diagonaal naar f7, het zwakke punt van zwart.
+Seul le roi noir défend f7.	Alleen de zwarte koning verdedigt f7.
+Troisième but : mettre le roi à l'abri en roquant tôt. Et trois pièges à éviter : jouer deux fois la même pièce sans raison, sortir la dame trop tôt, avancer trop de pions.	Derde doel: de koning in veiligheid brengen met een vroege rokade. En drie valkuilen: hetzelfde stuk zonder reden twee keer spelen, de dame te vroeg naar buiten, te veel pionzetten.
+Tactique	Tactiek
+La fourchette	De vork
+Une pièce, deux cibles	Eén stuk, twee doelen
+Une fourchette attaque deux cibles à la fois : l'adversaire ne peut en sauver qu'une. Le cavalier en est le spécialiste. Trouvez l'échec qui attaque aussi la tour.	Een vork valt twee doelen tegelijk aan: de tegenstander kan er maar één redden. Het paard is de specialist. Vind het schaak dat ook de toren aanvalt.
+Le roi doit bouger, et la tour tombe.	De koning moet weg, en de toren valt.
+Même un pion peut le faire ! Attaquez les deux cavaliers en un coup.	Zelfs een pion kan het! Val met één zet beide paarden aan.
+Un pion qui gagne une pièce : la fourchette la plus rentable.	Een pion die een stuk wint: de voordeligste vork.
+La dame attaque dans toutes les directions. Cherchez les pièces sans défense, puis la case qui les vise toutes les deux.	De dame valt in alle richtingen aan. Zoek de ongedekte stukken en dan het veld dat beide raakt.
+Les pièces non défendues sont les cibles des fourchettes. Comptez-les à chaque coup.	Ongedekte stukken zijn het doelwit van vorken. Tel ze bij elke zet.
+Le clouage	De penning
+Immobiliser une pièce	Een stuk vastzetten
+Le cavalier c6 est cloué : s'il bougeait, son roi serait en échec. Il ne défend donc plus vraiment, et ne peut pas s'enfuir.	Het paard op c6 is gepend: als het beweegt, staat zijn koning schaak. Het verdedigt dus niet echt meer en kan niet weg.
+Clouez la dame sur son roi. Votre fou sera protégé.	Pen de dame tegen haar koning. Uw loper wordt gedekt.
+La dame ne peut pas quitter la diagonale : elle est perdue.	De dame kan de diagonaal niet verlaten: ze is verloren.
+Une pièce clouée ne peut pas fuir : attaquez-la une deuxième fois, de préférence avec un pion.	Een gepend stuk kan niet vluchten: val het nog eens aan, liefst met een pion.
+Clouer, puis attaquer la pièce clouée : la méthode à retenir.	Pennen, dan het gepende stuk aanvallen: de methode om te onthouden.
+L'enfilade	De röntgenaanval
+Moyen	Gemiddeld
+Le clouage à l'envers	De omgekeerde penning
+Dans une enfilade, la pièce la plus précieuse est devant. Elle doit bouger, et celle de derrière tombe. Donnez échec avec la tour.	Bij deze aanval staat het waardevolste stuk vooraan. Het moet opzij, en het stuk erachter valt. Geef schaak met de toren.
+Roi et dame sur la même rangée : pensez à l'enfilade.	Koning en dame op dezelfde rij: denk aan de röntgenaanval.
+Même idée en diagonale. Le roi et la tour sont alignés.	Hetzelfde idee op een diagonaal. De koning en de toren staan op één lijn.
+Regardez toujours les pièces alignées : rangées, colonnes et diagonales.	Kijk altijd naar stukken op één lijn: rijen, lijnen en diagonalen.
+L'attaque à la découverte	De aftrekaanval
+Deux menaces en un seul coup	Twee dreigingen in één zet
+Le cavalier cache la tour e1. S'il part, elle donne échec ! Il peut donc aller où il veut : choisissez la case qui attaque la dame.	Het paard verbergt de toren op e1. Gaat het weg, dan geeft de toren schaak! Het mag dus overal heen: kies het veld dat de dame aanvalt.
+Le roi doit répondre à l'échec : la dame est perdue.	De koning moet op het schaak antwoorden: de dame is verloren.
+Encore plus fort : l'échec double, donné par deux pièces à la fois. Seul le roi peut répondre. Commencez par sacrifier la dame !	Nog sterker: het dubbelschaak, door twee stukken tegelijk. Alleen de koning kan antwoorden. Begin met een dameoffer!
+Une victoire célèbre de Réti contre Tartakover, à Vienne en 1910.	Een beroemde winst van Réti tegen Tartakower, Wenen 1910.
+Les mats	Matbeelden
+Le mat du couloir	Mat achter de paaltjes
+Le roi prisonnier de ses pions	De koning gevangen door zijn pionnen
+Un roi derrière ses trois pions n'a pas de sortie vers le haut. Une tour ou une dame sur la dernière rangée suffit. Ici, la tour a8 défend : forcez le passage.	Een koning achter zijn drie pionnen heeft geen uitweg naar boven. Een toren of dame op de laatste rij is genoeg. Hier verdedigt de toren op a8: forceer de doorgang.
+La dame dévie la tour, et la dernière rangée s'ouvre.	De dame lokt de toren weg, en de laatste rij gaat open.
+À votre tour d'être prudent : la tour noire menace d'arriver en d1. Donnez de l'air à votre roi en avançant le pion h d'une case.	Nu moet u voorzichtig zijn: de zwarte toren dreigt naar d1 te gaan. Geef uw koning lucht en speel de h-pion één veld op.
+Le roi a maintenant une case de fuite en h2. Ce petit coup évite bien des défaites.	De koning heeft nu een vluchtveld op h2. Dit zetje voorkomt veel nederlagen.
+Le mat à l'étouffée	Stikmat
+Le cavalier contre un roi bloqué	Het paard tegen een ingesloten koning
+Le roi noir est entouré de ses propres pièces. Seul un cavalier peut l'atteindre. Obligez la tour à lui prendre sa dernière case.	De zwarte koning is omringd door zijn eigen stukken. Alleen een paard kan hem bereiken. Dwing de toren hem zijn laatste veld te ontnemen.
+La dame est protégée par le cavalier : le roi ne peut pas la prendre.	De dame is gedekt door het paard: de koning kan haar niet slaan.
+La manœuvre complète, à connaître par cœur : échec, échec double, sacrifice, mat.	De hele manoeuvre, om uit het hoofd te kennen: schaak, dubbelschaak, offer, mat.
+On l'appelle aussi le mat de Philidor.	Dit heet ook het mat van Philidor.
+Les deux tours	De twee torens
+Le mat de l'escalier	Het trapmat
+Deux tours matent sans l'aide du roi : l'une barre une rangée, l'autre donne échec sur la suivante, comme on monte un escalier. Faites monter la tour a.	Twee torens geven mat zonder hulp van de koning: de ene snijdt een rij af, de andere geeft schaak op de volgende, als op een trap. Speel de a-toren omhoog.
+Si le roi s'approche d'une tour, éloignez-la de l'autre côté sur la même rangée.	Komt de koning dicht bij een toren, zet die dan op dezelfde rij naar de andere kant.
+Terminez : la tour h7 tient déjà la septième rangée.	Maak het af: de toren op h7 beheerst al de zevende rij.
+Mat ! Cette technique marche aussi avec une dame et une tour.	Mat! Deze techniek werkt ook met een dame en een toren.
+Dame et roi contre roi	Dame en koning tegen koning
+Le mat à savoir faire les yeux fermés	Het mat dat u met gesloten ogen moet kennen
+Placez la dame à un saut de cavalier du roi adverse : elle réduit sa cage sans jamais donner échec. Puis suivez-le quand il recule.	Zet de dame op een paardensprong van de vijandelijke koning: ze verkleint zijn kooi zonder schaak te geven. Volg hem als hij teruggaat.
+Une fois le roi au bord, approchez votre propre roi. Quand ils sont face à face, la dame mate. À vous.	Staat de koning aan de rand, breng dan uw koning dichterbij. Staan ze tegenover elkaar, dan geeft de dame mat. Uw beurt.
+Votre roi garde les trois cases de la fuite.	Uw koning bewaakt de drie vluchtvelden.
+Dans le coin, le pat guette : la dame en c7 ferait partie nulle. Trouvez le vrai mat.	In de hoek loert pat: de dame op c7 zou remise zijn. Vind het echte mat.
+Avant de jouer, vérifiez toujours : si je ne donne pas échec, a-t-il encore un coup ?	Controleer altijd voor u speelt: als ik geen schaak geef, heeft hij dan nog een zet?
+Stratégie	Strategie
+Les colonnes ouvertes	Open lijnen
+Donner des routes à vos tours	Geef uw torens wegen
+Une colonne sans pion est ouverte : c'est la route des tours. Occupez la colonne d avec la tour f.	Een lijn zonder pionnen is open: de weg van de torens. Bezet de d-lijn met de f-toren.
+Le premier arrivé la contrôle. Ensuite, on peut y doubler les tours.	Wie er het eerst is, beheerst haar. Daarna kunt u er de torens verdubbelen.
+Le but de la colonne ouverte : entrer dans le camp adverse. Installez la tour sur la septième rangée.	Het doel van de open lijn: het vijandelijke kamp binnendringen. Zet de toren op de zevende rij.
+En septième, la tour attaque les pions restés sur leur case et enferme le roi.	Op de zevende rij valt de toren de pionnen aan die nog thuis staan en sluit hij de koning op.
+Les avant-postes	Voorposten
+Une case à soi chez l'adversaire	Een eigen veld bij de tegenstander
+Un avant-poste est une case qu'aucun pion adverse ne peut plus attaquer, et qu'un de vos pions soutient. En d5, il n'y a plus de pion noir en c ou en e pour chasser votre pièce.	Een voorpost is een veld dat geen vijandelijke pion nog kan aanvallen en dat een eigen pion steunt. Tegen d5 staat er op c en e geen zwarte pion meer om uw stuk te verjagen.
+Installez-y votre cavalier.	Zet uw paard daar neer.
+Un cavalier au centre, soutenu et impossible à chasser, gêne l'adversaire pendant toute la partie.	Een paard in het centrum, gesteund en niet te verjagen, hindert de tegenstander de hele partij.
+La structure de pions	De pionnenstructuur
+Difficile	Moeilijk
+Les pions ne reculent jamais	Pionnen gaan nooit achteruit
+Le pion d4 est isolé : aucun pion voisin ne peut le défendre. Les pions g2 et g3 sont doublés : ils se gênent. Ce sont des cibles durables.	De pion op d4 is geïsoleerd: geen buurpion kan hem dekken. De pionnen op g2 en g3 zijn verdubbeld: ze zitten elkaar in de weg. Dat zijn blijvende doelwitten.
+Le pion d5 est passé : plus aucun pion adverse ne peut l'arrêter. Un pion passé doit avancer, soutenu par ses pièces.	De pion op d5 is een vrijpion: geen vijandelijke pion kan hem nog stoppen. Een vrijpion moet oprukken, gesteund door zijn stukken.
+Trois pions contre trois, et pourtant les Blancs gagnent en créant un pion passé. Sacrifiez d'abord celui du milieu !	Drie pionnen tegen drie, en toch wint wit door een vrijpion te maken. Offer eerst de middelste!
+Deux pions donnés, un pion passé que personne ne rattrape : c'est la percée.	Twee pionnen gegeven, een vrijpion die niemand inhaalt: dat is de doorbraak.
+Bon et mauvais fou	Goede en slechte loper
+Des pions qui aident ou qui gênent	Pionnen die helpen of hinderen
+Le fou noir et ses pions sont tous sur des cases claires : il est enfermé, c'est un mauvais fou. Vos pions sont sur des cases foncées : votre fou circule librement.	De zwarte loper en zijn pionnen staan allemaal op lichte velden: hij is opgesloten, een slechte loper. Uw pionnen staan op donkere velden: uw loper beweegt vrij.
+La règle : placez vos pions sur la couleur opposée à celle de votre fou. Soutenez e5 en avançant le pion f sur une case foncée.	De regel: zet uw pionnen op de andere kleur dan uw loper. Steun e5 door de f-pion naar een donker veld te spelen.
+Le fou d3 garde toutes ses diagonales, et la chaîne de pions tient bon.	De loper op d3 houdt al zijn diagonalen, en de pionnenketen is stevig.
+Finales	Eindspelen
+La règle du carré	De regel van het vierkant
+Le roi rattrape-t-il le pion ?	Haalt de koning de pion in?
+Tracez un carré du pion jusqu'à la dernière rangée. Si le roi adverse peut y entrer à son tour, il rattrape le pion. Ici c'est à vous : courez !	Teken een vierkant van de pion tot de laatste rij. Kan de vijandelijke koning er op zijn beurt in stappen, dan haalt hij de pion in. Hier bent u aan zet: ren!
+Le carré rétrécit à chaque pas du pion : le roi arrive trop tard.	Het vierkant krimpt met elke stap van de pion: de koning komt te laat.
+Même position, mais ce sont les Noirs qui jouent. Entrez dans le carré avec le roi.	Dezelfde stelling, maar zwart is aan zet. Stap met de koning in het vierkant.
+Un seul coup change tout : le pion sera pris.	Eén zet verandert alles: de pion wordt geslagen.
+L'opposition	De oppositie
+Le duel des rois	Het duel van de koningen
+Deux rois face à face, séparés d'une case : celui qui doit jouer est obligé de céder le passage. L'autre a l'opposition. Ici, faites perdre un temps aux Noirs avec le pion.	Twee koningen tegenover elkaar met één veld ertussen: wie moet spelen, moet wijken. De ander heeft de oppositie. Laat zwart hier met de pion een tempo verliezen.
+C'est maintenant aux Noirs de céder. Votre roi passera devant le pion et le mènera à dame.	Nu moet zwart wijken. Uw koning gaat voor de pion langs en leidt hem naar promotie.
+En défense, l'opposition sauve la partie. Les Noirs jouent : une seule case fait nulle.	In de verdediging redt de oppositie de partij. Zwart speelt: slechts één veld houdt remise.
+Face à face, avec les Blancs au trait : ils ne peuvent plus progresser.	Tegenover elkaar, met wit aan zet: wit komt niet verder.
+La position de Lucena	De stelling van Lucena
+Gagner la finale de tours	Het toreneindspel winnen
+Votre pion est à une case de la promotion, mais votre roi lui barre la route, et dès qu'il sort la tour noire donne des échecs. La solution s'appelle construire un pont.	Uw pion staat één veld voor promotie, maar uw koning verspert hem de weg, en zodra die eruit komt, geeft de zwarte toren schaak. De oplossing heet een brug bouwen.
+Montez d'abord la tour sur la quatrième rangée. Puis sortez le roi et avancez-le jusqu'à ce que la tour puisse bloquer les échecs.	Breng eerst de toren naar de vierde rij. Speel dan de koning naar buiten tot de toren de schaaks kan opvangen.
+Le pont est construit : plus d'échecs, et le pion devient dame.	De brug staat: geen schaaks meer, en de pion wordt een dame.
+La défense de Philidor	De Philidorstelling
+Annuler avec une tour et un pion de moins	Remise houden met een toren en een pion minder
+Vous avez les Noirs et un pion de moins. Placez la tour sur votre troisième rangée, la sixième : le roi blanc ne peut plus avancer. Si le pion avance, filez tout en bas pour donner des échecs par derrière.	U hebt zwart en een pion minder. Zet de toren op uw derde rij, de zesde: de witte koning kan niet meer vooruit. Rukt de pion op, ren dan helemaal naar beneden en geef schaak van achteren.
+Le pion en e6 n'abrite plus son roi : les échecs ne s'arrêtent pas, la partie est nulle.	De pion op e6 beschut zijn koning niet meer: de schaaks houden niet op, de partij is remise.
+Méthode	Methode
+Que veut l'adversaire ?	Wat wil de tegenstander?
+La question à se poser à chaque coup	De vraag voor elke zet
+Avant de jouer votre idée, regardez la sienne. La dame et le fou visent f7 : les Blancs menacent mat ! Vous avez les Noirs, parez la menace.	Kijk voor uw eigen idee naar dat van de tegenstander. De dame en de loper kijken naar f7: wit dreigt mat! U hebt zwart, pareer de dreiging.
+Le mat est paré. Attention : sortir le cavalier en f6 attaquait la dame, mais laissait le mat.	Het mat is gepareerd. Let op: het paard naar f6 viel de dame aan maar liet mat toe.
+La dame recule en f3 et menace encore f7 ! Parez en développant une pièce.	De dame gaat terug naar f3 en dreigt weer op f7! Pareer met een ontwikkelingszet.
+Menace parée, pièce sortie. La dame blanche s'est montrée trop tôt.	Dreiging gepareerd, stuk ontwikkeld. De witte dame kwam te vroeg.
+Échecs, prises, menaces	Schaaks, slagzetten, dreigingen
+Trouver les coups forts à tous les coups	Elke keer sterke zetten vinden
+À chaque coup, passez en revue dans cet ordre : les échecs, les prises, puis les menaces. Commencez par les échecs.	Loop bij elke zet na, in deze volgorde: schaaks, slagzetten, dan dreigingen. Begin met de schaaks.
+Un seul échec était bon, et c'était mat : il suffisait de regarder.	Slechts één schaak was goed, en het was mat: u hoefde alleen te kijken.
+Cette fois le cavalier f6 garde h7, et il attaque votre dame. Pas d'échec utile : examinez les prises.	Deze keer dekt het paard op f6 h7 en valt het uw dame aan. Geen nuttig schaak: kijk naar de slagzetten.
+Éliminer le défenseur : quand une pièce garde tout, c'est elle qu'il faut prendre.	De verdediger uitschakelen: als één stuk alles dekt, moet u juist dat slaan.
+Attaquer le roi	De koning aanvallen
+Le sacrifice du cadeau grec	Het Griekse geschenk
+Une attaque réussit quand vous avez plus de pièces près du roi que l'adversaire de défenseurs. Ici, le fou d3, le cavalier f3 et la dame visent le roque, et aucun cavalier noir ne garde h7.	Een aanval slaagt als u meer stukken bij de koning hebt dan de tegenstander verdedigers. Hier kijken de loper op d3, het paard op f3 en de dame naar de rokade, en geen zwart paard dekt h7.
+Lancez l'attaque : le fou ouvre le roque, le cavalier arrive avec échec, puis la dame.	Open de aanval: de loper breekt de rokade open, het paard komt met schaak, dan de dame.
+Le mat en h7 menace, et le roi noir est presque seul. Vérifiez toujours la suite avant de sacrifier !	Er dreigt mat op h7, en de zwarte koning is bijna alleen. Controleer altijd het vervolg voor u offert!
+Savoir échanger	Goed ruilen
+Quand simplifier la partie	Wanneer u vereenvoudigt
+Vous avez un cavalier d'avance. Moins il reste de pièces, plus cet avantage compte. Proposez l'échange des dames, et acceptez-le.	U staat een paard voor. Hoe minder stukken er blijven, hoe zwaarder dat voordeel telt. Bied dameruil aan en neem hem aan.
+Avec du matériel d'avance, échangez les pièces mais gardez les pions : il en faudra un pour faire une dame.	Ruil met materiaalvoordeel de stukken maar houd de pionnen: u hebt er een nodig om een dame te halen.
+Et à l'inverse : quand vous êtes en retard, évitez l'échange des pièces et échangez les pions. Sans pions, un fou ou un cavalier seul ne peut pas mater : c'est nulle.	En omgekeerd: staat u achter, vermijd dan stukkenruil en ruil pionnen. Zonder pionnen kan een loper of paard alleen geen mat geven: remise.
+Partie italienne	Italiaans
+Le fou en c4 vise f7, le point faible des Noirs. On prépare d4 avec c3 et on met vite le roi à l'abri.	De loper op c4 kijkt naar f7, het zwakke punt van zwart. We bereiden d4 voor met c3 en brengen de koning snel in veiligheid.
+Les Noirs prennent leur part du centre et bloquent le pion e4.	Zwart neemt zijn deel van het centrum en blokkeert de pion op e4.
+Le cavalier sort en attaquant le pion e5.	Het paard komt in het spel en valt de pion op e5 aan.
+Le cavalier défend e5 tout en se développant.	Het paard verdedigt e5 en ontwikkelt zich.
+Le fou vise f7, une case que seul le roi noir défend.	De loper kijkt naar f7, een veld dat alleen de zwarte koning verdedigt.
+Les Noirs font pareil : leur fou regarde f2.	Zwart doet hetzelfde: deze loper kijkt naar f2.
+Ce petit coup prépare la poussée d4 : un pion pourra reprendre en d4.	Dit zetje bereidt d4 voor: een pion kan dan terugslaan op d4.
+Le cavalier sort et attaque le pion e4.	Het paard komt in het spel en valt de pion op e4 aan.
+Le pion défend e4 solidement et ouvre la route du fou c1.	De pion verdedigt e4 stevig en opent de weg voor de loper op c1.
+Les Noirs protègent e5 et libèrent leur fou c8.	Zwart dekt e5 en bevrijdt de loper op c8.
+Le roque met le roi à l'abri et fait entrer la tour en jeu.	De rokade brengt de koning in veiligheid en de toren in het spel.
+Les Noirs roquent aussi : le développement est presque fini.	Zwart rokeert ook: de ontwikkeling is bijna klaar.
+Placez la tour en e1 et le cavalier b1 en d2, puis en f1 et g3. Poussez d4 quand tout est prêt.	Zet de toren op e1 en het paard van b1 op d2, daarna f1 en g3. Speel d4 als alles klaar is.
+Ne poussez pas d4 tant que e4 est mal défendu : vous perdriez ce pion.	Speel geen d4 zolang e4 slecht gedekt is: u zou die pion verliezen.
+Partie espagnole	Spaans
+Le fou met la pression sur c6, le cavalier qui défend e5. Le grand plan est de jouer c3 puis d4.	De loper drukt op c6, het paard dat e5 verdedigt. Het grote plan is c3 gevolgd door d4.
+Le pion occupe le centre et libère le fou et la dame.	De pion neemt het centrum en bevrijdt de loper en de dame.
+Les Noirs répondent au centre.	Zwart antwoordt in het centrum.
+Le cavalier attaque le pion e5.	Het paard valt de pion op e5 aan.
+Le cavalier défend e5.	Het paard verdedigt e5.
+Le fou attaque le défenseur de e5 : c'est toute l'idée de l'espagnole.	De loper valt de verdediger van e5 aan: dat is het hele idee van het Spaans.
+Les Noirs demandent au fou ce qu'il veut faire.	Zwart vraagt de loper wat hij wil.
+Le fou recule d'une case et garde la pression sur c6.	De loper gaat een veld terug en houdt de druk op c6.
+Le cavalier sort et attaque e4.	Het paard komt in het spel en valt e4 aan.
+On roque sans défendre e4 : s'il est pris, la tour en e1 fera regagner le pion.	We rokeren zonder e4 te dekken: wordt hij geslagen, dan wint de toren op e1 de pion terug.
+Les Noirs ferment la colonne e devant leur roi avant de roquer.	Zwart sluit de e-lijn voor zijn koning en rokeert daarna.
+La tour défend e4. Maintenant, prendre en e5 devient une vraie menace.	De toren verdedigt e4. Nu wordt slaan op e5 een echte dreiging.
+Les Noirs chassent le fou et éloignent le danger de c6.	Zwart verjaagt de loper en neemt het gevaar voor c6 weg.
+Le fou trouve une belle diagonale, vers f7.	De loper vindt een mooie diagonaal naar f7.
+Le pion protège e5 et ouvre la voie au fou c8.	De pion dekt e5 en opent de weg voor de loper op c8.
+On prépare d4, et le fou pourra se cacher en c2 si on l'attaque.	We bereiden d4 voor, en de loper kan zich op c2 verstoppen als hij wordt aangevallen.
+Les deux rois sont à l'abri : le vrai combat commence.	Beide koningen staan veilig: de echte strijd begint.
+Jouez h3 pour empêcher le clouage en g4, puis d4. Le cavalier b1 passe par d2 et f1 pour attaquer le roi.	Speel h3 tegen de penning op g4, daarna d4. Het paard van b1 gaat via d2 en f1 naar de koningsaanval.
+Juste après a6, prendre en c6 puis en e5 ne gagne pas de pion : la dame noire en d4 le reprend.	Direct na a6 wint slaan op c6 en dan e5 geen pion: de zwarte dame op d4 wint hem terug.
+Partie écossaise	Schots
+On ouvre le centre tout de suite pour gagner de l'espace et donner des lignes aux pièces.	We openen meteen het centrum om ruimte te winnen en de stukken lijnen te geven.
+Le pion prend le centre.	De pion neemt het centrum.
+Les Noirs l'imitent.	Zwart doet de zet na.
+Le cavalier attaque e5.	Het paard valt e5 aan.
+On ouvre le centre sans attendre : c'est l'écossaise.	We openen het centrum zonder te wachten: dat is het Schots.
+Les Noirs échangent, sinon leur pion e5 serait en danger.	Zwart ruilt, anders zou de pion op e5 in gevaar zijn.
+Le cavalier reprend et s'installe au milieu.	Het paard slaat terug en nestelt zich in het midden.
+Les Noirs attaquent le pion e4.	Zwart valt de pion op e4 aan.
+On échange les cavaliers pour pouvoir avancer le pion ensuite.	We ruilen de paarden om daarna de pion op te spelen.
+Le pion b reprend et renforce le centre noir.	De b-pion slaat terug en versterkt het zwarte centrum.
+Le pion chasse le cavalier et gagne de l'espace.	De pion verjaagt het paard en wint ruimte.
+La dame cloue le pion : s'il prend en f6, le roi blanc est en échec.	De dame pent de pion: slaat hij op f6, dan staat de witte koning schaak.
+La dame défend e5. Le cavalier noir est vraiment attaqué.	De dame verdedigt e5. Het zwarte paard staat echt aangevallen.
+Le cavalier se réfugie au centre.	Het paard vlucht naar het centrum.
+Le pion attaque encore le cavalier et gagne du terrain.	De pion valt het paard opnieuw aan en wint terrein.
+Développez vite : b3, le fou en b2, puis le cavalier. Votre pion e5 gêne les Noirs, gardez-le défendu.	Ontwikkel snel: b3, de loper naar b2, dan het paard. Uw pion op e5 hindert zwart: houd hem gedekt.
+Si le fou noir vient en a6, le pion c4 est cloué sur votre dame : ne prenez pas en d5, jouez b3.	Gaat de zwarte loper naar a6, dan staat de pion op c4 gepend voor uw dame: sla niet op d5, speel b3.
+Gambit du roi	Koningsgambiet
+On donne un pion pour ouvrir la colonne f et attaquer le roi noir. Spectaculaire, mais risqué.	We geven een pion om de f-lijn te openen en de zwarte koning aan te vallen. Spectaculair maar riskant.
+Le gambit : on offre un pion pour attirer e5 loin du centre.	Het gambiet: we bieden een pion aan om e5 uit het centrum te lokken.
+Les Noirs acceptent le cadeau.	Zwart neemt het cadeau aan.
+Le cavalier empêche un échec de la dame en h4 et prépare le roque.	Het paard voorkomt een dameschaak op h4 en bereidt de rokade voor.
+Les Noirs protègent leur pion de plus en f4.	Zwart dekt de pluspion op f4.
+On casse tout de suite la chaîne de pions noire.	We breken meteen de zwarte pionnenketen.
+Le pion avance et chasse le cavalier.	De pion rukt op en verjaagt het paard.
+Le cavalier s'installe au centre et vise g4 et f7.	Het paard nestelt zich in het centrum en kijkt naar g4 en f7.
+Jouez d4 pour récupérer f4 avec le fou, puis le fou en c4 : toutes vos pièces visent f7.	Speel d4 om f4 met de loper terug te winnen, dan de loper naar c4: al uw stukken kijken naar f7.
+Votre roi n'a plus son pion f. Développez-vous vite : si l'attaque s'arrête, vous avez un pion de moins.	Uw koning mist zijn f-pion. Ontwikkel snel: stokt de aanval, dan staat u een pion achter.
+Partie viennoise	Weens
+Le cavalier soutient d'abord e4, puis on lance f4 : un gambit du roi plus sûr.	Het paard steunt eerst e4, dan spelen we f4: een veiliger koningsgambiet.
+Les Noirs font de même.	Zwart doet hetzelfde.
+Le cavalier défend e4 à l'avance et surveille d5.	Het paard verdedigt e4 alvast en bewaakt d5.
+Les Noirs sortent un cavalier vers e4.	Zwart brengt een paard richting e4.
+On attaque e5 avec le pion f.	We vallen e5 aan met de f-pion.
+La meilleure réponse : contre-attaquer au centre.	Het beste antwoord: terugslaan in het centrum.
+On prend en e5, et le cavalier f6 est attaqué.	We slaan op e5, en het paard op f6 staat aangevallen.
+Le cavalier saute au centre en prenant e4.	Het paard springt naar het centrum en slaat e4.
+Le cavalier empêche l'échec de la dame en h4 et prépare le roque.	Het paard voorkomt het dameschaak op h4 en bereidt de rokade voor.
+Poussez d3 pour chasser le cavalier e4, sortez les fous, puis roquez : la colonne f est pour votre tour.	Speel d3 om het paard op e4 te verjagen, ontwikkel de lopers en rokeer: de f-lijn is voor uw toren.
+Si les Noirs prennent en f4 au lieu de jouer d5, poussez e5 : leur cavalier doit retourner en g8.	Slaat zwart op f4 in plaats van d5 te spelen, speel dan e5: het paard moet terug naar g8.
+Gambit Evans	Evansgambiet
+On offre le pion b pour attirer le fou. Grâce à lui, c3 et d4 arrivent avec un temps d'avance.	We bieden de b-pion aan om de loper te lokken. Zo krijgen we c3 en d4 met tempowinst.
+Les Noirs répondent.	Zwart antwoordt.
+Le fou vise f7.	De loper kijkt naar f7.
+Le fou noir fait de même vers f2.	De zwarte loper doet hetzelfde richting f2.
+Surprise : un pion offert pour détourner le fou.	Verrassing: een pion om de loper weg te lokken.
+Les Noirs prennent le pion.	Zwart neemt de pion.
+On attaque le fou, qui doit encore bouger.	We vallen de loper aan, die weer moet spelen.
+Le fou recule et garde un œil sur c3.	De loper gaat terug en houdt c3 in het oog.
+On prend tout le centre pendant que les Noirs perdaient du temps.	We nemen het hele centrum terwijl zwart tijd verloor.
+Roquez, puis amenez la dame en b3 contre f7 et le fou en a3 pour gêner le roque noir.	Rokeer, dan de dame naar b3 tegen f7 en de loper naar a3 om de zwarte rokade te hinderen.
+Vous avez un pion de moins : jouez vite. Si les Noirs finissent leur développement, ils seront mieux.	U staat een pion achter: speel snel. Voltooit zwart zijn ontwikkeling, dan staat wit slechter.
+Gambit dame refusé	Geweigerd damegambiet
+On met la pression sur d5 avec le pion c, le cavalier et le fou. Un jeu solide et logique.	We zetten druk op d5 met de c-pion, het paard en de loper. Solide, logisch spel.
+Le pion prend le centre, déjà défendu par la dame.	De pion neemt het centrum, al gedekt door de dame.
+Les Noirs bloquent le centre.	Zwart blokkeert het centrum.
+On attaque d5. Ce pion n'est pas vraiment perdu s'il est pris.	We vallen d5 aan. Deze pion is niet echt verloren als hij wordt geslagen.
+Les Noirs défendent d5, mais leur fou c8 reste enfermé.	Zwart verdedigt d5, maar de loper op c8 blijft opgesloten.
+Le cavalier ajoute un attaquant sur d5.	Het paard is een extra aanvaller op d5.
+Le cavalier ajoute un défenseur à d5.	Het paard is een extra verdediger van d5.
+Le fou cloue ce défenseur devant la dame.	De loper pent die verdediger voor de dame.
+Le fou noir supprime le clouage.	De zwarte loper heft de penning op.
+On protège c4 et d4 et on ouvre la route du fou f1.	We dekken c4 en d4 en openen de weg voor de loper op f1.
+Les Noirs mettent leur roi à l'abri.	Zwart brengt zijn koning in veiligheid.
+Le dernier cavalier sort et surveille e5.	Het laatste paard komt in het spel en bewaakt e5.
+Tour en c1, fou en d3, roque. Ensuite, échangez en d5 et avancez vos pions de l'aile dame, ou poussez e4.	Toren naar c1, loper naar d3, rokade. Ruil dan op d5 en speel de pionnen op de damevleugel op, of speel e4.
+Si le cavalier noir va en d7 au lieu de Fe7, ne prenez pas deux fois en d5 : un échec en b4 vous coûterait une pièce.	Gaat het zwarte paard naar d7 in plaats van de loper naar e7, sla dan niet twee keer op d5: een schaak op b4 kost u een stuk.
+Gambit dame accepté	Aangenomen damegambiet
+Les Noirs prennent le pion c4, mais on le récupère en sortant le fou. On garde un beau centre.	Zwart neemt de pion op c4, maar we winnen hem terug met de ontwikkeling van de loper. We houden een mooi centrum.
+Les Noirs l'arrêtent.	Zwart houdt hem tegen.
+On propose le pion c pour éloigner d5 du centre.	We bieden de c-pion aan om d5 uit het centrum te lokken.
+Les Noirs acceptent et abandonnent un peu le centre.	Zwart neemt aan en geeft iets van het centrum op.
+Le cavalier empêche les Noirs de pousser e5.	Het paard voorkomt dat zwart e5 speelt.
+Les Noirs surveillent e4.	Zwart bewaakt e4.
+Le fou f1 attaque maintenant le pion c4.	De loper op f1 valt nu de pion op c4 aan.
+Les Noirs préparent leur développement et rendent le pion.	Zwart bereidt de ontwikkeling voor en geeft de pion terug.
+Le pion est récupéré, avec un fou bien placé.	De pion is teruggewonnen, met een goed geplaatste loper.
+Les Noirs attaquent d4 pour ne pas vous laisser le centre.	Zwart valt d4 aan om u het centrum niet te laten.
+Le roi est en sécurité et la tour va rejoindre le centre.	De koning staat veilig en de toren gaat naar het centrum.
+Dame en e2, tour en d1, puis poussez e4 pour ouvrir le jeu à vos pièces actives.	Dame naar e2, toren naar d1, dan e4 om het spel te openen voor uw actieve stukken.
+Si les Noirs veulent garder leur pion avec b5, attaquez avec a4 : leur chaîne s'écroule.	Probeert zwart de pion met b5 te houden, val dan aan met a4: de keten stort in.
+Système de Londres	Londensysteem
+Toujours le même schéma, quoi que jouent les Noirs : fou en f4, pions en c3, d4 et e3. Idéal pour débuter.	Altijd dezelfde opstelling, wat zwart ook speelt: loper op f4, pionnen op c3, d4 en e3. Ideaal om te beginnen.
+Le fou sort tout de suite, avant que e3 ne l'enferme.	De loper komt meteen naar buiten, voordat e3 hem opsluit.
+Les Noirs se développent.	Zwart ontwikkelt zich.
+Le pion soutient d4 et ouvre la route de l'autre fou.	De pion steunt d4 en opent de weg voor de andere loper.
+Les Noirs préparent la sortie de leur fou.	Zwart bereidt de ontwikkeling van de loper voor.
+Le cavalier contrôle e5, votre future case forte.	Het paard beheerst e5, uw toekomstige sterke veld.
+Les Noirs proposent d'échanger votre bon fou.	Zwart biedt aan uw goede loper te ruilen.
+Le fou recule : s'il est pris, le pion h ouvrira une colonne à votre tour.	De loper gaat terug: wordt hij geslagen, dan opent de h-pion een lijn voor uw toren.
+Les Noirs roquent.	Zwart rokeert.
+Le fou vise h7, devant le roi noir.	De loper kijkt naar h7, voor de zwarte koning.
+Les Noirs attaquent le centre.	Zwart valt het centrum aan.
+Le triangle c3-d4-e3 est complet : le centre est solide.	De driehoek c3-d4-e3 is compleet: het centrum is solide.
+Cavalier b1 en d2, puis l'autre cavalier en e5 et le pion en f4 : une attaque simple sur le roi.	Paard van b1 naar d2, dan het andere paard naar e5 en de pion naar f4: een simpele koningsaanval.
+Le départ du fou laisse b2 sans défense. Si la dame noire vient en b6, répondez dame en b3.	Zonder de loper staat b2 ongedekt. Komt de zwarte dame naar b6, antwoord dan met uw dame naar b3.
+Partie catalane	Catalaans
+Le fou en g2 pèse sur toute la grande diagonale, jusqu'à b7 et a8. La pression dure toute la partie.	De loper op g2 drukt op de hele lange diagonaal, tot b7 en a8. De druk blijft de hele partij.
+Les Noirs contrôlent e4 sans avancer de pion.	Zwart beheerst e4 zonder een pion op te spelen.
+On gagne de l'espace et on surveille d5.	We winnen ruimte en bewaken d5.
+Les Noirs préparent d5 et la sortie du fou.	Zwart bereidt d5 en de ontwikkeling van de loper voor.
+On prépare le fou en g2 : c'est la marque de la catalane.	We bereiden de loper naar g2 voor: het handelsmerk van het Catalaans.
+Les Noirs prennent le centre et ferment la diagonale.	Zwart neemt het centrum en sluit de diagonaal.
+Le fou s'installe sur sa grande diagonale.	De loper gaat op zijn lange diagonaal staan.
+Les Noirs prennent c4, mais rouvrent la diagonale du fou.	Zwart slaat c4 maar heropent de diagonaal van de loper.
+On se développe d'abord. Le pion c4 sera repris plus tard.	Eerst ontwikkelen. De pion op c4 winnen we later terug.
+Roquez, puis récupérez c4 avec la dame, en a4 ou c2, ou avec le cavalier en e5. Visez ensuite b7.	Rokeer en win c4 terug met de dame, op a4 of c2, of met het paard op e5. Mik daarna op b7.
+Ne laissez pas les Noirs s'installer avec b5 : attaquez ce pion avec a4 ou le cavalier e5.	Laat zwart zich niet nestelen met b5: val die pion aan met a4 of het paard op e5.
+Ouverture anglaise	Engels
+On contrôle le centre depuis le côté, surtout la case d5, avec le pion c, le cavalier et le fou.	We beheersen het centrum vanaf de zijkant, vooral d5, met de c-pion, het paard en de loper.
+Le pion c contrôle d5 sans se montrer au centre.	De c-pion beheerst d5 zonder zich in het centrum te tonen.
+Les Noirs occupent le centre.	Zwart bezet het centrum.
+Le cavalier renforce le contrôle de d5.	Het paard versterkt de controle over d5.
+Les Noirs se développent et regardent aussi d5.	Zwart ontwikkelt zich en kijkt ook naar d5.
+On prépare le fou en g2, qui visera d5 lui aussi.	We bereiden de loper naar g2 voor, die ook op d5 mikt.
+Les Noirs ouvrent le centre.	Zwart opent het centrum.
+On échange un pion du côté contre un pion du centre.	We ruilen een zijpion voor een centrumpion.
+Le cavalier reprend au centre.	Het paard slaat terug in het centrum.
+Le fou attaque le cavalier d5 : les Noirs doivent réagir.	De loper valt het paard op d5 aan: zwart moet reageren.
+Roquez, puis jouez d3, la tour en b1 et le pion en b4 : l'attaque se fait à l'aile dame.	Rokeer, dan d3, de toren naar b1 en de pion naar b4: de aanval is op de damevleugel.
+Avant de roquer, surveillez la poussée noire e4 : votre cavalier f3 doit garder une bonne case de repli.	Let voor de rokade op de zwarte opmars e4: uw paard op f3 heeft een goed vluchtveld nodig.
+Ouverture Réti	Réti-opening
+On laisse les Noirs prendre le centre, puis on l'attaque de loin avec le pion c et le fou g2.	We laten zwart het centrum nemen en vallen het van verre aan met de c-pion en de loper op g2.
+Le cavalier contrôle e5 et d4 : aucun pion n'est encore engagé.	Het paard beheerst e5 en d4: er ligt nog geen pion vast.
+Les Noirs prennent le centre.	Zwart neemt het centrum.
+On attaque aussitôt d5 par le côté.	We vallen d5 meteen vanaf de zijkant aan.
+Les Noirs défendent leur pion.	Zwart verdedigt de pion.
+On prépare le fou en g2.	We bereiden de loper naar g2 voor.
+Les Noirs développent un cavalier et soutiennent d5.	Zwart ontwikkelt een paard en steunt d5.
+Le fou vise d5 à travers le cavalier f3.	De loper mikt door het paard op f3 heen op d5.
+Les Noirs préparent le roque.	Zwart bereidt de rokade voor.
+Le roi est à l'abri en cinq coups.	De koning staat na vijf zetten veilig.
+Les Noirs roquent aussi.	Zwart rokeert ook.
+Jouez b3 et le fou en b2 : vos deux fous croisent leurs regards sur le centre. Puis poussez d4 ou d3.	Speel b3 en de loper naar b2: uw twee lopers kruisen hun blik over het centrum. Speel dan d4 of d3.
+Si les Noirs prennent en c4, ne vous pressez pas : dame en a4 ou cavalier en a3 récupèrent le pion.	Slaat zwart op c4, geen haast: de dame naar a4 of het paard naar a3 wint de pion terug.
+Sicilienne Najdorf	Siciliaans, Najdorf
+On échange un pion du côté contre un pion du centre, puis a6 prépare e5 ou b5. Très combatif.	We ruilen een zijpion voor een centrumpion, dan bereidt a6 e5 of b5 voor. Heel strijdlustig.
+Les Blancs prennent le centre.	Wit neemt het centrum.
+La sicilienne : on contrôle d4 depuis le côté.	Het Siciliaans: we beheersen d4 vanaf de zijkant.
+Les Blancs préparent d4.	Wit bereidt d4 voor.
+Le pion contrôle e5 et ouvre la route du fou c8.	De pion beheerst e5 en opent de weg voor de loper op c8.
+Les Blancs ouvrent le centre.	Wit opent het centrum.
+On échange le pion c contre un pion central : une bonne affaire.	We ruilen de c-pion voor een centrumpion: een goede zaak.
+Le cavalier reprend, au milieu de l'échiquier.	Het paard slaat terug, midden op het bord.
+On sort un cavalier en attaquant e4.	We ontwikkelen een paard en vallen e4 aan.
+Les Blancs défendent e4.	Wit verdedigt e4.
+Le coup de Najdorf : plus aucune pièce blanche ne peut venir en b5.	De Najdorfzet: geen wit stuk kan nog naar b5.
+Poussez e5 ou e6, puis b5 et le fou en b7. Votre tour en c8 profitera de la colonne c ouverte.	Speel e5 of e6, dan b5 en de loper naar b7. Uw toren op c8 profiteert van de open c-lijn.
+Votre roi reste longtemps au centre : contre le fou en g5 et le pion f4, développez-vous avant d'attaquer.	Uw koning blijft lang in het centrum: tegen de loper op g5 en de pion op f4 eerst ontwikkelen, dan aanvallen.
+Sicilienne dragon	Siciliaans, Draak
+Le fou en g7 domine la grande diagonale. Les rois roquent souvent de côtés opposés : course à l'attaque !	De loper op g7 beheerst de lange diagonaal. De koningen rokeren vaak naar verschillende kanten: een wedloop!
+On contrôle d4 depuis le côté.	We beheersen d4 vanaf de zijkant.
+On contrôle e5 et on libère le fou c8.	We beheersen e5 en bevrijden de loper op c8.
+On échange contre un pion central.	We ruilen voor een centrumpion.
+Le cavalier reprend.	Het paard slaat terug.
+On attaque e4 en développant.	We vallen e4 aan met ontwikkeling.
+On prépare le fou en g7 : le dragon apparaît.	We bereiden de loper naar g7 voor: de draak verschijnt.
+Les Blancs visent h6 et soutiennent d4.	Wit kijkt naar h6 en steunt d4.
+Le fou prend la grande diagonale, vers d4 et b2.	De loper neemt de lange diagonaal, richting d4 en b2.
+Les Blancs protègent e4 et interdisent g4 au cavalier.	Wit dekt e4 en ontneemt het paard g4.
+Le roi se met à l'abri derrière son fou.	De koning schuilt achter zijn loper.
+La dame et le fou veulent échanger votre fou en h6.	De dame en de loper willen uw loper ruilen op h6.
+Le cavalier attaque d4 : toutes vos pièces sont actives.	Het paard valt d4 aan: al uw stukken zijn actief.
+Fou en d7, tour en c8, cavalier en e5 puis c4 : attaquez sur la colonne c pendant que les Blancs poussent h4.	Loper naar d7, toren naar c8, paard naar e5 en dan c4: val aan over de c-lijn terwijl wit h4 speelt.
+Ne jouez pas le cavalier en g4 dès que le fou arrive en e3 : un échec en b5 vous ferait perdre du matériel.	Speel het paard niet naar g4 zodra de loper op e3 staat: een schaak op b5 zou materiaal kosten.
+Défense française	Franse verdediging
+On construit une chaîne de pions solide, puis on attaque le centre blanc avec c5 et f6.	We bouwen een stevige pionnenketen en vallen dan het witte centrum aan met c5 en f6.
+On prépare d5, bien soutenu.	We bereiden d5 voor, goed gesteund.
+Les Blancs occupent tout le centre.	Wit neemt het hele centrum.
+On attaque e4 tout de suite.	We vallen e4 meteen aan.
+Le cavalier défend e4.	Het paard verdedigt e4.
+Un deuxième attaquant sur e4.	Een tweede aanvaller op e4.
+Le fou cloue votre cavalier devant la dame.	De loper pent uw paard voor de dame.
+Votre fou supprime le clouage.	Uw loper heft de penning op.
+Le pion avance et chasse le cavalier. Le centre se ferme.	De pion rukt op en verjaagt het paard. Het centrum sluit zich.
+Le cavalier recule en d7, d'où il soutiendra c5.	Het paard gaat terug naar d7, vanwaar het c5 steunt.
+Les Blancs échangent les fous.	Wit ruilt de lopers.
+La dame reprend. Un échange qui vous donne un peu d'air.	De dame slaat terug. Een ruil die u wat lucht geeft.
+Les Blancs renforcent leur pion e5.	Wit versterkt de pion op e5.
+Le roi se met à l'abri avant de frapper au centre.	De koning gaat schuilen voordat we in het centrum toeslaan.
+Poussez c5 contre d4, amenez le cavalier en c6, puis f6 contre e5 : la chaîne blanche se fissure.	Speel c5 tegen d4, breng het paard naar c6, dan f6 tegen e5: de witte keten barst.
+Votre fou c8 est enfermé par e6. Pensez à lui trouver une case, par b6 ou d7, sinon il ne jouera jamais.	Uw loper op c8 is opgesloten door e6. Zoek op tijd een veld voor hem, via b6 of d7, anders speelt hij nooit mee.
+Défense Caro-Kann	Caro-Kannverdediging
+Aussi solide que la française, mais le fou c8 sort avant d'être enfermé. Très sûr pour débuter.	Even solide als het Frans, maar de loper op c8 komt naar buiten voordat hij wordt opgesloten. Heel veilig om te beginnen.
+On prépare d5 en le soutenant avec le pion c.	We bereiden d5 voor en steunen het met de c-pion.
+Les Blancs occupent le centre.	Wit bezet het centrum.
+On attaque e4.	We vallen e4 aan.
+On échange pour simplifier le centre.	We ruilen om het centrum te vereenvoudigen.
+Le fou sort en attaquant le cavalier : c'est l'atout de la Caro-Kann.	De loper komt in het spel en valt het paard aan: de grote troef van de Caro-Kann.
+Le cavalier attaque votre fou.	Het paard valt uw loper aan.
+Le fou recule et reste actif.	De loper gaat terug en blijft actief.
+Les Blancs menacent h5, qui enfermerait le fou.	Wit dreigt h5, waarna de loper vastzit.
+On donne au fou la case de fuite h7.	We geven de loper het vluchtveld h7.
+Jouez e6, le cavalier b8 en d7, l'autre en f6, puis roquez. Votre position n'a aucune faiblesse.	Speel e6, het paard van b8 naar d7, het andere naar f6, dan rokeren. Uw stelling heeft geen zwaktes.
+N'oubliez jamais h6 après h4 : sinon le pion en h5 capture votre fou, qui n'a plus de case.	Vergeet na h4 nooit h6: anders slaat de pion op h5 uw loper, die geen veld meer heeft.
+Défense scandinave	Scandinavische verdediging
+On conteste e4 dès le premier coup. Peu de théorie à retenir et toujours le même plan.	We vechten e4 aan vanaf de eerste zet. Weinig theorie en altijd hetzelfde plan.
+On attaque ce pion immédiatement.	We vallen deze pion meteen aan.
+Les Blancs prennent.	Wit slaat.
+La dame reprend le pion.	De dame slaat de pion terug.
+Le cavalier sort en attaquant la dame.	Het paard komt in het spel en valt de dame aan.
+La dame va en a5, où elle est active et en sécurité.	De dame gaat naar a5, waar ze actief en veilig staat.
+On se développe et on contrôle e4 et d5.	We ontwikkelen ons en beheersen e4 en d5.
+Les Blancs se développent.	Wit ontwikkelt zich.
+Le pion contrôle d5 et ouvre une retraite à la dame, par c7.	De pion beheerst d5 en opent een terugweg voor de dame via c7.
+Sortez le fou en f5 ou g4 AVANT de jouer e6, puis le cavalier en d7 et roquez.	Breng de loper naar f5 of g4 VOORDAT u e6 speelt, dan het paard naar d7 en rokeer.
+Attention au fou blanc en d2 : si le cavalier c3 bouge ensuite, votre dame est attaquée. Gardez c7 libre.	Pas op voor de witte loper op d2: speelt daarna het paard van c3, dan staat uw dame aangevallen. Houd c7 vrij.
+Défense russe (Petrov)	Russische verdediging (Petrov)
+Au lieu de défendre e5, on attaque e4. La position devient symétrique et très solide.	In plaats van e5 te verdedigen vallen we e4 aan. De stelling wordt symmetrisch en heel solide.
+On répond au centre.	We antwoorden in het centrum.
+Les Blancs attaquent e5.	Wit valt e5 aan.
+On ne défend pas : on attaque e4 en retour.	We verdedigen niet: we vallen op onze beurt e4 aan.
+Les Blancs prennent le pion.	Wit neemt de pion.
+On chasse d'abord le cavalier : l'ordre des coups est essentiel.	Eerst verjagen we het paard: de zetvolgorde is essentieel.
+Le cavalier recule.	Het paard gaat terug.
+Maintenant, on reprend le pion sans danger.	Nu winnen we de pion veilig terug.
+Le pion soutient votre cavalier au centre.	De pion steunt uw paard in het centrum.
+Fou en d6, roque, cavalier en c6 : développez-vous simplement et défendez votre cavalier e4.	Loper naar d6, rokade, paard naar c6: ontwikkel eenvoudig en verdedig uw paard op e4.
+Ne prenez pas e4 avant d6 ! La dame en e2 attaque le cavalier et, s'il s'en va, le cavalier en c6 gagne votre dame.	Sla e4 niet voor d6! De dame op e2 valt het paard aan en als het wegspringt, wint het paard naar c6 uw dame.
+Défense des deux cavaliers	Tweepaardenspel
+Contre l'attaque du cavalier en g5, on donne un pion pour sortir ses pièces plus vite.	Tegen de aanval van het paard op g5 geven we een pion om de stukken sneller te ontwikkelen.
+On défend e5.	We verdedigen e5.
+On attaque e4 au lieu de défendre passivement.	We vallen e4 aan in plaats van passief te verdedigen.
+Le cavalier et le fou attaquent f7 ensemble.	Paard en loper vallen samen f7 aan.
+Le seul bon moyen : couper la diagonale du fou.	De enige goede manier: de diagonaal van de loper afsnijden.
+On attaque le fou c4 au lieu de reprendre.	We vallen de loper op c4 aan in plaats van terug te slaan.
+Les Blancs donnent échec pour garder leur pion.	Wit geeft schaak om de pion te houden.
+On pare l'échec en ouvrant le jeu.	We pareren het schaak en openen het spel.
+Les Blancs prennent un deuxième pion.	Wit neemt een tweede pion.
+On reprend en attaquant encore le fou.	We slaan terug en vallen de loper opnieuw aan.
+Chassez le cavalier g5 avec h6, puis le fou en d6 et roquez : votre avance vaut bien un pion.	Verjaag het paard op g5 met h6, dan de loper naar d6 en rokade: uw voorsprong is een pion waard.
+Après la prise en d5, ne reprenez pas avec le cavalier : le sacrifice en f7 attire votre roi au centre.	Sla na het slaan op d5 niet terug met het paard: het offer op f7 sleurt uw koning het centrum in.
+Défense est-indienne	Konings-Indisch
+On laisse le centre aux Blancs, on met son roi à l'abri, puis on attaque avec e5 et f5.	We laten wit het centrum, brengen de koning in veiligheid en vallen dan aan met e5 en f5.
+On empêche d'abord e4.	We verhinderen voorlopig e4.
+Les Blancs gagnent de l'espace.	Wit wint ruimte.
+On prépare le fou en g7.	We bereiden de loper naar g7 voor.
+Les Blancs préparent e4.	Wit bereidt e4 voor.
+Le fou vise le centre de loin.	De loper mikt van verre op het centrum.
+Les Blancs ont maintenant trois pions au centre.	Wit heeft nu drie pionnen in het centrum.
+On empêche e5 et on prépare la riposte.	We verhinderen e5 en bereiden de tegenaanval voor.
+Le roi est en sécurité, on peut ouvrir les hostilités.	De koning staat veilig, de strijd kan beginnen.
+Les Blancs préparent leur roque.	Wit bereidt de rokade voor.
+La riposte : on attaque d4.	De tegenaanval: we vallen d4 aan.
+Les Blancs roquent.	Wit rokeert.
+Le cavalier ajoute de la pression sur d4 : les Blancs doivent se décider.	Het paard verhoogt de druk op d4: wit moet kiezen.
+Si les Blancs poussent d5, cavalier en e7, l'autre en d7, puis f5 et une attaque directe sur le roi.	Speelt wit d5, dan paard naar e7, het andere naar d7, dan f5 en een directe koningsaanval.
+Votre attaque doit aller vite : à l'aile dame, les Blancs percent avec c5. Ne jouez pas sans plan.	Uw aanval moet snel zijn: op de damevleugel breekt wit door met c5. Speel niet zonder plan.
+Défense nimzo-indienne	Nimzo-Indisch
+On cloue le cavalier c3 pour empêcher e4, prêt à échanger le fou contre lui pour abîmer les pions blancs.	We pennen het paard op c3 om e4 te verhinderen, klaar om het voor de loper te ruilen en de witte pionnen te beschadigen.
+On contrôle e4.	We beheersen e4.
+On ouvre la route du fou.	We openen de weg voor de loper.
+Les Blancs veulent jouer e4.	Wit wil e4 spelen.
+Le fou cloue le cavalier : e4 n'est plus soutenu.	De loper pent het paard: e4 is niet meer gesteund.
+Les Blancs se développent calmement.	Wit ontwikkelt zich rustig.
+Le roi se met à l'abri.	De koning gaat schuilen.
+Le fou vise h7 et prépare le roque blanc.	De loper kijkt naar h7 en bereidt de witte rokade voor.
+On prend sa part du centre.	We nemen ons deel van het centrum.
+Poussez c5 pour attaquer d4, sortez le cavalier en c6, ou b6 et le fou en b7 pour tenir e4.	Speel c5 tegen d4, breng het paard naar c6, of b6 en de loper naar b7 om e4 in bedwang te houden.
+Ne donnez pas votre fou contre le cavalier sans raison : faites-le si cela double les pions en c3.	Geef uw loper niet zonder reden voor het paard: doe het als het de pionnen op c3 verdubbelt.
+Défense slave	Slavisch
+Le pion c6 soutient d5 sans enfermer le fou c8. Solide et facile à comprendre.	De pion op c6 steunt d5 zonder de loper op c8 op te sluiten. Solide en makkelijk te begrijpen.
+On bloque le centre.	We blokkeren het centrum.
+Les Blancs attaquent d5.	Wit valt d5 aan.
+On défend d5, et le fou c8 garde sa diagonale.	We verdedigen d5, en de loper op c8 houdt zijn diagonaal.
+On défend encore d5.	We verdedigen d5 nog eens.
+Un attaquant de plus sur d5.	Nog een aanvaller op d5.
+On prend c4 au bon moment : b5 le défendrait.	We slaan c4 op het juiste moment: b5 zou hem dekken.
+Les Blancs empêchent b5 pour récupérer leur pion.	Wit voorkomt b5 om de pion terug te winnen.
+Le fou sort sur une belle case et contrôle e4.	De loper gaat naar een mooi veld en beheerst e4.
+Jouez e6, le fou en b4, puis roquez. Vos pièces surveillent la case e4.	Speel e6, de loper naar b4, dan rokeren. Uw stukken bewaken veld e4.
+N'essayez pas de garder le pion c4 à tout prix : rendez-le et finissez votre développement.	Houd de pion op c4 niet koste wat kost: geef hem terug en voltooi uw ontwikkeling.
+Défense Grünfeld	Grünfeldverdediging
+On laisse les Blancs bâtir un grand centre, puis on le bombarde avec le fou g7 et le pion c5.	We laten wit een groot centrum bouwen en bombarderen het dan met de loper op g7 en de pion op c5.
+On frappe au centre avant qu'il ne soit trop fort.	We slaan toe in het centrum voordat het te sterk wordt.
+Les Blancs chassent le cavalier et prennent le centre.	Wit verjaagt het paard en neemt het centrum.
+On échange pour ne pas perdre de temps.	We ruilen om geen tijd te verliezen.
+Le pion reprend et soutient d4.	De pion slaat terug en steunt d4.
+Le fou vise d4 : le centre blanc devient une cible.	De loper mikt op d4: het witte centrum wordt een doelwit.
+Poussez c5, cavalier en c6, fou en g4 : tout attaque d4. La tour en d8 finira le travail.	Speel c5, paard naar c6, loper naar g4: alles valt d4 aan. De toren op d8 maakt het werk af.
+Si vous n'attaquez pas vite le centre, ses pions avanceront et vous écraseront.	Valt u het centrum niet snel aan, dan rukken de pionnen op en wordt u platgewalst.
+Défense hollandaise	Hollandse verdediging
+Le pion f5 contrôle e4 et annonce une attaque sur le roi blanc. Ambitieux dès le premier coup.	De pion op f5 beheerst e4 en kondigt een aanval op de witte koning aan. Ambitieus vanaf de eerste zet.
+On contrôle e4 avec le pion f, pour jouer à l'aile roi.	We beheersen e4 met de f-pion, om op de koningsvleugel te spelen.
+Les Blancs préparent leur fou en g2.	Wit bereidt de loper naar g2 voor.
+Le cavalier renforce le contrôle de e4.	Het paard versterkt de controle over e4.
+Le fou prend la grande diagonale.	De loper neemt de lange diagonaal.
+On prépare notre fou en g7.	We bereiden onze loper naar g7 voor.
+Les deux fous se font face de loin.	De twee lopers staan van verre tegenover elkaar.
+Le roi est à l'abri : place à l'attaque.	De koning staat veilig: tijd om aan te vallen.
+Jouez d6 puis la dame en e8 pour préparer e5. Ensuite, avancez vos pions f et g contre le roi blanc.	Speel d6 en dan de dame naar e8 om e5 voor te bereiden. Speel daarna de f- en g-pion op tegen de witte koning.
+f5 affaiblit la diagonale qui mène à g8 : surveillez les échecs de la dame ou du fou sur cette ligne.	f5 verzwakt de diagonaal naar g8: pas op voor schaaks van dame of loper op die lijn.

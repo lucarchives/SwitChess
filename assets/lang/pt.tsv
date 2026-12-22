@@ -1,0 +1,1389 @@
+Son indisponible	Som indisponível
+Réseau indisponible	Rede indisponível
+Clavier indisponible	Teclado indisponível
+Annuler	Cancelar
+Valider	OK
+Son illisible : {0}.	Som ilegível: {0}.
+Promouvoir en	Promover a
+janvier	janeiro
+février	fevereiro
+mars	março
+avril	abril
+mai	maio
+juin	junho
+juillet	julho
+août	agosto
+septembre	setembro
+octobre	outubro
+novembre	novembro
+décembre	dezembro
+Rapide	Rápida
+Différé	Diária
+Problèmes	Problemas
+Problème chess.com	Problema chess.com
+Victoire	Vitória
+Échec et mat	Xeque-mate
+Abandon	Desistência
+Temps écoulé	Tempo esgotado
+Partie quittée	Partida abandonada
+Défaite	Derrota
+Nulle par accord	Empate por acordo
+Répétition	Repetição
+Pat	Afogamento
+Matériel insuffisant	Material insuficiente
+Règle des 50 coups	Regra dos 50 lances
+Temps / matériel insuffisant	Tempo / material insuficiente
+Différé, {0} j/coup	Diária, {0} d/lance
+{0} min	{0} min
+{0} s	{0} s
+{0} {1}	{0} {1}
+Introuvable sur chess.com	Não encontrado no chess.com
+Trop de requêtes, réessayez dans une minute	Demasiados pedidos, tente de novo daqui a um minuto
+chess.com a répondu par une erreur {0}	O chess.com respondeu com o erro {0}
+Réponse de chess.com illisible	Resposta do chess.com ilegível
+Ce problème chess.com est illisible	Este problema chess.com está ilegível
+Image illisible : {0}	Imagem ilegível: {0}
+Le serveur ne répond pas	O servidor não responde
+Connexion impossible ({0})	Ligação impossível ({0})
+{0} j/coup	{0} d/lance
+illimité	ilimitado
+Limite de requêtes Lichess atteinte. Attendez une minute.	Limite de pedidos do Lichess atingido. Aguarde um minuto.
+Connexion Lichess refusée ou expirée. Reconnectez-vous.	Sessão Lichess recusada ou expirada. Entre de novo.
+Accès refusé : le jeton doit avoir la permission board:play.	Acesso recusado: o token precisa da permissão board:play.
+Connexion à Lichess impossible : {0}	Ligação ao Lichess impossível: {0}
+Connexion à Lichess impossible.	Ligação ao Lichess impossível.
+Lichess a refusé la demande (HTTP {0}).	O Lichess recusou o pedido (HTTP {0}).
+Réseau indisponible.	Rede indisponível.
+Le jeton Lichess enregistré est invalide.	O token Lichess guardado é inválido.
+Lecture du jeton Lichess impossible.	Não foi possível ler o token Lichess.
+Connexion à Lichess...	A ligar ao Lichess...
+Ce jeton Lichess n'est pas valide.	Este token Lichess não é válido.
+Vérification du jeton déjà en cours.	O token já está a ser verificado.
+Vérification du jeton Lichess...	A verificar o token Lichess...
+Vérification du jeton annulée.	Verificação do token cancelada.
+Déconnecté de Lichess.	Sessão Lichess terminada.
+Déconnecté, mais le fichier du jeton n'a pas pu être supprimé.	Sessão terminada, mas não foi possível apagar o ficheiro do token.
+Erreur du client réseau Lichess.	Erro do cliente de rede Lichess.
+Pseudo Lichess invalide.	Nome Lichess inválido.
+Connectez-vous à Lichess pour chercher une partie.	Entre no Lichess para procurar uma partida.
+Recherche par correspondance publiée sur Lichess ; elle y reste visible.	Procura por correspondência publicada no Lichess; continua visível lá.
+Recherche d'un adversaire : {0}	À procura de adversário: {0}
+Recherche annulée avant l'envoi.	Procura cancelada antes do envio.
+Attente arrêtée, mais Lichess garde la recherche par correspondance active.	Espera terminada, mas o Lichess mantém ativa a procura por correspondência.
+Recherche annulée.	Procura cancelada.
+Le coup n'a pas pu être envoyé.	Não foi possível enviar o lance.
+Connectez-vous d'abord à Lichess.	Entre primeiro no Lichess.
+Requête Lichess impossible.	Pedido ao Lichess impossível.
+Flux Lichess indisponible.	Fluxo Lichess indisponível.
+Message Lichess illisible.	Mensagem Lichess ilegível.
+Défi reçu de {0}.	Desafio recebido de {0}.
+Ce défi n'est plus disponible.	Este desafio já não está disponível.
+La partie commence.	A partida começa.
+Partie terminée.	Partida terminada.
+Adversaire déconnecté. La partie continue.	Adversário desligado. A partida continua.
+Adversaire reconnecté.	Adversário ligado de novo.
+Jeton Lichess invalide ou expiré.	Token Lichess inválido ou expirado.
+Jeton refusé ou permissions insuffisantes.	Token recusado ou permissões insuficientes.
+Jeton enregistré invalide ou expiré ; reconnectez-vous.	Token guardado inválido ou expirado; entre de novo.
+Le jeton enregistré n'a pas accès au compte.	O token guardado não tem acesso à conta.
+Réponse de compte Lichess illisible.	Resposta da conta Lichess ilegível.
+Réponse Lichess sans nom d'utilisateur.	Resposta do Lichess sem nome de utilizador.
+Connecté : {0}	Sessão iniciada: {0}
+Défi envoyé.	Desafio enviado.
+Recherche par correspondance créée.	Procura por correspondência criada.
+Jeton Lichess révoqué.	Token Lichess revogado.
+La recherche s'est terminée sans adversaire.	A procura terminou sem adversário.
+Limite de requêtes Lichess atteinte. Reconnexion dans une minute.	Limite de pedidos do Lichess atingido. Nova ligação daqui a um minuto.
+Connexion interrompue, reconnexion automatique.	Ligação interrompida, a ligar de novo.
+Lichess injoignable pour vérifier le jeton : {0}	Lichess inacessível para verificar o token: {0}
+Création du dossier de réglages impossible.	Não foi possível criar a pasta de definições.
+Enregistrement du jeton impossible.	Não foi possível guardar o token.
+Protection du fichier du jeton impossible.	Não foi possível proteger o ficheiro do token.
+rapide 10+0	rápida 10+0
+classique 30+0	clássica 30+0
+correspondance	correspondência
+Stockfish niveau {0}	Stockfish nível {0}
+Anonyme	Anónimo
+Position de départ non prise en charge	Posição inicial não suportada
+Coup Lichess illisible	Lance Lichess ilegível
+Partie Lichess impossible à synchroniser (variante ?)	Não foi possível sincronizar a partida Lichess (variante?)
+Mise à jour Lichess incomplète	Atualização Lichess incompleta
+Partie nulle	Empate
+Partie annulée	Partida cancelada
+échec et mat	xeque-mate
+abandon	desistência
+pat	afogamento
+temps écoulé	tempo esgotado
+{0}, {1}	{0}, {1}
+{0} j	{0} d
+Adversaire	Adversário
+Partie Lichess en cours contre {0}	Partida Lichess em curso contra {0}
+L'adversaire propose la nulle (X pour répondre)	O adversário propõe empate (X para responder)
+Fichier d'ouvertures introuvable	Ficheiro de aberturas não encontrado
+Fichier d'ouvertures vide	Ficheiro de aberturas vazio
+Défense sicilienne	Defesa Siciliana
+Gambit dame	Gambito da Dama
+Partie du pion dame	Abertura do Peão da Dama
+Défense semi-slave	Defesa Semieslava
+Défense Benoni	Defesa Benoni
+Défense néo-Grünfeld	Defesa Neo-Grünfeld
+Défense ouest-indienne	Defesa Índia da Dama
+Défense Alekhine	Defesa Alekhine
+Défense indienne	Defesa Índia
+Partie des quatre cavaliers	Abertura dos Quatro Cavalos
+Partie des trois cavaliers	Abertura dos Três Cavalos
+Ouverture Zukertort	Abertura Zukertort
+Défense Philidor	Defesa Philidor
+Défense Nimzowitsch	Defesa Nimzowitsch
+Gambit viennois	Gambito Vienense
+Partie du fou	Abertura do Bispo
+Défense moderne	Defesa Moderna
+Partie du pion roi	Jogo do Peão do Rei
+Ouverture du pion roi	Abertura do Peão do Rei
+Ouverture du cavalier roi	Abertura do Cavalo do Rei
+Ouverture Van Geet	Abertura Van Geet
+Défense ptérodactyle	Defesa Pterodáctilo
+Défense Pirc	Defesa Pirc
+Ouverture Bird	Abertura Bird
+Défense Tarrasch	Defesa Tarrasch
+Ouverture polonaise	Abertura Polaca
+Défense polonaise	Defesa Polaca
+Gambit Blackmar-Diemer	Gambito Blackmar-Diemer
+Défense bogo-indienne	Defesa Bogoíndia
+Attaque est-indienne	Ataque Índio do Rei
+Ouverture hongroise	Abertura Húngara
+Ouverture Grob	Abertura Grob
+Attaque Nimzo-Larsen	Ataque Nimzo-Larsen
+Partie du centre	Abertura do Centro
+Gambit letton	Gambito Letão
+Ouverture Ponziani	Abertura Ponziani
+Défense vieille-indienne	Defesa Índia Antiga
+Défense du rat	Defesa do Rato
+Attaque Trompowsky	Ataque Trompowsky
+Gambit Benko	Gambito Benko
+Gambit Englund	Gambito Englund
+Attaque Richter-Veresov	Ataque Richter-Veresov
+Défense Owen	Defesa Owen
+Défense anglaise	Defesa Inglesa
+Attaque Torre	Ataque Torre
+Défense du lion	Defesa do Leão
+Gambit danois	Gambito Dinamarquês
+Système Colle	Sistema Colle
+Gambit de l'éléphant	Gambito do Elefante
+Ouverture portugaise	Abertura Portuguesa
+Système Rapport-Jobava	Sistema Rapport-Jobava
+Défense Saint-Georges	Defesa São Jorge
+Mats élémentaires	Mates elementares
+Mats	Mates
+Tableaux de mat 1	Padrões de mate 1
+Tableaux de mat 2	Padrões de mate 2
+Tableaux de mat 3	Padrões de mate 3
+Tableaux de mat 4	Padrões de mate 4
+Mats difficiles	Mates difíceis
+La découverte	O ataque descoberto
+L'échec double	O xeque duplo
+La surcharge	A sobrecarga
+Coup intermédiaire	Lance intermédio
+Les rayons X	Os raios X
+Le zugzwang	O zugzwang
+Tactique avancée	Tática avançada
+L'interception	A interferência
+Le cadeau grec	O presente grego
+La déviation	O desvio
+L'attraction	A atração
+Sous-promotion	Subpromoção
+Le desperado	O desperado
+Le contre-échec	O contraxeque
+Saper la défense	Minar a defesa
+Le dégagement	A desobstrução
+Les cases clés	As casas-chave
+Finales de pions	Finais de peões
+Dame contre pion	Dama contra peão
+Tours : les bases	Torres: as bases
+Finales de tours	Finais de torres
+Tours : la suite	Torres: continuação
+Tours en pratique	Torres na prática
+coup	lance
+coups	lances
+Faites échec et mat.	Dê xeque-mate.
+Faites échec et mat en {0}.	Dê xeque-mate em {0}.
+Menez un pion à promotion sans rien perdre.	Leve um peão à promoção sem perder nada.
+Rétablissez l'égalité en {0}.	Restabeleça a igualdade em {0}.
+Tenez la nulle pendant {0}.	Segure o empate durante {0}.
+Obtenez un avantage gagnant en {0}.	Obtenha uma vantagem decisiva em {0}.
+Prenez l'avantage en {0}.	Ganhe vantagem em {0}.
+Problème Lichess	Problema Lichess
+Introuvable sur Lichess	Não encontrado no Lichess
+Lichess a répondu par une erreur {0}	O Lichess respondeu com o erro {0}
+Ce problème Lichess est illisible	Este problema Lichess está ilegível
+Aucun exercice lisible dans cette série	Nenhum exercício legível nesta série
+Bois	Madeira
+Pierre	Pedra
+Bronze	Bronze
+Argent	Prata
+Or	Ouro
+Platine	Platina
+Émeraude	Esmeralda
+Rubis	Rubi
+Diamant	Diamante
+Légende	Lenda
+{0}, niveau {1}	{0}, nível {1}
+Entraînement adapté	Treino adaptado
+Tous les thèmes, à votre niveau	Todos os temas, ao seu nível
+Mat en 1	Mate em 1
+Un seul coup suffit	Basta um único lance
+Mat en 2	Mate em 2
+Deux coups pour mater	Dois lances para dar mate
+Mat en 3	Mate em 3
+Calculez plus loin	Calcule mais longe
+Fourchette	Garfo
+Attaquer deux cibles à la fois	Atacar dois alvos ao mesmo tempo
+Clouage	Cravada
+Une pièce ne peut plus bouger	Uma peça já não pode mover-se
+Enfilade	Espeto
+La pièce importante doit s'écarter	A peça importante tem de se afastar
+Attaque à la découverte	Ataque descoberto
+Démasquer une menace	Revelar uma ameaça
+Sacrifice	Sacrifício
+Donner pour mieux recevoir	Dar para receber mais
+Déviation	Desvio
+Éloigner un défenseur	Afastar um defensor
+Pièce en prise	Peça pendurada
+Punir une pièce non défendue	Punir uma peça indefesa
+Mat du couloir	Mate do corredor
+Profiter de la dernière rangée	Aproveitar a última fileira
+Promotion	Promoção
+Pousser le pion jusqu'au bout	Levar o peão até ao fim
+Finale de pions	Final de peões
+Roi, opposition et tempo	Rei, oposição e tempo
+Finale de tours	Final de torres
+La finale la plus fréquente	O final mais frequente
+Toutes les finales	Todos os finais
+Peu de pièces, beaucoup de précision	Poucas peças, muita precisão
+Fichier de problèmes introuvable ou vide	Ficheiro de problemas em falta ou vazio
+un pion	um peão
+un cavalier	um cavalo
+un fou	um bispo
+une tour	uma torre
+la dame	a dama
+une pièce	uma peça
+Brillants	Brilhantes
+{0} est brillant	{0} é brilhante
+Très bons	Ótimos
+{0} est un très bon coup	{0} é um ótimo lance
+Meilleurs	Melhores
+{0} est le meilleur coup	{0} é o melhor lance
+Excellents	Excelentes
+{0} est excellent	{0} é excelente
+Bons	Bons
+{0} est un bon coup	{0} é um bom lance
+Théorie	Teoria
+{0} est un coup de théorie	{0} é um lance de teoria
+Imprécisions	Imprecisões
+{0} est une imprécision	{0} é uma imprecisão
+Erreurs	Erros
+{0} est une erreur	{0} é um erro
+Coups manqués	Chances perdidas
+{0} est une occasion manquée	{0} é uma oportunidade perdida
+Gaffes	Erros graves
+{0} est une gaffe	{0} é um erro grave
+Forcés	Forçados
+{0} était le seul coup légal	{0} era o único lance legal
+Échec et mat !	Xeque-mate!
+Coup connu des livres d'ouvertures.	Lance conhecido dos livros de aberturas.
+{0}.	{0}.
+Il n'y avait pas d'autre choix.	Não havia outra escolha.
+du matériel	material
+Offre {0}, et la position le justifie.	Oferece {0}, e a posição justifica-o.
+Le seul coup qui garde tout l'avantage.	O único lance que mantém toda a vantagem.
+Le seul coup qui tient vraiment la position.	O único lance que segura realmente a posição.
+Le mat est en vue, en {0}.	O mate está à vista, em {0}.
+Gagne {0}.	Ganha {0}.
+Solide, même s'il existait un peu mieux.	Sólido, embora houvesse algo um pouco melhor.
+Rien à redire.	Nada a apontar.
+Un mat en {0} était possible.	Era possível um mate em {0}.
+Permet un mat en {0}.	Permite um mate em {0}.
+Laisse {0} en prise en {1}.	Deixa {0} sem defesa em {1}.
+On pouvait gagner {0} en {1}.	Podia ganhar-se {0} em {1}.
+L'avantage s'envole.	A vantagem desaparece.
+L'adversaire prend l'avantage.	O adversário ganha vantagem.
+La position devient un peu plus difficile.	A posição torna-se um pouco mais difícil.
+La position se dégrade nettement.	A posição piora claramente.
+A pour rejouer	A para jogar de novo
+Position libre	Posição livre
+Bilan complet de la partie	Análise completa da partida
+Bilan	Análise
+Annuler le coup	Anular lance
+Retourner	Virar
+Quitter	Sair
+Précédent	Anterior
+Suivant	Seguinte
+Dernier coup	Último lance
+Rejouer	Jogar de novo
+Les deux manettes sont prêtes	Os dois comandos estão prontos
+Manette déconnectée : reconnectez-la, ou jouez au tactile	Comando desligado: ligue-o de novo ou jogue por toque
+C'est au joueur {0} de jouer	É a vez do jogador {0}
+Pré-coup impossible : à vous de jouer	Pré-lance impossível: é a sua vez
+Bilan en direct	Análise ao vivo
+Jouez : chaque coup sera jugé et expliqué ici.	Jogue: cada lance será avaliado e explicado aqui.
+Analyse en cours...	A analisar...
+Meilleur : {0}. X pour l'annuler.	Melhor: {0}. X para anular.
+Meilleur : {0}	Melhor: {0}
+Pré-coups : {0}  (B annule)	Pré-lances: {0}  (B anula)
+Pré-coup : {0}  (B annule)	Pré-lance: {0}  (B anula)
+Menace : {0}	Ameaça: {0}
+Menace : {0}, mat en {1}	Ameaça: {0}, mate em {1}
+Pièce attaquée en {0}	Peça atacada em {0}
+aucune menace	nenhuma ameaça
+Coups	Lances
+Menaces	Ameaças
+Conseils	Dicas
+Pré-coups	Pré-lances
+Aides	Ajudas
+Blancs	Brancas
+Noirs	Pretas
+Joueur 1	Jogador 1
+Joueur 2	Jogador 2
+Vous	Você
+Précision {0}	Precisão {0}
+{0}, précision {1}	{0}, precisão {1}
+Coup {0} sur {1}, partie en pause	Lance {0} de {1}, partida em pausa
+Trait aux Blancs	Jogam as brancas
+Trait aux Noirs	Jogam as pretas
+À vous de jouer	É a sua vez
+{0} réfléchit...	{0} está a pensar...
+Échec ! {0}	Xeque! {0}
+Partie nulle. On remet ça ?	Empate. Mais uma partida?
+Nouveau bot battu : {0} !	Novo bot vencido: {0}!
+Aucun coup à annuler	Nenhum lance para anular
+Quitter la partie ?	Sair da partida?
+La partie en cours sera perdue.	A partida em curso será perdida.
+Continuer à jouer	Continuar a jogar
+Terminez d'abord le niveau précédent	Termine primeiro o nível anterior
+Parcours	Percurso
+{0} étoiles sur {1}	{0} estrelas de {1}
+Difficulté {0}	Dificuldade {0}
+5 problèmes. Trouvez-en au moins 3 du premier coup pour débloquer la suite, 5 pour trois étoiles.	5 problemas. Resolva pelo menos 3 à primeira para desbloquear o seguinte, 5 para três estrelas.
+Verrouillé : terminez le niveau précédent pour l'ouvrir.	Bloqueado: termine o nível anterior para o abrir.
+Verrouillé	Bloqueado
+Jouer	Jogar
+Rang précédent	Grau anterior
+Rang suivant	Grau seguinte
+Retour	Voltar
+Aucun moment clé après celui-ci	Nenhum momento-chave depois deste
+Aucun moment clé avant celui-ci	Nenhum momento-chave antes deste
+Choisissez d'abord une erreur	Escolha primeiro um erro
+Trouvez mieux que {0}	Encontre melhor do que {0}
+Jouez la pièce en bleu	Jogue a peça azul
+Oui, c'était le meilleur coup !	Sim, era o melhor lance!
+Ce n'est pas le meilleur coup, essayez encore	Não é o melhor lance, tente de novo
+Bilan de la partie	Análise da partida
+Analyse des coups...	A analisar os lances...
+Partie à deux	Partida a dois
+Précision	Precisão
+Ouverture	Abertura
+Milieu de jeu	Meio-jogo
+Finale	Final
+Précision par phase	Precisão por fase
+Revoir les coups	Rever os lances
+Bien joué	Bem jogado
+Position de départ	Posição inicial
+Avancez coup par coup, ou sautez d'un moment clé à l'autre avec haut et bas.	Avance lance a lance, ou salte entre momentos-chave com cima e baixo.
+Réessayer	Tentar de novo
+Continuer	Continuar
+Indice	Dica
+Abandonner	Desistir
+Reculer	Recuar
+Avancer	Avançar
+Masquer la flèche	Ocultar seta
+Meilleur coup	Melhor lance
+Entraînement	Treino
+Les aides restent modifiables pendant la partie	As ajudas podem ser alteradas durante a partida
+Vous jouez	Você joga
+Hasard	Acaso
+Les deux	Ambos
+Sans adversaire	Sem adversário
+Vous déplacez les deux camps, pour essayer une idée ou refaire une partie.	Você move os dois lados, para testar uma ideia ou refazer uma partida.
+Commencer	Começar
+Chaque coup est jugé et expliqué dès qu'il est joué	Cada lance é avaliado e explicado assim que é jogado
+Coups possibles	Lances possíveis
+Les cases où va la pièce que vous touchez	As casas para onde vai a peça que toca
+Vos pièces en danger, et ce que prépare l'adversaire	As suas peças em perigo e o que o adversário prepara
+Meilleurs coups	Melhores lances
+Les trois meilleurs coups selon Stockfish	Os três melhores lances segundo o Stockfish
+Préparez vos coups pendant que l'adversaire réfléchit	Prepare os seus lances enquanto o adversário pensa
+Choisir	Escolher
+Bot au hasard	Bot ao acaso
+Partie lue partiellement	Partida lida parcialmente
+Jouer d'ici	Jogar daqui
+Partie en cours, consultation seule	Partida em curso, só consulta
+Partie nulle ({0})	Empate ({0})
+Victoire des Blancs ({0})	Vitória das brancas ({0})
+Victoire des Noirs ({0})	Vitória das pretas ({0})
+Données publiques en lecture seule	Dados públicos, só leitura
+Record {0}	Recorde {0}
+partie	partida
+parties	partidas
+Parties en cours	Partidas em curso
+Parties de {0}	Partidas de {0}
+variante masquée	variante oculta
+variantes masquées	variantes ocultas
+Chargement des parties...	A carregar partidas...
+Aucune partie ici	Nenhuma partida aqui
+Revoir	Rever
+Mois précédent	Mês anterior
+Mois suivant	Mês seguinte
+Terminées	Terminadas
+En cours	Em curso
+Autre joueur	Outro jogador
+Retrouvez votre compte chess.com	Encontre a sua conta chess.com
+Impossible d'ouvrir ce profil	Impossível abrir este perfil
+Chargement du profil...	A carregar o perfil...
+Indiquez seulement votre pseudo : classements, parties et bilan complet.	Indique só o seu nome de utilizador: pontuações, partidas e análise completa.
+Chess.com ne laisse aucune application tierce jouer des coups.	O chess.com não deixa nenhuma outra aplicação jogar lances.
+Pour affronter quelqu'un en ligne, passez par Lichess depuis l'accueil.	Para defrontar alguém em linha, use o Lichess no ecrã inicial.
+Saisir mon pseudo	Escrever o meu nome
+Changer de pseudo	Mudar de nome
+À suivre sur chess.com	A seguir no chess.com
+Pseudo chess.com	Nome chess.com
+Votre pseudo public, sans mot de passe.	O seu nome público, sem palavra-passe.
+Ce pseudo n'est pas valide	Este nome não é válido
+Leçons	Lições
+{0} sur {1}	{0} de {1}
+leçon terminée	lição concluída
+leçons terminées	lições concluídas
+Exercices de Lichess	Exercícios do Lichess
+À retenir	A reter
+À vous	É a sua vez
+Les Blancs jouent	Jogam as brancas
+Les Noirs jouent	Jogam as pretas
+Bravo !	Muito bem!
+Pas tout à fait	Ainda não
+Ce n'est pas l'idée de la leçon. Réessayez, ou demandez un indice.	Não é a ideia da lição. Tente de novo ou peça uma dica.
+Très bien. Continuez !	Muito bem. Continue!
+Trouvez le coup sur l'échiquier.	Encontre o lance no tabuleiro.
+Terminer la leçon	Terminar a lição
+Montrer le coup	Mostrar o lance
+Il reste un exercice à réussir	Falta resolver um exercício
+Leçon terminée. C'était la dernière !	Lição concluída. Era a última!
+Leçon terminée	Lição concluída
+Leçon suivante : {0}.	Próxima lição: {0}.
+Sommaire	Índice
+{0} positions disponibles hors ligne	{0} posições disponíveis sem ligação
+Niveau {0} sur {1}	Nível {0} de {1}
+Votre niveau	O seu nível
+Résolus	Resolvidos
+Réussite	Sucesso
+Record	Recorde
+Du jour	Do dia
+Surprise	Surpresa
+Sans limite	Sem limite
+Ce thème sur Lichess	Este tema no Lichess
+Quitter le niveau ?	Sair do nível?
+Il faudra recommencer ses cinq problèmes.	Terá de recomeçar os cinco problemas.
+Problème indisponible	Problema indisponível
+Chargement...	A carregar...
+Entraînement de mémoire	Treino de memória
+Problème {0} sur {1}, difficulté {2}	Problema {0} de {1}, dificuldade {2}
+Problème Lichess, difficulté {0}	Problema Lichess, dificuldade {0}
+Problème chess.com, non classé	Problema chess.com, não classificado
+Vous avez les Blancs	Joga com as brancas
+Vous avez les Noirs	Joga com as pretas
+Niveau {0}	Nível {0}
+Récupération du problème sur {0}	A obter o problema de {0}
+A pour réessayer	A para tentar de novo
+Un instant	Um instante
+Voici la solution	Eis a solução
+Variante maîtrisée !	Variante dominada!
+Résolu, avec un coup de pouce	Resolvido, com uma ajudinha
+Bravo, problème résolu !	Muito bem, problema resolvido!
+R pour dérouler les coups	R para percorrer os lances
+A pour recommencer, X pour explorer la suite	A para recomeçar, X para explorar a continuação
+A pour voir votre résultat	A para ver o resultado
+A pour continuer	A para continuar
+Niveau {0}. A pour continuer	Nível {0}. A para continuar
+Ce n'est pas le coup de la variante	Não é o lance da variante
+Ce n'est pas le bon coup	Não é o lance certo
+Réessayez, ou X pour un indice	Tente de novo, ou X para uma dica
+Jouez la variante de mémoire	Jogue a variante de memória
+Trouvez le meilleur coup	Encontre o melhor lance
+Bien vu, continuez	Bem visto, continue
+Coup {0} sur {1}	Lance {0} de {1}
+Jouez la pièce en bleu, ou X pour voir le coup	Jogue a peça azul, ou X para ver o lance
+Recommencer	Recomeçar
+Explorer	Explorar
+Solution	Solução
+Et ensuite ? {0}	E depois? {0}
+Le but du coup : {0}	O objetivo do lance: {0}
+Aucun problème disponible pour ce thème	Nenhum problema disponível para este tema
+{0} du premier coup sur 5.	{0} à primeira em 5.
+problème trouvé	problema resolvido
+problèmes trouvés	problemas resolvidos
+Niveau à refaire	Nível a repetir
+Il en faut 3 pour passer au suivant.	São precisos 3 para avançar.
+Retour au parcours	Voltar ao percurso
+Nouveau rang : {0} !	Novo grau: {0}!
+Niveau réussi !	Nível superado!
+Vous gagnez {0}.	Ganha {0}.
+étoile	estrela
+étoiles	estrelas
+Niveau suivant	Nível seguinte
+Une recherche est déjà en cours	Já há uma procura em curso
+Défier un joueur	Desafiar um jogador
+Pseudo Lichess, partie amicale 10+0.	Nome Lichess, amigável 10+0.
+Défi envoyé à {0}	Desafio enviado a {0}
+Se déconnecter de Lichess ?	Terminar sessão no Lichess?
+Le jeton sera révoqué et effacé de la console.	O token será revogado e apagado da consola.
+Rester connecté	Manter sessão
+Se déconnecter	Terminar sessão
+Défi de {0}	Desafio de {0}
+Cadence : {0}	Ritmo: {0}
+Refuser	Recusar
+Accepter	Aceitar
+Jouer en ligne	Jogar em linha
+Connecté à Lichess : {0}	Sessão Lichess: {0}
+Avec un compte Lichess gratuit	Com uma conta Lichess gratuita
+Rapide 10+0	Rápida 10+0
+Classique 30+0	Clássica 30+0
+Correspondance	Correspondência
+10 minutes chacun	10 minutos cada um
+30 minutes chacun	30 minutos cada um
+Un jour par coup	Um dia por lance
+Partie amicale 10+0 par pseudo	Amigável 10+0 por nome
+Révoque le jeton enregistré	Revoga o token guardado
+Recherche d'un adversaire	À procura de adversário
+X pour annuler	X para cancelar
+Reprendre	Retomar
+Défis reçus	Desafios recebidos
+L'ordinateur n'intervient jamais dans vos parties en ligne.	O computador nunca intervém nas suas partidas em linha.
+Annuler la recherche	Cancelar procura
+Rien pour l'instant	Nada por agora
+Connecter votre compte	Ligar a sua conta
+Sur un téléphone ou un ordinateur, ouvrez	Num telemóvel ou computador, abra
+Créez un jeton avec la seule permission	Crie um token só com a permissão
+Jouer des parties avec l'API board (board:play)	Jogar partidas com a API board (board:play)
+Saisissez ce jeton ici	Escreva aqui esse token
+Il est enregistré en clair sur la carte SD : ne la prêtez pas sans vous déconnecter	Fica guardado sem cifra no cartão SD: termine a sessão antes de o emprestar
+Vérification...	A verificar...
+Saisir le jeton	Escrever o token
+Saisir	Escrever
+Jeton Lichess	Token Lichess
+Jeton personnel avec la permission board:play.	Token pessoal com a permissão board:play.
+Abandonner ?	Desistir?
+La partie sera perdue.	A partida será perdida.
+Connexion à la partie...	A ligar à partida...
+Envoi du coup...	A enviar o lance...
+Au tour de l'adversaire	Vez do adversário
+X pour le bilan complet, A pour revenir au menu	X para a análise completa, A para voltar ao menu
+Nulle proposée par l'adversaire, X pour répondre	O adversário propõe empate, X para responder
+Nulle proposée avec votre prochain coup	Empate proposto com o seu próximo lance
+Adversaire déconnecté	Adversário desligado
+Nulle	Empate
+Accepter la nulle ?	Aceitar o empate?
+Votre adversaire propose de partager le point.	O seu adversário propõe dividir o ponto.
+La nulle sera proposée avec votre prochain coup	O empate será proposto com o seu próximo lance
+Proposition de nulle retirée	Proposta de empate retirada
+Elle continue sur Lichess et votre pendule tourne. Vous pourrez la reprendre.	Continua no Lichess e o seu relógio corre. Poderá retomá-la.
+Rester	Ficar
+Quitter SwitChess ?	Sair do SwitChess?
+Vos réglages et votre progression sont enregistrés.	As suas definições e o seu progresso estão guardados.
+Bilan en direct, menaces	Análise ao vivo, ameaças
+À deux	A dois
+Côte à côte	Lado a lado
+En ligne	Em linha
+En direct sur Lichess	Ao vivo no Lichess
+Tactique, finales, méthode	Tática, finais, método
+Ouvertures	Aberturas
+Apprendre et explorer	Aprender e explorar
+Tactiques à votre niveau	Tática ao seu nível
+Parties et bilan complet	Partidas e análise completa
+Apparence	Aparência
+Thèmes et pièces	Temas e peças
+Réglages	Definições
+Sons et notation	Som e notação
+par lucarchives	por lucarchives
+Niveau tactique	Nível tático
+Série	Série
+Bots battus	Bots vencidos
+VOTRE ADVERSAIRE	O SEU ADVERSÁRIO
+Jouer contre {0}	Jogar contra {0}
+Choisir un autre bot	Escolher outro bot
+Bots	Bots
+Choisissez votre adversaire	Escolha o seu adversário
+bot battu	bot vencido
+bots battus	bots vencidos
+Attaque	Ataque
+Défense	Defesa
+Il faut deux Joy-Con ou deux manettes. Sinon, choisissez Tactile	São precisos dois Joy-Con ou dois comandos. Senão, escolha Toque
+Au tactile, ou chacun son Joy-Con	Por toque, ou um Joy-Con para cada um
+Plateau fixe	Tabuleiro fixo
+Rotation automatique	Rotação automática
+Le joueur 1 reste en bas	O jogador 1 fica em baixo
+Le plateau se tourne vers le joueur au trait	O tabuleiro vira-se para quem joga
+Détachez les Joy-Con et tenez-les de côté, un par joueur : le stick déplace le curseur, le bouton de droite valide, celui du bas annule, celui du haut reprend le coup. Deux manettes complètes conviennent aussi, et le tactile reste actif.	Separe os Joy-Con e segure-os de lado, um por jogador: o manípulo move o cursor, o botão da direita confirma, o de baixo cancela, o de cima anula o lance. Dois comandos completos também servem, e o toque continua ativo.
+Posez la console entre vous ou passez-la à chaque coup : touchez une pièce puis sa case, ou faites-la glisser. La manette reste active, commune aux deux joueurs.	Coloque a consola entre os dois ou passe-a a cada lance: toque numa peça e depois na casa, ou arraste-a. O comando continua ativo, comum aos dois jogadores.
+Couleur du joueur 1	Cor do jogador 1
+Commandes	Controlos
+Tactile	Toque
+2 Joy-Con	2 Joy-Con
+Commencer la partie	Começar a partida
+Enregistrement des réglages impossible	Não foi possível guardar as definições
+Combinez librement thème, plateau et pièces	Combine livremente tema, tabuleiro e peças
+Skin de la carte SD	Skin do cartão SD
+{0} dans switch/ChessSkins	{0} em switch/ChessSkins
+skin	skin
+skins	skins
+Aucun	Nenhum
+Thème de l'interface	Tema da interface
+Plateau	Tabuleiro
+Pièces	Peças
+Appliquer	Aplicar
+Ajoutez un skin dans switch/ChessSkins sur la carte SD	Adicione um skin em switch/ChessSkins no cartão SD
+Skin incomplet : {0}, {1}	Skin incompleto: {0}, {1}
+fichier absent	ficheiro em falta
+fichiers absents	ficheiros em falta
+invalide	inválido
+invalides	inválidos
+Langue	Idioma
+Choisissez la langue de l'application	Escolha o idioma da aplicação
+Langue de la console	Idioma da consola
+Automatique	Automático
+Langue, affichage, sons et notation	Idioma, ecrã, som e notação
+Suit la langue de la console	Segue o idioma da consola
+Choisie dans l'application	Escolhido na aplicação
+Ouvrir	Abrir
+Thèmes, plateaux et pièces	Temas, tabuleiros e peças
+Sons	Som
+Activés	Ligado
+Coupés	Desligado
+Coups, prises, échecs et fin de partie	Lances, capturas, xeques e fim de partida
+Notation des coups	Notação dos lances
+Locale ({0})	Local ({0})
+Internationale ({0})	Internacional ({0})
+Exemple : {0}	Exemplo: {0}
+Coordonnées sur le plateau	Coordenadas no tabuleiro
+Affichées	Visíveis
+Masquées	Ocultas
+Lettres et chiffres dans les cases	Letras e números nas casas
+Affichés	Visíveis
+Masqués	Ocultos
+Points sur les cases où la pièce peut aller	Pontos nas casas para onde a peça pode ir
+SwitChess 2.0, par lucarchives	SwitChess 2.0, por lucarchives
+Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Baseado no Chess NX de DanyBOMB (MIT). Análise e bots Mestres: Stockfish 11 (GPLv3). Peças: a partir de Green Chess (CC BY-SA 3.0).
+Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Software livre sob licença GPLv3. Projeto não oficial, sem ligação à Nintendo, ao Chess.com ou ao Lichess.
+Modifier	Alterar
+Apprendre pas à pas	Aprender passo a passo
+S'entraîner de mémoire	Treinar de memória
+Chaque leçon explique tous les coups, le plan et le piège à éviter	Cada lição explica todos os lances, o plano e a armadilha a evitar
+Avec les Blancs	Com as brancas
+Avec les Noirs	Com as pretas
+Explorateur libre	Explorador livre
+Jouez les coups de votre choix : l'application vous dit le nom de l'ouverture et les réponses connues ({0} variantes)	Jogue os lances que quiser: a aplicação diz-lhe o nome da abertura e as respostas conhecidas ({0} variantes)
+Explorateur	Explorador
+Vous jouez les Blancs	Joga com as brancas
+Vous jouez les Noirs	Joga com as pretas
+Introduction	Introdução
+L'idée	A ideia
+Appuyez sur A pour jouer le premier coup. Chaque coup sera expliqué.	Prima A para jogar o primeiro lance. Cada lance será explicado.
+Votre coup	O seu lance
+L'adversaire	O adversário
+Et ensuite ?	E depois?
+Piège à éviter	Armadilha a evitar
+À vous : jouez-la de mémoire	É a sua vez: jogue-a de memória
+Coup suivant	Lance seguinte
+Explorer d'ici	Explorar daqui
+S'entraîner	Treinar
+Fin des coups connus : à vous d'inventer la suite	Fim dos lances conhecidos: agora é a sua vez de inventar
+{0}. Le nombre à droite : ses variantes	{0}. O número à direita: as suas variantes
+réponse connue	resposta conhecida
+réponses connues	respostas conhecidas
+Vers d'autres variantes	Para outras variantes
+variante	variante
+variantes	variantes
+Aucun coup connu à partir d'ici	Nenhum lance conhecido a partir daqui
+Liste	Lista
+Départ	Início
+En ligne, sans compte. Atteignez l'objectif contre Stockfish	Em linha, sem conta. Atinja o objetivo contra o Stockfish
+réussi	resolvido
+réussis	resolvidos
+Série terminée !	Série concluída!
+Chargement des exercices...	A carregar exercícios...
+Objectif	Objetivo
+Objectif atteint !	Objetivo atingido!
+Objectif manqué. Réessayez !	Objetivo falhado. Tente de novo!
+Stockfish réfléchit...	O Stockfish está a pensar...
+{0}, coup {1} sur {2}	{0}, lance {1} de {2}
+Exercice suivant	Exercício seguinte
+Terminer	Terminar
+Masquer l'aide	Ocultar ajuda
+Aide	Ajuda
+Création du dossier ChessSkins impossible : {0}	Não foi possível criar a pasta ChessSkins: {0}
+Création du dossier de réglages impossible : {0}	Não foi possível criar a pasta de definições: {0}
+Lecture du dossier ChessSkins impossible : {0}	Não foi possível ler a pasta ChessSkins: {0}
+Ce skin n'existe plus.	Este skin já não existe.
+Ce skin ne contient aucun fichier utilisable.	Este skin não contém nenhum ficheiro utilizável.
+Choix de skin illisible : skin par défaut.	Escolha de skin ilegível: skin predefinido.
+Le nom du dossier de ce skin est trop long.	O nome da pasta deste skin é longo demais.
+Enregistrement du skin impossible.	Não foi possível guardar o skin.
+Clair	Claro
+Noyer	Nogueira
+Océan	Oceano
+Améthyste	Ametista
+Graphite	Grafite
+Minuit	Meia-noite
+Braise	Brasa
+Du thème	Do tema
+Marbre	Mármore
+Feutre	Feltro
+Acier	Aço
+Nuit étoilée	Noite estrelada
+Tournoi	Torneio
+Glacier	Glaciar
+Corail	Coral
+Lavande	Lavanda
+Sable	Areia
+Encre	Tinta
+Classique	Clássico
+Or et acier	Ouro e aço
+Cristal	Cristal
+Néon	Néon
+Bonbon	Doce
+Pixel	Píxel
+Minimal	Minimalista
+Jetons	Fichas
+Les coups s'afficheront ici	Os lances aparecerão aqui
+Échec et mat, les Blancs gagnent	Xeque-mate, vitória das brancas
+Échec et mat, les Noirs gagnent	Xeque-mate, vitória das pretas
+Pat, partie nulle	Afogamento, empate
+Nulle, matériel insuffisant	Empate, material insuficiente
+Nulle, règle des 50 coups	Empate, regra dos 50 lances
+Nulle, triple répétition	Empate, tripla repetição
+Débutant	Iniciante
+Amateur	Amador
+Joueur de club	Jogador de clube
+Confirmé	Avançado
+Expert	Especialista
+Maître	Mestre
+Débutants	Iniciantes
+Amateurs	Amadores
+Club	Clube
+Confirmés	Avançados
+Experts	Especialistas
+Maîtres	Mestres
+Le petit nouveau	O novato
+Il vient d'apprendre les règles. Il avance ce qui lui plaît et oublie souvent ses pièces.	Acaba de aprender as regras. Joga o que lhe agrada e esquece-se muitas vezes das peças.
+Salut ! Le cheval, il saute, c'est ça ?	Olá! O cavalinho salta, não é?
+Oh, je peux prendre ça !	Oh, isto eu posso capturar!
+Échec ! C'est bien, non ?	Xeque! Isso é bom, não é?
+J'ai gagné ? Pour de vrai ?	Ganhei? A sério?
+Bravo ! Tu m'apprends ?	Parabéns! Ensinas-me?
+La dame pressée	A dama apressada
+Elle sort sa dame dès les premiers coups et la promène partout. Attaquez-la en développant vos pièces.	Sai com a dama nos primeiros lances e passeia-a por todo o lado. Ataque-a enquanto desenvolve as peças.
+Ma dame a très envie de sortir.	A minha dama está cheia de vontade de sair.
+Ma dame adore ça !	A minha dama adora isto!
+La reine te salue !	A rainha manda cumprimentos!
+Tu vois, une dame suffit !	Vês, uma dama chega!
+Ma dame s'est encore perdue...	A minha dama perdeu-se outra vez...
+Le gourmand	O guloso
+Il prend tout ce qui se présente, sans se demander pourquoi. Tendez-lui des pièges.	Captura tudo o que passa sem perguntar porquê. Prepare-lhe armadilhas.
+J'ai une de ces faims...	Estou com uma fome...
+Miam ! Un de plus.	Nham! Mais um.
+Échec, et je passe à table.	Xeque, e vamos para a mesa.
+Je n'en ai laissé aucune miette.	Não deixei nem uma migalha.
+J'ai eu les yeux plus gros que le ventre.	Tive mais olhos do que barriga.
+La vague de pions	A onda de peões
+Elle lance ses pions à l'assaut et laisse des trous derrière elle. Contre-attaquez au centre.	Lança os peões para a frente e deixa buracos atrás. Contra-ataque no centro.
+En avant, les petits pions !	Em frente, peõezinhos!
+Un pion de moins sur ma route.	Um peão a menos no meu caminho.
+Les pions poussent ton roi !	Os peões empurram o teu rei!
+La vague a tout emporté !	A onda levou tudo!
+Mes pions étaient un peu seuls.	Os meus peões estavam um pouco sozinhos.
+Le prudent	O prudente
+Il se barricade, roque vite et attend vos erreurs. Prenez de l'espace sans vous précipiter.	Barrica-se, faz roque depressa e espera pelos seus erros. Ganhe espaço sem se precipitar.
+Doucement. J'installe mes défenses.	Com calma. Preparo a minha defesa.
+Celui-là, je peux le prendre sans risque.	Esta posso capturar sem risco.
+Échec. Prudemment.	Xeque. Com cuidado.
+La patience paie toujours.	A paciência compensa sempre.
+Mon mur avait donc une brèche.	Afinal o meu muro tinha uma falha.
+Le coup du berger	O mate pastor
+Elle rêve de mater en quatre coups. Défendez f7, et son attaque s'éteint.	Sonha dar mate em quatro lances. Defenda f7 e o ataque dela apaga-se.
+Quatre coups, je n'en demande pas plus.	Quatro lances, não peço mais.
+Ton roi se sent seul ?	O teu rei sente-se sozinho?
+Échec ! Ça sent le mat.	Xeque! Cheira a mate.
+Le berger a encore frappé !	O pastor ataca de novo!
+Bon, il fallait un cinquième coup.	Está bem, precisava de um quinto lance.
+Le simplificateur	O simplificador
+Il échange tout pour arriver en finale. Gardez vos pièces pour compliquer la partie.	Troca tudo para chegar ao final. Conserve as suas peças para lhe complicar a vida.
+Et si on simplifiait tout ça ?	Simplificamos tudo isto?
+Un échange, et on y voit plus clair.	Uma troca e tudo fica mais claro.
+Échec. On échange ?	Xeque. Trocamos?
+Une finale simple et propre.	Um final simples e limpo.
+Trop de pièces pour moi.	Peças a mais para mim.
+La cavalière	A cavaleira
+Ses cavaliers sont ses pièces préférées : attention aux fourchettes. Ouvrez la position pour vos fous.	Os cavalos são as suas peças favoritas: cuidado com os garfos. Abra a posição para os seus bispos.
+Mes cavaliers sont sellés.	Os meus cavalos estão selados.
+Belle prise, au galop !	Bela captura, a galope!
+Échec ! Regarde bien la fourchette.	Xeque! Olha bem para o garfo.
+Rien n'arrête un bon cavalier.	Nada trava um bom cavalo.
+Désarçonnée...	Caí da sela...
+Le gambiteur	O gambiteiro
+Il offre un pion pour prendre l'initiative. Acceptez, rendez-le au bon moment et restez solide.	Oferece um peão para tomar a iniciativa. Aceite, devolva-o na hora certa e mantenha-se sólido.
+Un pion ? Je te l'offre.	Um peão? Ofereço eu.
+Voilà mon pion remboursé.	Pronto, peão reembolsado.
+Échec ! L'initiative a un prix.	Xeque! A iniciativa tem um preço.
+Un pion bien investi !	Um peão bem investido!
+J'ai trop donné.	Dei demasiado.
+La stratège	A estratega
+Système de Londres, cases fortes, petits avantages : elle joue lentement mais ne lâche rien.	Sistema Londres, casas fortes, pequenas vantagens: joga devagar, mas nunca larga.
+Un bon plan vaut mieux qu'une menace.	Um bom plano vale mais do que uma ameaça.
+Un petit avantage de plus.	Mais uma pequena vantagem.
+Échec, pour améliorer ma position.	Xeque, para melhorar a minha posição.
+Les petits avantages s'additionnent.	As pequenas vantagens somam-se.
+Ton plan était meilleur.	O teu plano era melhor.
+L'attaquant	O atacante
+Roques opposés, pions lancés, sacrifices : tout pour atteindre votre roi. Échangez les dames si possible.	Roques opostos, avalanches de peões, sacrifícios: tudo serve para chegar ao seu rei. Troque as damas se puder.
+Ton roi ferait mieux de courir.	É melhor o teu rei correr.
+La brèche s'ouvre !	A brecha abre-se!
+Échec ! Et ce n'est que le début.	Xeque! E é só o começo.
+L'attaque était trop belle.	O ataque era bonito demais.
+Mon feu s'est éteint.	O meu fogo apagou-se.
+La contre-attaque	A contra-atacante
+Elle vous laisse le centre, puis le démolit. Ne vous étendez pas trop.	Deixa-lhe o centro e depois destrói-o. Não avance demais.
+Prends le centre, je t'en prie.	Fica com o centro, por favor.
+Ton centre s'effrite.	O teu centro desfaz-se.
+Échec, au bon moment.	Xeque, na hora certa.
+Tu avançais trop vite.	Avançaste depressa demais.
+Ton centre a tenu. Respect.	O teu centro aguentou. Respeito.
+La muraille	A muralha
+Française, Caro-Kann, structures en béton. Il faut un vrai plan pour le faire céder.	Francesa, Caro-Kann, estruturas de betão. É preciso um verdadeiro plano para o derrubar.
+Tu peux frapper. Le mur est épais.	Bate à vontade. O muro é grosso.
+Une pierre de plus.	Mais uma pedra.
+Échec. Mur contre mur.	Xeque. Muro contra muro.
+La muraille tient encore.	O muro continua de pé.
+Une fissure, enfin. Bien joué.	Uma fenda, enfim. Bem jogado.
+La reine des finales	A rainha dos finais
+Elle échange les dames et gagne avec un pion de plus. Gagnez avant la finale.	Troca as damas e ganha com um peão a mais. Ganhe antes do final.
+Rendez-vous en finale.	Encontramo-nos no final.
+Chaque pion comptera.	Cada peão vai contar.
+Échec. Ton roi s'éloigne du centre.	Xeque. O teu rei deixa o centro.
+Un pion d'avance, c'est tout.	Um peão a mais, é tudo.
+Finale parfaite de ta part.	Um final perfeito da tua parte.
+Le tacticien	O tático
+Il calcule vite et loin. Une pièce mal protégée lui suffit pour gagner.	Calcula depressa e longe. Basta-lhe uma peça mal protegida para ganhar.
+Une pièce sans défense, et c'est fini.	Uma peça solta e acabou.
+Je l'avais vu venir.	Eu já estava a ver.
+Échec. La suite est forcée.	Xeque. O resto é forçado.
+Tout était calculé.	Estava tudo calculado.
+Tu as vu plus loin que moi.	Viste mais longe do que eu.
+L'universelle	A completa
+À l'aise partout, sans faiblesse évidente. Il faudra la surpasser à chaque phase.	À vontade em todo o lado, sem fraqueza visível. Será preciso superá-la em cada fase.
+Montre-moi ton meilleur jeu.	Mostra-me o teu melhor xadrez.
+C'était le coup juste.	Era o lance certo.
+Échec.	Xeque.
+Une belle partie, merci.	Uma bela partida, obrigada.
+Remarquable. Tu l'as méritée.	Notável. Mereceste.
+Le rouleau compresseur	O rolo compressor
+Il gagne les positions égales en jouant sans relâche. Restez actif jusqu'au bout.	Ganha posições iguais por nunca abrandar. Mantenha-se ativo até ao fim.
+On a tout notre temps.	Temos todo o tempo do mundo.
+Je prends, et je continue.	Capturo e continuo.
+Échec. Encore un effort.	Xeque. Mais um esforço.
+À la longue, tout cède.	Com o tempo, tudo cede.
+Tu n'as rien lâché. Bravo.	Não largaste nada. Parabéns.
+La déesse des échecs	A deusa do xadrez
+La muse du jeu : Stockfish à pleine puissance. Aucun humain ne l'a encore battue.	A musa do jogo: Stockfish em plena potência. Nenhum humano a venceu ainda.
+Les mortels commencent, je termine.	Os mortais começam, eu termino.
+Un tribut acceptable.	Um tributo aceitável.
+Échec, mortel.	Xeque, mortal.
+Tel était ton destin.	Era o teu destino.
+Tu mérites ta place sur l'Olympe.	Mereces o teu lugar no Olimpo.
+Les bases	As bases
+La valeur des pièces	O valor das peças
+Facile	Fácil
+Savoir ce que l'on gagne et ce que l'on perd	Saber o que se ganha e o que se perde
+Chaque pièce a une valeur : pion 1, cavalier 3, fou 3, tour 5, dame 9. Le roi n'a pas de prix : le perdre, c'est perdre la partie.	Cada peça tem um valor: peão 1, cavalo 3, bispo 3, torre 5, dama 9. O rei não tem preço: perdê-lo é perder a partida.
+Votre cavalier attaque deux choses à la fois. Prenez celle qui vaut le plus.	O seu cavalo ataca duas coisas ao mesmo tempo. Capture a que vale mais.
+Une tour vaut 5, un pion 1 : le choix est vite fait.	Uma torre vale 5, um peão 1: a escolha é fácil.
+Une pièce protégée peut coûter cher. Ici le pion d5 est défendu par le pion e6. Trouvez plutôt la pièce que personne ne défend.	Uma peça protegida pode sair cara. Aqui o peão de d5 está defendido pelo peão de e6. Encontre antes a peça que ninguém defende.
+Prendre en d5 aurait donné une dame pour un pion. Le cavalier, lui, était gratuit.	Capturar em d5 custaria uma dama por um peão. O cavalo, esse, era de graça.
+Avant chaque prise, comptez : qu'est-ce que je prends, qu'est-ce qu'on me reprend ? Donner un cavalier (3) pour une tour (5) est une bonne affaire : on dit qu'on gagne la qualité.	Antes de cada captura, conte: o que capturo, o que me capturam? Dar um cavalo (3) por uma torre (5) é um bom negócio: diz-se ganhar a qualidade.
+Échec, mat et pat	Xeque, mate e afogamento
+Gagner, et ne pas laisser filer la victoire	Ganhar, e não deixar fugir a vitória
+Un roi attaqué est en échec. Il y a trois réponses : fuir, bloquer, ou prendre la pièce qui attaque. Ici la tour e8 donne échec : le fou peut bloquer en e3.	Um rei atacado está em xeque. Há três respostas: fugir, interpor ou capturar o atacante. Aqui a torre de e8 dá xeque: o bispo pode interpor-se em e3.
+Le cavalier donne échec. On ne peut jamais bloquer un cavalier, mais on peut le prendre.	O cavalo dá xeque. Nunca se pode interpor nada contra um cavalo, mas pode-se capturá-lo.
+Prendre la pièce qui donne échec est souvent la meilleure réponse.	Capturar a peça que dá xeque é muitas vezes a melhor resposta.
+Si aucune des trois réponses n'est possible, c'est échec et mat. Trouvez le mat en un coup.	Se nenhuma das três respostas for possível, é xeque-mate. Encontre o mate em um lance.
+Le roi est enfermé par ses propres pions : mat !	O rei está preso pelos próprios peões: mate!
+Attention au pat : les Noirs sont au trait, ne sont pas en échec et n'ont aucun coup. La partie est nulle, malgré la dame d'avance !	Cuidado com o afogamento: é a vez das pretas, não estão em xeque e não têm lances. A partida é empate, apesar da dama a mais!
+À vous : matez en un coup, sans faire pat.	É a sua vez: dê mate em um lance, sem afogar.
+Quand le roi adverse n'a presque plus de cases, donnez échec ou laissez-lui un coup.	Quando o rei adversário quase não tem casas, dê xeque ou deixe-lhe um lance.
+Les coups spéciaux	Os lances especiais
+Roque, prise en passant et promotion	Roque, captura en passant e promoção
+Le roque met le roi à l'abri et sort la tour, en un seul coup. Le roi avance de deux cases vers la tour. Roquez du petit côté.	O roque põe o rei em segurança e tira a torre do canto, num só lance. O rei avança duas casas em direção à torre. Faça o roque pequeno.
+Impossible si le roi ou la tour a déjà bougé, si le roi est en échec, ou s'il traverse une case attaquée.	Impossível se o rei ou a torre já se moveram, se o rei estiver em xeque ou se atravessar uma casa atacada.
+Le pion noir vient d'avancer de deux cases, de d7 à d5, juste à côté du vôtre. Vous pouvez le prendre comme s'il n'avait avancé que d'une case.	O peão preto acaba de avançar duas casas, de d7 para d5, mesmo ao lado do seu. Pode capturá-lo como se tivesse avançado só uma.
+C'est la prise en passant. Elle n'est permise qu'au coup qui suit.	É a captura en passant. Só é permitida no lance imediatamente a seguir.
+Un pion qui atteint la dernière rangée se transforme. Presque toujours, on choisit la dame.	Um peão que chega à última fileira transforma-se. Quase sempre se escolhe uma dama.
+On peut très bien avoir deux dames.	Pode-se perfeitamente ter duas damas.
+Presque toujours... Ici, une autre pièce gagne la dame noire. Laquelle ?	Quase sempre... Aqui, outra peça ganha a dama preta. Qual?
+Le nouveau cavalier donne échec au roi et attaque la dame en même temps.	O novo cavalo dá xeque ao rei e ataca a dama ao mesmo tempo.
+Bien débuter une partie	Começar bem uma partida
+Les trois buts de l'ouverture	Os três objetivos da abertura
+Premier but : le centre. Depuis e4, d4, e5 et d5, les pièces contrôlent tout l'échiquier. Avancez le pion du roi de deux cases.	Primeiro objetivo: o centro. De e4, d4, e5 e d5, as peças controlam todo o tabuleiro. Avance duas casas o peão do rei.
+Le pion prend le centre et ouvre le chemin au fou et à la dame.	O peão ocupa o centro e abre caminho ao bispo e à dama.
+Deuxième but : sortir les pièces. Développez un cavalier en attaquant le pion e5.	Segundo objetivo: desenvolver as peças. Desenvolva um cavalo atacando o peão de e5.
+Un coup qui développe et menace en même temps : l'idéal.	Um lance que desenvolve e ameaça ao mesmo tempo: o ideal.
+Continuez : placez le fou sur la diagonale qui vise f7, le point faible des Noirs.	Continue: coloque o bispo na diagonal que visa f7, o ponto fraco das pretas.
+Seul le roi noir défend f7.	Só o rei preto defende f7.
+Troisième but : mettre le roi à l'abri en roquant tôt. Et trois pièges à éviter : jouer deux fois la même pièce sans raison, sortir la dame trop tôt, avancer trop de pions.	Terceiro objetivo: pôr o rei em segurança com um roque cedo. E três armadilhas a evitar: mover duas vezes a mesma peça sem motivo, sair com a dama cedo demais, avançar peões demais.
+Tactique	Tática
+La fourchette	O garfo
+Une pièce, deux cibles	Uma peça, dois alvos
+Une fourchette attaque deux cibles à la fois : l'adversaire ne peut en sauver qu'une. Le cavalier en est le spécialiste. Trouvez l'échec qui attaque aussi la tour.	Um garfo ataca dois alvos ao mesmo tempo: o adversário só pode salvar um. O cavalo é o especialista. Encontre o xeque que também ataca a torre.
+Le roi doit bouger, et la tour tombe.	O rei tem de se mover, e a torre cai.
+Même un pion peut le faire ! Attaquez les deux cavaliers en un coup.	Até um peão consegue! Ataque os dois cavalos num só lance.
+Un pion qui gagne une pièce : la fourchette la plus rentable.	Um peão que ganha uma peça: o garfo mais lucrativo.
+La dame attaque dans toutes les directions. Cherchez les pièces sans défense, puis la case qui les vise toutes les deux.	A dama ataca em todas as direções. Procure as peças indefesas e depois a casa que visa as duas.
+Les pièces non défendues sont les cibles des fourchettes. Comptez-les à chaque coup.	As peças indefesas são os alvos dos garfos. Conte-as em cada lance.
+Le clouage	A cravada
+Immobiliser une pièce	Imobilizar uma peça
+Le cavalier c6 est cloué : s'il bougeait, son roi serait en échec. Il ne défend donc plus vraiment, et ne peut pas s'enfuir.	O cavalo de c6 está cravado: se se movesse, o seu rei ficaria em xeque. Por isso já não defende de verdade e não pode fugir.
+Clouez la dame sur son roi. Votre fou sera protégé.	Crave a dama contra o rei. O seu bispo ficará protegido.
+La dame ne peut pas quitter la diagonale : elle est perdue.	A dama não pode sair da diagonal: está perdida.
+Une pièce clouée ne peut pas fuir : attaquez-la une deuxième fois, de préférence avec un pion.	Uma peça cravada não pode fugir: ataque-a uma segunda vez, de preferência com um peão.
+Clouer, puis attaquer la pièce clouée : la méthode à retenir.	Cravar e depois atacar a peça cravada: o método a reter.
+L'enfilade	O espeto
+Moyen	Médio
+Le clouage à l'envers	A cravada ao contrário
+Dans une enfilade, la pièce la plus précieuse est devant. Elle doit bouger, et celle de derrière tombe. Donnez échec avec la tour.	Num espeto, a peça mais valiosa está à frente. Tem de se afastar, e a de trás cai. Dê xeque com a torre.
+Roi et dame sur la même rangée : pensez à l'enfilade.	Rei e dama na mesma fileira: pense no espeto.
+Même idée en diagonale. Le roi et la tour sont alignés.	A mesma ideia na diagonal. O rei e a torre estão alinhados.
+Regardez toujours les pièces alignées : rangées, colonnes et diagonales.	Olhe sempre para as peças alinhadas: fileiras, colunas e diagonais.
+L'attaque à la découverte	O ataque a descoberto
+Deux menaces en un seul coup	Duas ameaças num só lance
+Le cavalier cache la tour e1. S'il part, elle donne échec ! Il peut donc aller où il veut : choisissez la case qui attaque la dame.	O cavalo esconde a torre de e1. Se sair, a torre dá xeque! Pode portanto ir para onde quiser: escolha a casa que ataca a dama.
+Le roi doit répondre à l'échec : la dame est perdue.	O rei tem de responder ao xeque: a dama está perdida.
+Encore plus fort : l'échec double, donné par deux pièces à la fois. Seul le roi peut répondre. Commencez par sacrifier la dame !	Ainda mais forte: o xeque duplo, dado por duas peças ao mesmo tempo. Só o rei pode responder. Comece por sacrificar a dama!
+Une victoire célèbre de Réti contre Tartakover, à Vienne en 1910.	Uma famosa vitória de Réti contra Tartakower, em Viena, em 1910.
+Les mats	Os mates
+Le mat du couloir	O mate do corredor
+Le roi prisonnier de ses pions	O rei prisioneiro dos seus peões
+Un roi derrière ses trois pions n'a pas de sortie vers le haut. Une tour ou une dame sur la dernière rangée suffit. Ici, la tour a8 défend : forcez le passage.	Um rei atrás dos seus três peões não tem saída para cima. Basta uma torre ou uma dama na última fileira. Aqui a torre de a8 defende: force a passagem.
+La dame dévie la tour, et la dernière rangée s'ouvre.	A dama desvia a torre, e a última fileira abre-se.
+À votre tour d'être prudent : la tour noire menace d'arriver en d1. Donnez de l'air à votre roi en avançant le pion h d'une case.	Agora é a sua vez de ter prudência: a torre preta ameaça chegar a d1. Dê ar ao rei avançando uma casa o peão h.
+Le roi a maintenant une case de fuite en h2. Ce petit coup évite bien des défaites.	O rei tem agora uma casa de fuga em h2. Este pequeno lance evita muitas derrotas.
+Le mat à l'étouffée	O mate sufocado
+Le cavalier contre un roi bloqué	O cavalo contra um rei bloqueado
+Le roi noir est entouré de ses propres pièces. Seul un cavalier peut l'atteindre. Obligez la tour à lui prendre sa dernière case.	O rei preto está rodeado pelas próprias peças. Só um cavalo pode alcançá-lo. Obrigue a torre a tirar-lhe a última casa.
+La dame est protégée par le cavalier : le roi ne peut pas la prendre.	A dama está protegida pelo cavalo: o rei não pode capturá-la.
+La manœuvre complète, à connaître par cœur : échec, échec double, sacrifice, mat.	A manobra completa, para saber de cor: xeque, xeque duplo, sacrifício, mate.
+On l'appelle aussi le mat de Philidor.	Também se chama mate de Philidor.
+Les deux tours	As duas torres
+Le mat de l'escalier	O mate da escada
+Deux tours matent sans l'aide du roi : l'une barre une rangée, l'autre donne échec sur la suivante, comme on monte un escalier. Faites monter la tour a.	Duas torres dão mate sem ajuda do rei: uma corta uma fileira, a outra dá xeque na seguinte, como quem sobe uma escada. Suba a torre a.
+Si le roi s'approche d'une tour, éloignez-la de l'autre côté sur la même rangée.	Se o rei se aproximar de uma torre, leve-a para o outro lado na mesma fileira.
+Terminez : la tour h7 tient déjà la septième rangée.	Termine: a torre de h7 já domina a sétima fileira.
+Mat ! Cette technique marche aussi avec une dame et une tour.	Mate! Esta técnica também funciona com uma dama e uma torre.
+Dame et roi contre roi	Dama e rei contra rei
+Le mat à savoir faire les yeux fermés	O mate a saber de olhos fechados
+Placez la dame à un saut de cavalier du roi adverse : elle réduit sa cage sans jamais donner échec. Puis suivez-le quand il recule.	Coloque a dama a um salto de cavalo do rei adversário: ela reduz a jaula sem nunca dar xeque. Depois siga-o quando ele recua.
+Une fois le roi au bord, approchez votre propre roi. Quand ils sont face à face, la dame mate. À vous.	Com o rei na borda, aproxime o seu. Quando estão frente a frente, a dama dá mate. É a sua vez.
+Votre roi garde les trois cases de la fuite.	O seu rei guarda as três casas de fuga.
+Dans le coin, le pat guette : la dame en c7 ferait partie nulle. Trouvez le vrai mat.	No canto, o afogamento espreita: a dama em c7 seria empate. Encontre o verdadeiro mate.
+Avant de jouer, vérifiez toujours : si je ne donne pas échec, a-t-il encore un coup ?	Antes de jogar, verifique sempre: se eu não der xeque, resta-lhe algum lance?
+Stratégie	Estratégia
+Les colonnes ouvertes	As colunas abertas
+Donner des routes à vos tours	Dar estradas às suas torres
+Une colonne sans pion est ouverte : c'est la route des tours. Occupez la colonne d avec la tour f.	Uma coluna sem peões está aberta: é a estrada das torres. Ocupe a coluna d com a torre f.
+Le premier arrivé la contrôle. Ensuite, on peut y doubler les tours.	Quem chega primeiro controla-a. Depois podem dobrar-se as torres nela.
+Le but de la colonne ouverte : entrer dans le camp adverse. Installez la tour sur la septième rangée.	O objetivo da coluna aberta: entrar no campo adversário. Coloque a torre na sétima fileira.
+En septième, la tour attaque les pions restés sur leur case et enferme le roi.	Na sétima, a torre ataca os peões ainda em casa e prende o rei.
+Les avant-postes	Os postos avançados
+Une case à soi chez l'adversaire	Uma casa própria no campo adversário
+Un avant-poste est une case qu'aucun pion adverse ne peut plus attaquer, et qu'un de vos pions soutient. En d5, il n'y a plus de pion noir en c ou en e pour chasser votre pièce.	Um posto avançado é uma casa que nenhum peão adversário pode já atacar e que um dos seus peões apoia. Contra d5, não resta nenhum peão preto em c nem em e para expulsar a sua peça.
+Installez-y votre cavalier.	Instale lá o seu cavalo.
+Un cavalier au centre, soutenu et impossible à chasser, gêne l'adversaire pendant toute la partie.	Um cavalo no centro, apoiado e impossível de expulsar, incomoda o adversário toda a partida.
+La structure de pions	A estrutura de peões
+Difficile	Difícil
+Les pions ne reculent jamais	Os peões nunca recuam
+Le pion d4 est isolé : aucun pion voisin ne peut le défendre. Les pions g2 et g3 sont doublés : ils se gênent. Ce sont des cibles durables.	O peão de d4 está isolado: nenhum peão vizinho pode defendê-lo. Os peões de g2 e g3 estão dobrados: atrapalham-se. São alvos duradouros.
+Le pion d5 est passé : plus aucun pion adverse ne peut l'arrêter. Un pion passé doit avancer, soutenu par ses pièces.	O peão de d5 é passado: nenhum peão adversário pode já travá-lo. Um peão passado deve avançar, apoiado pelas suas peças.
+Trois pions contre trois, et pourtant les Blancs gagnent en créant un pion passé. Sacrifiez d'abord celui du milieu !	Três peões contra três, e ainda assim as brancas ganham criando um peão passado. Sacrifique primeiro o do meio!
+Deux pions donnés, un pion passé que personne ne rattrape : c'est la percée.	Dois peões dados, um peão passado que ninguém alcança: é a ruptura.
+Bon et mauvais fou	Bispo bom e bispo mau
+Des pions qui aident ou qui gênent	Peões que ajudam ou que atrapalham
+Le fou noir et ses pions sont tous sur des cases claires : il est enfermé, c'est un mauvais fou. Vos pions sont sur des cases foncées : votre fou circule librement.	O bispo preto e os seus peões estão todos em casas claras: está preso, é um bispo mau. Os seus peões estão em casas escuras: o seu bispo circula livremente.
+La règle : placez vos pions sur la couleur opposée à celle de votre fou. Soutenez e5 en avançant le pion f sur une case foncée.	A regra: coloque os peões na cor oposta à do seu bispo. Apoie e5 avançando o peão f para uma casa escura.
+Le fou d3 garde toutes ses diagonales, et la chaîne de pions tient bon.	O bispo de d3 conserva todas as suas diagonais, e a cadeia de peões é sólida.
+Finales	Finais
+La règle du carré	A regra do quadrado
+Le roi rattrape-t-il le pion ?	O rei alcança o peão?
+Tracez un carré du pion jusqu'à la dernière rangée. Si le roi adverse peut y entrer à son tour, il rattrape le pion. Ici c'est à vous : courez !	Trace um quadrado do peão até à última fileira. Se o rei adversário puder entrar nele na sua vez, alcança o peão. Aqui é a sua vez de jogar: corra!
+Le carré rétrécit à chaque pas du pion : le roi arrive trop tard.	O quadrado encolhe a cada passo do peão: o rei chega tarde demais.
+Même position, mais ce sont les Noirs qui jouent. Entrez dans le carré avec le roi.	A mesma posição, mas jogam as pretas. Entre no quadrado com o rei.
+Un seul coup change tout : le pion sera pris.	Um único lance muda tudo: o peão será capturado.
+L'opposition	A oposição
+Le duel des rois	O duelo dos reis
+Deux rois face à face, séparés d'une case : celui qui doit jouer est obligé de céder le passage. L'autre a l'opposition. Ici, faites perdre un temps aux Noirs avec le pion.	Dois reis frente a frente, separados por uma casa: quem tem de jogar cede a passagem. O outro tem a oposição. Aqui, faça as pretas perderem um tempo com o peão.
+C'est maintenant aux Noirs de céder. Votre roi passera devant le pion et le mènera à dame.	Agora são as pretas que têm de ceder. O seu rei passará à frente do peão e levá-lo-á à promoção.
+En défense, l'opposition sauve la partie. Les Noirs jouent : une seule case fait nulle.	Na defesa, a oposição salva a partida. Jogam as pretas: só uma casa empata.
+Face à face, avec les Blancs au trait : ils ne peuvent plus progresser.	Frente a frente, com as brancas a jogar: já não podem progredir.
+La position de Lucena	A posição de Lucena
+Gagner la finale de tours	Ganhar o final de torres
+Votre pion est à une case de la promotion, mais votre roi lui barre la route, et dès qu'il sort la tour noire donne des échecs. La solution s'appelle construire un pont.	O seu peão está a uma casa da promoção, mas o seu rei barra-lhe o caminho, e assim que sai a torre preta dá xeques. A solução chama-se construir uma ponte.
+Montez d'abord la tour sur la quatrième rangée. Puis sortez le roi et avancez-le jusqu'à ce que la tour puisse bloquer les échecs.	Primeiro suba a torre para a quarta fileira. Depois tire o rei e avance-o até a torre poder bloquear os xeques.
+Le pont est construit : plus d'échecs, et le pion devient dame.	A ponte está construída: não há mais xeques, e o peão vira dama.
+La défense de Philidor	A defesa de Philidor
+Annuler avec une tour et un pion de moins	Empatar com uma torre e um peão a menos
+Vous avez les Noirs et un pion de moins. Placez la tour sur votre troisième rangée, la sixième : le roi blanc ne peut plus avancer. Si le pion avance, filez tout en bas pour donner des échecs par derrière.	Joga com as pretas e um peão a menos. Coloque a torre na sua terceira fileira, a sexta: o rei branco já não pode avançar. Se o peão avançar, corra até ao fundo para dar xeques por trás.
+Le pion en e6 n'abrite plus son roi : les échecs ne s'arrêtent pas, la partie est nulle.	O peão em e6 já não abriga o seu rei: os xeques não param, a partida é empate.
+Méthode	Método
+Que veut l'adversaire ?	O que quer o adversário?
+La question à se poser à chaque coup	A pergunta a fazer em cada lance
+Avant de jouer votre idée, regardez la sienne. La dame et le fou visent f7 : les Blancs menacent mat ! Vous avez les Noirs, parez la menace.	Antes de jogar a sua ideia, olhe para a do adversário. A dama e o bispo visam f7: as brancas ameaçam mate! Joga com as pretas, pare a ameaça.
+Le mat est paré. Attention : sortir le cavalier en f6 attaquait la dame, mais laissait le mat.	O mate está parado. Atenção: o cavalo em f6 atacava a dama, mas permitia o mate.
+La dame recule en f3 et menace encore f7 ! Parez en développant une pièce.	A dama recua para f3 e ameaça f7 outra vez! Pare a ameaça desenvolvendo uma peça.
+Menace parée, pièce sortie. La dame blanche s'est montrée trop tôt.	Ameaça parada, peça desenvolvida. A dama branca saiu cedo demais.
+Échecs, prises, menaces	Xeques, capturas, ameaças
+Trouver les coups forts à tous les coups	Encontrar sempre os lances fortes
+À chaque coup, passez en revue dans cet ordre : les échecs, les prises, puis les menaces. Commencez par les échecs.	Em cada lance, reveja por ordem: os xeques, as capturas e depois as ameaças. Comece pelos xeques.
+Un seul échec était bon, et c'était mat : il suffisait de regarder.	Só um xeque era bom, e era mate: bastava olhar.
+Cette fois le cavalier f6 garde h7, et il attaque votre dame. Pas d'échec utile : examinez les prises.	Desta vez o cavalo de f6 protege h7 e ataca a sua dama. Nenhum xeque útil: olhe para as capturas.
+Éliminer le défenseur : quand une pièce garde tout, c'est elle qu'il faut prendre.	Eliminar o defensor: quando uma peça protege tudo, é essa que se deve capturar.
+Attaquer le roi	Atacar o rei
+Le sacrifice du cadeau grec	O sacrifício do presente grego
+Une attaque réussit quand vous avez plus de pièces près du roi que l'adversaire de défenseurs. Ici, le fou d3, le cavalier f3 et la dame visent le roque, et aucun cavalier noir ne garde h7.	Um ataque resulta quando tem mais peças perto do rei do que o adversário tem defensores. Aqui o bispo de d3, o cavalo de f3 e a dama visam o roque, e nenhum cavalo preto protege h7.
+Lancez l'attaque : le fou ouvre le roque, le cavalier arrive avec échec, puis la dame.	Lance o ataque: o bispo abre o roque, o cavalo chega com xeque, depois a dama.
+Le mat en h7 menace, et le roi noir est presque seul. Vérifiez toujours la suite avant de sacrifier !	O mate em h7 está ameaçado, e o rei preto está quase sozinho. Verifique sempre a continuação antes de sacrificar!
+Savoir échanger	Saber trocar
+Quand simplifier la partie	Quando simplificar a partida
+Vous avez un cavalier d'avance. Moins il reste de pièces, plus cet avantage compte. Proposez l'échange des dames, et acceptez-le.	Tem um cavalo a mais. Quanto menos peças restarem, mais essa vantagem conta. Proponha a troca das damas e aceite-a.
+Avec du matériel d'avance, échangez les pièces mais gardez les pions : il en faudra un pour faire une dame.	Com vantagem de material, troque as peças mas conserve os peões: vai precisar de um para fazer dama.
+Et à l'inverse : quand vous êtes en retard, évitez l'échange des pièces et échangez les pions. Sans pions, un fou ou un cavalier seul ne peut pas mater : c'est nulle.	E ao contrário: quando está em desvantagem, evite trocar peças e troque peões. Sem peões, um bispo ou um cavalo sozinho não consegue dar mate: é empate.
+Partie italienne	Abertura Italiana
+Le fou en c4 vise f7, le point faible des Noirs. On prépare d4 avec c3 et on met vite le roi à l'abri.	O bispo em c4 visa f7, o ponto fraco das pretas. Preparamos d4 com c3 e colocamos rapidamente o rei em segurança.
+Les Noirs prennent leur part du centre et bloquent le pion e4.	As pretas ocupam a sua parte do centro e bloqueiam o peão de e4.
+Le cavalier sort en attaquant le pion e5.	O cavalo sai e ataca o peão de e5.
+Le cavalier défend e5 tout en se développant.	O cavalo defende e5 enquanto se desenvolve.
+Le fou vise f7, une case que seul le roi noir défend.	O bispo visa f7, uma casa que só o rei preto defende.
+Les Noirs font pareil : leur fou regarde f2.	As pretas fazem o mesmo: este bispo olha para f2.
+Ce petit coup prépare la poussée d4 : un pion pourra reprendre en d4.	Este pequeno lance prepara o avanço d4: um peão poderá recapturar em d4.
+Le cavalier sort et attaque le pion e4.	O cavalo sai e ataca o peão de e4.
+Le pion défend e4 solidement et ouvre la route du fou c1.	O peão defende e4 solidamente e abre caminho ao bispo de c1.
+Les Noirs protègent e5 et libèrent leur fou c8.	As pretas protegem e5 e libertam o bispo de c8.
+Le roque met le roi à l'abri et fait entrer la tour en jeu.	O roque põe o rei em segurança e a torre em jogo.
+Les Noirs roquent aussi : le développement est presque fini.	As pretas também fazem roque: o desenvolvimento está quase completo.
+Placez la tour en e1 et le cavalier b1 en d2, puis en f1 et g3. Poussez d4 quand tout est prêt.	Coloque a torre em e1 e o cavalo de b1 em d2, depois f1 e g3. Avance d4 quando tudo estiver pronto.
+Ne poussez pas d4 tant que e4 est mal défendu : vous perdriez ce pion.	Não avance d4 enquanto e4 estiver mal defendido: perderia esse peão.
+Partie espagnole	Abertura Espanhola
+Le fou met la pression sur c6, le cavalier qui défend e5. Le grand plan est de jouer c3 puis d4.	O bispo pressiona c6, o cavalo que defende e5. O grande plano é c3 seguido de d4.
+Le pion occupe le centre et libère le fou et la dame.	O peão ocupa o centro e liberta o bispo e a dama.
+Les Noirs répondent au centre.	As pretas respondem no centro.
+Le cavalier attaque le pion e5.	O cavalo ataca o peão de e5.
+Le cavalier défend e5.	O cavalo defende e5.
+Le fou attaque le défenseur de e5 : c'est toute l'idée de l'espagnole.	O bispo ataca o defensor de e5: é toda a ideia da Espanhola.
+Les Noirs demandent au fou ce qu'il veut faire.	As pretas perguntam ao bispo o que quer fazer.
+Le fou recule d'une case et garde la pression sur c6.	O bispo recua uma casa e mantém a pressão sobre c6.
+Le cavalier sort et attaque e4.	O cavalo sai e ataca e4.
+On roque sans défendre e4 : s'il est pris, la tour en e1 fera regagner le pion.	Fazemos roque sem defender e4: se for capturado, a torre em e1 recupera o peão.
+Les Noirs ferment la colonne e devant leur roi avant de roquer.	As pretas fecham a coluna e à frente do rei antes do roque.
+La tour défend e4. Maintenant, prendre en e5 devient une vraie menace.	A torre defende e4. Agora capturar em e5 é uma ameaça real.
+Les Noirs chassent le fou et éloignent le danger de c6.	As pretas expulsam o bispo e eliminam o perigo sobre c6.
+Le fou trouve une belle diagonale, vers f7.	O bispo encontra uma bela diagonal para f7.
+Le pion protège e5 et ouvre la voie au fou c8.	O peão protege e5 e abre caminho ao bispo de c8.
+On prépare d4, et le fou pourra se cacher en c2 si on l'attaque.	Preparamos d4, e o bispo poderá esconder-se em c2 se for atacado.
+Les deux rois sont à l'abri : le vrai combat commence.	Os dois reis estão em segurança: começa a verdadeira batalha.
+Jouez h3 pour empêcher le clouage en g4, puis d4. Le cavalier b1 passe par d2 et f1 pour attaquer le roi.	Jogue h3 para impedir a cravada em g4, depois d4. O cavalo de b1 passa por d2 e f1 para atacar o rei.
+Juste après a6, prendre en c6 puis en e5 ne gagne pas de pion : la dame noire en d4 le reprend.	Logo após a6, capturar em c6 e depois em e5 não ganha um peão: a dama preta em d4 recupera-o.
+Partie écossaise	Abertura Escocesa
+On ouvre le centre tout de suite pour gagner de l'espace et donner des lignes aux pièces.	Abrimos logo o centro para ganhar espaço e dar linhas às peças.
+Le pion prend le centre.	O peão ocupa o centro.
+Les Noirs l'imitent.	As pretas copiam o lance.
+Le cavalier attaque e5.	O cavalo ataca e5.
+On ouvre le centre sans attendre : c'est l'écossaise.	Abrimos o centro sem esperar: é a Escocesa.
+Les Noirs échangent, sinon leur pion e5 serait en danger.	As pretas trocam, senão o peão de e5 ficaria em perigo.
+Le cavalier reprend et s'installe au milieu.	O cavalo recaptura e instala-se no centro.
+Les Noirs attaquent le pion e4.	As pretas atacam o peão de e4.
+On échange les cavaliers pour pouvoir avancer le pion ensuite.	Trocamos os cavalos para depois avançar o peão.
+Le pion b reprend et renforce le centre noir.	O peão b recaptura e reforça o centro preto.
+Le pion chasse le cavalier et gagne de l'espace.	O peão expulsa o cavalo e ganha espaço.
+La dame cloue le pion : s'il prend en f6, le roi blanc est en échec.	A dama crava o peão: se capturar em f6, o rei branco fica em xeque.
+La dame défend e5. Le cavalier noir est vraiment attaqué.	A dama defende e5. O cavalo preto está mesmo atacado.
+Le cavalier se réfugie au centre.	O cavalo refugia-se no centro.
+Le pion attaque encore le cavalier et gagne du terrain.	O peão ataca de novo o cavalo e ganha terreno.
+Développez vite : b3, le fou en b2, puis le cavalier. Votre pion e5 gêne les Noirs, gardez-le défendu.	Desenvolva depressa: b3, o bispo para b2, depois o cavalo. O seu peão de e5 incomoda as pretas: mantenha-o defendido.
+Si le fou noir vient en a6, le pion c4 est cloué sur votre dame : ne prenez pas en d5, jouez b3.	Se o bispo preto for para a6, o peão de c4 fica cravado contra a sua dama: não capture em d5, jogue b3.
+Gambit du roi	Gambito do Rei
+On donne un pion pour ouvrir la colonne f et attaquer le roi noir. Spectaculaire, mais risqué.	Damos um peão para abrir a coluna f e atacar o rei preto. Espetacular, mas arriscado.
+Le gambit : on offre un pion pour attirer e5 loin du centre.	O gambito: oferecemos um peão para desviar e5 do centro.
+Les Noirs acceptent le cadeau.	As pretas aceitam o presente.
+Le cavalier empêche un échec de la dame en h4 et prépare le roque.	O cavalo impede um xeque da dama em h4 e prepara o roque.
+Les Noirs protègent leur pion de plus en f4.	As pretas protegem o peão a mais em f4.
+On casse tout de suite la chaîne de pions noire.	Quebramos logo a cadeia de peões preta.
+Le pion avance et chasse le cavalier.	O peão avança e expulsa o cavalo.
+Le cavalier s'installe au centre et vise g4 et f7.	O cavalo instala-se no centro e visa g4 e f7.
+Jouez d4 pour récupérer f4 avec le fou, puis le fou en c4 : toutes vos pièces visent f7.	Jogue d4 para recuperar f4 com o bispo, depois o bispo para c4: todas as suas peças visam f7.
+Votre roi n'a plus son pion f. Développez-vous vite : si l'attaque s'arrête, vous avez un pion de moins.	O seu rei já não tem o peão f. Desenvolva depressa: se o ataque parar, tem um peão a menos.
+Partie viennoise	Abertura Vienense
+Le cavalier soutient d'abord e4, puis on lance f4 : un gambit du roi plus sûr.	O cavalo apoia primeiro e4, depois lançamos f4: um Gambito do Rei mais seguro.
+Les Noirs font de même.	As pretas fazem o mesmo.
+Le cavalier défend e4 à l'avance et surveille d5.	O cavalo defende e4 de antemão e vigia d5.
+Les Noirs sortent un cavalier vers e4.	As pretas desenvolvem um cavalo para e4.
+On attaque e5 avec le pion f.	Atacamos e5 com o peão f.
+La meilleure réponse : contre-attaquer au centre.	A melhor resposta: contra-atacar no centro.
+On prend en e5, et le cavalier f6 est attaqué.	Capturamos em e5, e o cavalo de f6 fica atacado.
+Le cavalier saute au centre en prenant e4.	O cavalo salta para o centro capturando e4.
+Le cavalier empêche l'échec de la dame en h4 et prépare le roque.	O cavalo impede o xeque da dama em h4 e prepara o roque.
+Poussez d3 pour chasser le cavalier e4, sortez les fous, puis roquez : la colonne f est pour votre tour.	Avance d3 para expulsar o cavalo de e4, desenvolva os bispos e faça roque: a coluna f é para a sua torre.
+Si les Noirs prennent en f4 au lieu de jouer d5, poussez e5 : leur cavalier doit retourner en g8.	Se as pretas capturarem em f4 em vez de jogar d5, avance e5: o cavalo tem de voltar a g8.
+Gambit Evans	Gambito Evans
+On offre le pion b pour attirer le fou. Grâce à lui, c3 et d4 arrivent avec un temps d'avance.	Oferecemos o peão b para atrair o bispo. Assim conseguimos c3 e d4 ganhando tempo.
+Les Noirs répondent.	As pretas respondem.
+Le fou vise f7.	O bispo visa f7.
+Le fou noir fait de même vers f2.	O bispo preto faz o mesmo contra f2.
+Surprise : un pion offert pour détourner le fou.	Surpresa: um peão oferecido para desviar o bispo.
+Les Noirs prennent le pion.	As pretas capturam o peão.
+On attaque le fou, qui doit encore bouger.	Atacamos o bispo, que tem de se mover outra vez.
+Le fou recule et garde un œil sur c3.	O bispo recua e vigia c3.
+On prend tout le centre pendant que les Noirs perdaient du temps.	Ocupamos todo o centro enquanto as pretas perdiam tempo.
+Roquez, puis amenez la dame en b3 contre f7 et le fou en a3 pour gêner le roque noir.	Faça roque, depois a dama para b3 contra f7 e o bispo para a3 para dificultar o roque preto.
+Vous avez un pion de moins : jouez vite. Si les Noirs finissent leur développement, ils seront mieux.	Tem um peão a menos: jogue depressa. Se as pretas completarem o desenvolvimento, as brancas ficarão pior.
+Gambit dame refusé	Gambito da Dama Recusado
+On met la pression sur d5 avec le pion c, le cavalier et le fou. Un jeu solide et logique.	Pressionamos d5 com o peão c, o cavalo e o bispo. Um jogo sólido e lógico.
+Le pion prend le centre, déjà défendu par la dame.	O peão ocupa o centro, já defendido pela dama.
+Les Noirs bloquent le centre.	As pretas bloqueiam o centro.
+On attaque d5. Ce pion n'est pas vraiment perdu s'il est pris.	Atacamos d5. Este peão não fica realmente perdido se for capturado.
+Les Noirs défendent d5, mais leur fou c8 reste enfermé.	As pretas defendem d5, mas o bispo de c8 fica preso.
+Le cavalier ajoute un attaquant sur d5.	O cavalo acrescenta um atacante sobre d5.
+Le cavalier ajoute un défenseur à d5.	O cavalo acrescenta um defensor a d5.
+Le fou cloue ce défenseur devant la dame.	O bispo crava esse defensor à frente da dama.
+Le fou noir supprime le clouage.	O bispo preto desfaz a cravada.
+On protège c4 et d4 et on ouvre la route du fou f1.	Protegemos c4 e d4 e abrimos caminho ao bispo de f1.
+Les Noirs mettent leur roi à l'abri.	As pretas põem o rei em segurança.
+Le dernier cavalier sort et surveille e5.	O último cavalo sai e vigia e5.
+Tour en c1, fou en d3, roque. Ensuite, échangez en d5 et avancez vos pions de l'aile dame, ou poussez e4.	Torre para c1, bispo para d3, roque. Depois troque em d5 e avance os peões na ala da dama, ou avance e4.
+Si le cavalier noir va en d7 au lieu de Fe7, ne prenez pas deux fois en d5 : un échec en b4 vous coûterait une pièce.	Se o cavalo preto for para d7 em vez de o bispo para e7, não capture duas vezes em d5: um xeque em b4 custaria uma peça.
+Gambit dame accepté	Gambito da Dama Aceito
+Les Noirs prennent le pion c4, mais on le récupère en sortant le fou. On garde un beau centre.	As pretas capturam o peão de c4, mas recuperamo-lo desenvolvendo o bispo. Conservamos um belo centro.
+Les Noirs l'arrêtent.	As pretas travam-no.
+On propose le pion c pour éloigner d5 du centre.	Oferecemos o peão c para afastar d5 do centro.
+Les Noirs acceptent et abandonnent un peu le centre.	As pretas aceitam e cedem um pouco o centro.
+Le cavalier empêche les Noirs de pousser e5.	O cavalo impede as pretas de avançar e5.
+Les Noirs surveillent e4.	As pretas vigiam e4.
+Le fou f1 attaque maintenant le pion c4.	O bispo de f1 ataca agora o peão de c4.
+Les Noirs préparent leur développement et rendent le pion.	As pretas preparam o desenvolvimento e devolvem o peão.
+Le pion est récupéré, avec un fou bien placé.	O peão está recuperado, com um bispo bem colocado.
+Les Noirs attaquent d4 pour ne pas vous laisser le centre.	As pretas atacam d4 para não deixar todo o centro às brancas.
+Le roi est en sécurité et la tour va rejoindre le centre.	O rei está em segurança e a torre vai juntar-se ao centro.
+Dame en e2, tour en d1, puis poussez e4 pour ouvrir le jeu à vos pièces actives.	Dama para e2, torre para d1, depois avance e4 para abrir o jogo às suas peças ativas.
+Si les Noirs veulent garder leur pion avec b5, attaquez avec a4 : leur chaîne s'écroule.	Se as pretas tentarem manter o peão com b5, ataque com a4: a cadeia desmorona.
+Système de Londres	Sistema Londres
+Toujours le même schéma, quoi que jouent les Noirs : fou en f4, pions en c3, d4 et e3. Idéal pour débuter.	Sempre a mesma formação, seja qual for o jogo das pretas: bispo em f4, peões em c3, d4 e e3. Ideal para começar.
+Le fou sort tout de suite, avant que e3 ne l'enferme.	O bispo sai logo, antes que e3 o prenda.
+Les Noirs se développent.	As pretas desenvolvem.
+Le pion soutient d4 et ouvre la route de l'autre fou.	O peão apoia d4 e abre caminho ao outro bispo.
+Les Noirs préparent la sortie de leur fou.	As pretas preparam a saída do bispo.
+Le cavalier contrôle e5, votre future case forte.	O cavalo controla e5, a sua futura casa forte.
+Les Noirs proposent d'échanger votre bon fou.	As pretas propõem trocar o seu bispo bom.
+Le fou recule : s'il est pris, le pion h ouvrira une colonne à votre tour.	O bispo recua: se for capturado, o peão h abrirá uma coluna para a sua torre.
+Les Noirs roquent.	As pretas fazem roque.
+Le fou vise h7, devant le roi noir.	O bispo visa h7, à frente do rei preto.
+Les Noirs attaquent le centre.	As pretas atacam o centro.
+Le triangle c3-d4-e3 est complet : le centre est solide.	O triângulo c3-d4-e3 está completo: o centro é sólido.
+Cavalier b1 en d2, puis l'autre cavalier en e5 et le pion en f4 : une attaque simple sur le roi.	Cavalo de b1 para d2, depois o outro cavalo para e5 e o peão para f4: um ataque simples ao rei.
+Le départ du fou laisse b2 sans défense. Si la dame noire vient en b6, répondez dame en b3.	Sem o bispo, b2 fica indefeso. Se a dama preta for para b6, responda com a sua dama em b3.
+Partie catalane	Abertura Catalã
+Le fou en g2 pèse sur toute la grande diagonale, jusqu'à b7 et a8. La pression dure toute la partie.	O bispo em g2 pressiona toda a grande diagonal, até b7 e a8. A pressão dura toda a partida.
+Les Noirs contrôlent e4 sans avancer de pion.	As pretas controlam e4 sem avançar um peão.
+On gagne de l'espace et on surveille d5.	Ganhamos espaço e vigiamos d5.
+Les Noirs préparent d5 et la sortie du fou.	As pretas preparam d5 e a saída do bispo.
+On prépare le fou en g2 : c'est la marque de la catalane.	Preparamos o bispo para g2: a marca da Catalã.
+Les Noirs prennent le centre et ferment la diagonale.	As pretas ocupam o centro e fecham a diagonal.
+Le fou s'installe sur sa grande diagonale.	O bispo instala-se na sua grande diagonal.
+Les Noirs prennent c4, mais rouvrent la diagonale du fou.	As pretas capturam c4, mas reabrem a diagonal do bispo.
+On se développe d'abord. Le pion c4 sera repris plus tard.	Primeiro desenvolvemos. O peão de c4 será recuperado mais tarde.
+Roquez, puis récupérez c4 avec la dame, en a4 ou c2, ou avec le cavalier en e5. Visez ensuite b7.	Faça roque e recupere c4 com a dama, em a4 ou c2, ou com o cavalo em e5. Depois vise b7.
+Ne laissez pas les Noirs s'installer avec b5 : attaquez ce pion avec a4 ou le cavalier e5.	Não deixe as pretas instalarem-se com b5: ataque esse peão com a4 ou com o cavalo em e5.
+Ouverture anglaise	Abertura Inglesa
+On contrôle le centre depuis le côté, surtout la case d5, avec le pion c, le cavalier et le fou.	Controlamos o centro pelo lado, sobretudo d5, com o peão c, o cavalo e o bispo.
+Le pion c contrôle d5 sans se montrer au centre.	O peão c controla d5 sem se mostrar no centro.
+Les Noirs occupent le centre.	As pretas ocupam o centro.
+Le cavalier renforce le contrôle de d5.	O cavalo reforça o controlo de d5.
+Les Noirs se développent et regardent aussi d5.	As pretas desenvolvem e também olham para d5.
+On prépare le fou en g2, qui visera d5 lui aussi.	Preparamos o bispo para g2, que também visará d5.
+Les Noirs ouvrent le centre.	As pretas abrem o centro.
+On échange un pion du côté contre un pion du centre.	Trocamos um peão lateral por um peão central.
+Le cavalier reprend au centre.	O cavalo recaptura no centro.
+Le fou attaque le cavalier d5 : les Noirs doivent réagir.	O bispo ataca o cavalo de d5: as pretas têm de reagir.
+Roquez, puis jouez d3, la tour en b1 et le pion en b4 : l'attaque se fait à l'aile dame.	Faça roque, depois jogue d3, a torre para b1 e o peão para b4: o ataque é na ala da dama.
+Avant de roquer, surveillez la poussée noire e4 : votre cavalier f3 doit garder une bonne case de repli.	Antes do roque, cuidado com o avanço preto e4: o seu cavalo de f3 deve conservar uma boa casa de recuo.
+Ouverture Réti	Abertura Réti
+On laisse les Noirs prendre le centre, puis on l'attaque de loin avec le pion c et le fou g2.	Deixamos o centro às pretas e atacamo-lo de longe com o peão c e o bispo de g2.
+Le cavalier contrôle e5 et d4 : aucun pion n'est encore engagé.	O cavalo controla e5 e d4: nenhum peão está ainda comprometido.
+Les Noirs prennent le centre.	As pretas ocupam o centro.
+On attaque aussitôt d5 par le côté.	Atacamos logo d5 pelo lado.
+Les Noirs défendent leur pion.	As pretas defendem o peão.
+On prépare le fou en g2.	Preparamos o bispo para g2.
+Les Noirs développent un cavalier et soutiennent d5.	As pretas desenvolvem um cavalo e apoiam d5.
+Le fou vise d5 à travers le cavalier f3.	O bispo visa d5 através do cavalo de f3.
+Les Noirs préparent le roque.	As pretas preparam o roque.
+Le roi est à l'abri en cinq coups.	O rei está em segurança em cinco lances.
+Les Noirs roquent aussi.	As pretas também fazem roque.
+Jouez b3 et le fou en b2 : vos deux fous croisent leurs regards sur le centre. Puis poussez d4 ou d3.	Jogue b3 e o bispo para b2: os seus dois bispos cruzam o olhar sobre o centro. Depois avance d4 ou d3.
+Si les Noirs prennent en c4, ne vous pressez pas : dame en a4 ou cavalier en a3 récupèrent le pion.	Se as pretas capturarem em c4, sem pressa: a dama em a4 ou o cavalo em a3 recupera o peão.
+Sicilienne Najdorf	Siciliana Najdorf
+On échange un pion du côté contre un pion du centre, puis a6 prépare e5 ou b5. Très combatif.	Trocamos um peão lateral por um central, depois a6 prepara e5 ou b5. Muito combativa.
+Les Blancs prennent le centre.	As brancas ocupam o centro.
+La sicilienne : on contrôle d4 depuis le côté.	A Siciliana: controlamos d4 pelo lado.
+Les Blancs préparent d4.	As brancas preparam d4.
+Le pion contrôle e5 et ouvre la route du fou c8.	O peão controla e5 e abre caminho ao bispo de c8.
+Les Blancs ouvrent le centre.	As brancas abrem o centro.
+On échange le pion c contre un pion central : une bonne affaire.	Trocamos o peão c por um peão central: um bom negócio.
+Le cavalier reprend, au milieu de l'échiquier.	O cavalo recaptura, no meio do tabuleiro.
+On sort un cavalier en attaquant e4.	Desenvolvemos um cavalo atacando e4.
+Les Blancs défendent e4.	As brancas defendem e4.
+Le coup de Najdorf : plus aucune pièce blanche ne peut venir en b5.	O lance Najdorf: nenhuma peça branca pode mais ir para b5.
+Poussez e5 ou e6, puis b5 et le fou en b7. Votre tour en c8 profitera de la colonne c ouverte.	Avance e5 ou e6, depois b5 e o bispo para b7. A sua torre em c8 aproveitará a coluna c aberta.
+Votre roi reste longtemps au centre : contre le fou en g5 et le pion f4, développez-vous avant d'attaquer.	O seu rei fica muito tempo no centro: contra o bispo em g5 e o peão de f4, desenvolva antes de atacar.
+Sicilienne dragon	Siciliana Dragão
+Le fou en g7 domine la grande diagonale. Les rois roquent souvent de côtés opposés : course à l'attaque !	O bispo em g7 domina a grande diagonal. Os reis costumam fazer roque em lados opostos: uma corrida de ataques!
+On contrôle d4 depuis le côté.	Controlamos d4 pelo lado.
+On contrôle e5 et on libère le fou c8.	Controlamos e5 e libertamos o bispo de c8.
+On échange contre un pion central.	Trocamos por um peão central.
+Le cavalier reprend.	O cavalo recaptura.
+On attaque e4 en développant.	Atacamos e4 enquanto desenvolvemos.
+On prépare le fou en g7 : le dragon apparaît.	Preparamos o bispo para g7: surge o dragão.
+Les Blancs visent h6 et soutiennent d4.	As brancas visam h6 e apoiam d4.
+Le fou prend la grande diagonale, vers d4 et b2.	O bispo ocupa a grande diagonal, para d4 e b2.
+Les Blancs protègent e4 et interdisent g4 au cavalier.	As brancas protegem e4 e tiram g4 ao cavalo.
+Le roi se met à l'abri derrière son fou.	O rei abriga-se atrás do seu bispo.
+La dame et le fou veulent échanger votre fou en h6.	A dama e o bispo querem trocar o seu bispo em h6.
+Le cavalier attaque d4 : toutes vos pièces sont actives.	O cavalo ataca d4: todas as suas peças estão ativas.
+Fou en d7, tour en c8, cavalier en e5 puis c4 : attaquez sur la colonne c pendant que les Blancs poussent h4.	Bispo para d7, torre para c8, cavalo para e5 e depois c4: ataque na coluna c enquanto as brancas avançam h4.
+Ne jouez pas le cavalier en g4 dès que le fou arrive en e3 : un échec en b5 vous ferait perdre du matériel.	Não jogue o cavalo para g4 assim que o bispo chegar a e3: um xeque em b5 custaria material.
+Défense française	Defesa Francesa
+On construit une chaîne de pions solide, puis on attaque le centre blanc avec c5 et f6.	Construímos uma cadeia de peões sólida e depois atacamos o centro branco com c5 e f6.
+On prépare d5, bien soutenu.	Preparamos d5, bem apoiado.
+Les Blancs occupent tout le centre.	As brancas ocupam todo o centro.
+On attaque e4 tout de suite.	Atacamos logo e4.
+Le cavalier défend e4.	O cavalo defende e4.
+Un deuxième attaquant sur e4.	Um segundo atacante sobre e4.
+Le fou cloue votre cavalier devant la dame.	O bispo crava o seu cavalo à frente da dama.
+Votre fou supprime le clouage.	O seu bispo desfaz a cravada.
+Le pion avance et chasse le cavalier. Le centre se ferme.	O peão avança e expulsa o cavalo. O centro fecha-se.
+Le cavalier recule en d7, d'où il soutiendra c5.	O cavalo recua para d7, de onde apoiará c5.
+Les Blancs échangent les fous.	As brancas trocam os bispos.
+La dame reprend. Un échange qui vous donne un peu d'air.	A dama recaptura. Uma troca que dá um pouco de ar às pretas.
+Les Blancs renforcent leur pion e5.	As brancas reforçam o peão de e5.
+Le roi se met à l'abri avant de frapper au centre.	O rei abriga-se antes de golpearmos no centro.
+Poussez c5 contre d4, amenez le cavalier en c6, puis f6 contre e5 : la chaîne blanche se fissure.	Avance c5 contra d4, traga o cavalo para c6, depois f6 contra e5: a cadeia branca racha.
+Votre fou c8 est enfermé par e6. Pensez à lui trouver une case, par b6 ou d7, sinon il ne jouera jamais.	O seu bispo de c8 está preso por e6. Lembre-se de lhe encontrar uma casa, por b6 ou d7, ou ele nunca jogará.
+Défense Caro-Kann	Defesa Caro-Kann
+Aussi solide que la française, mais le fou c8 sort avant d'être enfermé. Très sûr pour débuter.	Tão sólida como a Francesa, mas o bispo de c8 sai antes de ficar preso. Muito segura para começar.
+On prépare d5 en le soutenant avec le pion c.	Preparamos d5 apoiando-o com o peão c.
+Les Blancs occupent le centre.	As brancas ocupam o centro.
+On attaque e4.	Atacamos e4.
+On échange pour simplifier le centre.	Trocamos para simplificar o centro.
+Le fou sort en attaquant le cavalier : c'est l'atout de la Caro-Kann.	O bispo sai atacando o cavalo: o grande trunfo da Caro-Kann.
+Le cavalier attaque votre fou.	O cavalo ataca o seu bispo.
+Le fou recule et reste actif.	O bispo recua e continua ativo.
+Les Blancs menacent h5, qui enfermerait le fou.	As brancas ameaçam h5, que prenderia o bispo.
+On donne au fou la case de fuite h7.	Damos ao bispo a casa de fuga h7.
+Jouez e6, le cavalier b8 en d7, l'autre en f6, puis roquez. Votre position n'a aucune faiblesse.	Jogue e6, o cavalo de b8 para d7, o outro para f6, depois faça roque. A sua posição não tem fraquezas.
+N'oubliez jamais h6 après h4 : sinon le pion en h5 capture votre fou, qui n'a plus de case.	Nunca esqueça h6 depois de h4: senão o peão em h5 captura o seu bispo, que já não tem casa.
+Défense scandinave	Defesa Escandinava
+On conteste e4 dès le premier coup. Peu de théorie à retenir et toujours le même plan.	Contestamos e4 desde o primeiro lance. Pouca teoria a decorar e sempre o mesmo plano.
+On attaque ce pion immédiatement.	Atacamos imediatamente este peão.
+Les Blancs prennent.	As brancas capturam.
+La dame reprend le pion.	A dama recaptura o peão.
+Le cavalier sort en attaquant la dame.	O cavalo sai atacando a dama.
+La dame va en a5, où elle est active et en sécurité.	A dama vai para a5, onde está ativa e segura.
+On se développe et on contrôle e4 et d5.	Desenvolvemos e controlamos e4 e d5.
+Les Blancs se développent.	As brancas desenvolvem.
+Le pion contrôle d5 et ouvre une retraite à la dame, par c7.	O peão controla d5 e abre um recuo à dama por c7.
+Sortez le fou en f5 ou g4 AVANT de jouer e6, puis le cavalier en d7 et roquez.	Desenvolva o bispo para f5 ou g4 ANTES de jogar e6, depois o cavalo para d7 e faça roque.
+Attention au fou blanc en d2 : si le cavalier c3 bouge ensuite, votre dame est attaquée. Gardez c7 libre.	Cuidado com o bispo branco em d2: se depois o cavalo de c3 se mover, a sua dama fica atacada. Mantenha c7 livre.
+Défense russe (Petrov)	Defesa Russa (Petrov)
+Au lieu de défendre e5, on attaque e4. La position devient symétrique et très solide.	Em vez de defender e5, atacamos e4. A posição torna-se simétrica e muito sólida.
+On répond au centre.	Respondemos no centro.
+Les Blancs attaquent e5.	As brancas atacam e5.
+On ne défend pas : on attaque e4 en retour.	Não defendemos: atacamos e4 em troca.
+Les Blancs prennent le pion.	As brancas capturam o peão.
+On chasse d'abord le cavalier : l'ordre des coups est essentiel.	Primeiro expulsamos o cavalo: a ordem dos lances é essencial.
+Le cavalier recule.	O cavalo recua.
+Maintenant, on reprend le pion sans danger.	Agora recuperamos o peão sem perigo.
+Le pion soutient votre cavalier au centre.	O peão apoia o seu cavalo no centro.
+Fou en d6, roque, cavalier en c6 : développez-vous simplement et défendez votre cavalier e4.	Bispo para d6, roque, cavalo para c6: desenvolva com simplicidade e defenda o cavalo de e4.
+Ne prenez pas e4 avant d6 ! La dame en e2 attaque le cavalier et, s'il s'en va, le cavalier en c6 gagne votre dame.	Não capture e4 antes de d6! A dama em e2 ataca o cavalo e, se ele sair, o cavalo em c6 ganha a sua dama.
+Défense des deux cavaliers	Defesa dos Dois Cavalos
+Contre l'attaque du cavalier en g5, on donne un pion pour sortir ses pièces plus vite.	Contra o ataque do cavalo em g5, damos um peão para desenvolver as peças mais depressa.
+On défend e5.	Defendemos e5.
+On attaque e4 au lieu de défendre passivement.	Atacamos e4 em vez de defender passivamente.
+Le cavalier et le fou attaquent f7 ensemble.	O cavalo e o bispo atacam f7 juntos.
+Le seul bon moyen : couper la diagonale du fou.	A única boa solução: cortar a diagonal do bispo.
+On attaque le fou c4 au lieu de reprendre.	Atacamos o bispo de c4 em vez de recapturar.
+Les Blancs donnent échec pour garder leur pion.	As brancas dão xeque para manter o peão.
+On pare l'échec en ouvrant le jeu.	Paramos o xeque abrindo o jogo.
+Les Blancs prennent un deuxième pion.	As brancas capturam um segundo peão.
+On reprend en attaquant encore le fou.	Recapturamos atacando de novo o bispo.
+Chassez le cavalier g5 avec h6, puis le fou en d6 et roquez : votre avance vaut bien un pion.	Expulse o cavalo de g5 com h6, depois o bispo para d6 e roque: o seu avanço vale bem um peão.
+Après la prise en d5, ne reprenez pas avec le cavalier : le sacrifice en f7 attire votre roi au centre.	Depois da captura em d5, não recapture com o cavalo: o sacrifício em f7 arrasta o seu rei para o centro.
+Défense est-indienne	Defesa Índia do Rei
+On laisse le centre aux Blancs, on met son roi à l'abri, puis on attaque avec e5 et f5.	Deixamos o centro às brancas, pomos o rei em segurança e depois atacamos com e5 e f5.
+On empêche d'abord e4.	Por agora impedimos e4.
+Les Blancs gagnent de l'espace.	As brancas ganham espaço.
+On prépare le fou en g7.	Preparamos o bispo para g7.
+Les Blancs préparent e4.	As brancas preparam e4.
+Le fou vise le centre de loin.	O bispo visa o centro de longe.
+Les Blancs ont maintenant trois pions au centre.	As brancas têm agora três peões no centro.
+On empêche e5 et on prépare la riposte.	Impedimos e5 e preparamos o contra-ataque.
+Le roi est en sécurité, on peut ouvrir les hostilités.	O rei está em segurança, as hostilidades podem começar.
+Les Blancs préparent leur roque.	As brancas preparam o roque.
+La riposte : on attaque d4.	O contra-ataque: golpeamos d4.
+Les Blancs roquent.	As brancas fazem roque.
+Le cavalier ajoute de la pression sur d4 : les Blancs doivent se décider.	O cavalo aumenta a pressão sobre d4: as brancas têm de decidir.
+Si les Blancs poussent d5, cavalier en e7, l'autre en d7, puis f5 et une attaque directe sur le roi.	Se as brancas avançarem d5, cavalo para e7, o outro para d7, depois f5 e ataque direto ao rei.
+Votre attaque doit aller vite : à l'aile dame, les Blancs percent avec c5. Ne jouez pas sans plan.	O seu ataque deve ser rápido: na ala da dama, as brancas rompem com c5. Não jogue sem plano.
+Défense nimzo-indienne	Defesa Nimzoíndia
+On cloue le cavalier c3 pour empêcher e4, prêt à échanger le fou contre lui pour abîmer les pions blancs.	Cravamos o cavalo de c3 para impedir e4, prontos a trocá-lo pelo bispo para estragar os peões brancos.
+On contrôle e4.	Controlamos e4.
+On ouvre la route du fou.	Abrimos caminho ao bispo.
+Les Blancs veulent jouer e4.	As brancas querem jogar e4.
+Le fou cloue le cavalier : e4 n'est plus soutenu.	O bispo crava o cavalo: e4 já não está apoiado.
+Les Blancs se développent calmement.	As brancas desenvolvem com calma.
+Le roi se met à l'abri.	O rei abriga-se.
+Le fou vise h7 et prépare le roque blanc.	O bispo visa h7 e prepara o roque branco.
+On prend sa part du centre.	Ocupamos a nossa parte do centro.
+Poussez c5 pour attaquer d4, sortez le cavalier en c6, ou b6 et le fou en b7 pour tenir e4.	Avance c5 para atacar d4, traga o cavalo para c6, ou b6 e o bispo para b7 para segurar e4.
+Ne donnez pas votre fou contre le cavalier sans raison : faites-le si cela double les pions en c3.	Não dê o seu bispo pelo cavalo sem motivo: faça-o se dobrar os peões em c3.
+Défense slave	Defesa Eslava
+Le pion c6 soutient d5 sans enfermer le fou c8. Solide et facile à comprendre.	O peão de c6 apoia d5 sem prender o bispo de c8. Sólida e fácil de entender.
+On bloque le centre.	Bloqueamos o centro.
+Les Blancs attaquent d5.	As brancas atacam d5.
+On défend d5, et le fou c8 garde sa diagonale.	Defendemos d5, e o bispo de c8 conserva a sua diagonal.
+On défend encore d5.	Defendemos d5 mais uma vez.
+Un attaquant de plus sur d5.	Mais um atacante sobre d5.
+On prend c4 au bon moment : b5 le défendrait.	Capturamos c4 no momento certo: b5 iria defendê-lo.
+Les Blancs empêchent b5 pour récupérer leur pion.	As brancas impedem b5 para recuperar o peão.
+Le fou sort sur une belle case et contrôle e4.	O bispo sai para uma bela casa e controla e4.
+Jouez e6, le fou en b4, puis roquez. Vos pièces surveillent la case e4.	Jogue e6, o bispo para b4, depois faça roque. As suas peças vigiam a casa e4.
+N'essayez pas de garder le pion c4 à tout prix : rendez-le et finissez votre développement.	Não tente manter o peão de c4 a todo o custo: devolva-o e complete o desenvolvimento.
+Défense Grünfeld	Defesa Grünfeld
+On laisse les Blancs bâtir un grand centre, puis on le bombarde avec le fou g7 et le pion c5.	Deixamos as brancas construir um grande centro e depois bombardeamo-lo com o bispo de g7 e o peão de c5.
+On frappe au centre avant qu'il ne soit trop fort.	Golpeamos no centro antes que fique forte demais.
+Les Blancs chassent le cavalier et prennent le centre.	As brancas expulsam o cavalo e ocupam o centro.
+On échange pour ne pas perdre de temps.	Trocamos para não perder tempo.
+Le pion reprend et soutient d4.	O peão recaptura e apoia d4.
+Le fou vise d4 : le centre blanc devient une cible.	O bispo visa d4: o centro branco torna-se um alvo.
+Poussez c5, cavalier en c6, fou en g4 : tout attaque d4. La tour en d8 finira le travail.	Avance c5, cavalo para c6, bispo para g4: tudo ataca d4. A torre em d8 terminará o trabalho.
+Si vous n'attaquez pas vite le centre, ses pions avanceront et vous écraseront.	Se não atacar o centro depressa, os peões dele avançarão e esmagarão a sua posição.
+Défense hollandaise	Defesa Holandesa
+Le pion f5 contrôle e4 et annonce une attaque sur le roi blanc. Ambitieux dès le premier coup.	O peão de f5 controla e4 e anuncia um ataque ao rei branco. Ambiciosa desde o primeiro lance.
+On contrôle e4 avec le pion f, pour jouer à l'aile roi.	Controlamos e4 com o peão f, para jogar na ala do rei.
+Les Blancs préparent leur fou en g2.	As brancas preparam o bispo para g2.
+Le cavalier renforce le contrôle de e4.	O cavalo reforça o controlo de e4.
+Le fou prend la grande diagonale.	O bispo ocupa a grande diagonal.
+On prépare notre fou en g7.	Preparamos o nosso bispo para g7.
+Les deux fous se font face de loin.	Os dois bispos enfrentam-se de longe.
+Le roi est à l'abri : place à l'attaque.	O rei está em segurança: hora de atacar.
+Jouez d6 puis la dame en e8 pour préparer e5. Ensuite, avancez vos pions f et g contre le roi blanc.	Jogue d6 e depois a dama para e8 para preparar e5. Em seguida avance os peões f e g contra o rei branco.
+f5 affaiblit la diagonale qui mène à g8 : surveillez les échecs de la dame ou du fou sur cette ligne.	f5 enfraquece a diagonal que leva a g8: cuidado com xeques de dama ou bispo nessa linha.

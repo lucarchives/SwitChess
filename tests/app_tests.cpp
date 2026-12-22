@@ -1,0 +1,962 @@
+// Pilote la vraie application sans écran : manette, tactile, dialogues, captures.
+// usage: app_tests dossier_captures themes|jeu|entrainement|bots|bilan|etude|lecons|divers [pseudo_chesscom]
+// Le pseudo, avec « divers », active les tests réseau.
+#include "app.hpp"
+#include "courses.hpp"
+#include "game_record.hpp"
+#include "lang.hpp"
+#include "live_review.hpp"
+#include "openings.hpp"
+#include "practice.hpp"
+#include "screens.hpp"
+
+#include <SDL.h>
+
+#include <algorithm>
+#include <cstdlib>
+#include <filesystem>
+#include <iostream>
+#include <sstream>
+#include <stdexcept>
+#include <tuple>
+
+namespace {
+
+App* app = nullptr;
+std::string captures;
+
+void require(bool condition, const std::string& message) {
+    if (!condition) throw std::runtime_error(message);
+}
+
+void wait(int milliseconds) {
+    const Uint32 end = SDL_GetTicks() + milliseconds;
+    do {
+        app->frame({});
+        SDL_Delay(5);
+    } while (static_cast<Sint32>(end - SDL_GetTicks()) > 0);
+}
+
+bool press(Action action) {
+    Input input;
+    input.action = action;
+    const bool running = app->frame(input);
+    if (running) app->frame({});
+    return running;
+}
+
+void touch(int x, int y) {
+    Input input;
+    input.x = x;
+    input.y = y;
+    input.pressed = input.held = true;
+    app->frame(input);
+    input.pressed = input.held = false;
+    input.released = input.tapped = true;
+    app->frame(input);
+    app->frame({});
+}
+
+void drag(int x, int y, int toX, int toY) {
+    Input input;
+    input.x = x;
+    input.y = y;
+    input.pressed = input.held = true;
+    app->frame(input);
+    input.pressed = false;
+    input.x = toX;
+    input.y = toY;
+    app->frame(input);
+    input.held = false;
+    input.released = true;
+    app->frame(input);
+}
+
+int squareX(const std::string& square) { return 32 + (square[0] - 'a') * 82 + 41; }
+int squareY(const std::string& square) { return 32 + ('8' - square[1]) * 82 + 41; }
+void tapMove(const std::string& uci) {
+    touch(squareX(uci.substr(0, 2)), squareY(uci.substr(0, 2)));
+    touch(squareX(uci.substr(2)), squareY(uci.substr(2)));
+    wait(220);
+}
+
+void dragMove(const std::string& uci) {
+    drag(squareX(uci.substr(0, 2)), squareY(uci.substr(0, 2)), squareX(uci.substr(2)), squareY(uci.substr(2)));
+}
+
+// Relève les textes coupés, sortis de leur carte ou de l'écran, ou superposés.
+std::vector<std::string> flaws;
+void inspect(const std::string& name) {
+    std::vector<Gfx::Drawn> drawn;
+    app->gfx.audit = &drawn;
+    app->frame({});
+    app->gfx.audit = nullptr;
+    const auto report = [&](const std::string& what) {
+        const std::string line = language().code + std::string(" ") + name + " : " + what;
+        if (std::find(flaws.begin(), flaws.end(), line) == flaws.end()) flaws.push_back(line);
+    };
+    for (std::size_t i = 0; i < drawn.size(); ++i) {
+        const SDL_Rect& at = drawn[i].rect;
+        const std::string& text = drawn[i].text;
+        if (text.empty()) continue;
+        if (at.x < 0 || at.y < 0 || at.x + at.w > 1280 || at.y + at.h > 726) report("hors écran « " + text + " »");
+        if (drawn[i].cut) report("coupé « " + text + " »");
+        // La dernière carte dessinée sous le début du texte.
+        const SDL_Point start{at.x + 1, at.y + at.h / 2};
+        const SDL_Rect* card = nullptr;
+        for (std::size_t k = 0; k < i; ++k) {
+            const SDL_Rect& other = drawn[k].rect;
+            if (drawn[k].text.empty() && other.w > 60 && other.h > 20 && SDL_PointInRect(&start, &other)) card = &other;
+        }
+        if (card != nullptr && (at.x + at.w > card->x + card->w + 1 || at.y + at.h > card->y + card->h + 8)) report("déborde « " + text + " »");
+        for (std::size_t k = 0; k < i; ++k) {
+            const SDL_Rect& other = drawn[k].rect;
+            SDL_Rect common;
+            if (drawn[k].text.empty() || drawn[k].text == text || SDL_IntersectRect(&at, &other, &common) != SDL_TRUE ||
+                common.w <= 4 || common.h <= std::min(at.h, other.h) * 2 / 5) continue;
+            // Une fenêtre ouverte par-dessus cache le texte du dessous.
+            const SDL_Point middle{common.x + common.w / 2, common.y + common.h / 2};
+            const bool hidden = std::any_of(drawn.begin() + k, drawn.begin() + i, [&](const Gfx::Drawn& cover) {
+                return cover.text.empty() && cover.rect.w > 60 && cover.rect.h > 20 && SDL_PointInRect(&middle, &cover.rect) == SDL_TRUE;
+            });
+            if (!hidden) report("superposés « " + drawn[k].text + " » / « " + text + " »");
+        }
+    }
+}
+
+void shot(const std::string& name) {
+    wait(230);
+    wait(230);  // une première image lente ne doit pas figer le fondu
+    inspect(name);
+    require(app->gfx.screenshot(captures + "/" + name + ".png"), "capture " + name);
+}
+
+Screen* screen() { return app->top(); }
+
+// Le bouton « Revoir les coups » n'existe qu'une fois l'analyse terminée.
+void waitReview() {
+    for (int i = 0; i < 900 && app->hit(1040, 600) != 1; ++i) wait(100);
+    require(app->hit(1040, 600) == 1, "le bilan doit se terminer");
+}
+
+void testHotseat() {
+    Screen* const home = screen();
+    touch(870, 223);  // tuile « À deux »
+    Screen* const setup = screen();
+    require(setup != home, "la tuile doit ouvrir la préparation");
+    touch(346, 493);
+    require(app->settings.hotseatSide == 2, "à deux, couleur au hasard");
+    touch(98, 493);
+    shot("02-preparation-deux");
+    press(Action::Plus);
+    Screen* const game = screen();
+    tapMove("e2e4");
+    drag(squareX("e7"), squareY("e7"), squareX("e5"), squareY("e5"));
+    wait(50);
+    for (const char* move : {"g1f3", "b8c6", "f1b5", "a7a6", "b5c6", "d7c6"}) tapMove(move);
+    press(Action::X);
+    require(game->record()->size() == 7, "à deux, X annule un seul coup");
+    tapMove("d7c6");
+    require(game->record()->size() == 8, "le coup se rejoue après annulation");
+    touch(squareX("f3"), squareY("f3"));
+    shot("03-partie-a-deux");
+    press(Action::Back);  // désélectionne seulement
+    require(screen() == game, "B doit d'abord annuler la sélection");
+    press(Action::Back);
+    shot("04-confirmation");
+    press(Action::Confirm);  // « Continuer à jouer » par défaut
+    require(screen() == game, "la réponse par défaut doit garder la partie");
+    press(Action::Back);
+    press(Action::Right);
+    press(Action::Confirm);
+    require(screen() == home, "la confirmation doit ramener à l'accueil");
+}
+
+// Une manette par joueur : chacun ne joue qu'à son tour, le tactile reste ouvert à tous.
+void testTwoPads() {
+    Screen* const home = screen();
+    touch(870, 223);
+    touch(676, 493);
+    require(app->settings.twoPads, "choix des deux Joy-Con");
+    shot("02-preparation-joycons");
+    press(Action::Plus);
+    require(app->padsReady() && screen()->twoPads(), "manettes attribuées");
+    const auto pad = [](int player, std::initializer_list<Action> actions) {
+        for (const Action action : actions) {
+            Input input;
+            input.player = player;
+            input.action = action;
+            app->frame(input);
+        }
+        wait(220);
+    };
+    const GameRecord& record = *screen()->record();
+    pad(2, {Action::Confirm, Action::Up, Action::Up, Action::Confirm});
+    require(record.size() == 0, "le joueur 2 ne joue pas les Blancs");
+    pad(1, {Action::Confirm, Action::Up, Action::Up, Action::Confirm});  // e2-e4
+    require(record.size() == 1 && record.sans()[0] == "e4", "le joueur 1 ouvre");
+    pad(1, {Action::Up, Action::Up, Action::Up, Action::Confirm, Action::Down, Action::Down, Action::Confirm});
+    require(record.size() == 1, "le joueur 1 attend son tour");
+    pad(2, {Action::Up, Action::Up, Action::Up, Action::Confirm, Action::Down, Action::Down, Action::Confirm});  // e7-e5
+    require(record.size() == 2 && record.sans()[1] == "e5", "le joueur 2 répond");
+    shot("03-deux-joycons");
+    tapMove("g1f3");
+    require(record.size() == 3, "le tactile reste actif");
+    pad(1, {Action::X});
+    require(record.size() == 2, "annulation à la manette");
+    pad(2, {Action::Back});
+    require(app->dialogOpen(), "chacun peut demander à quitter");
+    pad(2, {Action::Right, Action::Confirm});
+    require(screen() == home && !app->padsReady(), "les Joy-Con sont rendus à la sortie");
+    app->settings.twoPads = false;
+}
+
+void testFoolsMate() {
+    touch(870, 223);
+    press(Action::Plus);
+    for (const char* move : {"f2f3", "e7e5", "g2g4", "d8h4"}) tapMove(move);
+    shot("05-mat");
+    Screen* const game = screen();
+    press(Action::X);
+    require(screen() != game, "X ouvre le bilan d'une partie finie");
+    waitReview();
+    shot("27-bilan-court");
+    press(Action::Back);
+    press(Action::Back);  // partie finie : pas de confirmation
+    require(screen() != game, "retour à l'accueil");
+}
+
+void testBotGame() {
+    Screen* const home = screen();
+    app->settings.botColor = 0;
+    press(Action::X);
+    require(screen() != home, "X ouvre le choix du bot");
+    shot("06-bots");
+    touch(40 + 5 * 134 + 60, 132 + 2 * 176 + 60);  // Caïssa
+    require(app->settings.bot == "caissa", "toucher un portrait le sélectionne");
+    shot("06-bots-maitre");
+    for (const auto& [key, tier, row] : {std::tuple{"ines", 2, 1}, std::tuple{"caissa", 5, 2}}) {
+        touch(40 + tier * 134 + 60, 132 + row * 176 + 60);
+        require(app->settings.bot == key, "sélection du bot");
+        press(Action::Plus);
+        tapMove("d2d4");
+        wait(3500);
+        tapMove("c2c4");
+        wait(3500);
+        shot(std::string("07-contre-") + key);
+        const std::size_t before = screen()->record()->size();
+        press(Action::X);
+        require(before % 2 == 1 || screen()->record()->size() == before - 2, "contre un bot, X annule le coup et la réponse");
+        press(Action::L);
+        press(Action::Plus);
+        press(Action::Right);
+        press(Action::Confirm);
+    }
+    press(Action::Back);
+    require(screen() == home, "retour à l'accueil après les bots");
+}
+
+// Partie de l'Opéra, Morphy 1858 : contient des brillants connus et des erreurs.
+void testReview() {
+    Screen* const home = screen();
+    ReviewSetup setup;
+    for (const chess::Move& move : chess::parsePgn("1. e4 e5 2. Nf3 d6 3. d4 Bg4 4. dxe5 Bxf3 5. Qxf3 dxe5 6. Bc4 Nf6 7. Qb3 Qe7 8. Nc3 c6 "
+             "9. Bg5 b5 10. Nxb5 cxb5 11. Bxb5+ Nbd7 12. O-O-O Rd8 13. Rxd7 Rxd7 14. Rd1 Qe6 15. Bxd7+ Nxd7 16. Qb8+ Nxb8 17. Rd8#").moves) {
+        setup.record.play(move);
+    }
+    setup.white = {"Morphy", "", ""};
+    setup.black = {"Duc et comte", "", ""};
+    setup.outcome = "Échec et mat, les Blancs gagnent";
+    app->push(makeReviewScreen(setup));
+    wait(600);
+    shot("28-bilan-analyse");
+    waitReview();
+    shot("29-bilan");
+    press(Action::Confirm);
+    for (int i = 0; i < 25; ++i) press(Action::R);
+    wait(500);
+    shot("30-bilan-brillant");
+    press(Action::ZL);
+    // Première faute signalée : selon l'analyse, 9...b5 ou 10...cxb5. Le bouton « Réessayer » l'indique.
+    for (int i = 0; i < 33 && app->hit(1144, 179) != 2; ++i) press(Action::R);
+    require(app->hit(1144, 179) == 2, "une faute doit proposer de réessayer");
+    wait(500);
+    shot("31-bilan-erreur");
+    press(Action::Minus);
+    press(Action::X);
+    shot("32-bilan-reessayer");
+    press(Action::Back);
+    press(Action::Down);
+    press(Action::Back);
+    press(Action::Back);
+    require(screen() == home && !app->dialogOpen(), "sortie du bilan");
+    // Quitter pendant l'analyse ne doit ni bloquer ni planter.
+    app->push(makeReviewScreen(setup));
+    wait(200);
+    press(Action::Back);
+    require(screen() == home, "annulation de l'analyse");
+}
+
+void testPuzzles() {
+    touch(1115, 381);
+    shot("08-problemes");
+    Screen* const menu = screen();
+    press(Action::Confirm);
+    require(screen() != menu, "le parcours s'ouvre");
+    app->settings.pathStars = "3323231";
+    press(Action::R);
+    press(Action::L);
+    shot("08-parcours");
+    app->settings.pathStars.clear();
+    Screen* const path = screen();
+    press(Action::Left);
+    touch(118, 408);  // niveau 1
+    press(Action::Plus);
+    require(screen() != path, "un niveau se lance");
+    wait(1300);
+    shot("08-parcours-probleme");
+    for (int i = 0; i < 5; ++i) {  // solutions demandées : aucun réussi du premier coup
+        wait(1200);
+        press(Action::Y);
+        if (i == 4) shot("08-parcours-fin");
+        press(Action::Confirm);
+    }
+    shot("08-parcours-resultat");
+    require(app->settings.levelStars(0) == 0, "niveau raté");
+    press(Action::Right);
+    press(Action::Confirm);
+    require(screen() == path, "retour au parcours");
+    press(Action::Back);
+    const int failed = app->settings.puzzlesFailed;
+    const int solved = app->settings.puzzlesSolved;
+    touch(1000, 130);  // « Mat en 1 »
+    wait(1300);
+    shot("09-probleme");
+    press(Action::X);
+    shot("10-indice");
+    require(app->settings.puzzlesFailed == failed + 1, "un indice compte comme un échec");
+    press(Action::X);
+    wait(300);
+    shot("11-resolu");
+    require(app->settings.puzzlesSolved == solved, "un problème aidé n'est pas compté réussi");
+    press(Action::Confirm);
+    wait(1200);
+    press(Action::Y);
+    press(Action::Back);
+    press(Action::Back);
+}
+
+void testOpenings() {
+    touch(870, 381);
+    shot("12-ouvertures");
+    press(Action::Confirm);
+    shot("13-lecon-choix");
+    press(Action::Confirm);
+    Screen* const guide = screen();
+    shot("14-lecon-intro");
+    for (int i = 0; i < 5; ++i) press(Action::Confirm);
+    shot("14-lecon-coup");
+    press(Action::X);
+    require(screen() != guide, "X explore depuis la leçon");
+    shot("14-lecon-exploration");
+    press(Action::Back);
+    require(screen() == guide, "retour à la leçon");
+    for (int i = 0; i < 7; ++i) press(Action::R);
+    shot("14-lecon-fin");
+    press(Action::Confirm);
+    require(screen() != guide, "la fin de la leçon mène à l'entraînement");
+    press(Action::Back);
+    press(Action::Confirm);
+    press(Action::Right);
+    press(Action::Confirm);
+    wait(800);
+    tapMove("d2d4");  // mauvais coup volontaire : la leçon commence par e4
+    shot("15-lecon-erreur");
+    tapMove("e2e4");
+    wait(700);
+    tapMove("g1f3");
+    wait(700);
+    shot("16-lecon-entrainement");
+    press(Action::Back);
+    press(Action::X);
+    shot("17-explorateur");
+    press(Action::Back);
+    press(Action::Back);
+}
+
+void testSettings() {
+    press(Action::Y);
+    Screen* const settings = screen();
+    shot("18-reglages");
+    press(Action::Confirm);  // la langue vient en premier
+    shot("18-langues");
+    press(Action::Down);
+    press(Action::Confirm);
+    require(!app->settings.language.empty() && app->settings.language != "fr", "choix d'une autre langue");
+    app->settings.language = "fr";
+    app->applyLanguage();
+    if (screen() != settings) press(Action::Back);
+    press(Action::Down);
+    press(Action::Confirm);
+    shot("19-apparence");
+    static const char* looks[][3] = {{"noyer", "bois", "bois"}, {"minuit", "nuit", "neon"}, {"ocean", "marbre", "metal"},
+                                     {"clair", "glacier", "verre"}, {"graphite", "acier", "minimal"}, {"braise", "corail", "encre"},
+                                     {"amethyste", "lavande", "bonbon"}, {"emeraude", "feutre", "jetons"}, {"noyer", "sable", "pixel"}};
+    for (const auto& look : looks) {
+        app->settings.theme = look[0];
+        app->settings.board = look[1];
+        app->settings.pieces = look[2];
+        app->applyTheme();
+        app->applySkin();
+        shot(std::string("19-apparence-") + look[2]);
+    }
+    touch(552, 160);   // premier thème
+    touch(560, 290);   // plateau du thème
+    touch(570, 510);   // pièces classiques
+    require(app->settings.theme == "emeraude" && app->settings.board == "theme" && app->settings.pieces == "classique", "choix au doigt");
+    press(Action::Back);
+    press(Action::Back);
+}
+
+void testOnlineScreens(const std::string& user) {
+    touch(1115, 223);
+    shot("20-lichess");
+    press(Action::Back);
+    touch(625, 539);
+    shot("21-chesscom-accueil");
+    press(Action::Back);
+    if (user.empty()) return;
+    app->settings.chesscomUser = user;
+    touch(625, 539);
+    for (int i = 0; i < 100 && app->chesscom.games().empty(); ++i) wait(200);
+    require(!app->chesscom.games().empty(), "parties chess.com absentes : " + app->chesscom.error());
+    shot("22-chesscom-profil");
+    press(Action::Confirm);
+    for (int i = 0; i < 15; ++i) press(Action::R);
+    shot("23-chesscom-partie");
+    press(Action::Plus);
+    waitReview();
+    shot("33-chesscom-bilan");
+    press(Action::Confirm);
+    press(Action::Down);
+    wait(500);
+    shot("34-chesscom-coup");
+    press(Action::Back);
+    press(Action::Back);
+    press(Action::Back);
+    press(Action::Back);
+    touch(1115, 381);
+    Screen* const puzzles = screen();
+    touch(118, 512);  // problème du jour
+    require(screen() != puzzles, "le problème du jour s'ouvre");
+    for (int i = 0; i < 100 && app->chesscom.loading(); ++i) wait(100);
+    wait(500);
+    require(app->chesscom.error().empty(), "problème du jour : " + app->chesscom.error());
+    shot("24-chesscom-probleme");
+    press(Action::Back);
+    press(Action::Back);
+}
+
+// Vrais problèmes et exercices de Lichess, sans compte.
+void testLichessLibrary() {
+    Screen* const home = screen();
+    const auto loaded = [&] {
+        const std::string empty = chess::positionKey(chess::initialPosition());
+        for (int i = 0; i < 200 && app->library.error().empty(); ++i) {
+            wait(100);
+            const GameRecord* record = screen()->record();
+            if (record != nullptr ? record->keyAt(0) != empty : !app->library.loading() && i > 3) break;
+        }
+        wait(100);
+        require(app->library.error().empty(), "Lichess : " + app->library.error());
+    };
+    app->push(makePuzzleScreen(PuzzleSource::LichessDaily, {}));
+    wait(100);
+    loaded();
+    shot("60-lichess-du-jour");
+    press(Action::Back);
+    app->push(makePuzzleScreen(PuzzleSource::Lichess, "fork"));
+    wait(100);
+    loaded();
+    shot("61-lichess-fourchette");
+    press(Action::Back);
+    app->push(makeStudiesScreen());
+    app->frame({});
+    shot("62-lichess-series");
+    // Un exercice joué jusqu'au bout avec l'aide.
+    app->push(makePracticeScreen(practiceStudies()[1]));
+    wait(100);
+    loaded();
+    shot("63-lichess-exercice");
+    LiveReview guide;
+    const GameRecord& record = *screen()->record();
+    const std::string start = record.keyAt(0);
+    for (int i = 0; i < 400 && app->settings.coursesDone.empty(); ++i) {
+        guide.update(record, app->openings, false);
+        const Evaluation* now = guide.position(record.size());
+        if (record.size() % 2 == 0 && now != nullptr && now->best && record.keyAt(0) == start) {
+            const bool flipped = record.at(0).sideToMove == chess::Color::Black;
+            for (const int square : {now->best->from, now->best->to}) {
+                const int file = flipped ? 7 - square % 8 : square % 8, rank = flipped ? square / 8 : 7 - square / 8;
+                touch(32 + file * 82 + 41, 32 + rank * 82 + 41);
+            }
+        }
+        wait(100);
+    }
+    require(!app->settings.coursesDone.empty(), "exercice Lichess réussi");
+    shot("64-lichess-reussi");
+    press(Action::Back);
+    press(Action::Back);
+    require(screen() == home, "retour à l'accueil");
+}
+
+void testOnlineGame() {
+    Screen* const home = screen();
+    lichess::JsonValue event;
+    std::string error;
+    require(lichess::parseJson(R"({"white":{"name":"Alice","rating":1510},"black":{"name":"Bruno","rating":1495},
+        "state":{"moves":"e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6","wtime":512000,"btime":498000,"status":"started","bdraw":true}})", event, error), error);
+    app->online.game.id = "essai";
+    require(app->online.game.sync(event, true, SDL_GetTicks(), error), error);
+    require(!app->dialogOpen(), "aucune fenêtre ne doit traîner");
+    app->push(makeOnlineGameScreen());
+    wait(50);
+    shot("25-partie-en-ligne");
+    press(Action::Minus);
+    shot("26-abandon");
+    press(Action::Back);
+    press(Action::Back);
+    press(Action::Right);
+    press(Action::Confirm);
+    require(screen() == home && app->online.game.id.empty(), "quitter la partie en ligne");
+}
+
+void testCourses() {
+    Screen* const home = screen();
+    touch(625, 381);
+    Screen* const menu = screen();
+    require(menu != home, "la tuile ouvre les leçons");
+    shot("50-lecons");
+    int index = 0;
+    for (const CourseGroup& group : courseGroups()) {
+        for (const Course& course : group.courses) {
+            app->push(makeCourseScreen(course));
+            app->frame({});
+            Screen* const lesson = screen();
+            for (std::size_t i = 0; i < course.steps.size(); ++i) {
+                const CourseStep& step = course.steps[i];
+                wait(20);
+                inspect(std::string(course.key) + "-" + std::to_string(i + 1));
+                if (index % 5 == 1 || step.arrows[0] != 0) shot("51-lecon-" + std::string(course.key) + "-" + std::to_string(i + 1));
+                std::istringstream line(step.solution == nullptr ? "" : step.solution);
+                std::size_t played = 0;
+                for (std::string token; line >> token; ++played) {
+                    const GameRecord& record = *lesson->record();
+                    if (played % 2 == 1) {
+                        for (int k = 0; k < 60 && record.size() == played; ++k) wait(50);
+                        require(record.size() == played + 1, "la réponse est jouée");
+                        continue;
+                    }
+                    const chess::Move move = *chess::parseSan(record.last(), token.substr(0, token.find('|')));
+                    // Jouer au doigt, plateau retourné ou non.
+                    const bool flipped = record.at(0).sideToMove == chess::Color::Black;
+                    const auto tap = [&](int square) {
+                        const int file = flipped ? 7 - square % 8 : square % 8, rank = flipped ? square / 8 : 7 - square / 8;
+                        touch(32 + file * 82 + 41, 32 + rank * 82 + 41);
+                    };
+                    for (int k = 0; k < 40 && record.size() == played; ++k) {
+                        wait(60);
+                        tap(move.from);
+                        tap(move.to);
+                        if (move.promotion != chess::PieceType::Empty) {
+                            const int choice = move.promotion == chess::PieceType::Queen ? 0 : 3;
+                            touch(32 + 328 - 230 + choice * 116 + 50, 32 + 328 + 10);
+                        }
+                    }
+                    require(record.size() == played + 1, std::string("exercice ") + course.key + " " + std::to_string(i + 1));
+                }
+                inspect(std::string(course.key) + "-" + std::to_string(i + 1) + "-fin");
+                if (index % 5 == 1 && played > 0) shot("52-reussi-" + std::string(course.key) + "-" + std::to_string(i + 1));
+                press(Action::Confirm);
+            }
+            require(app->settings.coursesDone.count(course.key) == 1, std::string("leçon terminée : ") + course.key);
+            if (app->dialogOpen()) {
+                press(Action::Right);
+                press(Action::Confirm);
+            }
+            require(screen() == menu, "retour au sommaire");
+            ++index;
+        }
+    }
+    shot("53-lecons-faites");
+    // Mauvais coup, puis indice.
+    app->push(makeCourseScreen(courseGroups()[1].courses[0]));
+    app->frame({});
+    tapMove("d5b4");
+    require(screen()->record()->size() == 0, "un mauvais coup est refusé");
+    press(Action::X);
+    press(Action::X);
+    shot("54-lecon-indice");
+    press(Action::Back);
+    press(Action::Back);
+    require(screen() == home, "retour à l'accueil");
+}
+
+void testTraining() {
+    Screen* const home = screen();
+    app->settings.bot = "leo";
+    touch(625, 223);
+    Screen* const setup = screen();
+    require(setup != home, "la tuile ouvre l'entraînement");
+    shot("41-entrainement");
+    const std::string drawn = app->settings.bot;
+    press(Action::Y);
+    require(app->settings.bot != drawn, "bot au hasard");
+    app->settings.bot = "leo";
+    // Couleur au hasard : les deux doivent sortir.
+    touch(340, 200);
+    require(app->settings.trainSide == 3, "couleur au hasard");
+    bool seen[2] = {false, false};
+    for (int i = 0; i < 40; ++i) {
+        GameSetup draw;
+        chooseSide(*app, draw, 3);
+        seen[static_cast<int>(draw.human)] = draw.randomSide;
+    }
+    require(seen[0] && seen[1], "les deux couleurs sortent");
+    touch(97, 200);
+    touch(900, 132 + 3 * 99 + 40);
+    require(app->settings.trainAids[AidBest], "activer les meilleurs coups");
+    press(Action::R);
+    require(app->settings.bot == "mina", "bot suivant");
+    press(Action::L);
+    press(Action::Plus);
+    const GameRecord* game = screen()->record();
+    require(game != nullptr, "la partie commence");
+    wait(4000);
+    shot("42-entrainement-debut");
+    dragMove("e2e4");
+    require(game->size() == 1, "coup du joueur");
+    // Deux pré-coups pendant que le bot réfléchit.
+    dragMove("g1f3");
+    dragMove("b1c3");
+    require(game->size() == 1, "un pré-coup attend");
+    app->gfx.screenshot(captures + "/43-pre-coups.png");
+    for (int i = 0; i < 100 && game->size() < 5; ++i) wait(100);
+    require(game->size() >= 5 && game->moves()[2] == chess::Move{6, 21} && game->moves()[4] == chess::Move{1, 18}, "les pré-coups sont joués dans l'ordre");
+    // B annule un pré-coup sans quitter la partie.
+    for (int i = 0; i < 100 && game->size() < 6; ++i) wait(100);
+    Screen* const playing = screen();
+    std::string line;
+    for (const std::string& san : game->sans()) line += san + " ";
+    dragMove("a2a3");
+    const std::size_t played = game->size();
+    dragMove("h2h3");
+    const std::size_t then = game->size();
+    press(Action::Back);
+    require(screen() == playing && !app->dialogOpen(), "B annule le pré-coup, après " + line + std::to_string(played) + " " + std::to_string(then));
+    for (int i = 0; i < 100 && game->size() < 8; ++i) wait(100);
+    wait(300);
+    require(game->size() == 8, "le pré-coup annulé n'est pas joué");
+    wait(5000);
+    shot("44-entrainement-bilan");
+    press(Action::X);
+    require(game->size() == 6, "reprendre son coup");
+    // Aides à la manette : - puis A coupe le bilan en direct.
+    press(Action::Minus);
+    press(Action::Confirm);
+    require(!app->settings.trainAids[AidReview], "couper le bilan à la manette");
+    press(Action::Confirm);
+    press(Action::Back);
+    require(screen() == playing && !app->dialogOpen(), "B referme les aides");
+    press(Action::Back);
+    press(Action::Right);
+    press(Action::Confirm);
+    require(screen() == setup, "retour à la préparation");
+
+    // Avec les Noirs : le bot commence.
+    touch(218, 200);
+    press(Action::Plus);
+    game = screen()->record();
+    for (int i = 0; i < 100 && game->size() < 1; ++i) wait(100);
+    require(game->size() == 1, "le bot ouvre la partie");
+    wait(2500);
+    shot("45-entrainement-noirs");
+    press(Action::Back);
+    if (app->dialogOpen()) {
+        press(Action::Right);
+        press(Action::Confirm);
+    }
+
+    // Les deux camps : une menace de mat, la gaffe, puis la fin.
+    touch(462, 200);
+    shot("46-entrainement-deux");
+    press(Action::Plus);
+    game = screen()->record();
+    for (const char* move : {"e2e4", "e7e5", "f1c4", "b8c6", "d1h5"}) tapMove(move);
+    require(game->size() == 5, "les deux camps");
+    press(Action::X);
+    require(game->size() == 4, "les deux camps : X annule un coup");
+    tapMove("d1h5");
+    wait(6000);
+    shot("47-menace");
+    tapMove("g8f6");
+    wait(6000);
+    shot("48-gaffe-en-direct");
+    tapMove("h5f7");
+    wait(4000);
+    shot("49-entrainement-fin");
+    Screen* const ended = screen();
+    press(Action::X);
+    require(screen() != ended, "le bilan complet s'ouvre");
+    waitReview();
+    press(Action::Back);
+    press(Action::Back);
+    press(Action::Back);
+    require(screen() == home, "retour à l'accueil");
+}
+
+// Les écrans principaux dans les thèmes clair et OLED.
+void testThemes() {
+    ReviewSetup review;
+    for (const chess::Move& move : chess::parsePgn("e4 e5 Bc4 Nc6 Qh5 Nf6 Qxf7#").moves) review.record.play(move);
+    review.white.name = "Alice";
+    review.black.name = "Bruno";
+    review.outcome = "Échec et mat, les Blancs gagnent";
+    for (const char* theme : {"clair", "oled"}) {
+        app->settings.theme = theme;
+        app->applyTheme();
+        app->applySkin();
+        const std::string prefix = std::string("40-") + theme + "-";
+        shot(prefix + "accueil");
+        const auto page = [&](std::unique_ptr<Screen> opened, const char* name) {
+            app->push(std::move(opened));
+            shot(prefix + name);
+            app->pop();
+            app->frame({});
+        };
+        page(makeBotsScreen(), "bots");
+        page(makeTrainingScreen(), "entrainement");
+        app->settings.pathStars = "3321";
+        page(makePathScreen(), "parcours");
+        app->settings.pathStars.clear();
+        page(makePuzzlesScreen(), "problemes");
+        page(makeCoursesScreen(), "lecons");
+        page(makeOpeningsScreen(), "ouvertures");
+        page(makeAppearanceScreen(), "apparence");
+        app->push(makeGuideScreen(openingLessons().front()));
+        app->frame({});
+        for (int i = 0; i < 12; ++i) press(Action::R);
+        shot(prefix + "lecon");
+        press(Action::Back);
+        app->push(makeReviewScreen(review));
+        wait(100);
+        waitReview();
+        shot(prefix + "bilan");
+        press(Action::Confirm);
+        for (int i = 0; i < 6; ++i) press(Action::R);
+        shot(prefix + "bilan-coup");
+        press(Action::Back);
+        press(Action::Back);
+    }
+    const Theme& oled = app->theme();
+    require(oled.top.r + oled.top.g + oled.top.b + oled.bottom.r + oled.bottom.g + oled.bottom.b == 0, "le fond OLED est noir");
+}
+
+// Chaque langue sur les écrans principaux : rien ne manque, rien ne déborde.
+// Une langue demandée seule passe aussi par toutes les leçons et par un bilan (plus long).
+void testLanguages(const std::string& only) {
+    ReviewSetup review;
+    for (const chess::Move& move : chess::parsePgn("e4 e5 Bc4 Nc6 Qh5 Nf6 Qxf7#").moves) review.record.play(move);
+    review.white.name = "Alice";
+    review.black.name = "Bruno";
+    review.outcome = "Échec et mat, les Blancs gagnent";
+    for (const Language& item : languages()) {
+        const std::string code = item.code;
+        if (!only.empty() && only != code) continue;
+        const bool system = code == "ru" || code == "ja" || code == "ko" || code.rfind("zh", 0) == 0;
+        app->settings.language = code;
+        app->applyLanguage();
+        require(language().code == code, "langue " + code);
+        require(code == "fr" || tr("Réglages") != "Réglages", "traduction chargée : " + code);
+        // Hors console, ces écritures demandent une police fournie par SWITCHESS_POLICE.
+        if (system && std::getenv("SWITCHESS_POLICE") == nullptr) continue;
+        const std::string prefix = "70-" + code + "-";
+        const auto open = [&](std::unique_ptr<Screen> opened, const std::string& name) {
+            app->push(std::move(opened));
+            wait(30);
+            shot(prefix + name);
+        };
+        const auto close = [&] {
+            app->pop();
+            app->frame({});
+        };
+        shot(prefix + "accueil");
+        open(makeBotsScreen(), "bots");
+        for (int i = 0; i < (only.empty() ? 1 : 25); ++i) {
+            press(Action::Right);
+            wait(20);
+            inspect("bot " + std::to_string(i));
+        }
+        close();
+        open(makeHotseatScreen(), "a-deux");
+        close();
+        open(makeTrainingScreen(), "entrainement");
+        close();
+        app->settings.pathStars = "3321";
+        open(makePathScreen(), "parcours");
+        close();
+        open(makeLevelScreen(2), "niveau");
+        press(Action::X);
+        wait(30);
+        inspect("niveau, indice");
+        close();
+        app->settings.pathStars.clear();
+        open(makePuzzlesScreen(), "problemes");
+        close();
+        open(makeCoursesScreen(), "lecons");
+        close();
+        open(makeStudiesScreen(), "exercices");
+        close();
+        open(makeOpeningsScreen(), "ouvertures");
+        for (int i = 0; i < (only.empty() ? 1 : 24); ++i) {
+            press(Action::Confirm);
+            require(app->dialogOpen(), "choix de la leçon");
+            inspect("choix d'ouverture " + std::to_string(i));
+            press(Action::Back);
+            press(i % 4 == 3 ? Action::Down : i / 4 % 2 == 0 ? Action::Right : Action::Left);
+        }
+        close();
+        for (const Lesson& lesson : openingLessons()) {
+            if (only.empty() && &lesson != &openingLessons().front()) break;
+            app->push(makeGuideScreen(lesson));
+            for (std::size_t i = 0, last = 0; i < 24; ++i) {
+                inspect(std::string("visite ") + lesson.name + " " + std::to_string(i));
+                Input next;
+                next.action = Action::R;
+                app->frame(next);
+                const std::size_t ply = screen()->record() != nullptr ? screen()->record()->size() : i + 1;
+                if (ply == last && i > 1) break;
+                last = ply;
+            }
+            if (&lesson == &openingLessons().front()) shot(prefix + "visite");
+            close();
+        }
+        for (const Lesson& lesson : openingLessons()) {
+            app->push(makeLessonScreen(lesson));
+            wait(20);
+            inspect(std::string("leçon d'ouverture ") + lesson.name);
+            if (&lesson == &openingLessons().front()) shot(prefix + "a-jouer");
+            close();
+        }
+        open(makeExplorerScreen(nullptr), "explorateur");
+        close();
+        for (const auto& group : courseGroups()) {
+            for (const Course& course : group.courses) {
+                if (only.empty()) break;
+                app->push(makeCourseScreen(course));
+                wait(20);
+                inspect(std::string("leçon ") + course.key);
+                close();
+            }
+        }
+        open(makeChessComScreen(), "chesscom");
+        close();
+        open(makeLichessScreen(), "lichess");
+        close();
+        open(makeSettingsScreen(), "reglages");
+        press(Action::Confirm);
+        shot(prefix + "langues");
+        close();
+        close();
+        open(makeAppearanceScreen(), "apparence");
+        close();
+        if (only.empty()) continue;
+        app->push(makeReviewScreen(review));
+        wait(100);
+        waitReview();
+        shot(prefix + "bilan");
+        press(Action::Confirm);
+        for (int i = 0; i < 7; ++i) {
+            wait(30);
+            inspect("bilan, coup " + std::to_string(i));
+            press(Action::R);
+        }
+        shot(prefix + "bilan-coup");
+        press(Action::Back);
+        press(Action::Back);
+        press(Action::Plus);
+        shot(prefix + "quitter");
+        press(Action::Back);
+    }
+    app->settings.language = "fr";
+    app->applyLanguage();
+}
+
+void testQuit() {
+    require(press(Action::Plus), "Plus demande confirmation");
+    press(Action::Right);
+    require(!press(Action::Confirm), "confirmer doit fermer l'application");
+}
+
+}  // namespace
+
+int main(int argc, char** argv) {
+    captures = argc > 1 ? argv[1] : "captures";
+    const std::string part = argc > 2 ? argv[2] : "jeu";
+    const std::string user = argc > 3 ? argv[3] : "";
+    std::filesystem::create_directories(captures);
+    const std::string data = (std::filesystem::temp_directory_path() / ("switchess-tests-" + part + user)).string();
+    std::filesystem::remove_all(data);
+    int status = 0;
+    {
+        App instance;
+        app = &instance;
+        std::string error;
+        try {
+            require(instance.initialize({std::string(SOURCE_DIR) + "/assets", data, data + "/skins"}, true,
+                                        !user.empty(), error), error);
+            const char* wanted = std::getenv("SWITCHESS_LANGUE");
+            app->settings.language = wanted != nullptr ? wanted : "fr";  // pas celle de la machine
+            app->applyLanguage();
+            shot("01-accueil");
+            if (part.rfind("langues", 0) == 0) {  // « langues-de » : une seule
+                testLanguages(part.size() > 8 ? part.substr(8) : "");
+            } else if (part == "themes") {
+                testThemes();
+            } else if (part == "jeu") {
+                testHotseat();
+                testTwoPads();
+                testFoolsMate();
+            } else if (part == "entrainement") {
+                testTraining();
+            } else if (part == "lecons") {
+                testCourses();
+            } else if (part == "bots") {
+                testBotGame();
+            } else if (part == "bilan") {
+                testReview();
+            } else if (part == "etude") {
+                testPuzzles();
+                testOpenings();
+            } else if (part == "lichess") {  // à la main, avec un pseudo : passe par le réseau
+                require(!user.empty(), "cette partie demande le réseau");
+                testLichessLibrary();
+            } else {
+                testSettings();
+                testOnlineScreens(user);
+                testOnlineGame();
+            }
+            testQuit();
+            for (const std::string& flaw : flaws) std::cerr << flaw << '\n';
+            require(flaws.empty(), std::to_string(flaws.size()) + " défauts d'affichage");
+            std::cout << "Tests de l'application réussis\n";
+        } catch (const std::exception& failure) {
+            instance.gfx.screenshot(captures + "/echec.png");
+            std::cerr << "ÉCHEC : " << failure.what() << '\n';
+            status = 1;
+        }
+        instance.shutdown();
+    }
+    SDL_Quit();
+    return status;
+}

@@ -1,0 +1,1389 @@
+Son indisponible	Sound unavailable
+Réseau indisponible	Network unavailable
+Clavier indisponible	Keyboard unavailable
+Annuler	Cancel
+Valider	OK
+Son illisible : {0}.	Unreadable sound: {0}.
+Promouvoir en	Promote to
+janvier	January
+février	February
+mars	March
+avril	April
+mai	May
+juin	June
+juillet	July
+août	August
+septembre	September
+octobre	October
+novembre	November
+décembre	December
+Rapide	Rapid
+Différé	Daily
+Problèmes	Puzzles
+Problème chess.com	Chess.com puzzle
+Victoire	Win
+Échec et mat	Checkmate
+Abandon	Resignation
+Temps écoulé	Time out
+Partie quittée	Game abandoned
+Défaite	Loss
+Nulle par accord	Draw by agreement
+Répétition	Repetition
+Pat	Stalemate
+Matériel insuffisant	Insufficient material
+Règle des 50 coups	50-move rule
+Temps / matériel insuffisant	Time / insufficient material
+Différé, {0} j/coup	Daily, {0} d/move
+{0} min	{0} min
+{0} s	{0} s
+{0} {1}	{0} {1}
+Introuvable sur chess.com	Not found on chess.com
+Trop de requêtes, réessayez dans une minute	Too many requests, try again in a minute
+chess.com a répondu par une erreur {0}	chess.com returned error {0}
+Réponse de chess.com illisible	Unreadable reply from chess.com
+Ce problème chess.com est illisible	This chess.com puzzle is unreadable
+Image illisible : {0}	Unreadable image: {0}
+Le serveur ne répond pas	The server is not responding
+Connexion impossible ({0})	Connection failed ({0})
+{0} j/coup	{0} d/move
+illimité	unlimited
+Limite de requêtes Lichess atteinte. Attendez une minute.	Lichess request limit reached. Wait one minute.
+Connexion Lichess refusée ou expirée. Reconnectez-vous.	Lichess sign-in refused or expired. Sign in again.
+Accès refusé : le jeton doit avoir la permission board:play.	Access denied: the token needs the board:play permission.
+Connexion à Lichess impossible : {0}	Could not connect to Lichess: {0}
+Connexion à Lichess impossible.	Could not connect to Lichess.
+Lichess a refusé la demande (HTTP {0}).	Lichess refused the request (HTTP {0}).
+Réseau indisponible.	Network unavailable.
+Le jeton Lichess enregistré est invalide.	The saved Lichess token is invalid.
+Lecture du jeton Lichess impossible.	Could not read the Lichess token.
+Connexion à Lichess...	Connecting to Lichess...
+Ce jeton Lichess n'est pas valide.	This Lichess token is not valid.
+Vérification du jeton déjà en cours.	The token is already being checked.
+Vérification du jeton Lichess...	Checking the Lichess token...
+Vérification du jeton annulée.	Token check canceled.
+Déconnecté de Lichess.	Signed out of Lichess.
+Déconnecté, mais le fichier du jeton n'a pas pu être supprimé.	Signed out, but the token file could not be deleted.
+Erreur du client réseau Lichess.	Lichess network client error.
+Pseudo Lichess invalide.	Invalid Lichess username.
+Connectez-vous à Lichess pour chercher une partie.	Sign in to Lichess to find a game.
+Recherche par correspondance publiée sur Lichess ; elle y reste visible.	Correspondence search posted on Lichess; it stays visible there.
+Recherche d'un adversaire : {0}	Looking for an opponent: {0}
+Recherche annulée avant l'envoi.	Search canceled before sending.
+Attente arrêtée, mais Lichess garde la recherche par correspondance active.	Waiting stopped, but Lichess keeps the correspondence search active.
+Recherche annulée.	Search canceled.
+Le coup n'a pas pu être envoyé.	The move could not be sent.
+Connectez-vous d'abord à Lichess.	Sign in to Lichess first.
+Requête Lichess impossible.	Lichess request failed.
+Flux Lichess indisponible.	Lichess stream unavailable.
+Message Lichess illisible.	Unreadable Lichess message.
+Défi reçu de {0}.	Challenge received from {0}.
+Ce défi n'est plus disponible.	This challenge is no longer available.
+La partie commence.	The game begins.
+Partie terminée.	Game over.
+Adversaire déconnecté. La partie continue.	Opponent disconnected. The game goes on.
+Adversaire reconnecté.	Opponent reconnected.
+Jeton Lichess invalide ou expiré.	Lichess token invalid or expired.
+Jeton refusé ou permissions insuffisantes.	Token refused or missing permissions.
+Jeton enregistré invalide ou expiré ; reconnectez-vous.	Saved token invalid or expired; sign in again.
+Le jeton enregistré n'a pas accès au compte.	The saved token can't access the account.
+Réponse de compte Lichess illisible.	Unreadable Lichess account reply.
+Réponse Lichess sans nom d'utilisateur.	Lichess reply without a username.
+Connecté : {0}	Signed in: {0}
+Défi envoyé.	Challenge sent.
+Recherche par correspondance créée.	Correspondence search created.
+Jeton Lichess révoqué.	Lichess token revoked.
+La recherche s'est terminée sans adversaire.	The search ended without an opponent.
+Limite de requêtes Lichess atteinte. Reconnexion dans une minute.	Lichess request limit reached. Reconnecting in one minute.
+Connexion interrompue, reconnexion automatique.	Connection lost, reconnecting automatically.
+Lichess injoignable pour vérifier le jeton : {0}	Lichess unreachable to check the token: {0}
+Création du dossier de réglages impossible.	Could not create the settings folder.
+Enregistrement du jeton impossible.	Could not save the token.
+Protection du fichier du jeton impossible.	Could not protect the token file.
+rapide 10+0	rapid 10+0
+classique 30+0	classical 30+0
+correspondance	correspondence
+Stockfish niveau {0}	Stockfish level {0}
+Anonyme	Anonymous
+Position de départ non prise en charge	Unsupported starting position
+Coup Lichess illisible	Unreadable Lichess move
+Partie Lichess impossible à synchroniser (variante ?)	Could not sync the Lichess game (variant?)
+Mise à jour Lichess incomplète	Incomplete Lichess update
+Partie nulle	Draw
+Partie annulée	Game canceled
+échec et mat	checkmate
+abandon	resignation
+pat	stalemate
+temps écoulé	time out
+{0}, {1}	{0}, {1}
+{0} j	{0} d
+Adversaire	Opponent
+Partie Lichess en cours contre {0}	Lichess game in progress against {0}
+L'adversaire propose la nulle (X pour répondre)	The opponent offers a draw (X to answer)
+Fichier d'ouvertures introuvable	Openings file not found
+Fichier d'ouvertures vide	Openings file is empty
+Défense sicilienne	Sicilian Defense
+Gambit dame	Queen's Gambit
+Partie du pion dame	Queen's Pawn Game
+Défense semi-slave	Semi-Slav Defense
+Défense Benoni	Benoni Defense
+Défense néo-Grünfeld	Neo-Grünfeld Defense
+Défense ouest-indienne	Queen's Indian Defense
+Défense Alekhine	Alekhine Defense
+Défense indienne	Indian Defense
+Partie des quatre cavaliers	Four Knights Game
+Partie des trois cavaliers	Three Knights Opening
+Ouverture Zukertort	Zukertort Opening
+Défense Philidor	Philidor Defense
+Défense Nimzowitsch	Nimzowitsch Defense
+Gambit viennois	Vienna Gambit
+Partie du fou	Bishop's Opening
+Défense moderne	Modern Defense
+Partie du pion roi	King's Pawn Game
+Ouverture du pion roi	King's Pawn Opening
+Ouverture du cavalier roi	King's Knight Opening
+Ouverture Van Geet	Van Geet Opening
+Défense ptérodactyle	Pterodactyl Defense
+Défense Pirc	Pirc Defense
+Ouverture Bird	Bird Opening
+Défense Tarrasch	Tarrasch Defense
+Ouverture polonaise	Polish Opening
+Défense polonaise	Polish Defense
+Gambit Blackmar-Diemer	Blackmar-Diemer Gambit
+Défense bogo-indienne	Bogo-Indian Defense
+Attaque est-indienne	King's Indian Attack
+Ouverture hongroise	Hungarian Opening
+Ouverture Grob	Grob Opening
+Attaque Nimzo-Larsen	Nimzo-Larsen Attack
+Partie du centre	Center Game
+Gambit letton	Latvian Gambit
+Ouverture Ponziani	Ponziani Opening
+Défense vieille-indienne	Old Indian Defense
+Défense du rat	Rat Defense
+Attaque Trompowsky	Trompowsky Attack
+Gambit Benko	Benko Gambit
+Gambit Englund	Englund Gambit
+Attaque Richter-Veresov	Richter-Veresov Attack
+Défense Owen	Owen Defense
+Défense anglaise	English Defense
+Attaque Torre	Torre Attack
+Défense du lion	Lion Defense
+Gambit danois	Danish Gambit
+Système Colle	Colle System
+Gambit de l'éléphant	Elephant Gambit
+Ouverture portugaise	Portuguese Opening
+Système Rapport-Jobava	Rapport-Jobava System
+Défense Saint-Georges	St. George Defense
+Mats élémentaires	Basic checkmates
+Mats	Checkmates
+Tableaux de mat 1	Mate patterns 1
+Tableaux de mat 2	Mate patterns 2
+Tableaux de mat 3	Mate patterns 3
+Tableaux de mat 4	Mate patterns 4
+Mats difficiles	Hard checkmates
+La découverte	Discovered attack
+L'échec double	Double check
+La surcharge	Overloading
+Coup intermédiaire	In-between move
+Les rayons X	X-rays
+Le zugzwang	Zugzwang
+Tactique avancée	Advanced tactics
+L'interception	Interference
+Le cadeau grec	The Greek gift
+La déviation	Deflection
+L'attraction	Attraction
+Sous-promotion	Underpromotion
+Le desperado	Desperado
+Le contre-échec	Counter-check
+Saper la défense	Undermining
+Le dégagement	Clearance
+Les cases clés	Key squares
+Finales de pions	Pawn endgames
+Dame contre pion	Queen against pawn
+Tours : les bases	Rooks: the basics
+Finales de tours	Rook endgames
+Tours : la suite	Rooks: next steps
+Tours en pratique	Rooks in practice
+coup	move
+coups	moves
+Faites échec et mat.	Checkmate the king.
+Faites échec et mat en {0}.	Checkmate in {0}.
+Menez un pion à promotion sans rien perdre.	Promote a pawn without losing anything.
+Rétablissez l'égalité en {0}.	Equalize in {0}.
+Tenez la nulle pendant {0}.	Hold the draw for {0}.
+Obtenez un avantage gagnant en {0}.	Get a winning advantage in {0}.
+Prenez l'avantage en {0}.	Gain an advantage in {0}.
+Problème Lichess	Lichess puzzle
+Introuvable sur Lichess	Not found on Lichess
+Lichess a répondu par une erreur {0}	Lichess returned error {0}
+Ce problème Lichess est illisible	This Lichess puzzle is unreadable
+Aucun exercice lisible dans cette série	No readable exercise in this set
+Bois	Wood
+Pierre	Stone
+Bronze	Bronze
+Argent	Silver
+Or	Gold
+Platine	Platinum
+Émeraude	Emerald
+Rubis	Ruby
+Diamant	Diamond
+Légende	Legend
+{0}, niveau {1}	{0}, level {1}
+Entraînement adapté	Adaptive training
+Tous les thèmes, à votre niveau	All themes, at your level
+Mat en 1	Mate in 1
+Un seul coup suffit	A single move is enough
+Mat en 2	Mate in 2
+Deux coups pour mater	Two moves to mate
+Mat en 3	Mate in 3
+Calculez plus loin	Calculate further
+Fourchette	Fork
+Attaquer deux cibles à la fois	Attack two targets at once
+Clouage	Pin
+Une pièce ne peut plus bouger	A piece can't move any more
+Enfilade	Skewer
+La pièce importante doit s'écarter	The important piece must step aside
+Attaque à la découverte	Discovered attack
+Démasquer une menace	Unmask a threat
+Sacrifice	Sacrifice
+Donner pour mieux recevoir	Give to receive more
+Déviation	Deflection
+Éloigner un défenseur	Drive a defender away
+Pièce en prise	Hanging piece
+Punir une pièce non défendue	Punish an undefended piece
+Mat du couloir	Back-rank mate
+Profiter de la dernière rangée	Exploit the last rank
+Promotion	Promotion
+Pousser le pion jusqu'au bout	Push the pawn all the way
+Finale de pions	Pawn endgame
+Roi, opposition et tempo	King, opposition and tempo
+Finale de tours	Rook endgame
+La finale la plus fréquente	The most common endgame
+Toutes les finales	All endgames
+Peu de pièces, beaucoup de précision	Few pieces, great precision
+Fichier de problèmes introuvable ou vide	Puzzle file missing or empty
+un pion	a pawn
+un cavalier	a knight
+un fou	a bishop
+une tour	a rook
+la dame	the queen
+une pièce	a piece
+Brillants	Brilliant
+{0} est brillant	{0} is brilliant
+Très bons	Great
+{0} est un très bon coup	{0} is a great move
+Meilleurs	Best
+{0} est le meilleur coup	{0} is the best move
+Excellents	Excellent
+{0} est excellent	{0} is excellent
+Bons	Good
+{0} est un bon coup	{0} is a good move
+Théorie	Book
+{0} est un coup de théorie	{0} is a book move
+Imprécisions	Inaccuracies
+{0} est une imprécision	{0} is an inaccuracy
+Erreurs	Mistakes
+{0} est une erreur	{0} is a mistake
+Coups manqués	Misses
+{0} est une occasion manquée	{0} is a missed chance
+Gaffes	Blunders
+{0} est une gaffe	{0} is a blunder
+Forcés	Forced
+{0} était le seul coup légal	{0} was the only legal move
+Échec et mat !	Checkmate!
+Coup connu des livres d'ouvertures.	Move known from opening books.
+{0}.	{0}.
+Il n'y avait pas d'autre choix.	There was no other choice.
+du matériel	some material
+Offre {0}, et la position le justifie.	Offers {0}, and the position justifies it.
+Le seul coup qui garde tout l'avantage.	The only move that keeps the whole advantage.
+Le seul coup qui tient vraiment la position.	The only move that really holds the position.
+Le mat est en vue, en {0}.	Mate is in sight, in {0}.
+Gagne {0}.	Wins {0}.
+Solide, même s'il existait un peu mieux.	Solid, though slightly better was available.
+Rien à redire.	Nothing to add.
+Un mat en {0} était possible.	A mate in {0} was possible.
+Permet un mat en {0}.	Allows a mate in {0}.
+Laisse {0} en prise en {1}.	Leaves {0} hanging on {1}.
+On pouvait gagner {0} en {1}.	You could have won {0} on {1}.
+L'avantage s'envole.	The advantage slips away.
+L'adversaire prend l'avantage.	The opponent takes the advantage.
+La position devient un peu plus difficile.	The position becomes a little harder.
+La position se dégrade nettement.	The position clearly gets worse.
+A pour rejouer	A to play again
+Position libre	Free position
+Bilan complet de la partie	Full game review
+Bilan	Review
+Annuler le coup	Take back
+Retourner	Flip
+Quitter	Quit
+Précédent	Previous
+Suivant	Next
+Dernier coup	Last move
+Rejouer	Replay
+Les deux manettes sont prêtes	Both controllers are ready
+Manette déconnectée : reconnectez-la, ou jouez au tactile	Controller disconnected: reconnect it, or play by touch
+C'est au joueur {0} de jouer	It's player {0}'s turn
+Pré-coup impossible : à vous de jouer	Premove impossible: your turn
+Bilan en direct	Live review
+Jouez : chaque coup sera jugé et expliqué ici.	Play: each move will be judged and explained here.
+Analyse en cours...	Analyzing...
+Meilleur : {0}. X pour l'annuler.	Best: {0}. X to take back.
+Meilleur : {0}	Best: {0}
+Pré-coups : {0}  (B annule)	Premoves: {0}  (B cancels)
+Pré-coup : {0}  (B annule)	Premove: {0}  (B cancels)
+Menace : {0}	Threat: {0}
+Menace : {0}, mat en {1}	Threat: {0}, mate in {1}
+Pièce attaquée en {0}	Piece under attack on {0}
+aucune menace	no threat
+Coups	Moves
+Menaces	Threats
+Conseils	Advice
+Pré-coups	Premoves
+Aides	Aids
+Blancs	White
+Noirs	Black
+Joueur 1	Player 1
+Joueur 2	Player 2
+Vous	You
+Précision {0}	Accuracy {0}
+{0}, précision {1}	{0}, accuracy {1}
+Coup {0} sur {1}, partie en pause	Move {0} of {1}, game paused
+Trait aux Blancs	White to move
+Trait aux Noirs	Black to move
+À vous de jouer	Your turn
+{0} réfléchit...	{0} is thinking...
+Échec ! {0}	Check! {0}
+Partie nulle. On remet ça ?	Draw. Shall we play again?
+Nouveau bot battu : {0} !	New bot beaten: {0}!
+Aucun coup à annuler	No move to take back
+Quitter la partie ?	Quit the game?
+La partie en cours sera perdue.	The current game will be lost.
+Continuer à jouer	Keep playing
+Terminez d'abord le niveau précédent	Finish the previous level first
+Parcours	Path
+{0} étoiles sur {1}	{0} stars out of {1}
+Difficulté {0}	Difficulty {0}
+5 problèmes. Trouvez-en au moins 3 du premier coup pour débloquer la suite, 5 pour trois étoiles.	5 puzzles. Solve at least 3 on the first try to unlock the next level, 5 for three stars.
+Verrouillé : terminez le niveau précédent pour l'ouvrir.	Locked: finish the previous level to open it.
+Verrouillé	Locked
+Jouer	Play
+Rang précédent	Previous rank
+Rang suivant	Next rank
+Retour	Back
+Aucun moment clé après celui-ci	No key moment after this one
+Aucun moment clé avant celui-ci	No key moment before this one
+Choisissez d'abord une erreur	First choose a mistake
+Trouvez mieux que {0}	Find better than {0}
+Jouez la pièce en bleu	Play the blue piece
+Oui, c'était le meilleur coup !	Yes, that was the best move!
+Ce n'est pas le meilleur coup, essayez encore	Not the best move, try again
+Bilan de la partie	Game review
+Analyse des coups...	Analyzing the moves...
+Partie à deux	Two-player game
+Précision	Accuracy
+Ouverture	Opening
+Milieu de jeu	Middlegame
+Finale	Endgame
+Précision par phase	Accuracy by phase
+Revoir les coups	Go through the moves
+Bien joué	Well played
+Position de départ	Starting position
+Avancez coup par coup, ou sautez d'un moment clé à l'autre avec haut et bas.	Step through the moves, or jump between key moments with up and down.
+Réessayer	Try again
+Continuer	Continue
+Indice	Hint
+Abandonner	Give up
+Reculer	Back
+Avancer	Forward
+Masquer la flèche	Hide arrow
+Meilleur coup	Best move
+Entraînement	Training
+Les aides restent modifiables pendant la partie	Aids can be changed during the game
+Vous jouez	You play
+Hasard	Random
+Les deux	Both
+Sans adversaire	No opponent
+Vous déplacez les deux camps, pour essayer une idée ou refaire une partie.	You move both sides, to try an idea or replay a game.
+Commencer	Start
+Chaque coup est jugé et expliqué dès qu'il est joué	Each move is judged and explained as soon as it's played
+Coups possibles	Legal moves
+Les cases où va la pièce que vous touchez	The squares the piece you touch can reach
+Vos pièces en danger, et ce que prépare l'adversaire	Your pieces in danger, and what the opponent is planning
+Meilleurs coups	Best moves
+Les trois meilleurs coups selon Stockfish	Stockfish's three best moves
+Préparez vos coups pendant que l'adversaire réfléchit	Prepare your moves while the opponent thinks
+Choisir	Choose
+Bot au hasard	Random bot
+Partie lue partiellement	Game partially read
+Jouer d'ici	Play from here
+Partie en cours, consultation seule	Game in progress, view only
+Partie nulle ({0})	Draw ({0})
+Victoire des Blancs ({0})	White wins ({0})
+Victoire des Noirs ({0})	Black wins ({0})
+Données publiques en lecture seule	Public data, read-only
+Record {0}	Best {0}
+partie	game
+parties	games
+Parties en cours	Games in progress
+Parties de {0}	Games of {0}
+variante masquée	hidden variant
+variantes masquées	hidden variants
+Chargement des parties...	Loading games...
+Aucune partie ici	No games here
+Revoir	Review
+Mois précédent	Previous month
+Mois suivant	Next month
+Terminées	Finished
+En cours	In progress
+Autre joueur	Another player
+Retrouvez votre compte chess.com	Find your chess.com account
+Impossible d'ouvrir ce profil	Can't open this profile
+Chargement du profil...	Loading profile...
+Indiquez seulement votre pseudo : classements, parties et bilan complet.	Just enter your username: ratings, games and full review.
+Chess.com ne laisse aucune application tierce jouer des coups.	Chess.com doesn't let any other app play moves.
+Pour affronter quelqu'un en ligne, passez par Lichess depuis l'accueil.	To play someone online, use Lichess from the home screen.
+Saisir mon pseudo	Enter my username
+Changer de pseudo	Change username
+À suivre sur chess.com	Follow it on chess.com
+Pseudo chess.com	Chess.com username
+Votre pseudo public, sans mot de passe.	Your public username, no password.
+Ce pseudo n'est pas valide	This username is not valid
+Leçons	Lessons
+{0} sur {1}	{0} of {1}
+leçon terminée	lesson completed
+leçons terminées	lessons completed
+Exercices de Lichess	Lichess exercises
+À retenir	Remember
+À vous	Your turn
+Les Blancs jouent	White to play
+Les Noirs jouent	Black to play
+Bravo !	Bravo!
+Pas tout à fait	Not quite
+Ce n'est pas l'idée de la leçon. Réessayez, ou demandez un indice.	That's not the idea of the lesson. Try again, or ask for a hint.
+Très bien. Continuez !	Very good. Keep going!
+Trouvez le coup sur l'échiquier.	Find the move on the board.
+Terminer la leçon	Finish the lesson
+Montrer le coup	Show the move
+Il reste un exercice à réussir	One exercise still to solve
+Leçon terminée. C'était la dernière !	Lesson completed. That was the last one!
+Leçon terminée	Lesson completed
+Leçon suivante : {0}.	Next lesson: {0}.
+Sommaire	Contents
+{0} positions disponibles hors ligne	{0} positions available offline
+Niveau {0} sur {1}	Level {0} of {1}
+Votre niveau	Your level
+Résolus	Solved
+Réussite	Success
+Record	Best
+Du jour	Daily
+Surprise	Surprise
+Sans limite	Unlimited
+Ce thème sur Lichess	This theme on Lichess
+Quitter le niveau ?	Leave the level?
+Il faudra recommencer ses cinq problèmes.	You'll have to restart its five puzzles.
+Problème indisponible	Puzzle unavailable
+Chargement...	Loading...
+Entraînement de mémoire	Memory training
+Problème {0} sur {1}, difficulté {2}	Puzzle {0} of {1}, difficulty {2}
+Problème Lichess, difficulté {0}	Lichess puzzle, difficulty {0}
+Problème chess.com, non classé	Chess.com puzzle, unrated
+Vous avez les Blancs	You are White
+Vous avez les Noirs	You are Black
+Niveau {0}	Level {0}
+Récupération du problème sur {0}	Fetching the puzzle from {0}
+A pour réessayer	A to try again
+Un instant	One moment
+Voici la solution	Here is the solution
+Variante maîtrisée !	Line mastered!
+Résolu, avec un coup de pouce	Solved, with a little help
+Bravo, problème résolu !	Bravo, puzzle solved!
+R pour dérouler les coups	R to step through the moves
+A pour recommencer, X pour explorer la suite	A to restart, X to explore further
+A pour voir votre résultat	A to see your result
+A pour continuer	A to continue
+Niveau {0}. A pour continuer	Level {0}. A to continue
+Ce n'est pas le coup de la variante	That's not the move of this line
+Ce n'est pas le bon coup	That's not the right move
+Réessayez, ou X pour un indice	Try again, or X for a hint
+Jouez la variante de mémoire	Play the line from memory
+Trouvez le meilleur coup	Find the best move
+Bien vu, continuez	Well spotted, keep going
+Coup {0} sur {1}	Move {0} of {1}
+Jouez la pièce en bleu, ou X pour voir le coup	Play the blue piece, or X to see the move
+Recommencer	Restart
+Explorer	Explore
+Solution	Solution
+Et ensuite ? {0}	What next? {0}
+Le but du coup : {0}	The aim of the move: {0}
+Aucun problème disponible pour ce thème	No puzzle available for this theme
+{0} du premier coup sur 5.	{0} on the first try out of 5.
+problème trouvé	puzzle solved
+problèmes trouvés	puzzles solved
+Niveau à refaire	Level to redo
+Il en faut 3 pour passer au suivant.	You need 3 to move on.
+Retour au parcours	Back to the path
+Nouveau rang : {0} !	New rank: {0}!
+Niveau réussi !	Level cleared!
+Vous gagnez {0}.	You earn {0}.
+étoile	star
+étoiles	stars
+Niveau suivant	Next level
+Une recherche est déjà en cours	A search is already in progress
+Défier un joueur	Challenge a player
+Pseudo Lichess, partie amicale 10+0.	Lichess username, casual 10+0 game.
+Défi envoyé à {0}	Challenge sent to {0}
+Se déconnecter de Lichess ?	Sign out of Lichess?
+Le jeton sera révoqué et effacé de la console.	The token will be revoked and erased from the console.
+Rester connecté	Stay signed in
+Se déconnecter	Sign out
+Défi de {0}	Challenge from {0}
+Cadence : {0}	Time control: {0}
+Refuser	Decline
+Accepter	Accept
+Jouer en ligne	Play online
+Connecté à Lichess : {0}	Signed in to Lichess: {0}
+Avec un compte Lichess gratuit	With a free Lichess account
+Rapide 10+0	Rapid 10+0
+Classique 30+0	Classical 30+0
+Correspondance	Correspondence
+10 minutes chacun	10 minutes each
+30 minutes chacun	30 minutes each
+Un jour par coup	One day per move
+Partie amicale 10+0 par pseudo	Casual 10+0 game by username
+Révoque le jeton enregistré	Revokes the saved token
+Recherche d'un adversaire	Looking for an opponent
+X pour annuler	X to cancel
+Reprendre	Resume
+Défis reçus	Challenges received
+L'ordinateur n'intervient jamais dans vos parties en ligne.	The computer never interferes in your online games.
+Annuler la recherche	Cancel search
+Rien pour l'instant	Nothing for now
+Connecter votre compte	Connect your account
+Sur un téléphone ou un ordinateur, ouvrez	On a phone or computer, open
+Créez un jeton avec la seule permission	Create a token with this permission only
+Jouer des parties avec l'API board (board:play)	Play games with the board API (board:play)
+Saisissez ce jeton ici	Enter that token here
+Il est enregistré en clair sur la carte SD : ne la prêtez pas sans vous déconnecter	It is stored unencrypted on the SD card: sign out before lending it
+Vérification...	Checking...
+Saisir le jeton	Enter the token
+Saisir	Enter
+Jeton Lichess	Lichess token
+Jeton personnel avec la permission board:play.	Personal token with the board:play permission.
+Abandonner ?	Resign?
+La partie sera perdue.	The game will be lost.
+Connexion à la partie...	Connecting to the game...
+Envoi du coup...	Sending the move...
+Au tour de l'adversaire	Opponent's turn
+X pour le bilan complet, A pour revenir au menu	X for the full review, A to return to the menu
+Nulle proposée par l'adversaire, X pour répondre	The opponent offers a draw, X to answer
+Nulle proposée avec votre prochain coup	Draw offered with your next move
+Adversaire déconnecté	Opponent disconnected
+Nulle	Draw
+Accepter la nulle ?	Accept the draw?
+Votre adversaire propose de partager le point.	Your opponent offers to split the point.
+La nulle sera proposée avec votre prochain coup	A draw will be offered with your next move
+Proposition de nulle retirée	Draw offer withdrawn
+Elle continue sur Lichess et votre pendule tourne. Vous pourrez la reprendre.	It continues on Lichess and your clock is running. You can resume it later.
+Rester	Stay
+Quitter SwitChess ?	Quit SwitChess?
+Vos réglages et votre progression sont enregistrés.	Your settings and progress are saved.
+Bilan en direct, menaces	Live review, threats
+À deux	Two players
+Côte à côte	Side by side
+En ligne	Online
+En direct sur Lichess	Live on Lichess
+Tactique, finales, méthode	Tactics, endgames, method
+Ouvertures	Openings
+Apprendre et explorer	Learn and explore
+Tactiques à votre niveau	Tactics at your level
+Parties et bilan complet	Games and full review
+Apparence	Appearance
+Thèmes et pièces	Themes and pieces
+Réglages	Settings
+Sons et notation	Sound and notation
+par lucarchives	by lucarchives
+Niveau tactique	Tactics level
+Série	Streak
+Bots battus	Bots beaten
+VOTRE ADVERSAIRE	YOUR OPPONENT
+Jouer contre {0}	Play against {0}
+Choisir un autre bot	Choose another bot
+Bots	Bots
+Choisissez votre adversaire	Choose your opponent
+bot battu	bot beaten
+bots battus	bots beaten
+Attaque	Attack
+Défense	Defense
+Il faut deux Joy-Con ou deux manettes. Sinon, choisissez Tactile	Two Joy-Con or two controllers are needed. Otherwise, choose Touch
+Au tactile, ou chacun son Joy-Con	By touch, or one Joy-Con each
+Plateau fixe	Fixed board
+Rotation automatique	Automatic rotation
+Le joueur 1 reste en bas	Player 1 stays at the bottom
+Le plateau se tourne vers le joueur au trait	The board turns towards the player to move
+Détachez les Joy-Con et tenez-les de côté, un par joueur : le stick déplace le curseur, le bouton de droite valide, celui du bas annule, celui du haut reprend le coup. Deux manettes complètes conviennent aussi, et le tactile reste actif.	Detach the Joy-Con and hold them sideways, one per player: the stick moves the cursor, the right button confirms, the bottom one cancels, the top one takes back the move. Two full controllers also work, and touch stays active.
+Posez la console entre vous ou passez-la à chaque coup : touchez une pièce puis sa case, ou faites-la glisser. La manette reste active, commune aux deux joueurs.	Place the console between you or pass it after each move: touch a piece then its square, or drag it. The controller stays active, shared by both players.
+Couleur du joueur 1	Player 1's color
+Commandes	Controls
+Tactile	Touch
+2 Joy-Con	2 Joy-Con
+Commencer la partie	Start the game
+Enregistrement des réglages impossible	Could not save the settings
+Combinez librement thème, plateau et pièces	Mix theme, board and pieces freely
+Skin de la carte SD	SD card skin
+{0} dans switch/ChessSkins	{0} in switch/ChessSkins
+skin	skin
+skins	skins
+Aucun	None
+Thème de l'interface	Interface theme
+Plateau	Board
+Pièces	Pieces
+Appliquer	Apply
+Ajoutez un skin dans switch/ChessSkins sur la carte SD	Add a skin to switch/ChessSkins on the SD card
+Skin incomplet : {0}, {1}	Incomplete skin: {0}, {1}
+fichier absent	missing file
+fichiers absents	missing files
+invalide	invalid
+invalides	invalid
+Langue	Language
+Choisissez la langue de l'application	Choose the app language
+Langue de la console	Console language
+Automatique	Automatic
+Langue, affichage, sons et notation	Language, display, sound and notation
+Suit la langue de la console	Follows the console language
+Choisie dans l'application	Chosen in the app
+Ouvrir	Open
+Thèmes, plateaux et pièces	Themes, boards and pieces
+Sons	Sound
+Activés	On
+Coupés	Off
+Coups, prises, échecs et fin de partie	Moves, captures, checks and end of game
+Notation des coups	Move notation
+Locale ({0})	Local ({0})
+Internationale ({0})	International ({0})
+Exemple : {0}	Example: {0}
+Coordonnées sur le plateau	Board coordinates
+Affichées	Shown
+Masquées	Hidden
+Lettres et chiffres dans les cases	Letters and numbers in the squares
+Affichés	Shown
+Masqués	Hidden
+Points sur les cases où la pièce peut aller	Dots on the squares the piece can reach
+SwitChess 2.0, par lucarchives	SwitChess 2.0, by lucarchives
+Basé sur Chess NX de DanyBOMB (MIT). Bilan et bots Maîtres : Stockfish 11 (GPLv3). Pièces : d'après Green Chess (CC BY-SA 3.0).	Based on Chess NX by DanyBOMB (MIT). Review and Master bots: Stockfish 11 (GPLv3). Pieces: after Green Chess (CC BY-SA 3.0).
+Logiciel libre sous licence GPLv3. Projet non officiel, sans lien avec Nintendo, Chess.com ou Lichess.	Free software under the GPLv3 license. Unofficial project, not affiliated with Nintendo, Chess.com or Lichess.
+Modifier	Change
+Apprendre pas à pas	Learn step by step
+S'entraîner de mémoire	Practice from memory
+Chaque leçon explique tous les coups, le plan et le piège à éviter	Each lesson explains every move, the plan and the trap to avoid
+Avec les Blancs	With White
+Avec les Noirs	With Black
+Explorateur libre	Free explorer
+Jouez les coups de votre choix : l'application vous dit le nom de l'ouverture et les réponses connues ({0} variantes)	Play any moves you like: the app tells you the opening's name and the known replies ({0} variations)
+Explorateur	Explorer
+Vous jouez les Blancs	You play White
+Vous jouez les Noirs	You play Black
+Introduction	Introduction
+L'idée	The idea
+Appuyez sur A pour jouer le premier coup. Chaque coup sera expliqué.	Press A to play the first move. Every move will be explained.
+Votre coup	Your move
+L'adversaire	The opponent
+Et ensuite ?	What next?
+Piège à éviter	Trap to avoid
+À vous : jouez-la de mémoire	Your turn: play it from memory
+Coup suivant	Next move
+Explorer d'ici	Explore from here
+S'entraîner	Practice
+Fin des coups connus : à vous d'inventer la suite	End of known moves: the rest is up to you
+{0}. Le nombre à droite : ses variantes	{0}. The number on the right: its variations
+réponse connue	known reply
+réponses connues	known replies
+Vers d'autres variantes	To other variations
+variante	variation
+variantes	variations
+Aucun coup connu à partir d'ici	No known move from here
+Liste	List
+Départ	Start
+En ligne, sans compte. Atteignez l'objectif contre Stockfish	Online, no account needed. Reach the goal against Stockfish
+réussi	solved
+réussis	solved
+Série terminée !	Set completed!
+Chargement des exercices...	Loading exercises...
+Objectif	Goal
+Objectif atteint !	Goal reached!
+Objectif manqué. Réessayez !	Goal missed. Try again!
+Stockfish réfléchit...	Stockfish is thinking...
+{0}, coup {1} sur {2}	{0}, move {1} of {2}
+Exercice suivant	Next exercise
+Terminer	Finish
+Masquer l'aide	Hide help
+Aide	Help
+Création du dossier ChessSkins impossible : {0}	Could not create the ChessSkins folder: {0}
+Création du dossier de réglages impossible : {0}	Could not create the settings folder: {0}
+Lecture du dossier ChessSkins impossible : {0}	Could not read the ChessSkins folder: {0}
+Ce skin n'existe plus.	This skin no longer exists.
+Ce skin ne contient aucun fichier utilisable.	This skin contains no usable file.
+Choix de skin illisible : skin par défaut.	Unreadable skin choice: default skin used.
+Le nom du dossier de ce skin est trop long.	This skin's folder name is too long.
+Enregistrement du skin impossible.	Could not save the skin.
+Clair	Light
+Noyer	Walnut
+Océan	Ocean
+Améthyste	Amethyst
+Graphite	Graphite
+Minuit	Midnight
+Braise	Ember
+Du thème	From theme
+Marbre	Marble
+Feutre	Felt
+Acier	Steel
+Nuit étoilée	Starry night
+Tournoi	Tournament
+Glacier	Glacier
+Corail	Coral
+Lavande	Lavender
+Sable	Sand
+Encre	Ink
+Classique	Classic
+Or et acier	Gold and steel
+Cristal	Crystal
+Néon	Neon
+Bonbon	Candy
+Pixel	Pixel
+Minimal	Minimal
+Jetons	Tokens
+Les coups s'afficheront ici	Moves will appear here
+Échec et mat, les Blancs gagnent	Checkmate, White wins
+Échec et mat, les Noirs gagnent	Checkmate, Black wins
+Pat, partie nulle	Stalemate, draw
+Nulle, matériel insuffisant	Draw, insufficient material
+Nulle, règle des 50 coups	Draw, 50-move rule
+Nulle, triple répétition	Draw, threefold repetition
+Débutant	Beginner
+Amateur	Amateur
+Joueur de club	Club player
+Confirmé	Advanced
+Expert	Expert
+Maître	Master
+Débutants	Beginners
+Amateurs	Amateurs
+Club	Club
+Confirmés	Advanced
+Experts	Experts
+Maîtres	Masters
+Le petit nouveau	The newcomer
+Il vient d'apprendre les règles. Il avance ce qui lui plaît et oublie souvent ses pièces.	He has just learned the rules. He pushes whatever he likes and often forgets his pieces.
+Salut ! Le cheval, il saute, c'est ça ?	Hi! The horsey jumps, right?
+Oh, je peux prendre ça !	Oh, I can take that!
+Échec ! C'est bien, non ?	Check! That's good, isn't it?
+J'ai gagné ? Pour de vrai ?	I won? For real?
+Bravo ! Tu m'apprends ?	Well done! Will you teach me?
+La dame pressée	The hasty queen
+Elle sort sa dame dès les premiers coups et la promène partout. Attaquez-la en développant vos pièces.	She brings her queen out on the first moves and parades it everywhere. Attack it while developing your pieces.
+Ma dame a très envie de sortir.	My queen really wants to go out.
+Ma dame adore ça !	My queen loves this!
+La reine te salue !	The queen sends her regards!
+Tu vois, une dame suffit !	See, one queen is enough!
+Ma dame s'est encore perdue...	My queen got lost again...
+Le gourmand	The glutton
+Il prend tout ce qui se présente, sans se demander pourquoi. Tendez-lui des pièges.	He takes whatever comes along without asking why. Set traps for him.
+J'ai une de ces faims...	I'm so hungry...
+Miam ! Un de plus.	Yum! One more.
+Échec, et je passe à table.	Check, and dinner is served.
+Je n'en ai laissé aucune miette.	I didn't leave a crumb.
+J'ai eu les yeux plus gros que le ventre.	My eyes were bigger than my stomach.
+La vague de pions	The pawn wave
+Elle lance ses pions à l'assaut et laisse des trous derrière elle. Contre-attaquez au centre.	She throws her pawns forward and leaves holes behind. Strike back in the center.
+En avant, les petits pions !	Forward, little pawns!
+Un pion de moins sur ma route.	One pawn fewer in my way.
+Les pions poussent ton roi !	The pawns are pushing your king!
+La vague a tout emporté !	The wave swept everything away!
+Mes pions étaient un peu seuls.	My pawns were a bit lonely.
+Le prudent	The cautious one
+Il se barricade, roque vite et attend vos erreurs. Prenez de l'espace sans vous précipiter.	He barricades himself, castles fast and waits for your mistakes. Take space without rushing.
+Doucement. J'installe mes défenses.	Easy now. I'm setting up my defenses.
+Celui-là, je peux le prendre sans risque.	I can take that one safely.
+Échec. Prudemment.	Check. Carefully.
+La patience paie toujours.	Patience always pays.
+Mon mur avait donc une brèche.	So my wall had a crack.
+Le coup du berger	Scholar's mate
+Elle rêve de mater en quatre coups. Défendez f7, et son attaque s'éteint.	She dreams of mating in four moves. Defend f7 and her attack fades.
+Quatre coups, je n'en demande pas plus.	Four moves, that's all I ask.
+Ton roi se sent seul ?	Is your king feeling lonely?
+Échec ! Ça sent le mat.	Check! I smell mate.
+Le berger a encore frappé !	The scholar strikes again!
+Bon, il fallait un cinquième coup.	OK, I needed a fifth move.
+Le simplificateur	The simplifier
+Il échange tout pour arriver en finale. Gardez vos pièces pour compliquer la partie.	He trades everything to reach the endgame. Keep your pieces to complicate things.
+Et si on simplifiait tout ça ?	Shall we simplify all this?
+Un échange, et on y voit plus clair.	One trade and things look clearer.
+Échec. On échange ?	Check. Shall we trade?
+Une finale simple et propre.	A clean, simple endgame.
+Trop de pièces pour moi.	Too many pieces for me.
+La cavalière	The horsewoman
+Ses cavaliers sont ses pièces préférées : attention aux fourchettes. Ouvrez la position pour vos fous.	Knights are her favorite pieces: beware of forks. Open the position for your bishops.
+Mes cavaliers sont sellés.	My knights are saddled.
+Belle prise, au galop !	Nice capture, at a gallop!
+Échec ! Regarde bien la fourchette.	Check! Look closely at the fork.
+Rien n'arrête un bon cavalier.	Nothing stops a good knight.
+Désarçonnée...	Unhorsed...
+Le gambiteur	The gambiteer
+Il offre un pion pour prendre l'initiative. Acceptez, rendez-le au bon moment et restez solide.	He offers a pawn to seize the initiative. Accept, give it back at the right time and stay solid.
+Un pion ? Je te l'offre.	A pawn? It's on me.
+Voilà mon pion remboursé.	There, my pawn is repaid.
+Échec ! L'initiative a un prix.	Check! Initiative has its price.
+Un pion bien investi !	A pawn well invested!
+J'ai trop donné.	I gave too much.
+La stratège	The strategist
+Système de Londres, cases fortes, petits avantages : elle joue lentement mais ne lâche rien.	London System, strong squares, small advantages: she plays slowly but never lets go.
+Un bon plan vaut mieux qu'une menace.	A good plan beats a threat.
+Un petit avantage de plus.	One more small advantage.
+Échec, pour améliorer ma position.	Check, to improve my position.
+Les petits avantages s'additionnent.	Small advantages add up.
+Ton plan était meilleur.	Your plan was better.
+L'attaquant	The attacker
+Roques opposés, pions lancés, sacrifices : tout pour atteindre votre roi. Échangez les dames si possible.	Opposite castling, pawn storms, sacrifices: anything to reach your king. Trade queens if you can.
+Ton roi ferait mieux de courir.	Your king had better run.
+La brèche s'ouvre !	The breach is opening!
+Échec ! Et ce n'est que le début.	Check! And this is only the beginning.
+L'attaque était trop belle.	The attack was too beautiful.
+Mon feu s'est éteint.	My fire has gone out.
+La contre-attaque	The counterattacker
+Elle vous laisse le centre, puis le démolit. Ne vous étendez pas trop.	She gives you the center, then demolishes it. Don't overextend.
+Prends le centre, je t'en prie.	Take the center, be my guest.
+Ton centre s'effrite.	Your center is crumbling.
+Échec, au bon moment.	Check, right on time.
+Tu avançais trop vite.	You advanced too fast.
+Ton centre a tenu. Respect.	Your center held. Respect.
+La muraille	The wall
+Française, Caro-Kann, structures en béton. Il faut un vrai plan pour le faire céder.	French, Caro-Kann, concrete structures. It takes a real plan to break him.
+Tu peux frapper. Le mur est épais.	Go ahead, hit it. The wall is thick.
+Une pierre de plus.	One more stone.
+Échec. Mur contre mur.	Check. Wall against wall.
+La muraille tient encore.	The wall still stands.
+Une fissure, enfin. Bien joué.	A crack, at last. Well played.
+La reine des finales	The endgame queen
+Elle échange les dames et gagne avec un pion de plus. Gagnez avant la finale.	She trades queens and wins with an extra pawn. Win before the endgame.
+Rendez-vous en finale.	See you in the endgame.
+Chaque pion comptera.	Every pawn will count.
+Échec. Ton roi s'éloigne du centre.	Check. Your king is leaving the center.
+Un pion d'avance, c'est tout.	One extra pawn, that's all.
+Finale parfaite de ta part.	A perfect endgame from you.
+Le tacticien	The tactician
+Il calcule vite et loin. Une pièce mal protégée lui suffit pour gagner.	He calculates fast and far. One poorly protected piece is all he needs.
+Une pièce sans défense, et c'est fini.	One loose piece and it's over.
+Je l'avais vu venir.	I saw it coming.
+Échec. La suite est forcée.	Check. The rest is forced.
+Tout était calculé.	Everything was calculated.
+Tu as vu plus loin que moi.	You saw further than I did.
+L'universelle	The all-rounder
+À l'aise partout, sans faiblesse évidente. Il faudra la surpasser à chaque phase.	At ease everywhere, with no obvious weakness. You'll have to outplay her in every phase.
+Montre-moi ton meilleur jeu.	Show me your best game.
+C'était le coup juste.	That was the right move.
+Échec.	Check.
+Une belle partie, merci.	A beautiful game, thank you.
+Remarquable. Tu l'as méritée.	Remarkable. You earned it.
+Le rouleau compresseur	The steamroller
+Il gagne les positions égales en jouant sans relâche. Restez actif jusqu'au bout.	He wins equal positions by never letting up. Stay active to the very end.
+On a tout notre temps.	We have all the time in the world.
+Je prends, et je continue.	I take, and I go on.
+Échec. Encore un effort.	Check. One more effort.
+À la longue, tout cède.	In the long run, everything gives way.
+Tu n'as rien lâché. Bravo.	You never let go. Bravo.
+La déesse des échecs	The goddess of chess
+La muse du jeu : Stockfish à pleine puissance. Aucun humain ne l'a encore battue.	The muse of the game: Stockfish at full strength. No human has beaten her yet.
+Les mortels commencent, je termine.	Mortals begin, I finish.
+Un tribut acceptable.	An acceptable tribute.
+Échec, mortel.	Check, mortal.
+Tel était ton destin.	Such was your fate.
+Tu mérites ta place sur l'Olympe.	You deserve your place on Olympus.
+Les bases	The basics
+La valeur des pièces	The value of the pieces
+Facile	Easy
+Savoir ce que l'on gagne et ce que l'on perd	Know what you gain and what you lose
+Chaque pièce a une valeur : pion 1, cavalier 3, fou 3, tour 5, dame 9. Le roi n'a pas de prix : le perdre, c'est perdre la partie.	Each piece has a value: pawn 1, knight 3, bishop 3, rook 5, queen 9. The king is priceless: losing it means losing the game.
+Votre cavalier attaque deux choses à la fois. Prenez celle qui vaut le plus.	Your knight attacks two things at once. Take the one that is worth more.
+Une tour vaut 5, un pion 1 : le choix est vite fait.	A rook is worth 5, a pawn 1: an easy choice.
+Une pièce protégée peut coûter cher. Ici le pion d5 est défendu par le pion e6. Trouvez plutôt la pièce que personne ne défend.	A protected piece can be expensive. Here the d5 pawn is defended by the e6 pawn. Find the piece nobody defends instead.
+Prendre en d5 aurait donné une dame pour un pion. Le cavalier, lui, était gratuit.	Taking on d5 would have cost a queen for a pawn. The knight, however, was free.
+Avant chaque prise, comptez : qu'est-ce que je prends, qu'est-ce qu'on me reprend ? Donner un cavalier (3) pour une tour (5) est une bonne affaire : on dit qu'on gagne la qualité.	Before every capture, count: what do I take, what gets taken back? Giving a knight (3) for a rook (5) is a good deal: this is called winning the exchange.
+Échec, mat et pat	Check, checkmate and stalemate
+Gagner, et ne pas laisser filer la victoire	Win, and don't let victory slip away
+Un roi attaqué est en échec. Il y a trois réponses : fuir, bloquer, ou prendre la pièce qui attaque. Ici la tour e8 donne échec : le fou peut bloquer en e3.	A king under attack is in check. There are three answers: run, block, or take the attacker. Here the e8 rook gives check: the bishop can block on e3.
+Le cavalier donne échec. On ne peut jamais bloquer un cavalier, mais on peut le prendre.	The knight gives check. You can never block a knight, but you can take it.
+Prendre la pièce qui donne échec est souvent la meilleure réponse.	Taking the piece that gives check is often the best answer.
+Si aucune des trois réponses n'est possible, c'est échec et mat. Trouvez le mat en un coup.	If none of the three answers is possible, it's checkmate. Find the mate in one move.
+Le roi est enfermé par ses propres pions : mat !	The king is trapped by its own pawns: mate!
+Attention au pat : les Noirs sont au trait, ne sont pas en échec et n'ont aucun coup. La partie est nulle, malgré la dame d'avance !	Beware of stalemate: Black is to move, is not in check and has no legal move. The game is a draw, despite the extra queen!
+À vous : matez en un coup, sans faire pat.	Your turn: mate in one move, without stalemating.
+Quand le roi adverse n'a presque plus de cases, donnez échec ou laissez-lui un coup.	When the enemy king is almost out of squares, give check or leave it a move.
+Les coups spéciaux	Special moves
+Roque, prise en passant et promotion	Castling, en passant and promotion
+Le roque met le roi à l'abri et sort la tour, en un seul coup. Le roi avance de deux cases vers la tour. Roquez du petit côté.	Castling brings the king to safety and the rook out in a single move. The king moves two squares towards the rook. Castle kingside.
+Impossible si le roi ou la tour a déjà bougé, si le roi est en échec, ou s'il traverse une case attaquée.	Not allowed if the king or rook has already moved, if the king is in check, or if it crosses an attacked square.
+Le pion noir vient d'avancer de deux cases, de d7 à d5, juste à côté du vôtre. Vous pouvez le prendre comme s'il n'avait avancé que d'une case.	The black pawn has just moved two squares, from d7 to d5, right next to yours. You can take it as if it had moved only one square.
+C'est la prise en passant. Elle n'est permise qu'au coup qui suit.	This is en passant. It is only allowed on the very next move.
+Un pion qui atteint la dernière rangée se transforme. Presque toujours, on choisit la dame.	A pawn that reaches the last rank is promoted. You almost always choose a queen.
+On peut très bien avoir deux dames.	You can perfectly well have two queens.
+Presque toujours... Ici, une autre pièce gagne la dame noire. Laquelle ?	Almost always... Here, another piece wins the black queen. Which one?
+Le nouveau cavalier donne échec au roi et attaque la dame en même temps.	The new knight checks the king and attacks the queen at the same time.
+Bien débuter une partie	Starting a game well
+Les trois buts de l'ouverture	The three goals of the opening
+Premier but : le centre. Depuis e4, d4, e5 et d5, les pièces contrôlent tout l'échiquier. Avancez le pion du roi de deux cases.	First goal: the center. From e4, d4, e5 and d5, pieces control the whole board. Move the king's pawn two squares.
+Le pion prend le centre et ouvre le chemin au fou et à la dame.	The pawn takes the center and opens the way for the bishop and queen.
+Deuxième but : sortir les pièces. Développez un cavalier en attaquant le pion e5.	Second goal: bring out the pieces. Develop a knight while attacking the e5 pawn.
+Un coup qui développe et menace en même temps : l'idéal.	A move that develops and threatens at the same time: ideal.
+Continuez : placez le fou sur la diagonale qui vise f7, le point faible des Noirs.	Continue: put the bishop on the diagonal aiming at f7, Black's weak spot.
+Seul le roi noir défend f7.	Only the black king defends f7.
+Troisième but : mettre le roi à l'abri en roquant tôt. Et trois pièges à éviter : jouer deux fois la même pièce sans raison, sortir la dame trop tôt, avancer trop de pions.	Third goal: bring the king to safety by castling early. And three traps to avoid: moving the same piece twice without reason, bringing the queen out too early, pushing too many pawns.
+Tactique	Tactics
+La fourchette	The fork
+Une pièce, deux cibles	One piece, two targets
+Une fourchette attaque deux cibles à la fois : l'adversaire ne peut en sauver qu'une. Le cavalier en est le spécialiste. Trouvez l'échec qui attaque aussi la tour.	A fork attacks two targets at once: the opponent can only save one. The knight is the specialist. Find the check that also attacks the rook.
+Le roi doit bouger, et la tour tombe.	The king has to move, and the rook falls.
+Même un pion peut le faire ! Attaquez les deux cavaliers en un coup.	Even a pawn can do it! Attack both knights in one move.
+Un pion qui gagne une pièce : la fourchette la plus rentable.	A pawn that wins a piece: the most profitable fork.
+La dame attaque dans toutes les directions. Cherchez les pièces sans défense, puis la case qui les vise toutes les deux.	The queen attacks in every direction. Look for undefended pieces, then the square that hits them both.
+Les pièces non défendues sont les cibles des fourchettes. Comptez-les à chaque coup.	Undefended pieces are the targets of forks. Count them on every move.
+Le clouage	The pin
+Immobiliser une pièce	Freeze a piece in place
+Le cavalier c6 est cloué : s'il bougeait, son roi serait en échec. Il ne défend donc plus vraiment, et ne peut pas s'enfuir.	The c6 knight is pinned: if it moved, its king would be in check. So it no longer really defends, and it can't run away.
+Clouez la dame sur son roi. Votre fou sera protégé.	Pin the queen to its king. Your bishop will be protected.
+La dame ne peut pas quitter la diagonale : elle est perdue.	The queen can't leave the diagonal: it is lost.
+Une pièce clouée ne peut pas fuir : attaquez-la une deuxième fois, de préférence avec un pion.	A pinned piece can't run: attack it a second time, preferably with a pawn.
+Clouer, puis attaquer la pièce clouée : la méthode à retenir.	Pin, then attack the pinned piece: the method to remember.
+L'enfilade	The skewer
+Moyen	Medium
+Le clouage à l'envers	The pin in reverse
+Dans une enfilade, la pièce la plus précieuse est devant. Elle doit bouger, et celle de derrière tombe. Donnez échec avec la tour.	In a skewer, the more valuable piece is in front. It has to move, and the one behind falls. Give check with the rook.
+Roi et dame sur la même rangée : pensez à l'enfilade.	King and queen on the same rank: think skewer.
+Même idée en diagonale. Le roi et la tour sont alignés.	Same idea on a diagonal. The king and rook are lined up.
+Regardez toujours les pièces alignées : rangées, colonnes et diagonales.	Always look for lined-up pieces: ranks, files and diagonals.
+L'attaque à la découverte	The discovered attack
+Deux menaces en un seul coup	Two threats in a single move
+Le cavalier cache la tour e1. S'il part, elle donne échec ! Il peut donc aller où il veut : choisissez la case qui attaque la dame.	The knight hides the e1 rook. If it leaves, the rook gives check! So it can go wherever it likes: choose the square that attacks the queen.
+Le roi doit répondre à l'échec : la dame est perdue.	The king must answer the check: the queen is lost.
+Encore plus fort : l'échec double, donné par deux pièces à la fois. Seul le roi peut répondre. Commencez par sacrifier la dame !	Even stronger: the double check, given by two pieces at once. Only the king can respond. Start by sacrificing the queen!
+Une victoire célèbre de Réti contre Tartakover, à Vienne en 1910.	A famous win by Réti against Tartakower, in Vienna in 1910.
+Les mats	Checkmates
+Le mat du couloir	The back-rank mate
+Le roi prisonnier de ses pions	The king imprisoned by its pawns
+Un roi derrière ses trois pions n'a pas de sortie vers le haut. Une tour ou une dame sur la dernière rangée suffit. Ici, la tour a8 défend : forcez le passage.	A king behind its three pawns has no way up. A rook or queen on the last rank is enough. Here the a8 rook defends: force your way through.
+La dame dévie la tour, et la dernière rangée s'ouvre.	The queen deflects the rook, and the back rank opens.
+À votre tour d'être prudent : la tour noire menace d'arriver en d1. Donnez de l'air à votre roi en avançant le pion h d'une case.	Your turn to be careful: the black rook threatens to land on d1. Give your king some air by moving the h-pawn one square.
+Le roi a maintenant une case de fuite en h2. Ce petit coup évite bien des défaites.	The king now has an escape square on h2. This little move avoids many losses.
+Le mat à l'étouffée	The smothered mate
+Le cavalier contre un roi bloqué	The knight against a blocked king
+Le roi noir est entouré de ses propres pièces. Seul un cavalier peut l'atteindre. Obligez la tour à lui prendre sa dernière case.	The black king is surrounded by its own pieces. Only a knight can reach it. Force the rook to take its last square.
+La dame est protégée par le cavalier : le roi ne peut pas la prendre.	The queen is protected by the knight: the king can't take it.
+La manœuvre complète, à connaître par cœur : échec, échec double, sacrifice, mat.	The full maneuver, to know by heart: check, double check, sacrifice, mate.
+On l'appelle aussi le mat de Philidor.	It's also called Philidor's mate.
+Les deux tours	The two rooks
+Le mat de l'escalier	The ladder mate
+Deux tours matent sans l'aide du roi : l'une barre une rangée, l'autre donne échec sur la suivante, comme on monte un escalier. Faites monter la tour a.	Two rooks mate without the king's help: one cuts off a rank, the other checks on the next, like climbing a ladder. Move the a-rook up.
+Si le roi s'approche d'une tour, éloignez-la de l'autre côté sur la même rangée.	If the king approaches a rook, move it to the other side along the same rank.
+Terminez : la tour h7 tient déjà la septième rangée.	Finish it: the h7 rook already holds the seventh rank.
+Mat ! Cette technique marche aussi avec une dame et une tour.	Mate! This technique also works with a queen and a rook.
+Dame et roi contre roi	Queen and king against king
+Le mat à savoir faire les yeux fermés	The mate to know with your eyes closed
+Placez la dame à un saut de cavalier du roi adverse : elle réduit sa cage sans jamais donner échec. Puis suivez-le quand il recule.	Place the queen a knight's move away from the enemy king: it shrinks the cage without ever giving check. Then follow the king as it retreats.
+Une fois le roi au bord, approchez votre propre roi. Quand ils sont face à face, la dame mate. À vous.	Once the king is on the edge, bring your own king closer. When they face each other, the queen mates. Your turn.
+Votre roi garde les trois cases de la fuite.	Your king guards the three escape squares.
+Dans le coin, le pat guette : la dame en c7 ferait partie nulle. Trouvez le vrai mat.	In the corner, stalemate lurks: the queen on c7 would be a draw. Find the real mate.
+Avant de jouer, vérifiez toujours : si je ne donne pas échec, a-t-il encore un coup ?	Before playing, always check: if I don't give check, does the king still have a move?
+Stratégie	Strategy
+Les colonnes ouvertes	Open files
+Donner des routes à vos tours	Give your rooks some roads
+Une colonne sans pion est ouverte : c'est la route des tours. Occupez la colonne d avec la tour f.	A file without pawns is open: it's the rooks' highway. Occupy the d-file with the f-rook.
+Le premier arrivé la contrôle. Ensuite, on peut y doubler les tours.	Whoever gets there first controls it. Then you can double your rooks on it.
+Le but de la colonne ouverte : entrer dans le camp adverse. Installez la tour sur la septième rangée.	The point of an open file: getting into the enemy camp. Place the rook on the seventh rank.
+En septième, la tour attaque les pions restés sur leur case et enferme le roi.	On the seventh, the rook attacks the pawns still at home and traps the king.
+Les avant-postes	Outposts
+Une case à soi chez l'adversaire	A square of your own in enemy territory
+Un avant-poste est une case qu'aucun pion adverse ne peut plus attaquer, et qu'un de vos pions soutient. En d5, il n'y a plus de pion noir en c ou en e pour chasser votre pièce.	An outpost is a square no enemy pawn can attack any more, and that one of your pawns supports. On d5, no black pawn is left on c or e to chase your piece.
+Installez-y votre cavalier.	Put your knight there.
+Un cavalier au centre, soutenu et impossible à chasser, gêne l'adversaire pendant toute la partie.	A central knight, supported and impossible to chase, bothers the opponent all game long.
+La structure de pions	Pawn structure
+Difficile	Hard
+Les pions ne reculent jamais	Pawns never move backwards
+Le pion d4 est isolé : aucun pion voisin ne peut le défendre. Les pions g2 et g3 sont doublés : ils se gênent. Ce sont des cibles durables.	The d4 pawn is isolated: no neighboring pawn can defend it. The g2 and g3 pawns are doubled: they get in each other's way. These are lasting targets.
+Le pion d5 est passé : plus aucun pion adverse ne peut l'arrêter. Un pion passé doit avancer, soutenu par ses pièces.	The d5 pawn is passed: no enemy pawn can stop it any more. A passed pawn must advance, supported by its pieces.
+Trois pions contre trois, et pourtant les Blancs gagnent en créant un pion passé. Sacrifiez d'abord celui du milieu !	Three pawns against three, yet White wins by creating a passed pawn. Sacrifice the middle one first!
+Deux pions donnés, un pion passé que personne ne rattrape : c'est la percée.	Two pawns given, one passed pawn nobody can catch: that's the breakthrough.
+Bon et mauvais fou	Good and bad bishops
+Des pions qui aident ou qui gênent	Pawns that help or hinder
+Le fou noir et ses pions sont tous sur des cases claires : il est enfermé, c'est un mauvais fou. Vos pions sont sur des cases foncées : votre fou circule librement.	The black bishop and its pawns are all on light squares: it's locked in, a bad bishop. Your pawns are on dark squares: your bishop moves freely.
+La règle : placez vos pions sur la couleur opposée à celle de votre fou. Soutenez e5 en avançant le pion f sur une case foncée.	The rule: put your pawns on the opposite color to your bishop. Support e5 by moving the f-pawn to a dark square.
+Le fou d3 garde toutes ses diagonales, et la chaîne de pions tient bon.	The d3 bishop keeps all its diagonals, and the pawn chain holds firm.
+Finales	Endgames
+La règle du carré	The rule of the square
+Le roi rattrape-t-il le pion ?	Can the king catch the pawn?
+Tracez un carré du pion jusqu'à la dernière rangée. Si le roi adverse peut y entrer à son tour, il rattrape le pion. Ici c'est à vous : courez !	Draw a square from the pawn to the last rank. If the enemy king can step into it on its turn, it catches the pawn. Here it's your move: run!
+Le carré rétrécit à chaque pas du pion : le roi arrive trop tard.	The square shrinks with each step of the pawn: the king arrives too late.
+Même position, mais ce sont les Noirs qui jouent. Entrez dans le carré avec le roi.	Same position, but Black is to move. Step into the square with the king.
+Un seul coup change tout : le pion sera pris.	One single move changes everything: the pawn will be taken.
+L'opposition	The opposition
+Le duel des rois	The duel of the kings
+Deux rois face à face, séparés d'une case : celui qui doit jouer est obligé de céder le passage. L'autre a l'opposition. Ici, faites perdre un temps aux Noirs avec le pion.	Two kings face to face, one square apart: whoever has to move must give way. The other has the opposition. Here, make Black lose a tempo with the pawn.
+C'est maintenant aux Noirs de céder. Votre roi passera devant le pion et le mènera à dame.	Now Black has to give way. Your king will pass in front of the pawn and lead it to promotion.
+En défense, l'opposition sauve la partie. Les Noirs jouent : une seule case fait nulle.	In defense, the opposition saves the game. Black to move: only one square draws.
+Face à face, avec les Blancs au trait : ils ne peuvent plus progresser.	Face to face, with White to move: White can't make progress any more.
+La position de Lucena	The Lucena position
+Gagner la finale de tours	Winning the rook endgame
+Votre pion est à une case de la promotion, mais votre roi lui barre la route, et dès qu'il sort la tour noire donne des échecs. La solution s'appelle construire un pont.	Your pawn is one square from promotion, but your king blocks its way, and as soon as it comes out the black rook gives checks. The solution is called building a bridge.
+Montez d'abord la tour sur la quatrième rangée. Puis sortez le roi et avancez-le jusqu'à ce que la tour puisse bloquer les échecs.	First bring the rook up to the fourth rank. Then bring the king out and advance it until the rook can block the checks.
+Le pont est construit : plus d'échecs, et le pion devient dame.	The bridge is built: no more checks, and the pawn becomes a queen.
+La défense de Philidor	The Philidor defense
+Annuler avec une tour et un pion de moins	Draw with a rook, a pawn down
+Vous avez les Noirs et un pion de moins. Placez la tour sur votre troisième rangée, la sixième : le roi blanc ne peut plus avancer. Si le pion avance, filez tout en bas pour donner des échecs par derrière.	You are Black and a pawn down. Put the rook on your third rank, the sixth: the white king can't advance any more. If the pawn advances, run all the way down to give checks from behind.
+Le pion en e6 n'abrite plus son roi : les échecs ne s'arrêtent pas, la partie est nulle.	The pawn on e6 no longer shelters its king: the checks never stop, the game is a draw.
+Méthode	Method
+Que veut l'adversaire ?	What does the opponent want?
+La question à se poser à chaque coup	The question to ask on every move
+Avant de jouer votre idée, regardez la sienne. La dame et le fou visent f7 : les Blancs menacent mat ! Vous avez les Noirs, parez la menace.	Before playing your idea, look at theirs. The queen and bishop aim at f7: White threatens mate! You are Black, parry the threat.
+Le mat est paré. Attention : sortir le cavalier en f6 attaquait la dame, mais laissait le mat.	Mate is parried. Careful: the knight to f6 attacked the queen but allowed mate.
+La dame recule en f3 et menace encore f7 ! Parez en développant une pièce.	The queen drops back to f3 and still threatens f7! Parry by developing a piece.
+Menace parée, pièce sortie. La dame blanche s'est montrée trop tôt.	Threat parried, piece developed. The white queen came out too early.
+Échecs, prises, menaces	Checks, captures, threats
+Trouver les coups forts à tous les coups	Finding strong moves every time
+À chaque coup, passez en revue dans cet ordre : les échecs, les prises, puis les menaces. Commencez par les échecs.	On every move, go through these in order: checks, captures, then threats. Start with the checks.
+Un seul échec était bon, et c'était mat : il suffisait de regarder.	Only one check was good, and it was mate: you just had to look.
+Cette fois le cavalier f6 garde h7, et il attaque votre dame. Pas d'échec utile : examinez les prises.	This time the f6 knight guards h7 and attacks your queen. No useful check: look at the captures.
+Éliminer le défenseur : quand une pièce garde tout, c'est elle qu'il faut prendre.	Remove the defender: when one piece guards everything, that's the one to take.
+Attaquer le roi	Attacking the king
+Le sacrifice du cadeau grec	The Greek gift sacrifice
+Une attaque réussit quand vous avez plus de pièces près du roi que l'adversaire de défenseurs. Ici, le fou d3, le cavalier f3 et la dame visent le roque, et aucun cavalier noir ne garde h7.	An attack succeeds when you have more pieces near the king than the opponent has defenders. Here the d3 bishop, the f3 knight and the queen aim at the castled king, and no black knight guards h7.
+Lancez l'attaque : le fou ouvre le roque, le cavalier arrive avec échec, puis la dame.	Launch the attack: the bishop opens up the castled king, the knight arrives with check, then the queen.
+Le mat en h7 menace, et le roi noir est presque seul. Vérifiez toujours la suite avant de sacrifier !	Mate on h7 is threatened, and the black king is almost alone. Always check what follows before sacrificing!
+Savoir échanger	Knowing how to trade
+Quand simplifier la partie	When to simplify the game
+Vous avez un cavalier d'avance. Moins il reste de pièces, plus cet avantage compte. Proposez l'échange des dames, et acceptez-le.	You are a knight up. The fewer pieces remain, the more this advantage counts. Offer the queen trade, and accept it.
+Avec du matériel d'avance, échangez les pièces mais gardez les pions : il en faudra un pour faire une dame.	When ahead in material, trade pieces but keep the pawns: you'll need one to make a queen.
+Et à l'inverse : quand vous êtes en retard, évitez l'échange des pièces et échangez les pions. Sans pions, un fou ou un cavalier seul ne peut pas mater : c'est nulle.	And conversely: when you're behind, avoid trading pieces and trade pawns. Without pawns, a lone bishop or knight can't mate: it's a draw.
+Partie italienne	Italian Game
+Le fou en c4 vise f7, le point faible des Noirs. On prépare d4 avec c3 et on met vite le roi à l'abri.	The bishop on c4 eyes f7, Black's weak spot. We prepare d4 with c3 and quickly bring the king to safety.
+Les Noirs prennent leur part du centre et bloquent le pion e4.	Black takes a share of the center and blocks the e4 pawn.
+Le cavalier sort en attaquant le pion e5.	The knight comes out and attacks the e5 pawn.
+Le cavalier défend e5 tout en se développant.	The knight defends e5 while developing.
+Le fou vise f7, une case que seul le roi noir défend.	The bishop eyes f7, a square only the black king defends.
+Les Noirs font pareil : leur fou regarde f2.	Black does the same: this bishop looks at f2.
+Ce petit coup prépare la poussée d4 : un pion pourra reprendre en d4.	This little move prepares the d4 push: a pawn will be able to recapture on d4.
+Le cavalier sort et attaque le pion e4.	The knight comes out and attacks the e4 pawn.
+Le pion défend e4 solidement et ouvre la route du fou c1.	The pawn firmly defends e4 and opens the way for the c1 bishop.
+Les Noirs protègent e5 et libèrent leur fou c8.	Black protects e5 and frees the c8 bishop.
+Le roque met le roi à l'abri et fait entrer la tour en jeu.	Castling brings the king to safety and the rook into play.
+Les Noirs roquent aussi : le développement est presque fini.	Black castles too: development is almost complete.
+Placez la tour en e1 et le cavalier b1 en d2, puis en f1 et g3. Poussez d4 quand tout est prêt.	Put the rook on e1 and the knight from b1 on d2, then f1 and g3. Push d4 when everything is ready.
+Ne poussez pas d4 tant que e4 est mal défendu : vous perdriez ce pion.	Don't push d4 while e4 is poorly defended: you would lose that pawn.
+Partie espagnole	Ruy Lopez
+Le fou met la pression sur c6, le cavalier qui défend e5. Le grand plan est de jouer c3 puis d4.	The bishop puts pressure on c6, the knight that defends e5. The big plan is c3 followed by d4.
+Le pion occupe le centre et libère le fou et la dame.	The pawn takes the center and frees the bishop and queen.
+Les Noirs répondent au centre.	Black responds in the center.
+Le cavalier attaque le pion e5.	The knight attacks the e5 pawn.
+Le cavalier défend e5.	The knight defends e5.
+Le fou attaque le défenseur de e5 : c'est toute l'idée de l'espagnole.	The bishop attacks the defender of e5: that's the whole idea of the Ruy Lopez.
+Les Noirs demandent au fou ce qu'il veut faire.	Black asks the bishop what it wants to do.
+Le fou recule d'une case et garde la pression sur c6.	The bishop steps back and keeps the pressure on c6.
+Le cavalier sort et attaque e4.	The knight comes out and attacks e4.
+On roque sans défendre e4 : s'il est pris, la tour en e1 fera regagner le pion.	We castle without defending e4: if it's taken, the rook on e1 will win the pawn back.
+Les Noirs ferment la colonne e devant leur roi avant de roquer.	Black closes the e-file in front of the king before castling.
+La tour défend e4. Maintenant, prendre en e5 devient une vraie menace.	The rook defends e4. Now taking on e5 becomes a real threat.
+Les Noirs chassent le fou et éloignent le danger de c6.	Black chases the bishop and removes the danger to c6.
+Le fou trouve une belle diagonale, vers f7.	The bishop finds a fine diagonal towards f7.
+Le pion protège e5 et ouvre la voie au fou c8.	The pawn protects e5 and opens the way for the c8 bishop.
+On prépare d4, et le fou pourra se cacher en c2 si on l'attaque.	We prepare d4, and the bishop can hide on c2 if attacked.
+Les deux rois sont à l'abri : le vrai combat commence.	Both kings are safe: the real fight begins.
+Jouez h3 pour empêcher le clouage en g4, puis d4. Le cavalier b1 passe par d2 et f1 pour attaquer le roi.	Play h3 to prevent the pin on g4, then d4. The knight from b1 goes through d2 and f1 to attack the king.
+Juste après a6, prendre en c6 puis en e5 ne gagne pas de pion : la dame noire en d4 le reprend.	Right after a6, taking on c6 and then e5 doesn't win a pawn: the black queen on d4 wins it back.
+Partie écossaise	Scotch Game
+On ouvre le centre tout de suite pour gagner de l'espace et donner des lignes aux pièces.	We open the center at once to gain space and give the pieces open lines.
+Le pion prend le centre.	The pawn takes the center.
+Les Noirs l'imitent.	Black copies the move.
+Le cavalier attaque e5.	The knight attacks e5.
+On ouvre le centre sans attendre : c'est l'écossaise.	We open the center without waiting: that's the Scotch.
+Les Noirs échangent, sinon leur pion e5 serait en danger.	Black trades, otherwise the e5 pawn would be in danger.
+Le cavalier reprend et s'installe au milieu.	The knight recaptures and settles in the middle.
+Les Noirs attaquent le pion e4.	Black attacks the e4 pawn.
+On échange les cavaliers pour pouvoir avancer le pion ensuite.	We trade knights so the pawn can advance next.
+Le pion b reprend et renforce le centre noir.	The b-pawn recaptures and strengthens Black's center.
+Le pion chasse le cavalier et gagne de l'espace.	The pawn chases the knight and gains space.
+La dame cloue le pion : s'il prend en f6, le roi blanc est en échec.	The queen pins the pawn: if it takes on f6, the white king is in check.
+La dame défend e5. Le cavalier noir est vraiment attaqué.	The queen defends e5. The black knight is really under attack.
+Le cavalier se réfugie au centre.	The knight takes refuge in the center.
+Le pion attaque encore le cavalier et gagne du terrain.	The pawn attacks the knight again and gains ground.
+Développez vite : b3, le fou en b2, puis le cavalier. Votre pion e5 gêne les Noirs, gardez-le défendu.	Develop quickly: b3, the bishop to b2, then the knight. Your e5 pawn bothers Black, so keep it defended.
+Si le fou noir vient en a6, le pion c4 est cloué sur votre dame : ne prenez pas en d5, jouez b3.	If the black bishop comes to a6, the c4 pawn is pinned to your queen: don't take on d5, play b3.
+Gambit du roi	King's Gambit
+On donne un pion pour ouvrir la colonne f et attaquer le roi noir. Spectaculaire, mais risqué.	We give up a pawn to open the f-file and attack the black king. Spectacular but risky.
+Le gambit : on offre un pion pour attirer e5 loin du centre.	The gambit: we offer a pawn to lure e5 away from the center.
+Les Noirs acceptent le cadeau.	Black accepts the gift.
+Le cavalier empêche un échec de la dame en h4 et prépare le roque.	The knight prevents a queen check on h4 and prepares castling.
+Les Noirs protègent leur pion de plus en f4.	Black protects the extra pawn on f4.
+On casse tout de suite la chaîne de pions noire.	We break up Black's pawn chain right away.
+Le pion avance et chasse le cavalier.	The pawn advances and chases the knight.
+Le cavalier s'installe au centre et vise g4 et f7.	The knight settles in the center and eyes g4 and f7.
+Jouez d4 pour récupérer f4 avec le fou, puis le fou en c4 : toutes vos pièces visent f7.	Play d4 to win back f4 with the bishop, then the bishop to c4: all your pieces aim at f7.
+Votre roi n'a plus son pion f. Développez-vous vite : si l'attaque s'arrête, vous avez un pion de moins.	Your king no longer has its f-pawn. Develop quickly: if the attack stops, you're a pawn down.
+Partie viennoise	Vienna Game
+Le cavalier soutient d'abord e4, puis on lance f4 : un gambit du roi plus sûr.	The knight first supports e4, then we launch f4: a safer King's Gambit.
+Les Noirs font de même.	Black does the same.
+Le cavalier défend e4 à l'avance et surveille d5.	The knight defends e4 in advance and watches d5.
+Les Noirs sortent un cavalier vers e4.	Black brings out a knight towards e4.
+On attaque e5 avec le pion f.	We attack e5 with the f-pawn.
+La meilleure réponse : contre-attaquer au centre.	The best reply: strike back in the center.
+On prend en e5, et le cavalier f6 est attaqué.	We take on e5, and the f6 knight is attacked.
+Le cavalier saute au centre en prenant e4.	The knight jumps to the center, taking e4.
+Le cavalier empêche l'échec de la dame en h4 et prépare le roque.	The knight prevents the queen check on h4 and prepares castling.
+Poussez d3 pour chasser le cavalier e4, sortez les fous, puis roquez : la colonne f est pour votre tour.	Push d3 to chase the e4 knight, bring out the bishops, then castle: the f-file is for your rook.
+Si les Noirs prennent en f4 au lieu de jouer d5, poussez e5 : leur cavalier doit retourner en g8.	If Black takes on f4 instead of playing d5, push e5: the knight has to go back to g8.
+Gambit Evans	Evans Gambit
+On offre le pion b pour attirer le fou. Grâce à lui, c3 et d4 arrivent avec un temps d'avance.	We offer the b-pawn to lure the bishop. That gives us c3 and d4 with a gain of time.
+Les Noirs répondent.	Black responds.
+Le fou vise f7.	The bishop eyes f7.
+Le fou noir fait de même vers f2.	The black bishop does the same towards f2.
+Surprise : un pion offert pour détourner le fou.	Surprise: a pawn offered to divert the bishop.
+Les Noirs prennent le pion.	Black takes the pawn.
+On attaque le fou, qui doit encore bouger.	We attack the bishop, which has to move again.
+Le fou recule et garde un œil sur c3.	The bishop retreats and keeps an eye on c3.
+On prend tout le centre pendant que les Noirs perdaient du temps.	We take the whole center while Black was losing time.
+Roquez, puis amenez la dame en b3 contre f7 et le fou en a3 pour gêner le roque noir.	Castle, then bring the queen to b3 against f7 and the bishop to a3 to hinder Black's castling.
+Vous avez un pion de moins : jouez vite. Si les Noirs finissent leur développement, ils seront mieux.	You're a pawn down: play quickly. If Black completes development, White will be worse.
+Gambit dame refusé	Queen's Gambit Declined
+On met la pression sur d5 avec le pion c, le cavalier et le fou. Un jeu solide et logique.	We put pressure on d5 with the c-pawn, the knight and the bishop. Solid, logical play.
+Le pion prend le centre, déjà défendu par la dame.	The pawn takes the center, already defended by the queen.
+Les Noirs bloquent le centre.	Black blocks the center.
+On attaque d5. Ce pion n'est pas vraiment perdu s'il est pris.	We attack d5. This pawn isn't really lost if it's taken.
+Les Noirs défendent d5, mais leur fou c8 reste enfermé.	Black defends d5, but the c8 bishop stays locked in.
+Le cavalier ajoute un attaquant sur d5.	The knight adds an attacker on d5.
+Le cavalier ajoute un défenseur à d5.	The knight adds a defender to d5.
+Le fou cloue ce défenseur devant la dame.	The bishop pins that defender in front of the queen.
+Le fou noir supprime le clouage.	The black bishop breaks the pin.
+On protège c4 et d4 et on ouvre la route du fou f1.	We protect c4 and d4 and open the way for the f1 bishop.
+Les Noirs mettent leur roi à l'abri.	Black brings the king to safety.
+Le dernier cavalier sort et surveille e5.	The last knight comes out and watches e5.
+Tour en c1, fou en d3, roque. Ensuite, échangez en d5 et avancez vos pions de l'aile dame, ou poussez e4.	Rook to c1, bishop to d3, castle. Then trade on d5 and advance your queenside pawns, or push e4.
+Si le cavalier noir va en d7 au lieu de Fe7, ne prenez pas deux fois en d5 : un échec en b4 vous coûterait une pièce.	If the black knight goes to d7 instead of the bishop to e7, don't take twice on d5: a check on b4 would cost you a piece.
+Gambit dame accepté	Queen's Gambit Accepted
+Les Noirs prennent le pion c4, mais on le récupère en sortant le fou. On garde un beau centre.	Black takes the c4 pawn, but we win it back while developing the bishop. We keep a fine center.
+Les Noirs l'arrêtent.	Black stops it.
+On propose le pion c pour éloigner d5 du centre.	We offer the c-pawn to lure d5 away from the center.
+Les Noirs acceptent et abandonnent un peu le centre.	Black accepts and gives up some of the center.
+Le cavalier empêche les Noirs de pousser e5.	The knight stops Black from pushing e5.
+Les Noirs surveillent e4.	Black watches e4.
+Le fou f1 attaque maintenant le pion c4.	The f1 bishop now attacks the c4 pawn.
+Les Noirs préparent leur développement et rendent le pion.	Black prepares development and gives the pawn back.
+Le pion est récupéré, avec un fou bien placé.	The pawn is won back, with a well-placed bishop.
+Les Noirs attaquent d4 pour ne pas vous laisser le centre.	Black attacks d4 so as not to leave you the center.
+Le roi est en sécurité et la tour va rejoindre le centre.	The king is safe and the rook will join the center.
+Dame en e2, tour en d1, puis poussez e4 pour ouvrir le jeu à vos pièces actives.	Queen to e2, rook to d1, then push e4 to open the game for your active pieces.
+Si les Noirs veulent garder leur pion avec b5, attaquez avec a4 : leur chaîne s'écroule.	If Black tries to keep the pawn with b5, attack with a4: the chain collapses.
+Système de Londres	London System
+Toujours le même schéma, quoi que jouent les Noirs : fou en f4, pions en c3, d4 et e3. Idéal pour débuter.	Always the same setup, whatever Black plays: bishop on f4, pawns on c3, d4 and e3. Ideal for beginners.
+Le fou sort tout de suite, avant que e3 ne l'enferme.	The bishop comes out right away, before e3 locks it in.
+Les Noirs se développent.	Black develops.
+Le pion soutient d4 et ouvre la route de l'autre fou.	The pawn supports d4 and opens the way for the other bishop.
+Les Noirs préparent la sortie de leur fou.	Black prepares to bring out the bishop.
+Le cavalier contrôle e5, votre future case forte.	The knight controls e5, your future strong square.
+Les Noirs proposent d'échanger votre bon fou.	Black offers to trade your good bishop.
+Le fou recule : s'il est pris, le pion h ouvrira une colonne à votre tour.	The bishop retreats: if it's taken, the h-pawn will open a file for your rook.
+Les Noirs roquent.	Black castles.
+Le fou vise h7, devant le roi noir.	The bishop eyes h7, in front of the black king.
+Les Noirs attaquent le centre.	Black attacks the center.
+Le triangle c3-d4-e3 est complet : le centre est solide.	The c3-d4-e3 triangle is complete: the center is solid.
+Cavalier b1 en d2, puis l'autre cavalier en e5 et le pion en f4 : une attaque simple sur le roi.	Knight from b1 to d2, then the other knight to e5 and the pawn to f4: a simple attack on the king.
+Le départ du fou laisse b2 sans défense. Si la dame noire vient en b6, répondez dame en b3.	With the bishop gone, b2 is undefended. If the black queen comes to b6, answer with your queen to b3.
+Partie catalane	Catalan Opening
+Le fou en g2 pèse sur toute la grande diagonale, jusqu'à b7 et a8. La pression dure toute la partie.	The bishop on g2 presses along the whole long diagonal, down to b7 and a8. The pressure lasts all game.
+Les Noirs contrôlent e4 sans avancer de pion.	Black controls e4 without advancing a pawn.
+On gagne de l'espace et on surveille d5.	We gain space and watch d5.
+Les Noirs préparent d5 et la sortie du fou.	Black prepares d5 and a way out for the bishop.
+On prépare le fou en g2 : c'est la marque de la catalane.	We prepare the bishop to g2: the trademark of the Catalan.
+Les Noirs prennent le centre et ferment la diagonale.	Black takes the center and closes the diagonal.
+Le fou s'installe sur sa grande diagonale.	The bishop settles on its long diagonal.
+Les Noirs prennent c4, mais rouvrent la diagonale du fou.	Black takes c4 but reopens the bishop's diagonal.
+On se développe d'abord. Le pion c4 sera repris plus tard.	We develop first. The c4 pawn will be won back later.
+Roquez, puis récupérez c4 avec la dame, en a4 ou c2, ou avec le cavalier en e5. Visez ensuite b7.	Castle, then win back c4 with the queen, on a4 or c2, or with the knight on e5. Then aim at b7.
+Ne laissez pas les Noirs s'installer avec b5 : attaquez ce pion avec a4 ou le cavalier e5.	Don't let Black settle in with b5: attack that pawn with a4 or the knight on e5.
+Ouverture anglaise	English Opening
+On contrôle le centre depuis le côté, surtout la case d5, avec le pion c, le cavalier et le fou.	We control the center from the side, especially d5, with the c-pawn, the knight and the bishop.
+Le pion c contrôle d5 sans se montrer au centre.	The c-pawn controls d5 without showing itself in the center.
+Les Noirs occupent le centre.	Black takes the center.
+Le cavalier renforce le contrôle de d5.	The knight strengthens control of d5.
+Les Noirs se développent et regardent aussi d5.	Black develops and also looks at d5.
+On prépare le fou en g2, qui visera d5 lui aussi.	We prepare the bishop to g2, which will aim at d5 too.
+Les Noirs ouvrent le centre.	Black opens the center.
+On échange un pion du côté contre un pion du centre.	We trade a side pawn for a center pawn.
+Le cavalier reprend au centre.	The knight recaptures in the center.
+Le fou attaque le cavalier d5 : les Noirs doivent réagir.	The bishop attacks the d5 knight: Black must react.
+Roquez, puis jouez d3, la tour en b1 et le pion en b4 : l'attaque se fait à l'aile dame.	Castle, then play d3, the rook to b1 and the pawn to b4: the attack is on the queenside.
+Avant de roquer, surveillez la poussée noire e4 : votre cavalier f3 doit garder une bonne case de repli.	Before castling, watch out for Black's e4 push: your f3 knight must keep a good retreat square.
+Ouverture Réti	Réti Opening
+On laisse les Noirs prendre le centre, puis on l'attaque de loin avec le pion c et le fou g2.	We let Black take the center, then attack it from afar with the c-pawn and the g2 bishop.
+Le cavalier contrôle e5 et d4 : aucun pion n'est encore engagé.	The knight controls e5 and d4: no pawn is committed yet.
+Les Noirs prennent le centre.	Black takes the center.
+On attaque aussitôt d5 par le côté.	We immediately attack d5 from the side.
+Les Noirs défendent leur pion.	Black defends the pawn.
+On prépare le fou en g2.	We prepare the bishop to g2.
+Les Noirs développent un cavalier et soutiennent d5.	Black develops a knight and supports d5.
+Le fou vise d5 à travers le cavalier f3.	The bishop aims at d5 through the f3 knight.
+Les Noirs préparent le roque.	Black prepares castling.
+Le roi est à l'abri en cinq coups.	The king is safe in five moves.
+Les Noirs roquent aussi.	Black castles too.
+Jouez b3 et le fou en b2 : vos deux fous croisent leurs regards sur le centre. Puis poussez d4 ou d3.	Play b3 and the bishop to b2: your two bishops cross their gaze over the center. Then push d4 or d3.
+Si les Noirs prennent en c4, ne vous pressez pas : dame en a4 ou cavalier en a3 récupèrent le pion.	If Black takes on c4, don't rush: the queen to a4 or the knight to a3 wins the pawn back.
+Sicilienne Najdorf	Sicilian Najdorf
+On échange un pion du côté contre un pion du centre, puis a6 prépare e5 ou b5. Très combatif.	We trade a side pawn for a center pawn, then a6 prepares e5 or b5. Very combative.
+Les Blancs prennent le centre.	White takes the center.
+La sicilienne : on contrôle d4 depuis le côté.	The Sicilian: we control d4 from the side.
+Les Blancs préparent d4.	White prepares d4.
+Le pion contrôle e5 et ouvre la route du fou c8.	The pawn controls e5 and opens the way for the c8 bishop.
+Les Blancs ouvrent le centre.	White opens the center.
+On échange le pion c contre un pion central : une bonne affaire.	We trade the c-pawn for a center pawn: a good deal.
+Le cavalier reprend, au milieu de l'échiquier.	The knight recaptures, in the middle of the board.
+On sort un cavalier en attaquant e4.	We bring out a knight, attacking e4.
+Les Blancs défendent e4.	White defends e4.
+Le coup de Najdorf : plus aucune pièce blanche ne peut venir en b5.	The Najdorf move: no white piece can come to b5 any more.
+Poussez e5 ou e6, puis b5 et le fou en b7. Votre tour en c8 profitera de la colonne c ouverte.	Push e5 or e6, then b5 and the bishop to b7. Your rook on c8 will enjoy the open c-file.
+Votre roi reste longtemps au centre : contre le fou en g5 et le pion f4, développez-vous avant d'attaquer.	Your king stays in the center for a long time: against the bishop on g5 and the f4 pawn, develop before attacking.
+Sicilienne dragon	Sicilian Dragon
+Le fou en g7 domine la grande diagonale. Les rois roquent souvent de côtés opposés : course à l'attaque !	The bishop on g7 rules the long diagonal. The kings often castle on opposite sides: a race to attack!
+On contrôle d4 depuis le côté.	We control d4 from the side.
+On contrôle e5 et on libère le fou c8.	We control e5 and free the c8 bishop.
+On échange contre un pion central.	We trade for a center pawn.
+Le cavalier reprend.	The knight recaptures.
+On attaque e4 en développant.	We attack e4 while developing.
+On prépare le fou en g7 : le dragon apparaît.	We prepare the bishop to g7: the dragon appears.
+Les Blancs visent h6 et soutiennent d4.	White aims at h6 and supports d4.
+Le fou prend la grande diagonale, vers d4 et b2.	The bishop takes the long diagonal, towards d4 and b2.
+Les Blancs protègent e4 et interdisent g4 au cavalier.	White protects e4 and denies the knight g4.
+Le roi se met à l'abri derrière son fou.	The king takes shelter behind its bishop.
+La dame et le fou veulent échanger votre fou en h6.	The queen and bishop want to trade off your bishop on h6.
+Le cavalier attaque d4 : toutes vos pièces sont actives.	The knight attacks d4: all your pieces are active.
+Fou en d7, tour en c8, cavalier en e5 puis c4 : attaquez sur la colonne c pendant que les Blancs poussent h4.	Bishop to d7, rook to c8, knight to e5 then c4: attack on the c-file while White pushes h4.
+Ne jouez pas le cavalier en g4 dès que le fou arrive en e3 : un échec en b5 vous ferait perdre du matériel.	Don't play the knight to g4 as soon as the bishop reaches e3: a check on b5 would cost you material.
+Défense française	French Defense
+On construit une chaîne de pions solide, puis on attaque le centre blanc avec c5 et f6.	We build a solid pawn chain, then attack White's center with c5 and f6.
+On prépare d5, bien soutenu.	We prepare d5, well supported.
+Les Blancs occupent tout le centre.	White takes the whole center.
+On attaque e4 tout de suite.	We attack e4 right away.
+Le cavalier défend e4.	The knight defends e4.
+Un deuxième attaquant sur e4.	A second attacker on e4.
+Le fou cloue votre cavalier devant la dame.	The bishop pins your knight in front of the queen.
+Votre fou supprime le clouage.	Your bishop breaks the pin.
+Le pion avance et chasse le cavalier. Le centre se ferme.	The pawn advances and chases the knight. The center closes.
+Le cavalier recule en d7, d'où il soutiendra c5.	The knight retreats to d7, from where it will support c5.
+Les Blancs échangent les fous.	White trades bishops.
+La dame reprend. Un échange qui vous donne un peu d'air.	The queen recaptures. A trade that gives you some breathing room.
+Les Blancs renforcent leur pion e5.	White strengthens the e5 pawn.
+Le roi se met à l'abri avant de frapper au centre.	The king takes shelter before we strike in the center.
+Poussez c5 contre d4, amenez le cavalier en c6, puis f6 contre e5 : la chaîne blanche se fissure.	Push c5 against d4, bring the knight to c6, then f6 against e5: White's chain cracks.
+Votre fou c8 est enfermé par e6. Pensez à lui trouver une case, par b6 ou d7, sinon il ne jouera jamais.	Your c8 bishop is locked in by e6. Remember to find it a square, via b6 or d7, or it will never play.
+Défense Caro-Kann	Caro-Kann Defense
+Aussi solide que la française, mais le fou c8 sort avant d'être enfermé. Très sûr pour débuter.	As solid as the French, but the c8 bishop comes out before being locked in. Very safe for beginners.
+On prépare d5 en le soutenant avec le pion c.	We prepare d5, supporting it with the c-pawn.
+Les Blancs occupent le centre.	White occupies the center.
+On attaque e4.	We attack e4.
+On échange pour simplifier le centre.	We trade to simplify the center.
+Le fou sort en attaquant le cavalier : c'est l'atout de la Caro-Kann.	The bishop comes out attacking the knight: the Caro-Kann's great asset.
+Le cavalier attaque votre fou.	The knight attacks your bishop.
+Le fou recule et reste actif.	The bishop retreats and stays active.
+Les Blancs menacent h5, qui enfermerait le fou.	White threatens h5, which would trap the bishop.
+On donne au fou la case de fuite h7.	We give the bishop the escape square h7.
+Jouez e6, le cavalier b8 en d7, l'autre en f6, puis roquez. Votre position n'a aucune faiblesse.	Play e6, the knight from b8 to d7, the other to f6, then castle. Your position has no weaknesses.
+N'oubliez jamais h6 après h4 : sinon le pion en h5 capture votre fou, qui n'a plus de case.	Never forget h6 after h4: otherwise the pawn on h5 captures your bishop, which has no square left.
+Défense scandinave	Scandinavian Defense
+On conteste e4 dès le premier coup. Peu de théorie à retenir et toujours le même plan.	We challenge e4 from the very first move. Little theory to remember and always the same plan.
+On attaque ce pion immédiatement.	We attack this pawn immediately.
+Les Blancs prennent.	White takes.
+La dame reprend le pion.	The queen recaptures the pawn.
+Le cavalier sort en attaquant la dame.	The knight comes out attacking the queen.
+La dame va en a5, où elle est active et en sécurité.	The queen goes to a5, where it is active and safe.
+On se développe et on contrôle e4 et d5.	We develop and control e4 and d5.
+Les Blancs se développent.	White develops.
+Le pion contrôle d5 et ouvre une retraite à la dame, par c7.	The pawn controls d5 and opens a retreat for the queen via c7.
+Sortez le fou en f5 ou g4 AVANT de jouer e6, puis le cavalier en d7 et roquez.	Bring the bishop out to f5 or g4 BEFORE playing e6, then the knight to d7 and castle.
+Attention au fou blanc en d2 : si le cavalier c3 bouge ensuite, votre dame est attaquée. Gardez c7 libre.	Beware of the white bishop on d2: if the c3 knight then moves, your queen is attacked. Keep c7 free.
+Défense russe (Petrov)	Russian Defense (Petrov)
+Au lieu de défendre e5, on attaque e4. La position devient symétrique et très solide.	Instead of defending e5, we attack e4. The position becomes symmetrical and very solid.
+On répond au centre.	We respond in the center.
+Les Blancs attaquent e5.	White attacks e5.
+On ne défend pas : on attaque e4 en retour.	We don't defend: we attack e4 in return.
+Les Blancs prennent le pion.	White takes the pawn.
+On chasse d'abord le cavalier : l'ordre des coups est essentiel.	We chase the knight first: the move order is essential.
+Le cavalier recule.	The knight retreats.
+Maintenant, on reprend le pion sans danger.	Now we win the pawn back safely.
+Le pion soutient votre cavalier au centre.	The pawn supports your knight in the center.
+Fou en d6, roque, cavalier en c6 : développez-vous simplement et défendez votre cavalier e4.	Bishop to d6, castle, knight to c6: develop simply and defend your e4 knight.
+Ne prenez pas e4 avant d6 ! La dame en e2 attaque le cavalier et, s'il s'en va, le cavalier en c6 gagne votre dame.	Don't take e4 before d6! The queen on e2 attacks the knight and, if it leaves, the knight to c6 wins your queen.
+Défense des deux cavaliers	Two Knights Defense
+Contre l'attaque du cavalier en g5, on donne un pion pour sortir ses pièces plus vite.	Against the knight attack on g5, we give a pawn to bring the pieces out faster.
+On défend e5.	We defend e5.
+On attaque e4 au lieu de défendre passivement.	We attack e4 instead of defending passively.
+Le cavalier et le fou attaquent f7 ensemble.	The knight and bishop attack f7 together.
+Le seul bon moyen : couper la diagonale du fou.	The only good way: cut the bishop's diagonal.
+On attaque le fou c4 au lieu de reprendre.	We attack the c4 bishop instead of recapturing.
+Les Blancs donnent échec pour garder leur pion.	White gives check to keep the pawn.
+On pare l'échec en ouvrant le jeu.	We parry the check while opening the game.
+Les Blancs prennent un deuxième pion.	White takes a second pawn.
+On reprend en attaquant encore le fou.	We recapture while attacking the bishop again.
+Chassez le cavalier g5 avec h6, puis le fou en d6 et roquez : votre avance vaut bien un pion.	Chase the g5 knight with h6, then the bishop to d6 and castle: your lead is well worth a pawn.
+Après la prise en d5, ne reprenez pas avec le cavalier : le sacrifice en f7 attire votre roi au centre.	After the capture on d5, don't recapture with the knight: the sacrifice on f7 drags your king into the center.
+Défense est-indienne	King's Indian Defense
+On laisse le centre aux Blancs, on met son roi à l'abri, puis on attaque avec e5 et f5.	We leave the center to White, bring the king to safety, then attack with e5 and f5.
+On empêche d'abord e4.	We prevent e4 for now.
+Les Blancs gagnent de l'espace.	White gains space.
+On prépare le fou en g7.	We prepare the bishop to g7.
+Les Blancs préparent e4.	White prepares e4.
+Le fou vise le centre de loin.	The bishop aims at the center from afar.
+Les Blancs ont maintenant trois pions au centre.	White now has three pawns in the center.
+On empêche e5 et on prépare la riposte.	We prevent e5 and prepare the counterattack.
+Le roi est en sécurité, on peut ouvrir les hostilités.	The king is safe, hostilities can begin.
+Les Blancs préparent leur roque.	White prepares castling.
+La riposte : on attaque d4.	The counterattack: we hit d4.
+Les Blancs roquent.	White castles.
+Le cavalier ajoute de la pression sur d4 : les Blancs doivent se décider.	The knight adds pressure on d4: White must decide.
+Si les Blancs poussent d5, cavalier en e7, l'autre en d7, puis f5 et une attaque directe sur le roi.	If White pushes d5, knight to e7, the other to d7, then f5 and a direct attack on the king.
+Votre attaque doit aller vite : à l'aile dame, les Blancs percent avec c5. Ne jouez pas sans plan.	Your attack must be fast: on the queenside, White breaks through with c5. Don't play without a plan.
+Défense nimzo-indienne	Nimzo-Indian Defense
+On cloue le cavalier c3 pour empêcher e4, prêt à échanger le fou contre lui pour abîmer les pions blancs.	We pin the c3 knight to prevent e4, ready to trade the bishop for it and damage White's pawns.
+On contrôle e4.	We control e4.
+On ouvre la route du fou.	We open the way for the bishop.
+Les Blancs veulent jouer e4.	White wants to play e4.
+Le fou cloue le cavalier : e4 n'est plus soutenu.	The bishop pins the knight: e4 is no longer supported.
+Les Blancs se développent calmement.	White develops calmly.
+Le roi se met à l'abri.	The king takes shelter.
+Le fou vise h7 et prépare le roque blanc.	The bishop eyes h7 and prepares White's castling.
+On prend sa part du centre.	We take our share of the center.
+Poussez c5 pour attaquer d4, sortez le cavalier en c6, ou b6 et le fou en b7 pour tenir e4.	Push c5 to attack d4, bring the knight to c6, or b6 and the bishop to b7 to hold e4.
+Ne donnez pas votre fou contre le cavalier sans raison : faites-le si cela double les pions en c3.	Don't give your bishop for the knight without a reason: do it if it doubles the pawns on c3.
+Défense slave	Slav Defense
+Le pion c6 soutient d5 sans enfermer le fou c8. Solide et facile à comprendre.	The c6 pawn supports d5 without locking in the c8 bishop. Solid and easy to understand.
+On bloque le centre.	We block the center.
+Les Blancs attaquent d5.	White attacks d5.
+On défend d5, et le fou c8 garde sa diagonale.	We defend d5, and the c8 bishop keeps its diagonal.
+On défend encore d5.	We defend d5 again.
+Un attaquant de plus sur d5.	One more attacker on d5.
+On prend c4 au bon moment : b5 le défendrait.	We take c4 at the right moment: b5 would defend it.
+Les Blancs empêchent b5 pour récupérer leur pion.	White prevents b5 to win the pawn back.
+Le fou sort sur une belle case et contrôle e4.	The bishop comes out to a fine square and controls e4.
+Jouez e6, le fou en b4, puis roquez. Vos pièces surveillent la case e4.	Play e6, the bishop to b4, then castle. Your pieces watch the e4 square.
+N'essayez pas de garder le pion c4 à tout prix : rendez-le et finissez votre développement.	Don't try to keep the c4 pawn at all costs: give it back and complete your development.
+Défense Grünfeld	Grünfeld Defense
+On laisse les Blancs bâtir un grand centre, puis on le bombarde avec le fou g7 et le pion c5.	We let White build a big center, then bombard it with the g7 bishop and the c5 pawn.
+On frappe au centre avant qu'il ne soit trop fort.	We strike in the center before it gets too strong.
+Les Blancs chassent le cavalier et prennent le centre.	White chases the knight and takes the center.
+On échange pour ne pas perdre de temps.	We trade so as not to lose time.
+Le pion reprend et soutient d4.	The pawn recaptures and supports d4.
+Le fou vise d4 : le centre blanc devient une cible.	The bishop aims at d4: White's center becomes a target.
+Poussez c5, cavalier en c6, fou en g4 : tout attaque d4. La tour en d8 finira le travail.	Push c5, knight to c6, bishop to g4: everything attacks d4. The rook on d8 will finish the job.
+Si vous n'attaquez pas vite le centre, ses pions avanceront et vous écraseront.	If you don't attack the center quickly, its pawns will advance and crush you.
+Défense hollandaise	Dutch Defense
+Le pion f5 contrôle e4 et annonce une attaque sur le roi blanc. Ambitieux dès le premier coup.	The f5 pawn controls e4 and announces an attack on the white king. Ambitious from the first move.
+On contrôle e4 avec le pion f, pour jouer à l'aile roi.	We control e4 with the f-pawn, to play on the kingside.
+Les Blancs préparent leur fou en g2.	White prepares the bishop to g2.
+Le cavalier renforce le contrôle de e4.	The knight strengthens control of e4.
+Le fou prend la grande diagonale.	The bishop takes the long diagonal.
+On prépare notre fou en g7.	We prepare our bishop to g7.
+Les deux fous se font face de loin.	The two bishops face each other from afar.
+Le roi est à l'abri : place à l'attaque.	The king is safe: time to attack.
+Jouez d6 puis la dame en e8 pour préparer e5. Ensuite, avancez vos pions f et g contre le roi blanc.	Play d6 then the queen to e8 to prepare e5. Then advance your f- and g-pawns against the white king.
+f5 affaiblit la diagonale qui mène à g8 : surveillez les échecs de la dame ou du fou sur cette ligne.	f5 weakens the diagonal leading to g8: watch for queen or bishop checks along that line.
