@@ -333,10 +333,11 @@ void testCourses() {
                         GameRecord after = record;
                         after.play(*move);
                         const int sign = record.last().sideToMove == chess::Color::White ? 1 : -1;
-                        const Evaluation best = evaluate(record, record.size(), 150000, 2000, 2, nullptr);
-                        const Evaluation now = evaluate(after, after.size(), 150000, 2000, 1, nullptr);
+                        // Limité en positions, pas en temps : même résultat sur une machine chargée.
+                        const Evaluation best = evaluate(record, record.size(), 150000, 20000, 2, nullptr);
+                        const Evaluation now = evaluate(after, after.size(), 150000, 20000, 1, nullptr);
                         const double loss = winChance(sign * best.score) - winChance(sign * now.score);
-                        if (loss > 10) problems += where + san + " perd " + std::to_string(static_cast<int>(loss)) + ", mieux : " + chess::toSan(record.last(), *best.best) + "\n";
+                        if (loss > 10 && !(best.best && chess::toSan(record.last(), *best.best) == san)) problems += where + san + " perd " + std::to_string(static_cast<int>(loss)) + ", mieux : " + chess::toSan(record.last(), *best.best) + "\n";
                         if (std::getenv("LECONS") != nullptr) {
                             std::cout << where << san << " " << scoreText(sign * now.score) << "  | ";
                             for (const auto& other : best.lines) std::cout << chess::toSan(record.last(), other.move) << " " << scoreText(other.score) << "  ";
